@@ -1,0 +1,104 @@
+{
+  "id": "cornus_florida",
+  "category": "tree",
+  "scientificName": "Cornus florida",
+  "family": "Cornaceae",
+  "wikidata": "Q887221",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Dřín květnatý",
+    "en": "Flowering dogwood"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/cornus_florida/tree_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornus_florida_Dere%C5%84_kwiecisty_2023-05-05_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cornus_florida/tree_2.webp",
+      "season": "winter",
+      "author": "Plant Image Library from Boston, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornus_florida_(Flowering_Dogwood)_(33570388976).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cornus_florida/leaf_1.webp",
+      "author": "Dcrjsr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dogwood_Cornus_florida_leaves.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cornus_florida/leaf_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornus_florida_in_Eastwoodhill_Arboretum_(4).jpg",
+      "width": 900,
+      "height": 608
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cornus_florida/leaf_3.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-09-20_13_44_59_Flowering_Dogwood_ripening_fruit_and_leaves_beginning_to_change_color_for_autumn_along_Terrace_Boulevard_in_Ewing,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cornus_florida/bark_1.webp",
+      "author": "and (c)2007 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowering_Dogwood_Cornus_florida_Bark_Closeup_1800px.jpg",
+      "width": 579,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cornus_florida/fruit_1.webp",
+      "author": "Alex Abair",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornus_florida_561207325.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cornus_florida/flower_1.webp",
+      "author": "and (c)2007 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowering_Dogwood_Cornus_florida_Lone_Flower_3008px.jpg",
+      "width": 900,
+      "height": 598
+    }
+  ]
+}

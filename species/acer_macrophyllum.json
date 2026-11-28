@@ -1,0 +1,103 @@
+{
+  "id": "acer_macrophyllum",
+  "category": "tree",
+  "scientificName": "Acer macrophyllum",
+  "family": "Sapindaceae",
+  "wikidata": "Q599523",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Javor velkolistý",
+    "en": "Bigleaf maple"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/acer_macrophyllum/tree_1.webp",
+      "author": "Kenny Louie from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_big_tree_and_a_touch_of_sun_(8069887766).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_macrophyllum/tree_2.webp",
+      "author": "Scott Darbey from Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_big_maple_(9477380143).jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_macrophyllum/leaf_1.webp",
+      "author": "Jesse Tayor",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bigleaf_maple_(Acer_macrophyllum)_--_leaf.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_macrophyllum/leaf_2.webp",
+      "author": "SuperFantastic",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_macrophyllum_leaves_(SuperFantastic)_001.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_macrophyllum/leaf_3.webp",
+      "season": "autumn",
+      "author": "Sarah McD from Portland, OR, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_macrophyllum_foliage_Portland.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/acer_macrophyllum/bark_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-08-11_09_26_24_Bigleaf_Maple_bark_along_Bear_Creek_Road_on_the_outskirts_of_Boulder_Creek_in_Santa_Cruz_County,_California.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/acer_macrophyllum/fruit_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-08-10_11_31_08_Bigleaf_Maple_seeds_along_Bear_Creek_Road_on_the_outskirts_of_Boulder_Creek,_Santa_Cruz_County,_California.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acer_macrophyllum/flower_1.webp",
+      "author": "Peter Stevens from Seattle",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_macrophyllum_flowers.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

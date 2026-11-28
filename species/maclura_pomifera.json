@@ -1,0 +1,103 @@
+{
+  "id": "maclura_pomifera",
+  "category": "tree",
+  "scientificName": "Maclura pomifera",
+  "family": "Moraceae",
+  "wikidata": "Q1066106",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Maklura oranžová",
+    "en": "Osage orange"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/maclura_pomifera/tree_1.webp",
+      "author": "Arlington National Cemetery",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medal_of_Honor_Trees_at_Arlington_National_Cemetery,_Arlington,_Virginia,_June_18,_2024_-_42.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/maclura_pomifera/tree_2.webp",
+      "author": "Billy Hathorn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodock_Tree,_Rayville,_LA_IMG_0162.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/maclura_pomifera/tree_3.webp",
+      "season": "autumn",
+      "author": "PookieFugglestein",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maclura_pomifera_tree_in_fall.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/maclura_pomifera/leaf_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maclura_pomifera_007.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/maclura_pomifera/leaf_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maclura_pomifera_%C5%BB%C3%B3%C5%82tnica_pomara%C5%84czowa_2021-10-02_03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/maclura_pomifera/bark_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maclura_pomifera_008.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/maclura_pomifera/fruit_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maclura_pomifera_%C5%BB%C3%B3%C5%82tnica_pomara%C5%84czowa_2021-08-08_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/maclura_pomifera/flower_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maclura_pomifera_003.JPG",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

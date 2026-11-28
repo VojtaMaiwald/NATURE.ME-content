@@ -1,0 +1,92 @@
+{
+  "id": "arbutus_menziesii",
+  "category": "tree",
+  "scientificName": "Arbutus menziesii",
+  "family": "Ericaceae",
+  "wikidata": "Q469695",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Planika Menziesova",
+    "en": "Pacific madrone"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/arbutus_menziesii/tree_1.webp",
+      "author": "Walter Siegmund",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_menziesii_5822.JPG",
+      "width": 582,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/arbutus_menziesii/tree_2.webp",
+      "author": "Ron Clausen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madrona_tree_in_Lincoln_Park.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/arbutus_menziesii/leaf_1.webp",
+      "author": "Eugene Zelenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_menziesii-6.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/arbutus_menziesii/leaf_2.webp",
+      "author": "Eugene Zelenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_menziesii-4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/arbutus_menziesii/bark_1.webp",
+      "author": "and (c)2007 Jina Lee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pacific_Madrone_Arbutus_menziesii_Peeling_tree_bark.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/arbutus_menziesii/fruit_1.webp",
+      "author": "and (c)2007 Jina Lee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_pea_like_berry_growth_on_tree_branch.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/arbutus_menziesii/flower_1.webp",
+      "author": "Eugene Zelenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_menziesii-2.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

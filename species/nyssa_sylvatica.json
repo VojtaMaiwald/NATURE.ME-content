@@ -1,0 +1,103 @@
+{
+  "id": "nyssa_sylvatica",
+  "category": "tree",
+  "scientificName": "Nyssa sylvatica",
+  "family": "Nyssaceae",
+  "wikidata": "Q3179665",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Tupela lesní",
+    "en": "Black tupelo"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/nyssa_sylvatica/tree_1.webp",
+      "author": "Bostonian13",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyssa_sylvatica_tree.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/nyssa_sylvatica/tree_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyssa_sylvatica_kz04.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/nyssa_sylvatica/leaf_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyssa_sylvatica_in_Auckland_Botanic_Gardens_02.jpg",
+      "width": 900,
+      "height": 786
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/nyssa_sylvatica/leaf_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyssa_sylvatica_kz03.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/nyssa_sylvatica/leaf_3.webp",
+      "season": "autumn",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyssa_sylvatica_JPG1b.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/nyssa_sylvatica/bark_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-10-21_14_25_32_Black_Tupelo_bark_within_the_Heritage_Preserve_in_Hopewell_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/nyssa_sylvatica/fruit_1.webp",
+      "author": "KATHERINE WAGNER-REISS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyssa_sylvatica_fall_fruits_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/nyssa_sylvatica/flower_1.webp",
+      "author": "Charles T. Bryson, USDA Agricultural Research Service",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyssa_sylvatica_flowers.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

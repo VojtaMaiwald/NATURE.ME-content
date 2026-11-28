@@ -1,0 +1,104 @@
+{
+  "id": "fagus_grandifolia",
+  "category": "tree",
+  "scientificName": "Fagus grandifolia",
+  "family": "Fagaceae",
+  "wikidata": "Q149219",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Buk velkolistý",
+    "en": "American beech"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/fagus_grandifolia/tree_1.webp",
+      "author": "Msact",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Beech_Tree,_West_Hartford,_CT_-_July_6,_2013.jpg",
+      "width": 900,
+      "height": 660
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_grandifolia/tree_2.webp",
+      "author": "Diarrhea",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Beech_tree,_June_9,_2012_-_panoramio.jpg",
+      "width": 718,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_grandifolia/tree_3.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-10-17_11_52_25_American_Beech_changing_color_during_autumn_in_the_forest_adjacent_to_Lake_Road_in_Berlin,_Rensselaer_County,_New_York.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_grandifolia/tree_4.webp",
+      "season": "winter",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-30_13_07_43_American_Beech_along_Clement_Avenue_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fagus_grandifolia/leaf_1.webp",
+      "author": "Congaree National Park from Hopkins, SC, USA",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Beech_Leaves_(10562563795).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fagus_grandifolia/leaf_2.webp",
+      "author": "Bruce Marlin",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_grandifolia_foliage.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/fagus_grandifolia/bark_1.webp",
+      "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Beech_Fagus_grandilolia_Bark_Horizontal.JPG",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/fagus_grandifolia/fruit_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-10-14_11_58_27_Ripe_beechnuts_on_an_American_Beech_tree_along_Lochatong_Road_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

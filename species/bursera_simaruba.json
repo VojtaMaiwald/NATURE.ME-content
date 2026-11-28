@@ -1,0 +1,93 @@
+{
+  "id": "bursera_simaruba",
+  "category": "tree",
+  "scientificName": "Bursera simaruba",
+  "family": "Burseraceae",
+  "wikidata": "Q164698",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america",
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Březule balzámová",
+    "en": "Gumbo-limbo"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/bursera_simaruba/tree_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180406-0731-Bursera_simaruba-habit-DOFAW_Arboretum_Hilo-Hawaii_(41369322891).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/bursera_simaruba/tree_2.webp",
+      "author": "Yinan Chen",
+      "license": "Public domain",
+      "licenseUrl": "https://web.archive.org/web/20230926203737/https://creativecommons.org/licenses/publicdomain/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gfp-gumbo-limbo-tree.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/bursera_simaruba/leaf_1.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bursera_simaruba_3zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/bursera_simaruba/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180406-0733-Bursera_simaruba-leaves_fruit-DOFAW_Arboretum_Hilo-Hawaii_(40655928174).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/bursera_simaruba/bark_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180406-0737-Bursera_simaruba-trunk_and_peeling_bark-DOFAW_Arboretum_Hilo-Hawaii_(41326475852).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/bursera_simaruba/fruit_1.webp",
+      "author": "DouglasGoldman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BurseraSimaruba23.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/bursera_simaruba/flower_1.webp",
+      "author": "Bob Peterson from North Palm Beach, Florida, Planet Earth!",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gumbo_limbo_-_Bursera_simaruba_(13903855779).jpg",
+      "width": 900,
+      "height": 900
+    }
+  ]
+}

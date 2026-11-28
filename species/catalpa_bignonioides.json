@@ -1,0 +1,107 @@
+{
+  "id": "catalpa_bignonioides",
+  "category": "tree",
+  "scientificName": "Catalpa bignonioides",
+  "family": "Bignoniaceae",
+  "wikidata": "Q163831",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Katalpa trubačovitá",
+    "en": "Southern catalpa"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Indian bean tree"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/catalpa_bignonioides/tree_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-06-21_12_56_55_Catalpa_tree_flowers_along_Maryland_State_Route_255_(Galesville_Road-Main_Street)_in_Galesville,_Anne_Arundel_County,_Maryland.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/catalpa_bignonioides/tree_2.webp",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalpa_bignonioides._Locatie_Hortus_Haren_01.jpg",
+      "width": 900,
+      "height": 628
+    },
+    {
+      "kind": "tree",
+      "asset": "images/catalpa_bignonioides/tree_3.webp",
+      "season": "autumn",
+      "author": "A.Savin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Botanischer_Garten_Berlin-Dahlem_10-2014_photo03_Catalpa_bignonioides.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/catalpa_bignonioides/tree_4.webp",
+      "season": "winter",
+      "author": "Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamberg_Trompetenbaum_Catalpa_bignonioides-20210214-RM-120901.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/catalpa_bignonioides/leaf_1.webp",
+      "author": "Trivandos",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trompetenbaum,_Blatt.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/catalpa_bignonioides/leaf_2.webp",
+      "author": "ИринаЯ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%82%D0%B0%D0%BB%D1%8C%D0%BF%D0%B0_%D0%BB%D0%B8%D1%81%D1%82%D1%8C%D1%8F_%D0%B8_%D0%BF%D0%BB%D0%BE%D0%B4%D1%8B_(%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2).jpg",
+      "width": 630,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/catalpa_bignonioides/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalpa_bignonioides_Surmia_bignoniowa_2011-09-11_05.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/catalpa_bignonioides/flower_1.webp",
+      "season": "summer",
+      "author": "Le.Loup.Gris",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalpa_bignonioides_inflorescence.jpg",
+      "width": 900,
+      "height": 674
+    }
+  ]
+}

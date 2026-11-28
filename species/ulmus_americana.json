@@ -1,0 +1,104 @@
+{
+  "id": "ulmus_americana",
+  "category": "tree",
+  "scientificName": "Ulmus americana",
+  "family": "Ulmaceae",
+  "wikidata": "Q469382",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Jilm americký",
+    "en": "American elm"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_americana/tree_1.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phillips_Academy_Elm_Tree,_Andover,_MA_-_May_2020.jpg",
+      "width": 900,
+      "height": 703
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_americana/tree_2.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smith_College_Elm_Tree_-_May_2023.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_americana/tree_3.webp",
+      "season": "autumn",
+      "author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colour_Contrast_1_(256135444).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_americana/tree_4.webp",
+      "season": "winter",
+      "author": "Nancy",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hurricane_Valley_Elm.jpg",
+      "width": 900,
+      "height": 562
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ulmus_americana/leaf_1.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_americana_JPG1F.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ulmus_americana/leaf_2.webp",
+      "author": "Matt Lavin from Bozeman, Montana, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_americana_(5102579854).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ulmus_americana/bark_1.webp",
+      "author": "KATHERINE WAGNER-REISS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_americana_bark%E2%80%94approx._150_years_old_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ulmus_americana/fruit_1.webp",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_americana_15-p.bot-ulmu.amer-68.jpg",
+      "width": 900,
+      "height": 747
+    }
+  ]
+}

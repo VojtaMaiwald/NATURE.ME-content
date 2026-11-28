@@ -40,8 +40,8 @@
       "height": 900
     },
     {
-      "kind": "leaf",
-      "asset": "images/celtis_occidentalis/leaf_1.webp",
+      "kind": "tree",
+      "asset": "images/celtis_occidentalis/tree_3.webp",
       "season": "autumn",
       "author": "Famartin",
       "license": "CC BY-SA 4.0",
@@ -52,7 +52,7 @@
     },
     {
       "kind": "leaf",
-      "asset": "images/celtis_occidentalis/leaf_2.webp",
+      "asset": "images/celtis_occidentalis/leaf_1.webp",
       "author": "Dan Keck from Ohio",
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
@@ -62,7 +62,7 @@
     },
     {
       "kind": "leaf",
-      "asset": "images/celtis_occidentalis/leaf_3.webp",
+      "asset": "images/celtis_occidentalis/leaf_2.webp",
       "author": "Dan Keck from Ohio",
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",

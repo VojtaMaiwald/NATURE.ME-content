@@ -1,0 +1,95 @@
+{
+  "id": "swietenia_macrophylla",
+  "category": "tree",
+  "scientificName": "Swietenia macrophylla",
+  "family": "Meliaceae",
+  "wikidata": "Q12955947",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america",
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Svietenie velkolistá",
+    "en": "Big-leaf mahogany"
+  },
+  "altNames": {
+    "cs": [
+      "Mahagon velkolistý"
+    ],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/swietenia_macrophylla/tree_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180406-0651-Swietenia_macrophylla-fruiting_habit-Airpot_Hilo-Hawaii_(26497888637).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/swietenia_macrophylla/tree_2.webp",
+      "author": "Titha62",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caoba_(Swietenia_macrophilla)_04.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/swietenia_macrophylla/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110330-4021-Swietenia_macrophylla-leaves-Garden_of_Eden_Keanae-Maui_(24987801011).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/swietenia_macrophylla/leaf_2.webp",
+      "author": "Alejandro Bayer Tamayo from Armenia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caobo_-_Cedro_caoba_(Swietenia_macrophylla)_(14557718478).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/swietenia_macrophylla/bark_1.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swietenia_macrophylla_bark.JPG",
+      "width": 645,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/swietenia_macrophylla/fruit_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180406-0653-Swietenia_macrophylla-fruit_leaves-Airport_Hilo-Hawaii_(41326315972).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/swietenia_macrophylla/flower_1.webp",
+      "author": "Forestowlet",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swietinia_macrophylla.JPG",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

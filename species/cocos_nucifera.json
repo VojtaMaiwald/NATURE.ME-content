@@ -1,0 +1,93 @@
+{
+  "id": "cocos_nucifera",
+  "category": "tree",
+  "scientificName": "Cocos nucifera",
+  "family": "Arecaceae",
+  "wikidata": "Q13187",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia",
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Kokosovník ořechoplodý",
+    "en": "Coconut palm"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/cocos_nucifera/tree_1.webp",
+      "author": "Filo gèn'",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coconuts_trees_(Arecaceae).jpg",
+      "width": 674,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cocos_nucifera/tree_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-101227-5788-Cocos_nucifera-habit-Honokanaia-Kahoolawe_(24940715492).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cocos_nucifera/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-170913-0130-Cocos_nucifera-CRB_round_chew_holes_and_cuts_on_leaves-CTAHR_Urban_Garden_Center_Pearl_City-Oahu_-_Flickr_-_Starr_Environmental.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cocos_nucifera/leaf_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocos_nucifera_46zz.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cocos_nucifera/bark_1.webp",
+      "author": "Salil Kumar Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coconut_trunk.jpg",
+      "width": 708,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cocos_nucifera/fruit_1.webp",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coconuts_-_single_and_cracked_open.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cocos_nucifera/flower_1.webp",
+      "author": "Filo gèn'",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inflorescence(Cocotier).jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

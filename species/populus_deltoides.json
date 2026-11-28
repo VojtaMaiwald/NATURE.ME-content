@@ -1,0 +1,94 @@
+{
+  "id": "populus_deltoides",
+  "category": "tree",
+  "scientificName": "Populus deltoides",
+  "family": "Salicaceae",
+  "wikidata": "Q149319",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Topol bavlníkový",
+    "en": "Eastern cottonwood"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/populus_deltoides/tree_1.webp",
+      "author": "Tim Kiser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ocheyedan_River_with_cottonwood_trees,_Wilson_Township,_Osceola_County,_Iowa,_2025-08-10-4464.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_deltoides/tree_2.webp",
+      "season": "winter",
+      "author": "Matt Lavin from Bozeman, Montana, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_-_eastern_cottonwood_-_Flickr_-_Matt_Lavin_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_deltoides/leaf_1.webp",
+      "author": "R. A. Nonenmacher",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_SCA-03469.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_deltoides/leaf_2.webp",
+      "author": "Robert H. Mohlenbrock @ USDA-NRCS PLANTS Database / USDA NRCS. 1995. Northeast wetland flora: Field office guide to p...",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_pode3_004_php.jpg",
+      "width": 900,
+      "height": 605
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_deltoides/leaf_3.webp",
+      "season": "autumn",
+      "author": "DouglasGoldman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides1.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/populus_deltoides/bark_1.webp",
+      "author": "Cohee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_on_bole_of_mature_Eastern_Cottonwood.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/populus_deltoides/fruit_1.webp",
+      "author": "Dave Powell, USDA Forest Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_monilifera_foliageseeds.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "prunus_serrulata",
+  "category": "tree",
+  "scientificName": "Prunus serrulata",
+  "family": "Rosaceae",
+  "wikidata": "Q165321",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Sakura ozdobná",
+    "en": "Japanese cherry"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serrulata/tree_1.webp",
+      "author": "Myrabella",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerisier_du_Japon_Prunus_serrulata.jpg",
+      "width": 900,
+      "height": 615
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serrulata/tree_2.webp",
+      "author": "Peter Cooper Jr",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virginia_Lynn_Cooper_Memorial_Tree,_May_2025.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serrulata/tree_3.webp",
+      "season": "autumn",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20141107Prunus_serrulata2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serrulata/tree_4.webp",
+      "season": "winter",
+      "author": "Sebastian Rittau",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zierkirsche_im_Winter_20141229_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_serrulata/leaf_1.webp",
+      "author": "Chhe at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PrunusSerrulataLeaf.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_serrulata/leaf_2.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:0_Prunus_serrulata_-_Kalmthout_(3).JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/prunus_serrulata/bark_1.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140410Prunus_serrulata3.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_serrulata/flower_1.webp",
+      "season": "spring",
+      "author": "Peter Cooper Jr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherry_blossoms_against_the_sky,_Virginia_Lynn_Cooper_memorial_tree,_Charlton_Town_Common_2026-05-02.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

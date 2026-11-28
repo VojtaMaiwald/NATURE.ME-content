@@ -1,0 +1,104 @@
+{
+  "id": "gleditsia_triacanthos",
+  "category": "tree",
+  "scientificName": "Gleditsia triacanthos",
+  "family": "Fabaceae",
+  "wikidata": "Q157650",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Dřezovec trojtrnný",
+    "en": "Honey locust"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/gleditsia_triacanthos/tree_1.webp",
+      "author": "Bostonian13",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gleditsia_triacanthos_tree.jpg",
+      "width": 685,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/gleditsia_triacanthos/tree_2.webp",
+      "season": "autumn",
+      "author": "Janusz Krzyżek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gmina_Zabierz%C3%B3w_Balice_pomnik_przyrody_Iglicznia_tr%C3%B3jcierniowa_Gleditsia_triacanthos.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/gleditsia_triacanthos/tree_3.webp",
+      "season": "winter",
+      "author": "Alberto Tampellini (il.tampe)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pieve_a_Nievole,_Padule_del_Tonini,_esemplare_centenario_di_Gleditsia_triacanthos_L.,_o_Spino_di_Giuda.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/gleditsia_triacanthos/leaf_1.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gleditsia_leaf.jpg",
+      "width": 900,
+      "height": 779
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/gleditsia_triacanthos/leaf_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120827Gleditsia_triacanthos4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/gleditsia_triacanthos/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gleditsia_triacanthos_Iglicznia_tr%C3%B3jcierniowa_2023-04-23_04.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/gleditsia_triacanthos/fruit_1.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seed_pods_(Legume)_7763.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/gleditsia_triacanthos/flower_1.webp",
+      "author": "Andrey Butko",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gleditsia_triacanthos_in_Donetsk_2.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

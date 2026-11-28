@@ -1,0 +1,105 @@
+{
+  "id": "prunus_serotina",
+  "category": "tree",
+  "scientificName": "Prunus serotina",
+  "family": "Rosaceae",
+  "wikidata": "Q158987",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Střemcha pozdní",
+    "en": "Black cherry"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serotina/tree_1.webp",
+      "season": "spring",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Ortrander_Str._9d,_Sp%C3%A4tbl%C3%BChende_Traubenkirsche_auf_dem_Wohnhof_Ortrander_Str._8-9,_Fr%C3%BChling,_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serotina/tree_2.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_serotina_habitus,_Belgrade.jpg",
+      "width": 769,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serotina/tree_3.webp",
+      "season": "autumn",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Ortrander_Str._9d,_Sp%C3%A4tbl%C3%BChende_Traubenkirsche_auf_dem_Wohnhof_Ortrander_Str._8-9,_Herbst,_03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serotina/tree_4.webp",
+      "season": "winter",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-28_12_26_36_Black_Cherry_along_Dunmore_Avenue_in_Ewing,_New_Jersey.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_serotina/leaf_1.webp",
+      "author": "Katrin Schneider / korina.info",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korina_2014-05-18_Prunus_serotina_1.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_serotina/leaf_2.webp",
+      "author": "Katrin Schneider / korina.info",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korina_2014-05-18_Prunus_serotina.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/prunus_serotina/bark_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-03-03_10_18_24_Black_Cherry_bark_within_the_woodlands_along_the_West_Branch_Shabakunk_Creek_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/prunus_serotina/fruit_1.webp",
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhede_-_Emsaltarm_Borsum_%2B_Prunus_serotina_02_ies.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

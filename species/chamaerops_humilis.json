@@ -1,0 +1,93 @@
+{
+  "id": "chamaerops_humilis",
+  "category": "tree",
+  "scientificName": "Chamaerops humilis",
+  "family": "Arecaceae",
+  "wikidata": "Q161747",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Žumara nízká",
+    "en": "European fan palm"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/chamaerops_humilis/tree_1.webp",
+      "author": "tato grasso",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaerops_humilis_(Zingaro)015.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaerops_humilis/tree_2.webp",
+      "author": "Ziegler175",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PalmitoZwerpalme.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/chamaerops_humilis/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120319-3955-Chamaerops_humilis-fronds-Enchanting_Floral_Gardens_of_Kula-Maui_(24770361429).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/chamaerops_humilis/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120522-6404-Chamaerops_humilis-fronds-Iao_Tropical_Gardens_of_Maui-Maui_(24516804773).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/chamaerops_humilis/bark_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110330-3686-Chamaerops_humilis-habit-Garden_of_Eden_Keanae-Maui_(24712960159).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/chamaerops_humilis/fruit_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaerops_humilis_kz24.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "flower",
+      "asset": "images/chamaerops_humilis/flower_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaerops_humilis_kz27.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "zelkova_serrata",
+  "category": "tree",
+  "scientificName": "Zelkova serrata",
+  "family": "Ulmaceae",
+  "wikidata": "Q920344",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Zelkova pilovitá",
+    "en": "Japanese zelkova"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/zelkova_serrata/tree_1.webp",
+      "author": "禁樹なずな",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zelkova_Tree_of_Old_Kotoni_Elementary_School.jpg",
+      "width": 596,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/zelkova_serrata/tree_2.webp",
+      "author": "Nankou Oronain (as36…",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%9C%9F%E7%94%B0%E3%81%AE%E5%A4%A7%E3%82%B1%E3%83%A4%E3%82%AD_A_zelkova_tree_in_Tsutta_2011.11.12_-_panoramio.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/zelkova_serrata/tree_3.webp",
+      "season": "winter",
+      "author": "さかおり",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_zelkova_of_Higashine._January_2022_A.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/zelkova_serrata/leaf_1.webp",
+      "author": "Meneerke bloem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zelkova_serrata_leaf_RHu.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/zelkova_serrata/leaf_2.webp",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zelkowa_July_2013-1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/zelkova_serrata/leaf_3.webp",
+      "season": "autumn",
+      "author": "小石川人晃",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Zelkova_with_autumn_leaves_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/zelkova_serrata/bark_1.webp",
+      "author": "Geographer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_Zelkova_serrata.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

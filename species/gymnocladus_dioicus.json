@@ -1,0 +1,104 @@
+{
+  "id": "gymnocladus_dioicus",
+  "category": "tree",
+  "scientificName": "Gymnocladus dioicus",
+  "family": "Fabaceae",
+  "wikidata": "Q549418",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Nahovětvec dvoudomý",
+    "en": "Kentucky coffeetree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/gymnocladus_dioicus/tree_1.webp",
+      "author": "Gerd Eichmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baden-Baden-Gymnocladus_dioicus-14-Geweihbaum-Tennisplatz-2012-gje.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/gymnocladus_dioicus/tree_2.webp",
+      "author": "Libraryisme",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kentucky_coffeetree_on_the_campus_of_Haverford_College,_Haverford,_PA,_USA.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/gymnocladus_dioicus/tree_3.webp",
+      "season": "winter",
+      "author": "(c)2007 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kentucky_Coffee-tree_Gymnocladus_dioicus_Winter_Tree_2000px.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/gymnocladus_dioicus/leaf_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B8%D0%BC%D0%BD%D0%BE%D0%BA%D0%BB%D0%B0%D0%B4%D1%83%D1%81_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/gymnocladus_dioicus/leaf_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gymnocladus_dioica_K%C5%82%C4%99k_kanadyjski_2020-07-31_06.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/gymnocladus_dioicus/leaf_3.webp",
+      "season": "autumn",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B8%D0%BC%D0%BD%D0%BE%D0%BA%D0%BB%D0%B0%D0%B4%D1%83%D1%81_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82%D0%B0_(%D0%B5%D1%81%D0%B5%D0%BD).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/gymnocladus_dioicus/bark_1.webp",
+      "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kentucky_Coffee_Tree_Gymnocladus_dioicus_Bark_Horizontal.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/gymnocladus_dioicus/fruit_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B8%D0%BC%D0%BD%D0%BE%D0%BA%D0%BB%D0%B0%D0%B4%D1%83%D1%81_-_%D0%BF%D0%BB%D0%BE%D0%B4%D0%BE%D0%B2%D0%B5.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

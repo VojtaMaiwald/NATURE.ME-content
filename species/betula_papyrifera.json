@@ -1,0 +1,104 @@
+{
+  "id": "betula_papyrifera",
+  "category": "tree",
+  "scientificName": "Betula papyrifera",
+  "family": "Betulaceae",
+  "wikidata": "Q76971",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Bříza papírovitá",
+    "en": "Paper birch"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/betula_papyrifera/tree_1.webp",
+      "author": "Robert Linsdell from St. Andrews, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Beach_Provincial_Park,_Manitoba_(481751)_(9448100060).jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_papyrifera/tree_2.webp",
+      "author": "Picture taken by Cassi Saari",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birchtrees.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_papyrifera/tree_3.webp",
+      "season": "autumn",
+      "author": "Aagnverglaser",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papier-Birke_im_Nordamerika-Quartier_des_Forstbotanischen_Gartens_Tharandt_(3).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_papyrifera/tree_4.webp",
+      "season": "winter",
+      "author": "Angelos @ Ottawa",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Birch_In_The_Evening_Sun._(51983015603).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_papyrifera/leaf_1.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_papyrifera_PrRM_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_papyrifera/leaf_2.webp",
+      "author": "Walter Siegmund",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_papyrifera_8853.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/betula_papyrifera/bark_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-09-09_13_44_44_Paper_Birch_bark_along_Hill_(Ridge)_Road_in_Berlin,_Rensselaer_County,_New_York.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/betula_papyrifera/flower_1.webp",
+      "author": "阿橋 HQ",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E7%BE%8E%E7%99%BD%E6%A8%BA_Betula_papyrifera_-%E7%BE%8E%E5%9C%8B%E9%98%BF%E6%8B%89%E6%96%AF%E5%8A%A0_Juneau_Mendenhall_Glacier,_Alaska-_(26914826268).jpg",
+      "width": 900,
+      "height": 631
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "ficus_carica",
+  "category": "tree",
+  "scientificName": "Ficus carica",
+  "family": "Moraceae",
+  "wikidata": "Q36146",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Fíkovník smokvoň",
+    "en": "Common fig"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ficus_carica/tree_1.webp",
+      "author": "Juan Emilio Prades Bel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_carica_o_higuera.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_carica/tree_2.webp",
+      "author": "Guillermo Carlos Gómez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Higuera_patrimonial_de_Huamanga_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_carica/tree_3.webp",
+      "season": "winter",
+      "author": "Daniel Capilla",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_carica_in_Patrocinio_Square.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_carica/leaf_1.webp",
+      "author": "Björn S",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Fig_-_Ficus_carica_(41966375262).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_carica/leaf_2.webp",
+      "author": "3268zauber",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feigenbaum_im_Fr%C3%BChsommer.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_carica/leaf_3.webp",
+      "season": "autumn",
+      "author": "RJN Design",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feuille_figuier.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ficus_carica/bark_1.webp",
+      "author": "Joanbanjo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jard%C3%AD_del_Cam%C3%AD_de_Montcada,_tronc_de_figuera.JPG",
+      "width": 614,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_carica/fruit_1.webp",
+      "author": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of th...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-08-03_Fruit_on_a_Fig-tree,_Pinhal,_Albufeira_(1).JPG",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

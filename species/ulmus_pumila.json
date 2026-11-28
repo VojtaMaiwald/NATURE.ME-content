@@ -1,0 +1,104 @@
+{
+  "id": "ulmus_pumila",
+  "category": "tree",
+  "scientificName": "Ulmus pumila",
+  "family": "Ulmaceae",
+  "wikidata": "Q1079824",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Jilm sibiřský",
+    "en": "Siberian elm"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_pumila/tree_1.webp",
+      "author": "Gmihail at sr.wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:U.pumila_habitus.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_pumila/tree_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-05-02_13_47_46_View_of_the_Elko_Main_City_Park_from_Idaho_Street.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_pumila/tree_3.webp",
+      "season": "winter",
+      "author": "Thayne Tuason",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_pumila_near_the_confluence_of_the_Wenatchee_and_Columbia_Rivers_in_Wenatchee_Chelan_County_Washington.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ulmus_pumila/leaf_1.webp",
+      "author": "Melburnian",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_pumila_leaves.jpg",
+      "width": 900,
+      "height": 742
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ulmus_pumila/leaf_2.webp",
+      "author": "Matt Lavin from Bozeman, Montana, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_pumila_(5107831990).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ulmus_pumila/leaf_3.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-10-11_14_51_33_Siberian_Elm_foliage_during_autumn_in_Elko,_Nevada.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ulmus_pumila/bark_1.webp",
+      "author": "MONGO",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siberian_Elm_(Ulmus_pumila)_bark_detail.jpg",
+      "width": 900,
+      "height": 754
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ulmus_pumila/fruit_1.webp",
+      "author": "Thayne Tuason",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_pumila_green_fruits_2.jpg",
+      "width": 506,
+      "height": 900
+    }
+  ]
+}

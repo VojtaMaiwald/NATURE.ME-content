@@ -1,0 +1,72 @@
+{
+  "id": "ceroxylon_quindiuense",
+  "category": "tree",
+  "scientificName": "Ceroxylon quindiuense",
+  "family": "Arecaceae",
+  "wikidata": "Q907665",
+  "leafType": "broadleaf",
+  "regions": [
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": null,
+    "en": "Quindío wax palm"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ceroxylon_quindiuense/tree_1.webp",
+      "author": "Alejandro Bayer Tamayo from Armenia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palma_de_cera_del_Quind%C3%ADo_(Ceroxylon_quindiuense)_(14748688243).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceroxylon_quindiuense/tree_2.webp",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valle_de_Cocora,_Colombia_03.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceroxylon_quindiuense/tree_3.webp",
+      "author": "Alejandro Bayer Tamayo from Armenia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palma_de_cera_del_Quind%C3%ADo_(Ceroxylon_quindiuense)_(14334334507).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceroxylon_quindiuense/leaf_1.webp",
+      "author": "Xemenendura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoja_palma_de_cera.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceroxylon_quindiuense/leaf_2.webp",
+      "author": "Alejandro Bayer Tamayo from Armenia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palma_de_cera_del_Quind%C3%ADo_(Ceroxylon_quindiuense)_(14728442862).jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

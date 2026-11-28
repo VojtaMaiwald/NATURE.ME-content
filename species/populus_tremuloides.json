@@ -1,0 +1,104 @@
+{
+  "id": "populus_tremuloides",
+  "category": "tree",
+  "scientificName": "Populus tremuloides",
+  "family": "Salicaceae",
+  "wikidata": "Q469576",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Topol osikovitý",
+    "en": "Quaking aspen"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/populus_tremuloides/tree_1.webp",
+      "author": "Mx. Granger",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pando_7.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_tremuloides/tree_2.webp",
+      "author": "Jane S. Richardson ( talk · contribs )",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quaking_aspen_Populus_tremuloides_trio.jpg",
+      "width": 631,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_tremuloides/tree_3.webp",
+      "season": "winter",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-11-02_06_53_29_Snow_on_Aspens_with_no_foliage_at_the_Ponderosa_Golf_Course_in_Truckee,_California.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_tremuloides/leaf_1.webp",
+      "author": "Jason Hollinger",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_tremuloides_-_Flickr_-_pellaea.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_tremuloides/leaf_2.webp",
+      "author": "Howard F. Schwartz, Colorado State University, USA",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_tremuloides_leaves_RMP.jpg",
+      "width": 900,
+      "height": 658
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_tremuloides/leaf_3.webp",
+      "season": "autumn",
+      "author": "Walter Siegmund",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_tremuloides_8163.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/populus_tremuloides/bark_1.webp",
+      "author": "Daniel Schwen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aspen_trees_3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/populus_tremuloides/fruit_1.webp",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_tremuloides_15-p.bot-popu.tremul-30.jpg",
+      "width": 900,
+      "height": 840
+    }
+  ]
+}

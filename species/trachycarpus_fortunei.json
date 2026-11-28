@@ -1,0 +1,93 @@
+{
+  "id": "trachycarpus_fortunei",
+  "category": "tree",
+  "scientificName": "Trachycarpus fortunei",
+  "family": "Arecaceae",
+  "wikidata": "Q158383",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Trachykarpus žíněný",
+    "en": "Chinese windmill palm"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/trachycarpus_fortunei/tree_1.webp",
+      "author": "Guérin Nicolas ( messages )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabalos_house_with_palm_trees.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/trachycarpus_fortunei/tree_2.webp",
+      "author": "Taken by Fanghong",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TrachycarpusFortunei.jpg",
+      "width": 900,
+      "height": 825
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/trachycarpus_fortunei/leaf_1.webp",
+      "author": "JLPC",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palmier_de_Chine_Feuille_FR_2013.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/trachycarpus_fortunei/leaf_2.webp",
+      "author": "Vera Buhl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007-02-28_(57)_Palm_leaf,_Palmblatt.JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bark",
+      "asset": "images/trachycarpus_fortunei/bark_1.webp",
+      "author": "Mith",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palmier_chanvre_-_%C3%A9corce.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/trachycarpus_fortunei/fruit_1.webp",
+      "author": "Père Igor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palmier_de_Chine_fruits_Bergerac_Mounet-Sully_(3).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/trachycarpus_fortunei/flower_1.webp",
+      "season": "spring",
+      "author": "Bontempi1953",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleurs_Trachycarpus_fortunei.jpg",
+      "width": 900,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "jubaea_chilensis",
+  "category": "tree",
+  "scientificName": "Jubaea chilensis",
+  "family": "Arecaceae",
+  "wikidata": "Q290967",
+  "leafType": "broadleaf",
+  "regions": [
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Jubea chilská",
+    "en": "Chilean wine palm"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/jubaea_chilensis/tree_1.webp",
+      "author": "taken by SteffenMP ( de:Benutzer:SteffenMP )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubaea_chilensis_Hy%C3%A8res_gross.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/jubaea_chilensis/tree_2.webp",
+      "author": "Awinch1001",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubaea_chilensis_Berkeley.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/jubaea_chilensis/leaf_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubaea_chilensis_in_Auckland_Botanic_Gardens.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/jubaea_chilensis/leaf_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubaea_chilensis_kz06.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/jubaea_chilensis/bark_1.webp",
+      "author": "Jglamela",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocoteiro_da_granxa_de_Meir%C3%A1s.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/jubaea_chilensis/fruit_1.webp",
+      "author": "Nuytsia@Tas from Hobart, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubaea_chilensis_(Fruit_and_nut)_nuytsia_pix.jpg",
+      "width": 900,
+      "height": 788
+    },
+    {
+      "kind": "flower",
+      "asset": "images/jubaea_chilensis/flower_1.webp",
+      "author": "Fundación Jardín Botánico Nacional de Viña del",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubaea_chilensis_Flor_masculina_(Fundaci%C3%B3n_JBN_de_Vi%C3%B1a_del_Mar)_001.jpg",
+      "width": 900,
+      "height": 900
+    }
+  ]
+}
