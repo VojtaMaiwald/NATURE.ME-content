@@ -1,0 +1,82 @@
+{
+  "id": "podocarpus_totara",
+  "category": "tree",
+  "scientificName": "Podocarpus totara",
+  "family": "Podocarpaceae",
+  "wikidata": "Q164276",
+  "leafType": "conifer",
+  "regions": [
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Nohoplod totara",
+    "en": "Tōtara"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/podocarpus_totara/tree_1.webp",
+      "author": "Bjankuloski06",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_t%C5%8Dtara_tree_-_Albany_Memorial_Library.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/podocarpus_totara/tree_2.webp",
+      "author": "Tomas Sobek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_lowland_totara.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/podocarpus_totara/leaf_1.webp",
+      "author": "Prosperosity",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podocarpus_totara_leaves_20250716_123114_10.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/podocarpus_totara/leaf_2.webp",
+      "author": "Prosperosity",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podocarpus_totara_leaves_20250716_123114_08.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/podocarpus_totara/bark_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podocarpus_totara_in_Eastwoodhill_Arboretum_(1).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/podocarpus_totara/fruit_1.webp",
+      "author": "Kahuroa",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PodocarpusTotara.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

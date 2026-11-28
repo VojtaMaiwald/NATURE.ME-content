@@ -1,0 +1,103 @@
+{
+  "id": "abies_balsamea",
+  "category": "tree",
+  "scientificName": "Abies balsamea",
+  "family": "Pinaceae",
+  "wikidata": "Q428023",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Jedle balzámová",
+    "en": "Balsam fir"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/abies_balsamea/tree_1.webp",
+      "author": "R. A. Nonenmacher",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_0143.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_balsamea/tree_2.webp",
+      "author": "Plant Image Library from Boston, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_(Balsam_Fir)_(29010601138).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_balsamea/leaf_1.webp",
+      "author": "Joseph O'Brien, USDA Forest Service, United States",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_shoot.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_balsamea/leaf_2.webp",
+      "author": "NPS",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balsam_Fir_Needles_(f5c87f56-3217-4584-affa-59c7df829c46).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_balsamea/leaf_3.webp",
+      "season": "winter",
+      "author": "Tony Webster from Minneapolis, Minnesota, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy_Needles_-_Shivering_Sands_State_Natural_Area,_Wisconsin_(31664311210).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/abies_balsamea/bark_1.webp",
+      "author": "Keith Kanoti, Maine Forest Service, United States",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_bark.jpg",
+      "width": 736,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/abies_balsamea/fruit_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-09-11_12_00_00_The_top_of_a_Balsam_Fir_with_maturing_cones_along_the_Maple_Ridge_Trail_at_about_3,700_feet_above_sea_level_on_the_western_slopes_of_Mount_Mansfield_within_Mount_Mansfield_State_Forest_in_Stowe,_Lamoille_County,_Vermont.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/abies_balsamea/flower_1.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_PrRM_03.jpg",
+      "width": 900,
+      "height": 900
+    }
+  ]
+}

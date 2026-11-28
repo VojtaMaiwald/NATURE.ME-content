@@ -1,0 +1,103 @@
+{
+  "id": "picea_glauca",
+  "category": "tree",
+  "scientificName": "Picea glauca",
+  "family": "Pinaceae",
+  "wikidata": "Q128116",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Smrk sivý",
+    "en": "White spruce"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/picea_glauca/tree_1.webp",
+      "author": "Daniel Case",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spruce_trees,_tors_and_caribou_antlers_at_Wolf_Creek_campsite,_Ivvavik_National_Park,_YT.jpg",
+      "width": 900,
+      "height": 605
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_glauca/tree_2.webp",
+      "author": "Daniel Case",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joe_Creek_with_spruce_trees,_Ivvavik_National_Park,_YT.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_glauca/tree_3.webp",
+      "season": "winter",
+      "author": "Allen McGregor from Brampton, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Spruce,_Brampton,_Ontario_(5322599282).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_glauca/leaf_1.webp",
+      "author": "SriMesh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_glauca_Needles.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_glauca/leaf_2.webp",
+      "author": "NPS Photo / Tim Rains",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Closeup_of_spruce_needles_(85b70747-489a-4aa2-b86d-8c424feeb8e2).jpg",
+      "width": 643,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/picea_glauca/bark_1.webp",
+      "author": "MONGO",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Spruce_bark_detail,_Chalco_Hills.jpg",
+      "width": 900,
+      "height": 667
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/picea_glauca/fruit_1.webp",
+      "author": "Ryan Hodnett",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Spruce_(Picea_glauca)_-_Lark_Harbour,_Newfoundland_2019-08-18.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/picea_glauca/flower_1.webp",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_glauca_young_female_cone_-_Keila.jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "pinus_peuce",
+  "category": "tree",
+  "scientificName": "Pinus peuce",
+  "family": "Pinaceae",
+  "wikidata": "Q146021",
+  "leafType": "conifer",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Borovice rumelská",
+    "en": "Macedonian pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_peuce/tree_1.webp",
+      "author": "BotBln",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_peuce_Habitus_BotGardBln0906.jpg",
+      "width": 480,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_peuce/tree_2.webp",
+      "author": "Ksenija Putilin",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldest_Pinus_peuce.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_peuce/tree_3.webp",
+      "season": "winter",
+      "author": "Ivan.trpkov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pelister_National_Park_in_winter.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_peuce/leaf_1.webp",
+      "author": "Agnieszka Kwiecień ( Nova )",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_peuce_Sosna_rumelijska_2006-05-03_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_peuce/leaf_2.webp",
+      "author": "Georgi Kunev",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_peuce_foliage_Bulgaria.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_peuce/bark_1.webp",
+      "season": "spring",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Neugrabenweg_21,_Balkankiefer,_Rinde,_Fr%C3%BChling,_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_peuce/fruit_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_peuce_kz04.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_peuce/flower_1.webp",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_peuce_young_female_cone_-_Keila.jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

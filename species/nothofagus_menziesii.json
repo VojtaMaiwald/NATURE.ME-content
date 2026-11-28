@@ -1,0 +1,92 @@
+{
+  "id": "nothofagus_menziesii",
+  "category": "tree",
+  "scientificName": "Nothofagus menziesii",
+  "family": "Nothofagaceae",
+  "wikidata": "Q1434315",
+  "leafType": "broadleaf",
+  "regions": [
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": null,
+    "en": "Silver beech"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/nothofagus_menziesii/tree_1.webp",
+      "author": "John Barkla",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_menziesii_96583851.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/nothofagus_menziesii/tree_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_menziesii_kz11.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/nothofagus_menziesii/leaf_1.webp",
+      "author": "Kahuroa",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NothofagusMenziesii003.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/nothofagus_menziesii/leaf_2.webp",
+      "author": "Andy king50",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_menziesii_2.JPG",
+      "width": 900,
+      "height": 699
+    },
+    {
+      "kind": "bark",
+      "asset": "images/nothofagus_menziesii/bark_1.webp",
+      "author": "Andy king50",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_menziesii_1.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/nothofagus_menziesii/fruit_1.webp",
+      "author": "Matt Berger",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_menziesii_developing_nuts.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/nothofagus_menziesii/flower_1.webp",
+      "author": "Paul Bell-Butler",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_menziesii_248503838.jpg",
+      "width": 900,
+      "height": 676
+    }
+  ]
+}

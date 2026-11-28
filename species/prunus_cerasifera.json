@@ -35,13 +35,12 @@
     {
       "kind": "tree",
       "asset": "images/prunus_cerasifera/tree_2.webp",
-      "season": "spring",
-      "author": "AnRo0002",
-      "license": "CC0 1.0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140312Prunus_cerasifera_Saarbruecken4.jpg",
-      "width": 900,
-      "height": 675
+      "author": "Tess Mattew",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025.08.13_Prunus_cerasifera_tree_Salihorsk_Pa%C5%ADno%C4%8Dnaja_8.jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "tree",
@@ -71,9 +70,19 @@
       "author": "Karl Gruber",
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pflaume_9726.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pflaume_9724.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_cerasifera/leaf_2.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mirabellen_am_Baum_HD.JPG",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "bark",
@@ -94,16 +103,6 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110609-6109-Prunus_cerasifera-fruit-Shibuya_Farm_Kula-Maui_(24729074889).jpg",
       "width": 675,
       "height": 900
-    },
-    {
-      "kind": "flower",
-      "asset": "images/prunus_cerasifera/flower_1.webp",
-      "author": "Jörg Hempel",
-      "license": "CC BY-SA 3.0 DE",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_cerasifera_LC0385.jpg",
-      "width": 900,
-      "height": 675
     }
   ]
 }

@@ -1,0 +1,92 @@
+{
+  "id": "pinus_lambertiana",
+  "category": "tree",
+  "scientificName": "Pinus lambertiana",
+  "family": "Pinaceae",
+  "wikidata": "Q227779",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Borovice Lambertova",
+    "en": "Sugar pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_lambertiana/tree_1.webp",
+      "author": "Silversyrpher (very busy at the moment) from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_trees_Sequoia_NP.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_lambertiana/tree_2.webp",
+      "author": "Silversyrpher (very busy at the moment) from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_tree_top_Sequoia_NP.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_lambertiana/leaf_1.webp",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_(Sugar_Pine)_-_foliage_-_Flickr_-_S._Rae_(1).jpg",
+      "width": 900,
+      "height": 702
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_lambertiana/leaf_2.webp",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_(Sugar_Pine)_-_foliage_-_Flickr_-_S._Rae.jpg",
+      "width": 900,
+      "height": 883
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_lambertiana/bark_1.webp",
+      "author": "User:Geographer",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sugar_Pine_Bark.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_lambertiana/fruit_1.webp",
+      "author": "Silversyrpher (very busy at the moment) from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_cone_Sequoia_NP.jpg",
+      "width": 630,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_lambertiana/fruit_2.webp",
+      "author": "Mitch from Costa Mesa, CA, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_cones_Cucamonga_Peak.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

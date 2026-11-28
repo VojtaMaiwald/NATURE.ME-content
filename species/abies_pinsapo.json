@@ -1,0 +1,104 @@
+{
+  "id": "abies_pinsapo",
+  "category": "tree",
+  "scientificName": "Abies pinsapo",
+  "family": "Pinaceae",
+  "wikidata": "Q849381",
+  "leafType": "conifer",
+  "regions": [
+    "europe",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Jedle španělská",
+    "en": "Spanish fir"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/abies_pinsapo/tree_1.webp",
+      "author": "Turista Inglesa",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sierra_Bermeja_-_Estepona.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_pinsapo/tree_2.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_pinsapo_05_by_Line1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_pinsapo/tree_3.webp",
+      "season": "winter",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sierra_de_las_Nieves_1975_09.jpg",
+      "width": 900,
+      "height": 608
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_pinsapo/leaf_1.webp",
+      "author": "Hans G. Oberlack",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_pinsapo_leaves.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_pinsapo/leaf_2.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_pinsapo_03_by_Line1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/abies_pinsapo/bark_1.webp",
+      "author": "Spiritia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_pinsapo_tree_bark_3.jpg",
+      "width": 416,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/abies_pinsapo/fruit_1.webp",
+      "author": "Kmtextor",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cone_of_Spanish_Fir_Tree.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/abies_pinsapo/flower_1.webp",
+      "author": "Sheila Sund from Salem, United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:I_want_to_be_a_Christmas_Tree_(53385504590).jpg",
+      "width": 694,
+      "height": 900
+    }
+  ]
+}

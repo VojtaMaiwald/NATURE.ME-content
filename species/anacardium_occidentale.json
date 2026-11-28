@@ -1,0 +1,102 @@
+{
+  "id": "anacardium_occidentale",
+  "category": "tree",
+  "scientificName": "Anacardium occidentale",
+  "family": "Anacardiaceae",
+  "wikidata": "Q34007",
+  "leafType": "broadleaf",
+  "regions": [
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Ledvinovník západní",
+    "en": "Cashew tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/anacardium_occidentale/tree_1.webp",
+      "author": "Sasu photography",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cashew_tree_April_2025.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/anacardium_occidentale/tree_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090618-1279-Anacardium_occidentale-habit-Haiku-Maui_(24966127435).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/anacardium_occidentale/leaf_1.webp",
+      "author": "കാക്കര",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cashew_Nut_Tree_-_%E0%B4%95%E0%B4%B6%E0%B5%81%E0%B4%AE%E0%B4%BE%E0%B4%B5%E0%B5%8D_05.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/anacardium_occidentale/leaf_2.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anacardium_occidentale_young_leaves_at_Mayyil.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/anacardium_occidentale/bark_1.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cashew_nut_tree_bark.jpg",
+      "width": 522,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/anacardium_occidentale/fruit_1.webp",
+      "author": "Abhishek Jacob",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cashew_apples.jpg",
+      "width": 900,
+      "height": 704
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/anacardium_occidentale/fruit_2.webp",
+      "author": "Wilfredor",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anacardium_occidentale_from_Margarita_island.jpg",
+      "width": 900,
+      "height": 619
+    },
+    {
+      "kind": "flower",
+      "asset": "images/anacardium_occidentale/flower_1.webp",
+      "author": "Meera Sukumaran",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cashew_flower.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

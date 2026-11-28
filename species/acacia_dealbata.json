@@ -1,0 +1,95 @@
+{
+  "id": "acacia_dealbata",
+  "category": "tree",
+  "scientificName": "Acacia dealbata",
+  "family": "Fabaceae",
+  "wikidata": "Q757123",
+  "leafType": "broadleaf",
+  "regions": [
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Akácie sivozelená",
+    "en": "Silver wattle"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Mimosa"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/acacia_dealbata/tree_1.webp",
+      "author": "Berichard (derivative of work by original photo: Certo Xornal from Ribeira, Galicia, España)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata_tree_2.jpg",
+      "width": 762,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acacia_dealbata/tree_2.webp",
+      "author": "Certo Xornal from Ribeira, Galicia, España",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata_tree_1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acacia_dealbata/leaf_1.webp",
+      "author": "JHenryW",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acacia_dealbata/leaf_2.webp",
+      "author": "John Tann from Sydney, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_Wattle_leaves_(6280794815).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bark",
+      "asset": "images/acacia_dealbata/bark_1.webp",
+      "author": "Jiehong Ma",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata_trunk.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acacia_dealbata/flower_1.webp",
+      "season": "winter",
+      "author": "JMK",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata,_blomme,_Waterberg.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acacia_dealbata/flower_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata_Akacja_srebrzysta_Grenoble_2023-03-01_02.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

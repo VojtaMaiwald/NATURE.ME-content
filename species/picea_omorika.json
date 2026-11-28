@@ -1,0 +1,104 @@
+{
+  "id": "picea_omorika",
+  "category": "tree",
+  "scientificName": "Picea omorika",
+  "family": "Pinaceae",
+  "wikidata": "Q147824",
+  "leafType": "conifer",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Smrk omorika",
+    "en": "Serbian spruce"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/picea_omorika/tree_1.webp",
+      "author": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hortus_Haren_(Groningen)_20-04-2025._(actm.)_39.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_omorika/tree_2.webp",
+      "author": "Palickap",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C5%99i%C5%BE%C3%A1nky,_nau%C4%8Dn%C3%A1_stezka_Na%C5%A1e_stromy,_smrk_Pan%C4%8Di%C4%8D%C5%AFv.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_omorika/tree_3.webp",
+      "season": "winter",
+      "author": "I.Sáček, senior",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Omorika_0093.jpg",
+      "width": 523,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_omorika/leaf_1.webp",
+      "author": "thomas--",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_omorika,_Zaovine,_Serbia_5.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_omorika/leaf_2.webp",
+      "season": "spring",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Grenzstr._4,_Serbische_Fichte,_Zweigspitze,_Sp%C3%A4tfr%C3%BChling,_01.jpg",
+      "width": 900,
+      "height": 595
+    },
+    {
+      "kind": "bark",
+      "asset": "images/picea_omorika/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_omorika_%C5%9Awierk_serbski_2019-08-03_03.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/picea_omorika/fruit_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_omorika_%C5%9Awierk_serbski_2019-08-03_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/picea_omorika/flower_1.webp",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_omorika_young_female_cone_-_Keila.jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

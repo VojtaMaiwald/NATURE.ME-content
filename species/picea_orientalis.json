@@ -1,0 +1,94 @@
+{
+  "id": "picea_orientalis",
+  "category": "tree",
+  "scientificName": "Picea orientalis",
+  "family": "Pinaceae",
+  "wikidata": "Q1145286",
+  "leafType": "conifer",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Smrk východní",
+    "en": "Oriental spruce"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Caucasian spruce"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/picea_orientalis/tree_1.webp",
+      "author": "Karduelis",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Do%C4%9Fu_ladini-1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_orientalis/tree_2.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_orientalis_-_Oriental_Spruce,_Giresun_2018-08-16.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_orientalis/leaf_1.webp",
+      "author": "Marija Gajić",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_orientalis_27.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_orientalis/leaf_2.webp",
+      "author": "No machine-readable author provided. MPF assumed (based on copyright claims)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_orientalis1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/picea_orientalis/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_orientalis_%C5%9Awierk_kaukaski_2019-05-29_03.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/picea_orientalis/fruit_1.webp",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_orientalis_-_Red_Butte_Garden_and_Arboretum_-_DSC07506.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/picea_orientalis/fruit_2.webp",
+      "author": "Andrey Zharkikh from Salt Lake City, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016.04.12_18.18.56_DSC03335_-_Flickr_-_andrey_zharkikh.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

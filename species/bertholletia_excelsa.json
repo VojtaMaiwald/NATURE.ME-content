@@ -1,0 +1,92 @@
+{
+  "id": "bertholletia_excelsa",
+  "category": "tree",
+  "scientificName": "Bertholletia excelsa",
+  "family": "Lecythidaceae",
+  "wikidata": "Q81671",
+  "leafType": "broadleaf",
+  "regions": [
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Juvie ztepilá",
+    "en": "Brazil nut tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/bertholletia_excelsa/tree_1.webp",
+      "author": "My Favorite Pet Sitter",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brazil_nut_tree_in_the_rainforest.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/bertholletia_excelsa/tree_2.webp",
+      "author": "mauroguanandi",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Bertholetia_excelsa%22_Castanha-do-Par%C3%A1_Brazil-nuts_tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/bertholletia_excelsa/leaf_1.webp",
+      "author": "Vihelik",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bertholletia_excelsa_ehk_parap%C3%A4hklipuu_lehed.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/bertholletia_excelsa/leaf_2.webp",
+      "author": "Vihelik",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bertholletia_excelsa_ehk_parap%C3%A4hklipuu_lehestik.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/bertholletia_excelsa/bark_1.webp",
+      "author": "Guillermo Carlos Gómez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tronco_de_casta%C3%B1ita_patrimonial_06.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/bertholletia_excelsa/fruit_1.webp",
+      "author": "Kevin Matteson from Yellow Springs, Ohio, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amazon_Part_2_083_(14657189666).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/bertholletia_excelsa/fruit_2.webp",
+      "author": "רנדום",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bertholletia_excelsa_seeds_closeup.jpg",
+      "width": 900,
+      "height": 599
+    }
+  ]
+}

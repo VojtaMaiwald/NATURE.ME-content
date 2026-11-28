@@ -1,0 +1,93 @@
+{
+  "id": "pinus_pinaster",
+  "category": "tree",
+  "scientificName": "Pinus pinaster",
+  "family": "Pinaceae",
+  "wikidata": "Q271582",
+  "leafType": "conifer",
+  "regions": [
+    "europe",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Borovice přímořská",
+    "en": "Maritime pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_pinaster/tree_1.webp",
+      "author": "Christian Ferrer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_pinaster,_For%C3%AAt_domaniale_des_Avant-Monts_01.jpg",
+      "width": 562,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_pinaster/tree_2.webp",
+      "author": "JLPC",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meschers-sur-Gironde_17_Calcaire%26pins_maritimes_2013.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_pinaster/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-010515-0121-Pinus_pinaster-cone_and_leaves-Hosmers_Grove_HNP-Maui_(24164850169).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_pinaster/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-130709-2582-Pinus_pinaster-needles_in_bundles_of_two-Ulupalakua_Ranch-Maui_(25101450592).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_pinaster/bark_1.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_pinaster_JPG2.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_pinaster/fruit_1.webp",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_cone_on_hand.jpg",
+      "width": 707,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_pinaster/fruit_2.webp",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_cone_July_2012-1.jpg",
+      "width": 716,
+      "height": 900
+    }
+  ]
+}

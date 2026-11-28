@@ -1,0 +1,92 @@
+{
+  "id": "abies_procera",
+  "category": "tree",
+  "scientificName": "Abies procera",
+  "family": "Pinaceae",
+  "wikidata": "Q1283223",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Jedle vznešená",
+    "en": "Noble fir"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/abies_procera/tree_1.webp",
+      "author": "Jsayre64",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noble_fir,_Diamond_Peak_Wilderness,_Oregon.jpg",
+      "width": 663,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_procera/tree_2.webp",
+      "author": "Guillaume Baviere from Uppsala, Sweden",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zealand_2017-09-10_(24407862648).jpg",
+      "width": 557,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_procera/leaf_1.webp",
+      "author": "rappman at iNaturalist",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branch_of_a_noble_fir_(red_fir,_Abies_procera)_tree,_Marys_Peak,_Benton_County,_Oregon,_USA.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_procera/leaf_2.webp",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_procera_foliage_PAN_1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/abies_procera/bark_1.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_procera_bark_Rog%C3%B3w_2.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/abies_procera/fruit_1.webp",
+      "author": "Elrond",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weibliche_Zapfen_der_Edeltanne_(Abies_procera)02.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/abies_procera/flower_1.webp",
+      "author": "Rosser1954 Roger Griffith",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Cones_of_Noble_Fir.JPG",
+      "width": 900,
+      "height": 674
+    }
+  ]
+}

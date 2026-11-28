@@ -11,8 +11,9 @@ downloads on demand.
 catalog.json                 full index: every processed species, in catalog order
 species/<id>.json            one species entry each (catalog.json is merged from these)
 images/<id>/<kind>_<n>.webp  photos, kind = tree | leaf | bark | fruit | flower
-packs/index.json             list of downloadable packs (one per region)
-packs/trees-<region>-<v>.zip pack: pack.json + images/<id>/..., stored uncompressed
+packs/index.json             list of downloadable packs (one per region; a region
+                             over 80 MB is split by leaf type, e.g. trees-asia-conifer)
+packs/<pack-id>-<v>.zip      pack: pack.json + images/<id>/..., stored uncompressed
 packs/covers/<pack-id>.webp  600 px cover photo for the pack list
 .nojekyll                    tells GitHub Pages to serve every file unchanged
 ```

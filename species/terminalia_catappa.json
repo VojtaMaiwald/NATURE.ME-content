@@ -26,22 +26,22 @@
     {
       "kind": "tree",
       "asset": "images/terminalia_catappa/tree_1.webp",
-      "author": "Forest and Kim Starr",
-      "license": "CC BY 3.0 US",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-050517-1513-Terminalia_catappa-habit-Waialua-Molokai_(24669594371).jpg",
-      "width": 900,
-      "height": 675
-    },
-    {
-      "kind": "tree",
-      "asset": "images/terminalia_catappa/tree_2.webp",
       "author": "Grace789",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian-almond_tree,_April_2023.jpg",
       "width": 678,
       "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/terminalia_catappa/tree_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-050517-1513-Terminalia_catappa-habit-Waialua-Molokai_(24669594371).jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "tree",

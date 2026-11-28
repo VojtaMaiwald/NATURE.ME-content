@@ -1,0 +1,92 @@
+{
+  "id": "picea_mariana",
+  "category": "tree",
+  "scientificName": "Picea mariana",
+  "family": "Pinaceae",
+  "wikidata": "Q218425",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Smrk černý",
+    "en": "Black spruce"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/picea_mariana/tree_1.webp",
+      "author": "Daniel Case",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_spruce_stand_at_Arctic_Chalet,_Inuvik,_NT.jpg",
+      "width": 728,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_mariana/tree_2.webp",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grands-Jardins_NP_08.jpg",
+      "width": 900,
+      "height": 614
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_mariana/leaf_1.webp",
+      "author": "Arthur Chapman on Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_mariana_cones_Yukon2.jpg",
+      "width": 900,
+      "height": 640
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_mariana/leaf_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-06-03_13_13_33_Black_Spruce_foliage_on_the_edge_of_a_wetland_within_High_Point_State_Park_in_Montague_Township,_Sussex_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/picea_mariana/bark_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-06-12_11_30_15_Black_Spruce_bark_within_the_Fritz_Run_Bog_in_Coolbaugh_Township,_Monroe_County,_Pennsylvania.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/picea_mariana/fruit_1.webp",
+      "author": "Alaska Region U.S. Fish & Wildlife Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_spruce_cones_(Picea_mariana)._-_52828302993.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/picea_mariana/flower_1.webp",
+      "author": "clairity on Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_mariana_cones_Ontario.jpg",
+      "width": 884,
+      "height": 900
+    }
+  ]
+}

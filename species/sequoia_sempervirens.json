@@ -1,0 +1,92 @@
+{
+  "id": "sequoia_sempervirens",
+  "category": "tree",
+  "scientificName": "Sequoia sempervirens",
+  "family": "Cupressaceae",
+  "wikidata": "Q150129",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Sekvoje vždyzelená",
+    "en": "Coast redwood"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/sequoia_sempervirens/tree_1.webp",
+      "author": "Allie_Caulfield from Germany",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sequoia_sempervirens_Big_Basin_Redwoods_State_Park_9.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoia_sempervirens/tree_2.webp",
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_199_Redwood_Highway.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sequoia_sempervirens/leaf_1.webp",
+      "author": "brewbooks from near Seattle, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sequoia_sempervirens_needles_-_Flickr_-_brewbooks.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sequoia_sempervirens/leaf_2.webp",
+      "author": "brewbooks from near Seattle, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sequoia_sempervirens_needles_-_Flickr_-_brewbooks_(2).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sequoia_sempervirens/bark_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-08-09_17_20_26_Bark_on_a_Coast_Redwood_along_the_Redwood_Grove_Trail_within_Henry_Cowell_Redwoods_State_Park_in_Felton,_Santa_Cruz_County,_California.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sequoia_sempervirens/fruit_1.webp",
+      "author": "Ilya Katsnelson from Mountain View, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sequoia_sempervirens_foliage_cones_Mount_Tamalpais_1.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sequoia_sempervirens/fruit_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-03-28_08_19_08_Immature_cones_on_a_Coast_Redwood_viewed_from_the_South_Mathilda_Avenue_overpass_over_the_rail_line_in_Sunnyvale,_Santa_Clara_County,_California.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

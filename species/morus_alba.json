@@ -41,22 +41,10 @@
     {
       "kind": "tree",
       "asset": "images/morus_alba/tree_3.webp",
-      "season": "autumn",
       "author": "No machine-readable author provided. LaticiferoLattice assumed (based on copyright claims)",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gelso1.jpg",
-      "width": 675,
-      "height": 900
-    },
-    {
-      "kind": "tree",
-      "asset": "images/morus_alba/tree_4.webp",
-      "season": "winter",
-      "author": "LPLT",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murier_%C2%AB_Laissons-les_grandir_ici_%C2%BB.JPG",
       "width": 675,
       "height": 900
     },

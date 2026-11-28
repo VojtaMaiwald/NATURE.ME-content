@@ -24,20 +24,20 @@
     {
       "kind": "tree",
       "asset": "images/swietenia_macrophylla/tree_1.webp",
-      "author": "Forest and Kim Starr",
-      "license": "CC BY 3.0 US",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180406-0651-Swietenia_macrophylla-fruiting_habit-Airpot_Hilo-Hawaii_(26497888637).jpg",
-      "width": 900,
-      "height": 675
-    },
-    {
-      "kind": "tree",
-      "asset": "images/swietenia_macrophylla/tree_2.webp",
       "author": "Titha62",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caoba_(Swietenia_macrophilla)_04.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/swietenia_macrophylla/tree_2.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahagoni_Tree.jpg",
       "width": 675,
       "height": 900
     },

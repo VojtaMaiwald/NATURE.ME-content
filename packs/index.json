@@ -4,134 +4,158 @@
   "packs": [
     {
       "id": "trees-europe",
+      "version": 1,
       "category": "tree",
       "region": "europe",
-      "version": 1,
       "title": {
         "cs": "Stromy Evropy",
         "en": "Trees of Europe"
       },
-      "speciesCount": 5,
-      "imageCount": 40,
-      "sizeBytes": 4451285,
-      "sha256": "05b9ec343bd6cbb64f9c3e386b59b8b4c439f588d21b9195ff475105ca8cb12a",
+      "speciesCount": 89,
+      "imageCount": 689,
+      "sizeBytes": 73872184,
+      "sha256": "6bd2653c5f3f65cdab026286262c5e2d04e9ccbb2e6c460970ec1743e3169ee2",
       "file": "packs/trees-europe-1.zip",
       "cover": "packs/covers/trees-europe.webp",
       "coverCredit": {
-        "author": "Димитър Найденов / Dimitar Naydenov",
-        "license": "CC BY-SA 3.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80_2.jpg",
-        "species": "quercus_cerris"
+        "author": "ZarlokX",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%AAne,_colza,_Jura_(horizontal).jpg",
+        "species": "quercus_robur"
       }
     },
     {
-      "id": "trees-asia",
+      "id": "trees-asia-broadleaf",
+      "version": 1,
       "category": "tree",
       "region": "asia",
-      "version": 1,
+      "leafType": "broadleaf",
       "title": {
-        "cs": "Stromy Asie",
-        "en": "Trees of Asia"
+        "cs": "Listnáče Asie",
+        "en": "Broadleaf trees of Asia"
       },
-      "speciesCount": 10,
-      "imageCount": 77,
-      "sizeBytes": 7911671,
-      "sha256": "2abcbf8d1aee0d21c8908eb4f6ca13936116eae0cf949b7d3356aeebaed494a2",
-      "file": "packs/trees-asia-1.zip",
-      "cover": "packs/covers/trees-asia.webp",
+      "speciesCount": 107,
+      "imageCount": 818,
+      "sizeBytes": 89531878,
+      "sha256": "32c09abae39584cf41c7df5a0006a9ada9c3452efdbdcbec4e581f4e83195e29",
+      "file": "packs/trees-asia-broadleaf-1.zip",
+      "cover": "packs/covers/trees-asia-broadleaf.webp",
       "coverCredit": {
-        "author": "Famartin",
+        "author": "Ginkgotree (derivative of work by Cayambe)",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:GINKGOBAUM-2.jpg",
+        "species": "ginkgo_biloba"
+      }
+    },
+    {
+      "id": "trees-asia-conifer",
+      "version": 1,
+      "category": "tree",
+      "region": "asia",
+      "leafType": "conifer",
+      "title": {
+        "cs": "Jehličnany Asie",
+        "en": "Conifers of Asia"
+      },
+      "speciesCount": 23,
+      "imageCount": 168,
+      "sizeBytes": 19124158,
+      "sha256": "bde18aec90b2cc1a7f3e627dabd42a1352b5d50cc35b133682daeee5783b62dc",
+      "file": "packs/trees-asia-conifer-1.zip",
+      "cover": "packs/covers/trees-asia-conifer.webp",
+      "coverCredit": {
+        "author": "Beyond My Ken",
         "license": "CC BY-SA 4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-04-19_12_11_22_Green-leaved_Japanese_Maple_flowering_in_spring_along_Pingree_Avenue_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
-        "species": "acer_palmatum"
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawn_redwood,_Isham_Park.jpg",
+        "species": "metasequoia_glyptostroboides"
       }
     },
     {
       "id": "trees-africa",
+      "version": 1,
       "category": "tree",
       "region": "africa",
-      "version": 1,
       "title": {
         "cs": "Stromy Afriky",
         "en": "Trees of Africa"
       },
-      "speciesCount": 5,
-      "imageCount": 36,
-      "sizeBytes": 3504003,
-      "sha256": "b806e588b8fc76763c4100b2420ab787dbc6ed9d0b39c40f8917ca19b7b3315b",
+      "speciesCount": 52,
+      "imageCount": 385,
+      "sizeBytes": 41909259,
+      "sha256": "441970d825efe2e28a9906b0f8d121893546d75a84ebe31b42e539a6ad8df995",
       "file": "packs/trees-africa-1.zip",
       "cover": "packs/covers/trees-africa.webp",
       "coverCredit": {
-        "author": "Ferdinand Reus from Arnhem, Holland",
-        "license": "CC BY-SA 2.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baobab_and_elephant,_Tanzania.jpg",
-        "species": "adansonia_digitata"
+        "author": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_canariensis_003.jpg",
+        "species": "phoenix_canariensis"
       }
     },
     {
       "id": "trees-north_america",
+      "version": 1,
       "category": "tree",
       "region": "north_america",
-      "version": 1,
       "title": {
         "cs": "Stromy Severní Ameriky",
         "en": "Trees of North America"
       },
-      "speciesCount": 5,
-      "imageCount": 39,
-      "sizeBytes": 4495618,
-      "sha256": "c853b4a97304ac9cda4c0f3142209607a9722415fda59f1e4ede649c4eb5d29f",
+      "speciesCount": 81,
+      "imageCount": 606,
+      "sizeBytes": 70763541,
+      "sha256": "77cef4357520128ae8deec0e09805596cf3a688b0caf6139be3494f20a92cdf9",
       "file": "packs/trees-north_america-1.zip",
       "cover": "packs/covers/trees-north_america.webp",
       "coverCredit": {
-        "author": "Jean-Pol GRANDMONT",
-        "license": "CC BY 3.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liriodendron_tulipifera_(arbre)_-_Laeken.JPG",
-        "species": "liriodendron_tulipifera"
+        "author": "Bruce Kirchoff from Greensboro, NC, USA",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_rubra_(23840195339).jpg",
+        "species": "quercus_rubra"
       }
     },
     {
       "id": "trees-south_america",
+      "version": 1,
       "category": "tree",
       "region": "south_america",
-      "version": 1,
       "title": {
         "cs": "Stromy Jižní Ameriky",
         "en": "Trees of South America"
       },
-      "speciesCount": 3,
-      "imageCount": 23,
-      "sizeBytes": 2354480,
-      "sha256": "efd70fa1eb028d85597b40f762c52f28d473a84eb26b1734cd78b24865cf9a38",
+      "speciesCount": 22,
+      "imageCount": 157,
+      "sizeBytes": 16146403,
+      "sha256": "b96ed787a3271511e6424e973ce8c15a1205496e3035d340a959c47572acd0f6",
       "file": "packs/trees-south_america-1.zip",
       "cover": "packs/covers/trees-south_america.webp",
       "coverCredit": {
-        "author": "Kahuroa",
-        "license": "Public domain",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda1212.jpg",
-        "species": "jacaranda_mimosifolia"
+        "author": "taken by SteffenMP ( de:Benutzer:SteffenMP )",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubaea_chilensis_Hy%C3%A8res_gross.jpg",
+        "species": "jubaea_chilensis"
       }
     },
     {
       "id": "trees-oceania",
+      "version": 1,
       "category": "tree",
       "region": "oceania",
-      "version": 1,
       "title": {
         "cs": "Stromy Austrálie a Oceánie",
         "en": "Trees of Australia & Oceania"
       },
-      "speciesCount": 3,
-      "imageCount": 22,
-      "sizeBytes": 2469955,
-      "sha256": "6ebe170a8fd3d6c1788455d4a57d892856d03cb127d7aaf58cb40c81dbb6b9bf",
+      "speciesCount": 34,
+      "imageCount": 238,
+      "sizeBytes": 25202599,
+      "sha256": "dc2e25ebd911e31a9bad15c8b8580e1319d6814e374c8b8c913965075b9925f6",
       "file": "packs/trees-oceania-1.zip",
       "cover": "packs/covers/trees-oceania.webp",
       "coverCredit": {
-        "author": "Jakob (TheLoyalOrder)",
-        "license": "CC BY-SA 4.0",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Gum_tree_in_Havelock_North_Village_Green.jpg",
-        "species": "eucalyptus_globulus"
+        "author": "Pseudopanax at English Wikipedia",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikau_grove_at_hairpin_bend_in_Valley_Walk_path_in_Hamilton_Gardens.jpg",
+        "species": "rhopalostylis_sapida"
       }
     }
   ]

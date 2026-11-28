@@ -1,0 +1,104 @@
+{
+  "id": "taxodium_distichum",
+  "category": "tree",
+  "scientificName": "Taxodium distichum",
+  "family": "Cupressaceae",
+  "wikidata": "Q148950",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Tisovec dvouřadý",
+    "en": "Bald cypress"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_distichum/tree_1.webp",
+      "author": "Bytfisch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oder009CRW.jpg",
+      "width": 746,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_distichum/tree_2.webp",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_distichum_NRCSMS01010.jpg",
+      "width": 643,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_distichum/tree_3.webp",
+      "season": "autumn",
+      "author": "HoroshilovAleksandr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D0%BE%D1%82%D0%BD%D1%8B%D0%B5_%D0%9A%D0%B8%D0%BF%D0%B0%D1%80%D0%B8%D1%81%D1%8B.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_distichum/tree_4.webp",
+      "season": "winter",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_distichum_Park_Skaryszewski_winter.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/taxodium_distichum/leaf_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_distichum_Cypry%C5%9Bnik_b%C5%82otny_2024-05-26_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/taxodium_distichum/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110307-2146-Taxodium_distichum-leaves-Kula_Botanical_Garde-Maui_(25077688575).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/taxodium_distichum/bark_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-06-04_13_05_17_Bark_on_a_Bald_Cypress_in_the_Trap_Pond_Bald_Cypress_Swamp_within_Trap_Pond_State_Park_in_Sussex_County,_Delaware.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/taxodium_distichum/fruit_1.webp",
+      "author": "Jamain",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_distichum_cones_J1.JPG",
+      "width": 668,
+      "height": 900
+    }
+  ]
+}

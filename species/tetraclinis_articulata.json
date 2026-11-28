@@ -1,0 +1,105 @@
+{
+  "id": "tetraclinis_articulata",
+  "category": "tree",
+  "scientificName": "Tetraclinis articulata",
+  "family": "Cupressaceae",
+  "wikidata": "Q918555",
+  "leafType": "conifer",
+  "regions": [
+    "europe",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Sandarakovník článkovaný",
+    "en": "Sandarac tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Arar"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/tetraclinis_articulata/tree_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetraclinis_articulata_kz36_Morocco.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tetraclinis_articulata/tree_2.webp",
+      "author": "Ryan Hodnett",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandarac_Tree_(Tetraclinis_articulata)_-_Cartagena,_Spain_2024-02-05_(02).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tetraclinis_articulata/leaf_1.webp",
+      "author": "LauraMartLledo95",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoja_de_Tetraclinis_articulata_(sabina_mora).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tetraclinis_articulata/leaf_2.webp",
+      "author": "Cs california",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetraclinis_articulata.JPG",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bark",
+      "asset": "images/tetraclinis_articulata/bark_1.webp",
+      "author": "Philmarin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetr._art.-bark-1.JPG",
+      "width": 676,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tetraclinis_articulata/fruit_1.webp",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetraclinis_articulata_-_unripe_cones_-_Flickr_-_S._Rae.jpg",
+      "width": 900,
+      "height": 745
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tetraclinis_articulata/fruit_2.webp",
+      "author": "Gpinoi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mature_cones.jpg",
+      "width": 900,
+      "height": 715
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tetraclinis_articulata/flower_1.webp",
+      "author": "Gpinoi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_inflorescence.jpg",
+      "width": 646,
+      "height": 900
+    }
+  ]
+}

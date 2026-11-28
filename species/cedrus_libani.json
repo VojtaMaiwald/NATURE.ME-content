@@ -1,0 +1,82 @@
+{
+  "id": "cedrus_libani",
+  "category": "tree",
+  "scientificName": "Cedrus libani",
+  "family": "Pinaceae",
+  "wikidata": "Q61105",
+  "leafType": "conifer",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Cedr libanonský",
+    "en": "Cedar of Lebanon"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_libani/tree_1.webp",
+      "author": "Olivier BEZES",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A8dre_du_Liban_Barouk_2005.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_libani/tree_2.webp",
+      "author": "Richard Humphrey",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hollow_tree_in_Blenheim_Park_(geograph_3764237).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cedrus_libani/leaf_1.webp",
+      "author": "MPF",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_libani_shoot.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cedrus_libani/leaf_2.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_libani_needles_1_by_Line1.jpg",
+      "width": 880,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cedrus_libani/bark_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_Cedrus_libani.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cedrus_libani/flower_1.webp",
+      "author": "Meneerke bloem",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_atlantica_male_cones.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

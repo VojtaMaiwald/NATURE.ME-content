@@ -1,0 +1,105 @@
+{
+  "id": "pinus_mugo",
+  "category": "tree",
+  "scientificName": "Pinus mugo",
+  "family": "Pinaceae",
+  "wikidata": "Q147475",
+  "leafType": "conifer",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Borovice kleč",
+    "en": "Mountain pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Dwarf mountain pine"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_mugo/tree_1.webp",
+      "author": "MPF (derivative of work by Adam Jones Adam63)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_Bucegi.jpg",
+      "width": 900,
+      "height": 634
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_mugo/tree_2.webp",
+      "author": "Adam Jones Adam63",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bucegi_Mountains_-_Near_Sinaia_-_Romania.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_mugo/leaf_1.webp",
+      "author": "Daniel Mietchen",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rain_drops_on_needles.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_mugo/leaf_2.webp",
+      "author": "Mykola Swarnyk",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_Shoot_with_small_cones.JPG",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_mugo/leaf_3.webp",
+      "season": "winter",
+      "author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy_Mugo_Pine_(2128904573).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_mugo/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_subsp._uncinata_Sosna_hakowata_2013-08-11_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_mugo/fruit_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_cone_01.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_mugo/flower_1.webp",
+      "author": "JDavid",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrzezyno_Pinus_mugo_male_flower_yellow_2010-05.jpg",
+      "width": 900,
+      "height": 854
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "pinus_ponderosa",
+  "category": "tree",
+  "scientificName": "Pinus ponderosa",
+  "family": "Pinaceae",
+  "wikidata": "Q460523",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Borovice těžká",
+    "en": "Ponderosa pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_ponderosa/tree_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-10-30_16_33_04_Large_pine_tree_at_the_Ponderosa_Golf_Course_in_Truckee,_California.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_ponderosa/tree_2.webp",
+      "author": "Walter Siegmund",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_ponderosa_8144t.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_ponderosa/leaf_1.webp",
+      "author": "Dcrjsr",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponderosa_Pine_Pinus_ponderosa_needles_cones.jpg",
+      "width": 713,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_ponderosa/leaf_2.webp",
+      "author": "timmenzies on Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_ponderosa_brachyptera_foliage.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_ponderosa/leaf_3.webp",
+      "season": "winter",
+      "author": "W.carter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoar_frost_on_a_Ponderosa_pine_branch_in_Tuntorp_5.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_ponderosa/bark_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponderosa_pine_bark_(68450).jpg",
+      "width": 683,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_ponderosa/fruit_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-04-30_15_57_36_Ponderosa_Pine_branch,_needles_and_cone_along_the_Trail_Canyon_Trail_in_the_Mount_Charleston_Wilderness,_Nevada_about_1.9_miles_north_of_the_trailhead.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_ponderosa/flower_1.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_Flower_P6010016.JPG",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

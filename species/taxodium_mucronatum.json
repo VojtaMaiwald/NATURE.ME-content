@@ -1,0 +1,95 @@
+{
+  "id": "taxodium_mucronatum",
+  "category": "tree",
+  "scientificName": "Taxodium mucronatum",
+  "family": "Cupressaceae",
+  "wikidata": "Q1429751",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Tisovec Montezumův",
+    "en": "Montezuma cypress"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Ahuehuete"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_mucronatum/tree_1.webp",
+      "author": "User:Gengiskanhg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%81rbol-del-Tule-Oaxaca-Mexico.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_mucronatum/tree_2.webp",
+      "author": "William L. Farr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montezuma_Bald_Cypress_(Taxodium_mucronatum),_Rio_Pil%C3%B3n_near_Villagr%C3%A1n,_Municipality_of_Villagr%C3%A1n,_Tamaulipas,_Mexico_(9_August_2005).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_mucronatum/tree_3.webp",
+      "season": "winter",
+      "author": "isol",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinescos_con_nieve_7_-_panoramio.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/taxodium_mucronatum/leaf_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_mucronatum_kz01.jpg",
+      "width": 643,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/taxodium_mucronatum/leaf_2.webp",
+      "author": "Hayati Mayang Arum",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_mucronatum-daun-Hayati_Mayang_Arum.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/taxodium_mucronatum/bark_1.webp",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_mucronatum_-_Huntington_Botanical_Gardens_-_San_Marino,_CA_-_DSC01383.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/taxodium_mucronatum/flower_1.webp",
+      "author": "Miwasatoshi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium-mucronatum-20080320.JPG",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

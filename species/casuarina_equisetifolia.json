@@ -1,0 +1,85 @@
+{
+  "id": "casuarina_equisetifolia",
+  "category": "tree",
+  "scientificName": "Casuarina equisetifolia",
+  "family": "Casuarinaceae",
+  "wikidata": "Q857220",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia",
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Přesličník přesličkolistý",
+    "en": "Australian pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Beach she-oak"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/casuarina_equisetifolia/tree_1.webp",
+      "author": "Ethel Aardvark",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casuarina_equesitifolia_tree.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "tree",
+      "asset": "images/casuarina_equisetifolia/tree_2.webp",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malapascua_(island),_Tropical_trees_on_the_beach,_Philippines.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/casuarina_equisetifolia/leaf_1.webp",
+      "author": "Javier martin",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casuarina_equisetifolia_RamasyHojas_26-10-2010_ParqueElPilarCiudadReal.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/casuarina_equisetifolia/leaf_2.webp",
+      "author": "Eric Guinther",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casuarina_equisetifolia_leaves.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/casuarina_equisetifolia/bark_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casuarina_equis_kz1.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/casuarina_equisetifolia/fruit_1.webp",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casuarina_cone_-_Flickr_-_S._Rae.jpg",
+      "width": 900,
+      "height": 669
+    }
+  ]
+}

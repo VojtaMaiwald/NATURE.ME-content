@@ -42,17 +42,6 @@
       "height": 675
     },
     {
-      "kind": "tree",
-      "asset": "images/pinus_sylvestris/tree_3.webp",
-      "season": "winter",
-      "author": "Grzegorz W. Tężycki",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_tree_and_traction_pole_~23yczphk.jpg",
-      "width": 900,
-      "height": 900
-    },
-    {
       "kind": "leaf",
       "asset": "images/pinus_sylvestris/leaf_1.webp",
       "author": "George Chernilevsky",

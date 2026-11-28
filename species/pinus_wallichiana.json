@@ -1,0 +1,105 @@
+{
+  "id": "pinus_wallichiana",
+  "category": "tree",
+  "scientificName": "Pinus wallichiana",
+  "family": "Pinaceae",
+  "wikidata": "Q747652",
+  "leafType": "conifer",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Borovice himálajská",
+    "en": "Bhutan pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Himalayan pine"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_wallichiana/tree_1.webp",
+      "author": "Sudan Shrestha",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lakuri_bhanjang_(88).JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_wallichiana/tree_2.webp",
+      "season": "winter",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Park_(an_der_Weseler_Stra%C3%9Fe)_--_2024_--_1609-14_(kreativ).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_wallichiana/leaf_1.webp",
+      "author": "Sanu N",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_wallichiana_Leaves.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_wallichiana/leaf_2.webp",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhutan_pine_foliage.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_wallichiana/bark_1.webp",
+      "author": "User:Zenwort",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_wallichiana_DublBotGd_20220530_4.jpg",
+      "width": 438,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_wallichiana/fruit_1.webp",
+      "author": "Robin Abraham from Mumbai, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_wallichiana_cone.jpg",
+      "width": 900,
+      "height": 653
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_wallichiana/fruit_2.webp",
+      "author": "jcech",
+      "license": "CC BY-SA 2.0 FR",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_wallichiana_female_cones_(01).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_wallichiana/flower_1.webp",
+      "author": "jcech",
+      "license": "CC BY-SA 2.0 FR",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_wallichiana_male_cones_(01).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

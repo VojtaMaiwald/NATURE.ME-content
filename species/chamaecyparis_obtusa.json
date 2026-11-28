@@ -1,0 +1,82 @@
+{
+  "id": "chamaecyparis_obtusa",
+  "category": "tree",
+  "scientificName": "Chamaecyparis obtusa",
+  "family": "Cupressaceae",
+  "wikidata": "Q917187",
+  "leafType": "conifer",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Cypřišek tupolistý",
+    "en": "Hinoki cypress"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_obtusa/tree_1.webp",
+      "author": "杉山宣嗣",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%99%BA%E5%AF%BA_(%E5%B2%90%E9%98%9C%E5%B8%82)-%E6%A8%B9%E9%BD%A2%E7%B4%84700%E5%B9%B4%E3%81%AE%E5%A4%A7%E3%83%92%E3%83%8E%E3%82%ADdaichiji008.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_obtusa/tree_2.webp",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cypress_trees_%22%22Meoto-Hinoki%22_in_Takeo_Shrine.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/chamaecyparis_obtusa/leaf_1.webp",
+      "author": "Σ64",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_obtusa_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/chamaecyparis_obtusa/leaf_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_obtusa_kz06.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "bark",
+      "asset": "images/chamaecyparis_obtusa/bark_1.webp",
+      "author": "Roland zh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_obtusa_-_Riesbach-Seefeldquai_2012-04-18_16-49-36_(P7000).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/chamaecyparis_obtusa/fruit_1.webp",
+      "author": "Roland zh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hafen_Riesbach_2012-11-23_14-12-11_(P7700).JPG",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

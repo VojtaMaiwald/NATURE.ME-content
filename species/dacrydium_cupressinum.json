@@ -1,0 +1,92 @@
+{
+  "id": "dacrydium_cupressinum",
+  "category": "tree",
+  "scientificName": "Dacrydium cupressinum",
+  "family": "Podocarpaceae",
+  "wikidata": "Q382469",
+  "leafType": "conifer",
+  "regions": [
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": null,
+    "en": "Rimu"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/dacrydium_cupressinum/tree_1.webp",
+      "author": "Kahuroa",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rimu-Waitakere.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/dacrydium_cupressinum/tree_2.webp",
+      "author": "Bjankuloski06",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_rimu_tree,_Rosedale_Park.jpg",
+      "width": 561,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/dacrydium_cupressinum/leaf_1.webp",
+      "author": "Alexeyevitch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dacrydium_cupressinum_(rimu)_-_drooping_and_hanging_foliage.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/dacrydium_cupressinum/leaf_2.webp",
+      "author": "Matt Scott",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rimu_(Dacrydium_cupressinum)_foliage_and_branchlets.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/dacrydium_cupressinum/bark_1.webp",
+      "author": "MurielBendel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dacrydium_cupressinum_bark_Waipohatu_Waterfall_Track2_NZ.JPG",
+      "width": 672,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/dacrydium_cupressinum/fruit_1.webp",
+      "author": "johnsteel",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dacrydium_cupressinum_fruit.jpg",
+      "width": 900,
+      "height": 733
+    },
+    {
+      "kind": "flower",
+      "asset": "images/dacrydium_cupressinum/flower_1.webp",
+      "author": "Jacqui Geux",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dacrydium_cupressinum_male_cones.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

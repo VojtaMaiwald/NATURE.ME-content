@@ -1,0 +1,93 @@
+{
+  "id": "abies_nordmanniana",
+  "category": "tree",
+  "scientificName": "Abies nordmanniana",
+  "family": "Pinaceae",
+  "wikidata": "Q148920",
+  "leafType": "conifer",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Jedle kavkazská",
+    "en": "Nordmann fir"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/abies_nordmanniana/tree_1.webp",
+      "author": "SKas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caucasian_Fir_in_Caucasus_near_Sochi.jpg",
+      "width": 573,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_nordmanniana/tree_2.webp",
+      "author": "Esin Üstün from Istanbul, Turkey",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mist_in_the_valley_(21918966528).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_nordmanniana/leaf_1.webp",
+      "author": "Simon A. Eugster",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_nordmannia_Zweig_Detailaufnahme.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_nordmanniana/leaf_2.webp",
+      "author": "Saglikciormanci45",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_abies_and_Abies_nordmanniana_leaf_-_Sakarya_2024.jpg",
+      "width": 804,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/abies_nordmanniana/bark_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_nordmanniana_in_La_Jaysinia.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/abies_nordmanniana/fruit_1.webp",
+      "author": "MPF",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caucasian_Fir,_young_cultivated_tree_with_cones,_Northumberland.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/abies_nordmanniana/flower_1.webp",
+      "author": "johngibson139",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_nordmanniana_(Uludag_National_Park,_Turkey)_pollen_cones.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

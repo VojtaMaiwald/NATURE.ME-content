@@ -1,0 +1,103 @@
+{
+  "id": "pseudolarix_amabilis",
+  "category": "tree",
+  "scientificName": "Pseudolarix amabilis",
+  "family": "Pinaceae",
+  "wikidata": "Q1458175",
+  "leafType": "conifer",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Pamodřín líbezný",
+    "en": "Golden larch"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pseudolarix_amabilis/tree_1.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_kaempferi_7zz.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pseudolarix_amabilis/tree_2.webp",
+      "author": "This photo has been taken by Matthieu Sontag (User:Mirgolth) and released under the licenses stated below. You are fr...",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_kaempferi.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pseudolarix_amabilis/tree_3.webp",
+      "season": "autumn",
+      "author": "Jimkay21",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silent_Sam_tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pseudolarix_amabilis/leaf_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_Modrzewnik_chi%C5%84ski_2019-06-01_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pseudolarix_amabilis/leaf_2.webp",
+      "author": "William (Ned) Friedman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_short_shoots.jpg",
+      "width": 900,
+      "height": 660
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pseudolarix_amabilis/bark_1.webp",
+      "author": "Chhe",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PseudolarixAmabilisBark.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pseudolarix_amabilis/fruit_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_kz8.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pseudolarix_amabilis/flower_1.webp",
+      "author": "William (Ned) Friedman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_pollen_cones.jpg",
+      "width": 900,
+      "height": 728
+    }
+  ]
+}

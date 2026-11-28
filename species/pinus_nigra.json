@@ -1,0 +1,108 @@
+{
+  "id": "pinus_nigra",
+  "category": "tree",
+  "scientificName": "Pinus nigra",
+  "family": "Pinaceae",
+  "wikidata": "Q145954",
+  "leafType": "conifer",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Borovice černá",
+    "en": "Black pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Austrian pine"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_nigra/tree_1.webp",
+      "author": "Roger Kidd",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_Trees_on_the_Staffordshire_Way,_near_Wrottesley_Hall_-_geograph.org.uk_-_384159.jpg",
+      "width": 717,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_nigra/tree_2.webp",
+      "author": "User:Amada44",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_tree_0734.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_nigra/tree_3.webp",
+      "season": "winter",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20121207Am_Staden_Saarbruecken4.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_nigra/leaf_1.webp",
+      "author": "Joanna Boisse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Sosna_czarna_6356_8396.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_nigra/leaf_2.webp",
+      "author": "Joanna Boisse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Sosna_czarna_5400_8396.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_nigra/bark_1.webp",
+      "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corsican_Pine_Pinus_nigra_laricio_Vertical_Bark.JPG",
+      "width": 596,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_nigra/fruit_1.webp",
+      "author": "Dezidor",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Borovicov%C3%A1_%C5%A1i%C5%A1ka.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_nigra/flower_1.webp",
+      "season": "spring",
+      "author": "Humoyun Mehridinov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_tree_fruit.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

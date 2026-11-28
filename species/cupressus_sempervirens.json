@@ -1,0 +1,97 @@
+{
+  "id": "cupressus_sempervirens",
+  "category": "tree",
+  "scientificName": "Cupressus sempervirens",
+  "family": "Cupressaceae",
+  "wikidata": "Q147513",
+  "leafType": "conifer",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Cypřiš stálezelený",
+    "en": "Italian cypress"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Mediterranean cypress"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_sempervirens/tree_1.webp",
+      "author": "Christian Ferrer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cupressus_sempervirens,_Saint-R%C3%A9my-de-Provence_cf01.jpg",
+      "width": 609,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_sempervirens/tree_2.webp",
+      "author": "IIIeka",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ukraine,_Krym,_Alushta_-_Kanaka_gully_WMID2760866.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cupressus_sempervirens/leaf_1.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070308-5415_Unknown_cupressaceae.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cupressus_sempervirens/leaf_2.webp",
+      "author": "Yogdes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mediterranean_Cypress_(Cupressus_sempervirens)_foliage_and_immature_female_cone_at_Akola,_Maharashtra,_India.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cupressus_sempervirens/bark_1.webp",
+      "author": "Spiritia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cupressus_sempervirens_bark_4.jpg",
+      "width": 508,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cupressus_sempervirens/fruit_1.webp",
+      "author": "Taoujouti Abdelmouhaïmen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cypr%C3%A8s.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cupressus_sempervirens/flower_1.webp",
+      "season": "spring",
+      "author": "Philmarin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ALB)_C._sempervirens_-_flow_male_-_1.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

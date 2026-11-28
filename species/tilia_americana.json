@@ -80,16 +80,6 @@
       "height": 900
     },
     {
-      "kind": "fruit",
-      "asset": "images/tilia_americana/fruit_1.webp",
-      "author": "Chris Light",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basswood_6073.jpg",
-      "width": 900,
-      "height": 600
-    },
-    {
       "kind": "flower",
       "asset": "images/tilia_americana/flower_1.webp",
       "author": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",

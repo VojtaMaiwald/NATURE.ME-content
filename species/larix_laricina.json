@@ -1,0 +1,106 @@
+{
+  "id": "larix_laricina",
+  "category": "tree",
+  "scientificName": "Larix laricina",
+  "family": "Pinaceae",
+  "wikidata": "Q734085",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Modřín americký",
+    "en": "Tamarack"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "American larch"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/larix_laricina/tree_1.webp",
+      "author": "Bisnicks",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarack_tree_at_Kent_Bog.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_laricina/tree_2.webp",
+      "author": "Daniel Dumais",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012-09-27_P1250090_(29)_DDumais.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_laricina/tree_3.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-10-17_12_41_05_American_Larch-Tamarack_changing_color_in_autumn_in_a_bog_near_Rensselaer_County_Route_42_(Taborton_Road)_in_Sand_Lake,_Rensselaer_County,_New_York.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_laricina/tree_4.webp",
+      "season": "winter",
+      "author": "Scrypted",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swamp,_muskeg,_bog_in_winter.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/larix_laricina/leaf_1.webp",
+      "author": "Joshua Mayer",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarack_Larix_laricina_Washington_Island_Wisconsin.jpg",
+      "width": 900,
+      "height": 496
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/larix_laricina/leaf_2.webp",
+      "author": "USFWSmidwest",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarack_(15274080868).jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "bark",
+      "asset": "images/larix_laricina/bark_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-06-12_11_32_11_Tamarack-American_Larch_bark_within_the_Fritz_Run_Bog_in_Coolbaugh_Township,_Monroe_County,_Pennsylvania.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/larix_laricina/fruit_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_laricina_kz02.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "larix_kaempferi",
+  "category": "tree",
+  "scientificName": "Larix kaempferi",
+  "family": "Pinaceae",
+  "wikidata": "Q147439",
+  "leafType": "conifer",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Modřín japonský",
+    "en": "Japanese larch"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/larix_kaempferi/tree_1.webp",
+      "author": "Oleh Kushch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ustymivskyi_Arboretum_(2023-10-29)_10_(Larix_kaempferi).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_kaempferi/tree_2.webp",
+      "author": "Basotxerri",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jarindo_-_Bosque_01.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_kaempferi/tree_3.webp",
+      "season": "autumn",
+      "author": "Tanaka Juuyoh",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_kaempferi_Oze_NP.jpg",
+      "width": 767,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/larix_kaempferi/leaf_1.webp",
+      "author": "Σ64",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_kaempferi_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/larix_kaempferi/leaf_2.webp",
+      "author": "AfroBrazilian : Aleksandrs Balodis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_kaempferi_13.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/larix_kaempferi/bark_1.webp",
+      "author": "(c)2007 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Larch_Larix_kaempferi_Bark_3264px.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/larix_kaempferi/fruit_1.webp",
+      "author": "ColleenMartin:)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_kaempferi_cones_-_panoramio_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/larix_kaempferi/flower_1.webp",
+      "author": "William (Ned) Friedman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_kaempferi_male_cones.jpg",
+      "width": 621,
+      "height": 900
+    }
+  ]
+}

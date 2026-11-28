@@ -41,6 +41,17 @@
     {
       "kind": "tree",
       "asset": "images/cercidiphyllum_japonicum/tree_3.webp",
+      "season": "autumn",
+      "author": "Geolina163",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WLE_2017_Kurpark_Bad_Reichenhall_Judasblattbaum_3.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercidiphyllum_japonicum/tree_4.webp",
       "season": "winter",
       "author": "Schrouff",
       "license": "CC BY-SA 3.0 DE",
@@ -68,17 +79,6 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercidiphyllum_japonicum_in_Eastwoodhill_Arboretum_(4).jpg",
       "width": 900,
       "height": 600
-    },
-    {
-      "kind": "leaf",
-      "asset": "images/cercidiphyllum_japonicum/leaf_3.webp",
-      "season": "autumn",
-      "author": "Geolina163",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WLE_2017_Kurpark_Bad_Reichenhall_Judasblattbaum_3.jpg",
-      "width": 675,
-      "height": 900
     },
     {
       "kind": "bark",

@@ -83,12 +83,12 @@
     {
       "kind": "fruit",
       "asset": "images/populus_deltoides/fruit_1.webp",
-      "author": "Dave Powell, USDA Forest Service",
+      "author": "Steve Hurst @ USDA-NRCS PLANTS Database",
       "license": "Public domain",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_monilifera_foliageseeds.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_seeds_pode3_015_php.jpg",
       "width": 900,
-      "height": 600
+      "height": 598
     }
   ]
 }

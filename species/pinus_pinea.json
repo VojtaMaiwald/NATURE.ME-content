@@ -1,0 +1,105 @@
+{
+  "id": "pinus_pinea",
+  "category": "tree",
+  "scientificName": "Pinus pinea",
+  "family": "Pinaceae",
+  "wikidata": "Q106094",
+  "leafType": "conifer",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Borovice pinie",
+    "en": "Stone pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Umbrella pine"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_pinea/tree_1.webp",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_Algarviana_footpath_near_Silves,_Portugal_(PPL3-Altered)_julesvernex2-2.jpg",
+      "width": 900,
+      "height": 577
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_pinea/tree_2.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umbrella_Pine_Roquebrune_Cap_Martin_France_Sep23_A7C_06567.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_pinea/leaf_1.webp",
+      "author": "Lanntaron",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus282.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_pinea/leaf_2.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spring_shoots_of_a_stone_pine.jpg",
+      "width": 900,
+      "height": 759
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_pinea/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_pinea_Sosna_pinia_2024-01-20_Malaga_07.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_pinea/fruit_1.webp",
+      "author": "VLu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_pinea_cone_Italy.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_pinea/fruit_2.webp",
+      "author": "Pacman",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_nut_123.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_pinea/flower_1.webp",
+      "author": "Roberto Picco from Sacile (PN), Italy",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_flowers.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

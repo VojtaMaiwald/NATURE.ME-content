@@ -1,0 +1,93 @@
+{
+  "id": "pinus_canariensis",
+  "category": "tree",
+  "scientificName": "Pinus canariensis",
+  "family": "Pinaceae",
+  "wikidata": "Q756191",
+  "leafType": "conifer",
+  "regions": [
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Borovice kanárská",
+    "en": "Canary Island pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_canariensis/tree_1.webp",
+      "author": "Gerda Arendt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S_97,_pine_tree_,_Gran_Canaria.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_canariensis/tree_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-03-28_08_11_48_Pine_tree_along_Waverly_Street_in_Sunnyvale,_Santa_Clara_County,_California.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_canariensis/leaf_1.webp",
+      "author": "James Steakley",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_canariensis_-_needles_(Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_canariensis/leaf_2.webp",
+      "author": "Mikel Etxeberria Okariz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_canariensis_needles_(09).jpg",
+      "width": 678,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_canariensis/bark_1.webp",
+      "author": "Yoky",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_canariensis_Pinienrinde.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_canariensis/fruit_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_canariensis_-_Llano_del_Jable_-_La_Palma_05.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_canariensis/flower_1.webp",
+      "season": "spring",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_canariensis_kz2.JPG",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

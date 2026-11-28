@@ -1,0 +1,93 @@
+{
+  "id": "ficus_sycomorus",
+  "category": "tree",
+  "scientificName": "Ficus sycomorus",
+  "family": "Moraceae",
+  "wikidata": "Q750217",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Fíkovník egyptský",
+    "en": "Sycamore fig"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ficus_sycomorus/tree_1.webp",
+      "author": "Bukvoed",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azor-S-507.jpg",
+      "width": 900,
+      "height": 652
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_sycomorus/tree_2.webp",
+      "author": "איתן פרמן 14:23, 31 May 2006 (UTC)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sycomoros_old.jpg",
+      "width": 724,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_sycomorus/leaf_1.webp",
+      "author": "Batsv",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_2_(Brisbane_City_BG).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_sycomorus/leaf_2.webp",
+      "author": "Biberbaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_in_Tel_Aviv-Yafo_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ficus_sycomorus/bark_1.webp",
+      "author": "Ian Scott",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_Ashkalon_6.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_sycomorus/fruit_1.webp",
+      "author": "Kentsem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sycamore_fig_tree_fruits.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_sycomorus/fruit_2.webp",
+      "author": "איתן פרמן 13:46, 8 July 2006 (UTC)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sycamore_fruits.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

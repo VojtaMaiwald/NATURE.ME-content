@@ -1,0 +1,102 @@
+{
+  "id": "cunninghamia_lanceolata",
+  "category": "tree",
+  "scientificName": "Cunninghamia lanceolata",
+  "family": "Cupressaceae",
+  "wikidata": "Q149115",
+  "leafType": "conifer",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Ostrolistec kopinatý",
+    "en": "China fir"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/cunninghamia_lanceolata/tree_1.webp",
+      "author": "Micromesistius",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cunninghamia.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cunninghamia_lanceolata/tree_2.webp",
+      "author": "Randy Everette",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_China_Fir_Nbg_(230181255).jpeg",
+      "width": 619,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cunninghamia_lanceolata/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090521-8398-Cunninghamia_lanceolata-leaves-Polipoli-Maui_(24329615243).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cunninghamia_lanceolata/leaf_2.webp",
+      "author": "Agnieszka Kwiecień ( Nova )",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cunninghamia_lanceolata_leaves.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cunninghamia_lanceolata/bark_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_Cunninghamia_lanceolata.jpg",
+      "width": 642,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cunninghamia_lanceolata/fruit_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cunninghamia_lanceolata_Kuningamia_chi%C5%84ska_2019-08-03_03.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cunninghamia_lanceolata/fruit_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cunninghamia_lanceolata_Kuningamia_chi%C5%84ska_2019-08-03_05.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cunninghamia_lanceolata/flower_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cunninghamia_lanceolata_Kuningamia_chi%C5%84ska_2019-08-03_02.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

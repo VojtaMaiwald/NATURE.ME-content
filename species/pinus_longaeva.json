@@ -1,0 +1,102 @@
+{
+  "id": "pinus_longaeva",
+  "category": "tree",
+  "scientificName": "Pinus longaeva",
+  "family": "Pinaceae",
+  "wikidata": "Q1116374",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Borovice dlouhověká",
+    "en": "Great Basin bristlecone pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_longaeva/tree_1.webp",
+      "author": "Dcrjsr",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_bristlecone_pine_Pinus_longaeva.jpg",
+      "width": 722,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_longaeva/tree_2.webp",
+      "author": "JERRYE AND ROY KLOTZ MD",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PATRIARCH_TREE,_BRISTLECONE_PINE_FOREST,_CA.jpg",
+      "width": 623,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_longaeva/leaf_1.webp",
+      "author": "Dcrjsr",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bristlecone_Pinus_longaeva_new_growth.jpg",
+      "width": 900,
+      "height": 691
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_longaeva/leaf_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-07-13_07_50_54_Great_Basin_Bristlecone_Pine_foliage_and_pollen_cones_along_the_North_Loop_Trail_about_5.7_miles_west_of_the_trailhead_in_the_Mount_Charleston_Wilderness,_Nevada.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_longaeva/bark_1.webp",
+      "author": "Dcrjsr",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bristlecone_Pinus_longaeva_twisted_grain.jpg",
+      "width": 648,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_longaeva/fruit_1.webp",
+      "author": "Vertaholic",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_and_maturing_Pinus_longaeva_cones_in_Inyo_National_Forest.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_longaeva/fruit_2.webp",
+      "author": "Joe Decruyenaere",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_longaeva_young_cone_Patriarch_Grove.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_longaeva/flower_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-07-13_07_39_32_Foliage_and_pollen_cones_on_a_Great_Basin_Bristlecone_Pine_along_the_North_Loop_Trail_about_5.4_miles_west_of_the_trailhead_in_the_Mount_Charleston_Wilderness,_Nevada.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "calocedrus_decurrens",
+  "category": "tree",
+  "scientificName": "Calocedrus decurrens",
+  "family": "Cupressaceae",
+  "wikidata": "Q1399164",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Pazerav sbíhavý",
+    "en": "Incense cedar"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/calocedrus_decurrens/tree_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calocedrus_decurrens_kz05.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/calocedrus_decurrens/tree_2.webp",
+      "author": "André Karwath aka Aka",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calocedrus_decurrens_-_tree_(aka).jpg",
+      "width": 509,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/calocedrus_decurrens/leaf_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calocedrus_decurrens_Cedrzyniec_kalifornijski_2021-09-18_03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/calocedrus_decurrens/leaf_2.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calocedrus_decurrens_foliage_PAN.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/calocedrus_decurrens/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calocedrus_decurrens_Cedrzyniec_kalifornijski_2021-09-18_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/calocedrus_decurrens/fruit_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calocedrus_decurrens_kz04.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/calocedrus_decurrens/flower_1.webp",
+      "author": "Sten Porse",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calocedrus-decurrens-male-flowers.jpg",
+      "width": 900,
+      "height": 602
+    }
+  ]
+}

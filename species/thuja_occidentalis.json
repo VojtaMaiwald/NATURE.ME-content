@@ -1,0 +1,94 @@
+{
+  "id": "thuja_occidentalis",
+  "category": "tree",
+  "scientificName": "Thuja occidentalis",
+  "family": "Cupressaceae",
+  "wikidata": "Q147468",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Zerav západní",
+    "en": "Northern white cedar"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Eastern arborvitae"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/thuja_occidentalis/tree_1.webp",
+      "author": "Ymblanter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Frande_Fosse_Gasp%C3%A9sie_tree.jpg",
+      "width": 668,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/thuja_occidentalis/tree_2.webp",
+      "author": "karlee ladyk",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Witch_Tree-_Little_Spirit_Tree_-_panoramio.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/thuja_occidentalis/leaf_1.webp",
+      "author": "Joshua Mayer from Madison, WI, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis_foliage_Wisconsin.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/thuja_occidentalis/leaf_2.webp",
+      "author": "Ross Dunn",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaves_of_the_Arborvitae_(50126640148).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/thuja_occidentalis/bark_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis_002.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/thuja_occidentalis/fruit_1.webp",
+      "author": "André Karwath aka Aka",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis_-_cone_1_(aka).jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/thuja_occidentalis/fruit_2.webp",
+      "author": "Quartl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis_qtl1.jpg",
+      "width": 900,
+      "height": 624
+    }
+  ]
+}

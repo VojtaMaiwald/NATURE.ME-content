@@ -1,0 +1,104 @@
+{
+  "id": "abies_cephalonica",
+  "category": "tree",
+  "scientificName": "Abies cephalonica",
+  "family": "Pinaceae",
+  "wikidata": "Q854892",
+  "leafType": "conifer",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Jedle řecká",
+    "en": "Greek fir"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/abies_cephalonica/tree_1.webp",
+      "author": "C messier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%B9%CE%BA%CF%81%CE%AE_%CE%BA%CE%B5%CF%86%CE%B1%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%B1%CE%BA%CE%AE_%CE%B5%CE%BB%CE%AC%CF%84%CE%B7_2372.jpg",
+      "width": 659,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_cephalonica/tree_2.webp",
+      "author": "Albtalkourtaki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_ceph_Enos.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_cephalonica/tree_3.webp",
+      "season": "winter",
+      "author": "Nicktripoli",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fir_in_the_winter_sun.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_cephalonica/leaf_1.webp",
+      "author": "KATHERINE WAGNER-REISS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_cephalonica%E2%80%94needles.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_cephalonica/leaf_2.webp",
+      "author": "JFKCom",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_cephalonica_-_twigs.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/abies_cephalonica/bark_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_cephalonica_in_La_Jaysinia.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/abies_cephalonica/fruit_1.webp",
+      "author": "Pemu (derivative of work by Petr Filippov)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_cephalonica_zampach5_colour_gradation.JPG",
+      "width": 673,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/abies_cephalonica/flower_1.webp",
+      "season": "spring",
+      "author": "Capostolo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%91%CE%9B%CE%9B%CE%99%CE%94%CE%A1%CE%9F%CE%9C%CE%9F_127.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

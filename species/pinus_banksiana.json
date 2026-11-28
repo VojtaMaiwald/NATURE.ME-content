@@ -1,0 +1,93 @@
+{
+  "id": "pinus_banksiana",
+  "category": "tree",
+  "scientificName": "Pinus banksiana",
+  "family": "Pinaceae",
+  "wikidata": "Q806838",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Borovice Banksova",
+    "en": "Jack pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_banksiana/tree_1.webp",
+      "author": "USDA-NRCS PLANTS Database / Herman, D.E. et al. 1996. North Dakota tree handbook. USDA NRCS ND State Soil Conservatio...",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_banksiana_tree.jpg",
+      "width": 607,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_banksiana/tree_2.webp",
+      "author": "DDumais",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-09-23_4E-D2_pig_naturel_DDumais.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_banksiana/leaf_1.webp",
+      "author": "Nucatum amygdalarum",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_banksiana_2021_06_20_Kumpula_0367.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_banksiana/leaf_2.webp",
+      "author": "USFWS Midwest Region from United States",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Pine_foliage_and_cones,_Michigan_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_banksiana/bark_1.webp",
+      "author": "Keith Kanoti, Maine Forest Service, USA",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_banksiana_bark.jpg",
+      "width": 715,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_banksiana/fruit_1.webp",
+      "author": "Fungus Guy",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_pine_cone_(St_Joseph_Twp).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_banksiana/flower_1.webp",
+      "season": "spring",
+      "author": "Panek",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_banksiana_male.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "araucaria_cunninghamii",
+  "category": "tree",
+  "scientificName": "Araucaria cunninghamii",
+  "family": "Araucariaceae",
+  "wikidata": "Q1394414",
+  "leafType": "conifer",
+  "regions": [
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Blahočet Cunninghamův",
+    "en": "Hoop pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_cunninghamii/tree_1.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070404-6660_Araucaria_cunninghamii.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_cunninghamii/tree_2.webp",
+      "author": "Duca696",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pormenor_do_Jardim_Bot%C3%A2nico_da_Ajuda_(17).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_cunninghamii/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-100430-5552-Araucaria_cunninghamii-needles-Iao-Maui_(24402168504).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_cunninghamii/leaf_2.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_cunninghamii_leaves_01_by_Line1.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/araucaria_cunninghamii/bark_1.webp",
+      "author": "Bärbel Miemietz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-08-04_Araucaria_cunninghamii_1230767.JPG",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/araucaria_cunninghamii/fruit_1.webp",
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_cunninghamii_cone.jpg",
+      "width": 651,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/araucaria_cunninghamii/fruit_2.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070404-6665_Araucaria_cunninghamii.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

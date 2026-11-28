@@ -1,0 +1,93 @@
+{
+  "id": "abies_concolor",
+  "category": "tree",
+  "scientificName": "Abies concolor",
+  "family": "Pinaceae",
+  "wikidata": "Q145939",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Jedle ojíněná",
+    "en": "White fir"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/abies_concolor/tree_1.webp",
+      "author": "Libraryisme",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Concolor_fir_on_the_campus_of_Haverford_College,_Haverford,_PA,_USA.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_concolor/tree_2.webp",
+      "author": "Dave Powell, USDA Forest Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_concolor_tree.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_concolor/tree_3.webp",
+      "season": "winter",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_071225-0651_Pinus_ponderosa.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_concolor/leaf_1.webp",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_concolor_leaves_2.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_concolor/leaf_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-04-28_11_43_10_White_Fir_foliage_on_the_south_wall_of_Maverick_Canyon,_Nevada.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/abies_concolor/bark_1.webp",
+      "author": "Tilo Podner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_AbiesConcolorLowiana.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/abies_concolor/flower_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-04-30_15_55_30_Fir_boughs_and_developing_pollen_cones_along_the_Trail_Canyon_Trail_in_the_Mount_Charleston_Wilderness,_Nevada_about_2.0_miles_north_of_the_trailhead.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

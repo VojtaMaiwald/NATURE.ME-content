@@ -1,0 +1,92 @@
+{
+  "id": "sophora_microphylla",
+  "category": "tree",
+  "scientificName": "Sophora microphylla",
+  "family": "Fabaceae",
+  "wikidata": "Q7563131",
+  "leafType": "broadleaf",
+  "regions": [
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": null,
+    "en": "Kōwhai"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/sophora_microphylla/tree_1.webp",
+      "author": "Karora",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kowhai_in_full_bloom_at_Papakowhai_School.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sophora_microphylla/tree_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sophora_microphylla_kz02.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sophora_microphylla/leaf_1.webp",
+      "author": "Andy McKay",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sophora_microphylla_20234378.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sophora_microphylla/leaf_2.webp",
+      "author": "Christopher Stephens",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sophora_microphylla_436475593.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sophora_microphylla/bark_1.webp",
+      "author": "Alexeyevitch",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trunk_of_mature_Sophora_microphylla.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/sophora_microphylla/flower_1.webp",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sophora_microphylla.(Kowhai)_(14901091036).jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "flower",
+      "asset": "images/sophora_microphylla/flower_2.webp",
+      "author": "Grapeman4",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sophora-microphylla-flowers.jpg",
+      "width": 620,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "platycladus_orientalis",
+  "category": "tree",
+  "scientificName": "Platycladus orientalis",
+  "family": "Cupressaceae",
+  "wikidata": "Q33482",
+  "leafType": "conifer",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Zeravec východní",
+    "en": "Oriental arborvitae"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Chinese thuja"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/platycladus_orientalis/tree_1.webp",
+      "author": "yeowatzup at Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platycladus_orientalis_Simatai.jpg",
+      "width": 769,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platycladus_orientalis/tree_2.webp",
+      "author": "Fanti Salms",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platycladus_orientalis_hedge,_Ghana.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platycladus_orientalis/tree_3.webp",
+      "season": "winter",
+      "author": "Utar Sigmal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B7%D1%82%D0%BE%D1%87%D0%BD%D0%B0_%D1%82%D1%83%D1%8F.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platycladus_orientalis/leaf_1.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_071024-9697_Thuja_sp..jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platycladus_orientalis/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110331-4696-Platycladus_orientalis-cones_and_needles-Shibuya_Farm_Kula-Maui_(25082129005).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/platycladus_orientalis/bark_1.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_orientalis_bark.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/platycladus_orientalis/fruit_1.webp",
+      "author": "Beko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Open_cones_of_Platycladus_orientalis,_cultivated_in_Armenia.jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

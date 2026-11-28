@@ -77,16 +77,6 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_pea_like_berry_growth_on_tree_branch.jpg",
       "width": 900,
       "height": 675
-    },
-    {
-      "kind": "flower",
-      "asset": "images/arbutus_menziesii/flower_1.webp",
-      "author": "Eugene Zelenko",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_menziesii-2.jpg",
-      "width": 675,
-      "height": 900
     }
   ]
 }

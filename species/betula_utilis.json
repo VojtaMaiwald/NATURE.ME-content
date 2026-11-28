@@ -80,8 +80,8 @@
       "height": 900
     },
     {
-      "kind": "fruit",
-      "asset": "images/betula_utilis/fruit_1.webp",
+      "kind": "flower",
+      "asset": "images/betula_utilis/flower_1.webp",
       "author": "Krzysztof Golik",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",

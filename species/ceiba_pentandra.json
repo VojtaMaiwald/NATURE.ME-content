@@ -25,21 +25,21 @@
     {
       "kind": "tree",
       "asset": "images/ceiba_pentandra/tree_1.webp",
-      "author": "Matti Blume",
+      "author": "Fomukom Joel",
       "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Botanical_Gardens,_Akwapim_South_(P1090823).jpg",
-      "width": 675,
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_(kapok_Tree)_in_Limbe_Botanical_Garden.jpg",
+      "width": 583,
       "height": 900
     },
     {
       "kind": "tree",
       "asset": "images/ceiba_pentandra/tree_2.webp",
-      "author": "Burkhard Mücke",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_in_Cuba.jpg",
-      "width": 505,
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tunku_Sabah_Kapok-Tree-01.jpg",
+      "width": 643,
       "height": 900
     },
     {
@@ -48,7 +48,7 @@
       "author": "David J. Stang",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_18zz.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_40zz.jpg",
       "width": 900,
       "height": 600
     },
@@ -58,7 +58,7 @@
       "author": "David J. Stang",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_23zz.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_18zz.jpg",
       "width": 900,
       "height": 600
     },

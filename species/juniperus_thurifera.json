@@ -1,0 +1,94 @@
+{
+  "id": "juniperus_thurifera",
+  "category": "tree",
+  "scientificName": "Juniperus thurifera",
+  "family": "Cupressaceae",
+  "wikidata": "Q1510186",
+  "leafType": "conifer",
+  "regions": [
+    "europe",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Jalovec kadidlový",
+    "en": "Spanish juniper"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_thurifera/tree_1.webp",
+      "author": "Nourelhoudader",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aywal_tree.jpg",
+      "width": 900,
+      "height": 716
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_thurifera/tree_2.webp",
+      "author": "Nourelhoudader",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_Aywal.jpg",
+      "width": 900,
+      "height": 724
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_thurifera/tree_3.webp",
+      "season": "winter",
+      "author": "Basotxerri",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_Olarizu_25.jpg",
+      "width": 900,
+      "height": 649
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/juniperus_thurifera/leaf_1.webp",
+      "author": "Agbpress",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabina_Villamayor_10.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/juniperus_thurifera/leaf_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asni_(Marrakesh-Safi,_Morocco)_283.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/juniperus_thurifera/bark_1.webp",
+      "author": "Agbpress",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabina_Villamayor_06.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/juniperus_thurifera/fruit_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asni_(Marrakesh-Safi,_Morocco)_291.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -42,11 +42,10 @@
     {
       "kind": "tree",
       "asset": "images/ficus_carica/tree_3.webp",
-      "season": "winter",
-      "author": "Daniel Capilla",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_carica_in_Patrocinio_Square.jpg",
+      "author": "Javier martin",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_carica_habitus_2009December07_DehesaBoyaldePuertollano.jpg",
       "width": 900,
       "height": 675
     },

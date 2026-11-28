@@ -1,0 +1,104 @@
+{
+  "id": "araucaria_angustifolia",
+  "category": "tree",
+  "scientificName": "Araucaria angustifolia",
+  "family": "Araucariaceae",
+  "wikidata": "Q899179",
+  "leafType": "conifer",
+  "regions": [
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Blahočet úzkolistý",
+    "en": "Paraná pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Brazilian pine"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_angustifolia/tree_1.webp",
+      "author": "Luiz maffei",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Imagem_de_Araucaria_angustifolia.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_angustifolia/tree_2.webp",
+      "author": "Germano Roberto Schüür",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Itaimbezinho_-_Parque_Nacional_Aparados_da_Serra_33.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_angustifolia/leaf_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_angustifolia_kz4.jpg",
+      "width": 900,
+      "height": 615
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_angustifolia/leaf_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_angustifolia_kz04.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/araucaria_angustifolia/bark_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_angustifolia_kz1.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/araucaria_angustifolia/fruit_1.webp",
+      "author": "JOE BLOWE from Oakland, Usa",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_angustifolia_cones_(5407003438).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/araucaria_angustifolia/fruit_2.webp",
+      "author": "Deyvid Setti e Eloy Olindo Setti",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estr%C3%B3bilo_feminino_do_pinheiro-do-paran%C3%A1.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/araucaria_angustifolia/flower_1.webp",
+      "author": "Laser080893",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_cones_of_Araucaria_angustifolia.jpg",
+      "width": 831,
+      "height": 900
+    }
+  ]
+}

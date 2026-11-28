@@ -1,0 +1,94 @@
+{
+  "id": "cryptomeria_japonica",
+  "category": "tree",
+  "scientificName": "Cryptomeria japonica",
+  "family": "Cupressaceae",
+  "wikidata": "Q147388",
+  "leafType": "conifer",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Kryptomerie japonská",
+    "en": "Japanese cedar"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Sugi"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/cryptomeria_japonica/tree_1.webp",
+      "author": "Luis Miguel Bugallo Sánchez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026.Paseo._Cryptomeria_japonica._A_Ferradura._Santiago_de_Compostela._Galiza.jpg",
+      "width": 557,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cryptomeria_japonica/tree_2.webp",
+      "author": "contri from Yonezawa-Shi Yamagata, Japan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_of_Totoro_(2).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cryptomeria_japonica/leaf_1.webp",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cryptomeria_japonica_-_foliage_(31180139201).jpg",
+      "width": 900,
+      "height": 705
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cryptomeria_japonica/leaf_2.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cryptomeria_japonica_PAN_foliage_cones.jpg",
+      "width": 655,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cryptomeria_japonica/bark_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cryptomeria_japonica_in_Wellington_Botanical_Garden_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cryptomeria_japonica/fruit_1.webp",
+      "author": "Flobbadob",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lammas_Park_Cryptomeria_cones_and_foliage_1.jpg",
+      "width": 700,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cryptomeria_japonica/flower_1.webp",
+      "author": "MrPanyGoff",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_cedar_cones_-_Cryptomeria_japonica.jpg",
+      "width": 900,
+      "height": 657
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "pinus_halepensis",
+  "category": "tree",
+  "scientificName": "Pinus halepensis",
+  "family": "Pinaceae",
+  "wikidata": "Q211457",
+  "leafType": "conifer",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Borovice halepská",
+    "en": "Aleppo pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_halepensis/tree_1.webp",
+      "author": "Christian Ferrer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aleppo_Pines_grove,_Pinet,_H%C3%A9rault_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_halepensis/tree_2.webp",
+      "author": "Christian Ferrer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Pine_and_the_Sandsplit,_S%C3%A8te.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_halepensis/leaf_1.webp",
+      "author": "IM027",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_needles_from_Pinus_halepensis_at_the_Mediterranean_coast_in_Catalonia.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_halepensis/leaf_2.webp",
+      "author": "No machine-readable author provided. MPF assumed (based on copyright claims)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_halepensis_foliage.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_halepensis/bark_1.webp",
+      "author": "Philmarin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P._halepensis-bark-4.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_halepensis/fruit_1.webp",
+      "author": "Christian Ferrer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_halepensis_cone,_Vic-la-Gardiole_cf01.jpg",
+      "width": 900,
+      "height": 563
+    }
+  ]
+}

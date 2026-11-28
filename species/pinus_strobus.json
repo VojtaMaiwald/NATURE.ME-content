@@ -1,0 +1,106 @@
+{
+  "id": "pinus_strobus",
+  "category": "tree",
+  "scientificName": "Pinus strobus",
+  "family": "Pinaceae",
+  "wikidata": "Q157230",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Borovice vejmutovka",
+    "en": "Eastern white pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Weymouth pine"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_strobus/tree_1.webp",
+      "author": "Steve Knight from Halstead, United Kingdom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autumn_colours_near_Bolton,_Ontario_Canada_(8122122888).jpg",
+      "width": 808,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_strobus/tree_2.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_tree_in_Prospect_Park_(03824).jpg",
+      "width": 620,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_strobus/leaf_1.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_strobus_(eastern_white_pine)_8_(39441786491).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_strobus/leaf_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-05-18_13_07_00_Eastern_White_Pine_candles_(new_growth)_along_Terrace_Boulevard_in_Ewing,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_strobus/leaf_3.webp",
+      "season": "winter",
+      "author": "Michel Bernier",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_Blues_(13539657733).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_strobus/bark_1.webp",
+      "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Pine_Pinus_strobus_Bark.JPG",
+      "width": 900,
+      "height": 611
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_strobus/fruit_1.webp",
+      "author": "Keith Kanoti, Maine Forest Service, USA",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_strobus_Cone.jpg",
+      "width": 698,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_strobus/flower_1.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-05-03_18_48_31_White_Pine_candles_(new_growth)_expanding_in_the_spring_along_Terrace_Boulevard_in_Ewing,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

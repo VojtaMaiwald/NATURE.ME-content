@@ -1,0 +1,102 @@
+{
+  "id": "pinus_radiata",
+  "category": "tree",
+  "scientificName": "Pinus radiata",
+  "family": "Pinaceae",
+  "wikidata": "Q748888",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Borovice montereyská",
+    "en": "Monterey pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pinus_radiata/tree_1.webp",
+      "author": "Luis Miguel Bugallo Sánchez (lmbuga)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pi%C3%B1eiro_-_Porto_do_Son_2011-05-27.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_radiata/tree_2.webp",
+      "author": "Maoileann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree-1290059,_Dingle_Peninsula,_Co._Kerry,_Ireland.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_radiata/leaf_1.webp",
+      "author": "McKay Savage from London, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peru_-_Cusco_Trekking_006_-_needles_(7094764465).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_radiata/leaf_2.webp",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_radiata_(Monterey_Pine)_-_foliage_-_Flickr_-_S._Rae.jpg",
+      "width": 900,
+      "height": 849
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_radiata/bark_1.webp",
+      "author": "Bjankuloski06",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monterey_pine_trunk,_Burnside_Escarpment.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_radiata/fruit_1.webp",
+      "author": "minicooper93402 on Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_radiata_cone.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_radiata/fruit_2.webp",
+      "author": "Mbz1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_cone_from_california_beach_1.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_radiata/flower_1.webp",
+      "author": "Tony Wills",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_Radiata_detail.jpg",
+      "width": 673,
+      "height": 900
+    }
+  ]
+}

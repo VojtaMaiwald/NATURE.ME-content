@@ -1,0 +1,102 @@
+{
+  "id": "sequoiadendron_giganteum",
+  "category": "tree",
+  "scientificName": "Sequoiadendron giganteum",
+  "family": "Cupressaceae",
+  "wikidata": "Q149851",
+  "leafType": "conifer",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Sekvojovec obrovský",
+    "en": "Giant sequoia"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/sequoiadendron_giganteum/tree_1.webp",
+      "author": "NOAA Photo Library",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amer0003_-_Flickr_-_NOAA_Photo_Library.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoiadendron_giganteum/tree_2.webp",
+      "author": "Guywelch2000",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelder_Grove_-_Bull_Buck_-_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sequoiadendron_giganteum/leaf_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-05-13_12_29_06_Giant_Sequoia_needles_along_Burlington_County_Route_541_(Mount_Holly_Road)_in_Burlington_Township,_Burlington_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sequoiadendron_giganteum/leaf_2.webp",
+      "author": "Topi Pigula",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detail_v%C4%9Btvi%C4%8Dky_sekvojovce_obrovsk%C3%A9ho.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sequoiadendron_giganteum/bark_1.webp",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mammoetboom_(Sequoiadendron_giganteum)_Hortus_Haren.JPG",
+      "width": 843,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sequoiadendron_giganteum/fruit_1.webp",
+      "author": "CFCF",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Redwood_cone.JPG",
+      "width": 900,
+      "height": 686
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sequoiadendron_giganteum/fruit_2.webp",
+      "author": "Guywelch2000",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_sequoia_cones_on_the_forest_floor,_Nelder_Grove.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/sequoiadendron_giganteum/flower_1.webp",
+      "author": "Rosser1954",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wellingtonia_male_cones_-_Sequoiadendron_giganteum.JPG",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

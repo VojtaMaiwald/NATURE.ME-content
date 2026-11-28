@@ -1,0 +1,82 @@
+{
+  "id": "afrocarpus_falcatus",
+  "category": "tree",
+  "scientificName": "Afrocarpus falcatus",
+  "family": "Podocarpaceae",
+  "wikidata": "Q916650",
+  "leafType": "conifer",
+  "regions": [
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": null,
+    "en": "Outeniqua yellowwood"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/afrocarpus_falcatus/tree_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110330-3705-Afrocarpus_falcatus-habit-Garden_of_Eden_Keanae-Maui_(24712991679).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/afrocarpus_falcatus/tree_2.webp",
+      "author": "Meraj Chhaya",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalene_Matthee_big_tree_podocarpus_falcatus-66.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/afrocarpus_falcatus/leaf_1.webp",
+      "author": "Honymand",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DecussocarpusFalcatusFoliage.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/afrocarpus_falcatus/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120606-6956-Afrocarpus_falcatus-leaves-Kahanu_Gardens_Hana-Maui_(24776879139).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/afrocarpus_falcatus/bark_1.webp",
+      "author": "JMK",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afrocarpus_falcatus,_bas,_Nieuw_Muckleneuk,_b.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/afrocarpus_falcatus/fruit_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120403-4097-Afrocarpus_falcatus-fruit_and_leaves-Kula-Maui_(24842769840).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}
