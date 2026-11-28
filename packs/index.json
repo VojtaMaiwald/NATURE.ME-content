@@ -4,7 +4,7 @@
   "packs": [
     {
       "id": "trees-europe",
-      "version": 1,
+      "version": 2,
       "category": "tree",
       "region": "europe",
       "title": {
@@ -13,9 +13,9 @@
       },
       "speciesCount": 89,
       "imageCount": 689,
-      "sizeBytes": 73872184,
-      "sha256": "6bd2653c5f3f65cdab026286262c5e2d04e9ccbb2e6c460970ec1743e3169ee2",
-      "file": "packs/trees-europe-1.zip",
+      "sizeBytes": 73982594,
+      "sha256": "f98ed33577ee8d35496d8a66848e884d4a147165f709fdc4983c36bdd4f0c65f",
+      "file": "packs/trees-europe-2.zip",
       "cover": "packs/covers/trees-europe.webp",
       "coverCredit": {
         "author": "ZarlokX",
@@ -26,7 +26,7 @@
     },
     {
       "id": "trees-asia-broadleaf",
-      "version": 1,
+      "version": 2,
       "category": "tree",
       "region": "asia",
       "leafType": "broadleaf",
@@ -36,9 +36,9 @@
       },
       "speciesCount": 107,
       "imageCount": 818,
-      "sizeBytes": 89531878,
-      "sha256": "32c09abae39584cf41c7df5a0006a9ada9c3452efdbdcbec4e581f4e83195e29",
-      "file": "packs/trees-asia-broadleaf-1.zip",
+      "sizeBytes": 89665564,
+      "sha256": "e534242e2f7f1384bd4556edb00cfa2886edd253c78a56e7b8437e32dede2119",
+      "file": "packs/trees-asia-broadleaf-2.zip",
       "cover": "packs/covers/trees-asia-broadleaf.webp",
       "coverCredit": {
         "author": "Ginkgotree (derivative of work by Cayambe)",
@@ -49,7 +49,7 @@
     },
     {
       "id": "trees-asia-conifer",
-      "version": 1,
+      "version": 2,
       "category": "tree",
       "region": "asia",
       "leafType": "conifer",
@@ -59,9 +59,9 @@
       },
       "speciesCount": 23,
       "imageCount": 168,
-      "sizeBytes": 19124158,
-      "sha256": "bde18aec90b2cc1a7f3e627dabd42a1352b5d50cc35b133682daeee5783b62dc",
-      "file": "packs/trees-asia-conifer-1.zip",
+      "sizeBytes": 19153916,
+      "sha256": "8c3ac719017f934ad6daffcf38efaa6e5ec6a10d18b449ef33cbdfb594bce108",
+      "file": "packs/trees-asia-conifer-2.zip",
       "cover": "packs/covers/trees-asia-conifer.webp",
       "coverCredit": {
         "author": "Beyond My Ken",
@@ -72,18 +72,18 @@
     },
     {
       "id": "trees-africa",
-      "version": 1,
+      "version": 2,
       "category": "tree",
       "region": "africa",
       "title": {
         "cs": "Stromy Afriky",
         "en": "Trees of Africa"
       },
-      "speciesCount": 52,
-      "imageCount": 385,
-      "sizeBytes": 41909259,
-      "sha256": "441970d825efe2e28a9906b0f8d121893546d75a84ebe31b42e539a6ad8df995",
-      "file": "packs/trees-africa-1.zip",
+      "speciesCount": 50,
+      "imageCount": 373,
+      "sizeBytes": 40434402,
+      "sha256": "1f465189913c0778d4ff4b42d7a98132e12361352b6e3d166a9fbf6cfa3fcec5",
+      "file": "packs/trees-africa-2.zip",
       "cover": "packs/covers/trees-africa.webp",
       "coverCredit": {
         "author": "H. Zell",
@@ -94,18 +94,18 @@
     },
     {
       "id": "trees-north_america",
-      "version": 1,
+      "version": 2,
       "category": "tree",
       "region": "north_america",
       "title": {
         "cs": "Stromy Severní Ameriky",
         "en": "Trees of North America"
       },
-      "speciesCount": 81,
-      "imageCount": 606,
-      "sizeBytes": 70763541,
-      "sha256": "77cef4357520128ae8deec0e09805596cf3a688b0caf6139be3494f20a92cdf9",
-      "file": "packs/trees-north_america-1.zip",
+      "speciesCount": 79,
+      "imageCount": 592,
+      "sizeBytes": 69311234,
+      "sha256": "79f7229a921232ed853a19f3c3238c7cac7c8a80cc26e634f26e74358a1da34b",
+      "file": "packs/trees-north_america-2.zip",
       "cover": "packs/covers/trees-north_america.webp",
       "coverCredit": {
         "author": "Bruce Kirchoff from Greensboro, NC, USA",
@@ -116,18 +116,18 @@
     },
     {
       "id": "trees-south_america",
-      "version": 1,
+      "version": 2,
       "category": "tree",
       "region": "south_america",
       "title": {
         "cs": "Stromy Jižní Ameriky",
         "en": "Trees of South America"
       },
-      "speciesCount": 22,
-      "imageCount": 157,
-      "sizeBytes": 16146403,
-      "sha256": "b96ed787a3271511e6424e973ce8c15a1205496e3035d340a959c47572acd0f6",
-      "file": "packs/trees-south_america-1.zip",
+      "speciesCount": 19,
+      "imageCount": 138,
+      "sizeBytes": 14222074,
+      "sha256": "6c052abaf43a7eae51c2885b7291d2f12a1408f50754c9004ec3345f1c667bb4",
+      "file": "packs/trees-south_america-2.zip",
       "cover": "packs/covers/trees-south_america.webp",
       "coverCredit": {
         "author": "taken by SteffenMP ( de:Benutzer:SteffenMP )",
@@ -138,24 +138,24 @@
     },
     {
       "id": "trees-oceania",
-      "version": 1,
+      "version": 2,
       "category": "tree",
       "region": "oceania",
       "title": {
         "cs": "Stromy Austrálie a Oceánie",
         "en": "Trees of Australia & Oceania"
       },
-      "speciesCount": 34,
-      "imageCount": 238,
-      "sizeBytes": 25202599,
-      "sha256": "dc2e25ebd911e31a9bad15c8b8580e1319d6814e374c8b8c913965075b9925f6",
-      "file": "packs/trees-oceania-1.zip",
+      "speciesCount": 26,
+      "imageCount": 182,
+      "sizeBytes": 19315697,
+      "sha256": "95206f666a702ee272af22f1f179c0cfb752197c616f8deb5719e0c662e47920",
+      "file": "packs/trees-oceania-2.zip",
       "cover": "packs/covers/trees-oceania.webp",
       "coverCredit": {
-        "author": "Pseudopanax at English Wikipedia",
-        "license": "Public domain",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikau_grove_at_hairpin_bend_in_Valley_Walk_path_in_Hamilton_Gardens.jpg",
-        "species": "rhopalostylis_sapida"
+        "author": "Jakob (TheLoyalOrder)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Gum_tree_in_Havelock_North_Village_Green.jpg",
+        "species": "eucalyptus_globulus"
       }
     }
   ]

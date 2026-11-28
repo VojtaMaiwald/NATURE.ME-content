@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q2716902",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "south_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Rosewood"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Zpeřený list kolem 25 cm s 11–21 podlouhlými lístky 2–7 cm, na špičce zaoblenými",
+      "bark": "Šedohnědá až tmavá, drsná, hluboce podélně rozbrázděná",
+      "fruit": "Křídlatý lusk 4–7 cm se semenem na jednom konci, padá s rotací jako vrtulka",
+      "lookalike": "Trnovník akát: větve mají trny a plodem jsou ploché hnědé lusky s několika semeny"
+    },
+    "en": {
+      "leaf": "Pinnate leaves about 25 cm with 11–21 oblong leaflets 2–7 cm, rounded at the tip",
+      "bark": "Grey-brown to dark, rough and deeply furrowed lengthwise",
+      "fruit": "Winged pods 4–7 cm with the seed at one end, spinning down like a helicopter",
+      "lookalike": "Black locust has thorny twigs and flat brown pods holding several seeds"
+    }
+  },
+  "fact": {
+    "cs": "Jeho plod připomíná křídlatou nažku jasanu a padá jako vrtulka. Agresivní kořeny dokážou snadno nadzvednout beton i asfalt.",
+    "en": "Its winged pod resembles the samara of an ash and falls like a helicopter. Its aggressive roots can easily lift concrete and asphalt."
   },
   "images": [
     {

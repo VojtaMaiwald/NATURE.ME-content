@@ -5,6 +5,7 @@
   "family": "Ulmaceae",
   "wikidata": "Q920344",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitý, kolem 5 cm, s ostrými obloukovitými zuby, 8–14 páry žilek a souměrnou bází",
+      "bark": "Šedobílá až šedohnědá, hladká, později se loupe v plátech s oranžovou spodinou",
+      "fruit": "Drobné bezkřídlé peckovičky 2,5–3,5 mm, téměř přisedlé",
+      "lookalike": "Jilm habrolistý: báze listu nesouměrná a plodem jsou okřídlené nažky"
+    },
+    "en": {
+      "leaf": "Oval leaves about 5 cm with sharp, arching teeth, 8–14 vein pairs and a symmetrical base",
+      "bark": "Grey-white to grey-brown, smooth, later flaking in patches to show orange beneath",
+      "fruit": "Tiny wingless drupes 2.5–3.5 mm across, nearly stalkless",
+      "lookalike": "Field elm has a lopsided leaf base and winged fruits"
+    }
+  },
+  "fact": {
+    "cs": "V Koreji je odpradávna symbolem ochrany vesnic. Mezi tamními stromy staršími 500 let jsou nejčastější právě zelkovy, přes deset je přírodní památkou.",
+    "en": "In Korea it has long been a symbol of village protection; zelkovas make up the largest number of Korean trees over 500 years old."
   },
   "images": [
     {

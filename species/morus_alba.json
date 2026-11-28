@@ -5,6 +5,7 @@
   "family": "Moraceae",
   "wikidata": "Q157307",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lesklý, vejčitý, 5–13 cm, pilovitý; na mladých výhonech často hluboce laločnatý",
+      "bark": "Šedohnědá až oranžově hnědá, mělce rozbrázděná; větvičky roní mléčnou šťávu",
+      "fruit": "Plodenství podobná ostružině 1–1,5 cm, bílá, růžová nebo černá, sladká a mdlá",
+      "lookalike": "Morušovník černý: listy drsné, na rubu stejnoměrně chlupaté, plody větší a téměř černé"
+    },
+    "en": {
+      "leaf": "Glossy oval leaves 5–13 cm, toothed; on young shoots often deeply lobed",
+      "bark": "Grey-brown to orange-brown with shallow furrows; twigs leak milky sap",
+      "fruit": "Blackberry-like fruits 1–1.5 cm, white, pink or black, sweet but bland",
+      "lookalike": "Black mulberry has rough leaves, evenly hairy beneath, and larger, almost black fruit"
+    }
+  },
+  "fact": {
+    "cs": "Tyčinky jeho jehněd vystřelují pyl jako katapulty rychlostí asi 610 km/h, zhruba poloviční rychlostí zvuku. Je to nejrychlejší známý pohyb v rostlinné říši.",
+    "en": "Its stamens fling out pollen like catapults at about 610 km/h, roughly half the speed of sound, the fastest known movement in the plant kingdom."
   },
   "images": [
     {

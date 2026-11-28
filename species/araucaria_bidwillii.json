@@ -5,6 +5,7 @@
   "family": "Araucariaceae",
   "wikidata": "Q782275",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé lesklé úzce trojúhelníkovité listy do 5 cm s ostrou špičkou, která snadno propíchne kůži",
+      "bark": "Tmavě hnědá až černá, šupinatě se odlupuje",
+      "fruit": "Obří zelené šišky až 30 cm, velké jako ragbyový míč a těžké až 10 kg",
+      "lookalike": "Blahočet chilský: listy širší, hustě kryjí celé větve, koruna není vejčitá"
+    },
+    "en": {
+      "leaf": "Stiff, glossy, narrowly triangular leaves up to 5 cm, with a sharp tip that easily pierces skin",
+      "bark": "Dark brown to black and flaky",
+      "fruit": "Huge green cones up to 30 cm, the size of a rugby ball and weighing up to 10 kg",
+      "lookalike": "Monkey puzzle has broader leaves densely covering whole branches and lacks the egg-shaped outline"
+    }
+  },
+  "fact": {
+    "cs": "Na sklizeň jeho semen se kdysi scházely tisíce domorodých Australanů ze vzdálených krajů. Šlo nejspíš o největší domorodou událost v Austrálii.",
+    "en": "Thousands of Aboriginal people once travelled great distances to bunya nut harvest gatherings, probably Australia's largest Indigenous event."
   },
   "images": [
     {

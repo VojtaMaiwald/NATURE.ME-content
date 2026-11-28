@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q460523",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlouhé jasně zelené jehlice po třech, někdy po dvou, obvykle 12–24 cm, v chocholech na koncích větví",
+      "bark": "U starých stromů žlutá až oranžově červená, ve velkých plátech oddělených černými rýhami",
+      "fruit": "Vejcovité šišky 8–13 cm se šupinami zakončenými ostrým trnem, pod stromem jich bývá mnoho",
+      "lookalike": "Borovice Jeffreyova: jehlice modrozelené a borka voní mnohem výrazněji"
+    },
+    "en": {
+      "leaf": "Long bright green needles in threes, sometimes twos, usually 12–24 cm, in plume-like tufts at the shoot tips",
+      "bark": "On old trees yellow to orange-red, in large plates separated by black crevices",
+      "fruit": "Egg-shaped cones 8–13 cm with prickly scale tips, often lying in great numbers under the tree",
+      "lookalike": "Jeffrey pine has blue-green needles and much more strongly scented bark"
+    }
+  },
+  "fact": {
+    "cs": "Jméno ponderosa jí dal botanik David Douglas podle jejího těžkého dřeva. Je nejrozšířenější borovicí Severní Ameriky.",
+    "en": "Botanist David Douglas coined the name ponderosa for its heavy wood. It is the most widely distributed pine in North America."
   },
   "images": [
     {

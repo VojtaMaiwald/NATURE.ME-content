@@ -5,6 +5,7 @@
   "family": "Asparagaceae",
   "wikidata": "Q2379130",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Úzké mečovité listy 40–100 cm a 3–7 cm široké, se souběžnou žilnatinou, v chocholech na koncích větví",
+      "bark": "Světle až tmavě šedá, korkovitá a rozpraskaná, na dotek houbovitě pružná",
+      "fruit": "Drobné bílé bobule 5–7 mm ve velkých latách, ochotně je žerou ptáci",
+      "lookalike": "Dračinec dračí: listy jsou kratší, širší a šedozelené, kmen hladký a plody oranžové"
+    },
+    "en": {
+      "leaf": "Narrow, sword-shaped leaves 40–100 cm long and 3–7 cm wide with parallel veins, in tufts at branch tips",
+      "bark": "Pale to dark grey, corky and fissured, spongy to the touch",
+      "fruit": "Small white berries 5–7 mm in large sprays, eagerly eaten by birds",
+      "lookalike": "Canary Islands dragon tree has shorter, broader grey-green leaves, a smooth trunk and orange berries"
+    }
+  },
+  "fact": {
+    "cs": "Největší známý exemplář v Pākawau na Novém Zélandu byl starý odhadem 400 až 500 let, měřil 17 m a u země měl obvod 9 m.",
+    "en": "The largest known tree, at Pākawau in New Zealand, was estimated to be 400 or 500 years old, 17 m tall and 9 m round at the base."
   },
   "images": [
     {

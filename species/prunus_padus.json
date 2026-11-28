@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q165424",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Eliptický, 7–13 cm, jemně ostře pilovitý, na řapíku dvě drobné žlázky",
+      "bark": "Tmavě šedohnědá a hladká, s lenticelami; po odření nepříjemně páchne",
+      "fruit": "Černé lesklé peckovice asi 8 mm v převislých hroznech, silně trpké",
+      "lookalike": "Střemcha pozdní: list tužší a lesklý, kvete o 2–3 týdny později"
+    },
+    "en": {
+      "leaf": "Elliptic, 7–13 cm, finely and sharply toothed, with two small glands on the stalk",
+      "bark": "Dark grey-brown and smooth with lenticels; smells unpleasant when scratched",
+      "fruit": "Shiny black cherries about 8 mm in drooping clusters, very astringent",
+      "lookalike": "Black cherry has stiffer, glossy leaves and flowers two to three weeks later"
+    }
+  },
+  "fact": {
+    "cs": "V Rusku se ze sušených plodů mele hnědá mouka na tradiční střemchový koláč. Je hnědý, i když neobsahuje žádnou čokoládu.",
+    "en": "In Russia the dried fruit is milled into flour for bird-cherry cake, which is brown even though it contains no chocolate."
   },
   "images": [
     {

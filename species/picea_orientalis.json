@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q1145286",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Caucasian spruce"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Nejkratší jehlice ze všech smrků, jen 6–8 mm, tupé, lesklé tmavozelené a hustě nahloučené",
+      "bark": "Tenká, šedohnědá, odlupuje se v drobných šupinách",
+      "fruit": "Štíhlé visící šišky 5–9 cm, za mlada zelené nebo červenofialové, zralé tmavě hnědé",
+      "lookalike": "Smrk ztepilý: jehlice asi dvakrát delší a šišky mnohem větší"
+    },
+    "en": {
+      "leaf": "The shortest needles of any spruce, only 6–8 mm, blunt, glossy dark green and densely packed",
+      "bark": "Thin and grey-brown, flaking in small scales",
+      "fruit": "Slender hanging cones 5–9 cm, green or red-purple when young, ripening dark brown",
+      "lookalike": "Norway spruce has needles about twice as long and much bigger cones"
+    }
+  },
+  "fact": {
+    "cs": "Obvykle dorůstá 30–40 m, výjimečné stromy však dosahují až 57 metrů. Divoce roste na Kavkaze a v přilehlém severovýchodním Turecku.",
+    "en": "It usually grows 30–40 m tall, but exceptional trees reach 57 metres. It grows wild in the Caucasus and neighbouring north-eastern Turkey."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Moraceae",
   "wikidata": "Q36146",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velký, až 20 cm, dlanitě 3–5laločný, drsný a vonný; řapík roní mléčnou šťávu",
+      "bark": "Hladká, světle šedá až bělavá",
+      "fruit": "Hruškovité fíky 3–5 cm, zelené až fialově hnědé, s květy ukrytými uvnitř",
+      "lookalike": "Morušovník černý: list menší a srdčitý, plody podobné ostružinám"
+    },
+    "en": {
+      "leaf": "Large, up to 20 cm, palmately 3–5-lobed, rough and fragrant; the stalk bleeds milky sap",
+      "bark": "Smooth and pale grey to whitish",
+      "fruit": "Pear-shaped figs 3–5 cm, green to purplish brown, with the flowers hidden inside",
+      "lookalike": "Black mulberry has smaller heart-shaped leaves and blackberry-like fruit"
+    }
+  },
+  "fact": {
+    "cs": "Ve vesnici Gilgal u Jericha se našly fíky z doby kolem 9400–9200 př. n. l. Možná jde o nejstarší doklad zemědělství, starší než pěstování pšenice a ječmene.",
+    "en": "Figs dating to about 9400–9200 BC were found at Gilgal near Jericho. They may be the first known instance of agriculture, older than wheat and barley farming."
   },
   "images": [
     {

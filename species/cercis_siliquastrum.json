@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q29488",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Okrouhle ledvinitý až srdčitý, celokrajný, na špičce tupý nebo mělce vykrojený",
+      "bark": "Tmavě šedohnědá; na jaře z ní vyrážejí růžové květy i přímo na kmeni",
+      "fruit": "Dlouhé ploché lusky visí svisle, zprvu purpurové, pak hnědé, drží do zimy",
+      "lookalike": "Zmarlika kanadská: list srdčitý se špičatým koncem, květy drobnější a světlejší"
+    },
+    "en": {
+      "leaf": "Rounded, kidney- to heart-shaped, untoothed, blunt or slightly notched at the tip",
+      "bark": "Dark grey-brown; in spring pink flowers burst out even straight from the trunk",
+      "fruit": "Long flat pods hanging vertically, purplish then brown, staying on into winter",
+      "lookalike": "Eastern redbud has heart-shaped leaves with a pointed tip and smaller, paler flowers"
+    }
+  },
+  "fact": {
+    "cs": "Podle pověsti se na něm oběsil Jidáš a bílé květy pak zrudly. Jméno nejspíš vzniklo omylem z francouzského arbre de Judée, tedy strom z Judeje.",
+    "en": "Legend says Judas hanged himself from this tree and its white flowers turned red, but the name probably comes from a mistranslation of the French arbre de Judée, 'tree of Judea'."
   },
   "images": [
     {

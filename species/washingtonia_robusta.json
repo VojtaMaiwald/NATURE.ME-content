@@ -5,6 +5,7 @@
   "family": "Arecaceae",
   "wikidata": "Q1096456",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lesklé jasně zelené vějíře asi 1 m na řapících s ostrými ostny, vláken je málo",
+      "bark": "Velmi štíhlý kmen až 25 m, u báze rozšířený, často se sukní suchých listů",
+      "fruit": "Kulovité modročerné peckovice 6–8 mm s tenkou dužninou",
+      "lookalike": "Washingtonie vláknitá: kmen mnohem tlustší, listy šedozelené s množstvím bílých vláken"
+    },
+    "en": {
+      "leaf": "Glossy bright green fans about 1 m across on stalks with sharp spines, with few threads",
+      "bark": "Very slender trunk up to 25 m tall, flared at the base, often with a skirt of dead fronds",
+      "fruit": "Round blue-black drupes 6–8 mm across with thin flesh",
+      "lookalike": "California fan palm has a much thicker trunk and grey-green leaves with many white threads"
+    }
+  },
+  "fact": {
+    "cs": "Patří k nejčastěji pěstovaným subtropickým palmám světa. Pro svou výšku a štíhlost se jí anglicky přezdívá skyduster, „stírač oblohy“.",
+    "en": "It is one of the most widely cultivated subtropical palms in the world, and its tall, slender trunk earned it the nickname skyduster."
   },
   "images": [
     {

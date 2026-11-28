@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q149115",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé kopinaté jehlice 3–7 cm, ostře pichlavé, lesklé zelené, vespod se dvěma bělavými pruhy",
+      "bark": "Tmavě šedá až hnědá a vláknitá, odlupuje se v pruzích a odhaluje červenavou vnitřní kůru",
+      "fruit": "Kulovité šišky 2,5–4,5 cm se špičatými šupinami, obvykle ve shlucích po 2–3",
+      "lookalike": "Blahočet chilský: listy mnohem širší, trojúhelníkovité, kryjí větve jako šupiny"
+    },
+    "en": {
+      "leaf": "Stiff lance-shaped needles 3–7 cm, sharply pointed, glossy green with two whitish bands beneath",
+      "bark": "Dark grey to brown and fibrous, peeling in strips to show reddish inner bark",
+      "fruit": "Rounded cones 2.5–4.5 cm with pointed scales, usually in clusters of 2–3",
+      "lookalike": "Monkey puzzle has much broader, triangular leaves overlapping like scales on the branches"
+    }
+  },
+  "fact": {
+    "cs": "Tvoří zhruba 30 % všech dřevařských plantáží v Číně. Jeho dřevo patří k hlavním materiálům pro výrobu tradiční citery guqin.",
+    "en": "It makes up roughly 30 percent of all timber plantations in China, and its wood is one of the main woods used to make the guqin zither."
   },
   "images": [
     {

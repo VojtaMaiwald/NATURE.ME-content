@@ -5,6 +5,7 @@
   "family": "Juglandaceae",
   "wikidata": "Q46871",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia"
@@ -22,6 +23,24 @@
       "English walnut",
       "Persian walnut"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, s 5–9 velkými celokrajnými lístky; po rozemnutí voní",
+      "bark": "Mladá hladká a světle šedá, ve stáří hluboce rozbrázděná",
+      "fruit": "Vlašské ořechy v zelené dužnaté slupce, zrají v září a říjnu",
+      "lookalike": "Jasan ztepilý: listy vstřícné, s více pilovitými lístky, bez vůně"
+    },
+    "en": {
+      "leaf": "Pinnate with 5–9 large, smooth-edged leaflets; aromatic when crushed",
+      "bark": "Smooth and pale grey when young, later deeply fissured",
+      "fruit": "Walnuts inside a green fleshy husk, ripening in early autumn",
+      "lookalike": "Ash has opposite leaves with more, toothed leaflets and no scent"
+    }
+  },
+  "fact": {
+    "cs": "Pod ořešákem roste jen málo rostlin. Opadané listy a slupky plodů obsahují juglon, látku, která působí jako přírodní herbicid.",
+    "en": "Few plants grow under a walnut tree: its fallen leaves and husks contain juglone, a chemical that acts as a natural herbicide."
   },
   "images": [
     {

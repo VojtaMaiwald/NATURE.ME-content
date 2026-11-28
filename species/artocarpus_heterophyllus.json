@@ -5,6 +5,7 @@
   "family": "Moraceae",
   "wikidata": "Q45757",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhý tmavě zelený list 4–15 cm, eliptický až obvejčitý, u mladých stromů trojlaločný",
+      "bark": "Šedohnědá až tmavě šedá, tvrdá, drsná a šupinatá; při poranění roní lepkavé mléko",
+      "fruit": "Obří hrbolaté žlutozelené plodenství až 90 cm a 50 kg, roste přímo z kmene",
+      "lookalike": "Chlebovník obecný: listy jsou hluboce laločnaté a menší kulaté plody rostou na koncích větví"
+    },
+    "en": {
+      "leaf": "Stiff, dark green leaves 4–15 cm, oval to obovate, three-lobed on young trees",
+      "bark": "Grey-brown to dark grey, hard, rough and scaly, oozing sticky milky sap when cut",
+      "fruit": "Giant knobbly yellow-green fruit up to 90 cm and 50 kg, growing straight from the trunk",
+      "lookalike": "Breadfruit has deeply lobed leaves and smaller round fruits at the branch tips"
+    }
+  },
+  "fact": {
+    "cs": "Plodí největší plody ze všech stromů: až 90 cm dlouhé, 50 cm široké a těžké až 50 kg.",
+    "en": "It bears the largest of all tree-borne fruits, up to 90 cm long, 50 cm wide and weighing up to 50 kg."
   },
   "images": [
     {

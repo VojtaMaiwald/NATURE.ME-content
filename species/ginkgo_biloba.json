@@ -5,6 +5,7 @@
   "family": "Ginkgoaceae",
   "wikidata": "Q43284",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "asia"
   ],
@@ -20,6 +21,22 @@
     "en": [
       "Maidenhair tree"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vějířovitý, uprostřed často vykrojený, s vidličnatě větvenými žilkami",
+      "bark": "Šedohnědá, ve stáří podélně rozbrázděná",
+      "fruit": "Jen samičí stromy: žlutá dužnatá semena, na podzim nepříjemně páchnou"
+    },
+    "en": {
+      "leaf": "Fan-shaped, often notched in the middle, with forking veins",
+      "bark": "Grey-brown, becoming deeply furrowed with age",
+      "fruit": "Female trees only: yellow fleshy seeds that smell foul in autumn"
+    }
+  },
+  "fact": {
+    "cs": "Šest jinanů vzdálených 1–2 km od výbuchu atomové bomby v Hirošimě v roce 1945 přežilo. Byly ohořelé, ale brzy se zotavily.",
+    "en": "Six ginkgos growing 1–2 km from the 1945 atomic bomb blast in Hiroshima survived. Though charred, they were soon healthy again."
   },
   "images": [
     {

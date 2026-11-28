@@ -5,6 +5,7 @@
   "family": "Burseraceae",
   "wikidata": "Q164698",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america",
     "south_america"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, se 7–11 širokými vejčitými lístky 4–10 cm, dlouze zašpičatělými",
+      "bark": "Lesklá, měděně červená, loupe se v tenkých papírovitých proužcích, pod nimi zelená",
+      "fruit": "Drobné trojchlopňové tobolky, které puknou a odhalí semeno s červeným míškem",
+      "lookalike": "Planika Menziesova: listy celistvé, ne zpeřené, a plody jsou červené bobule"
+    },
+    "en": {
+      "leaf": "Pinnate leaves with 7–11 broad, oval, pointed leaflets 4–10 cm long",
+      "bark": "Shiny copper-red, peeling in thin papery flakes with green bark beneath",
+      "fruit": "Small three-valved capsules that split to show a seed covered in a red aril",
+      "lookalike": "Pacific madrone has simple, not pinnate, leaves and red berries"
+    }
+  },
+  "fact": {
+    "cs": "Na Floridě se jí žertem říká „turistický strom“: její červená loupající se kůra připomíná spálenou kůži turistů.",
+    "en": "In Florida it is jokingly called the tourist tree, because its red, peeling bark looks like the skin of sunburnt tourists."
   },
   "images": [
     {

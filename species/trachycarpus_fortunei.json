@@ -5,6 +5,7 @@
   "family": "Arecaceae",
   "wikidata": "Q158383",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Okrouhlé vějíře z mnoha úzkých segmentů, dlouhé řapíky se dvěma řadami drobných zubů",
+      "bark": "Jediný kmen zahalený hustými hnědými vlákny ze starých listových pochev",
+      "fruit": "Ledvinovité peckovice 10–12 mm, ze žluté modročerné, zrají v polovině podzimu",
+      "lookalike": "Žumara nízká: trsnatá s několika nízkými kmeny a řapíky s ostrými ostny"
+    },
+    "en": {
+      "leaf": "Round fans of many narrow segments on long stalks with two rows of small teeth",
+      "bark": "Single trunk wrapped in dense, brown, hair-like fibre from old leaf sheaths",
+      "fruit": "Kidney-shaped drupes 10–12 mm, yellow turning blue-black, ripening in mid-autumn",
+      "lookalike": "European fan palm forms clumps of several short trunks and has sharply spiny stalks"
+    }
+  },
+  "fact": {
+    "cs": "Patří k nejodolnějším palmám: v horách jižní Číny roste až ve 2 400 m. Ve Švýcarsku na jihu zplaňuje a považuje se za invazní.",
+    "en": "It is one of the hardiest palms, growing up to 2,400 m in the mountains of southern China. In southern Switzerland it has run wild and become invasive."
   },
   "images": [
     {

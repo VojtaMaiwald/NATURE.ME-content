@@ -5,6 +5,7 @@
   "family": "Cercidiphyllaceae",
   "wikidata": "Q526549",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Okrouhle srdčitý, 3–9 cm, vroubkovaný; na dlouhých výhonech vstřícný",
+      "bark": "Šedohnědá, ve stáří rozbrázděná v úzké, odstávající šupinaté pruhy",
+      "fruit": "Drobné měchýřky 1–1,8 cm po 2–4, s okřídlenými semeny",
+      "lookalike": "Zmarlika kanadská: listy střídavé, celokrajné, se špičkou, a plodem jsou lusky"
+    },
+    "en": {
+      "leaf": "Rounded heart-shaped leaves 3–9 cm with scalloped margins, opposite on long shoots",
+      "bark": "Grey-brown, becoming furrowed into narrow, shaggy strips with age",
+      "fruit": "Small pod-like follicles 1–1.8 cm in clusters of 2–4, holding winged seeds",
+      "lookalike": "Eastern redbud has alternate, untoothed, pointed leaves and pods"
+    }
+  },
+  "fact": {
+    "cs": "Přezdívá se mu karamelový strom: jeho listy při podzimním opadu jemně voní karamelem.",
+    "en": "It is sometimes called the caramel tree for the light caramel smell its leaves give off as they fall in autumn."
   },
   "images": [
     {

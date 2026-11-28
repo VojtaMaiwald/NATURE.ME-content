@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q146935",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Měkké tenké jehlice 2,5–5 cm, jednotlivě na dlouhých výhonech, na krátkých ve svazečcích po 20–30",
+      "bark": "Tmavě šedohnědá, se stářím rozpraskaná do šupinatých destiček",
+      "fruit": "Vzpřímené soudkovité šišky 7–13 cm, do roka dozrají a rozpadnou se na stromě",
+      "lookalike": "Cedr libanonský: jehlice kratší a tužší, větve v plochých patrech, konce větví nepřevisají"
+    },
+    "en": {
+      "leaf": "Soft slender needles 2.5–5 cm, single on long shoots and in tufts of 20–30 on short shoots",
+      "bark": "Dark grey-brown, cracking into scaly plates with age",
+      "fruit": "Upright barrel-shaped cones 7–13 cm that ripen within a year and break apart on the tree",
+      "lookalike": "Cedar of Lebanon has shorter, stiffer needles and flat tiers of branches without drooping tips"
+    }
+  },
+  "fact": {
+    "cs": "Jméno deodar pochází ze sanskrtského devadáru, „dřevo bohů“, a hinduisté ho uctívají jako božský strom. Je národním stromem Pákistánu.",
+    "en": "The name deodar comes from the Sanskrit devadāru, \"wood of the gods\", and Hindus worship it as a divine tree. It is the national tree of Pakistan."
   },
   "images": [
     {

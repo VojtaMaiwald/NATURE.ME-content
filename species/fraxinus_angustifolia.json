@@ -5,6 +5,7 @@
   "family": "Oleaceae",
   "wikidata": "Q518949",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "europe",
     "asia",
@@ -18,6 +19,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, 3–13 úzkých, ostře pilovitých lístků, listy někdy v přeslenech po třech",
+      "bark": "V mládí hladká a světle šedá, ve stáří rozpraskaná do čtverců a hrbolatá",
+      "fruit": "Křídlaté nažky 3–4 cm dlouhé, visí v trsech",
+      "lookalike": "Jasan ztepilý: pupeny černé, lístky širší"
+    },
+    "en": {
+      "leaf": "Pinnate, with 3–13 slender, sharply toothed leaflets, leaves sometimes in whorls of three",
+      "bark": "Smooth and pale grey when young, square-cracked and knobbly on old trees",
+      "fruit": "Winged samaras 3–4 cm long, hanging in clusters",
+      "lookalike": "European ash has black buds and broader leaflets"
+    }
+  },
+  "fact": {
+    "cs": "V Austrálii zplaňuje a vytlačuje původní rostliny. Proto tam ve 30. letech 20. století vyšlechtili neplodnou odrůdu 'Raywood'.",
+    "en": "In Australia it has become a weed that crowds out native plants, which led to the breeding of the sterile 'Raywood' ash there in the 1930s."
   },
   "images": [
     {

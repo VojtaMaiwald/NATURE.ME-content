@@ -5,6 +5,7 @@
   "family": "Araucariaceae",
   "wikidata": "Q899179",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "south_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Brazilian pine"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé úzce trojúhelníkovité listy 3–6 cm s ostrými okraji a špičkou, nahloučené na koncích větví",
+      "bark": "Neobyčejně silná, až 15 cm, vnitřní kůra a pryskyřice jsou načervenalé",
+      "fruit": "Velké kulovité šišky 18–25 cm, rozpadají se a uvolní 100–150 oříškovitých semen dlouhých asi 5 cm",
+      "lookalike": "Blahočet chilský: listy širší, hustě kryjí celé větve, koruna není nahoře plochá"
+    },
+    "en": {
+      "leaf": "Tough, narrowly triangular leaves 3–6 cm with razor-sharp edges and tip, crowded at the branch ends",
+      "bark": "Unusually thick, up to 15 cm, with reddish inner bark and resin",
+      "fruit": "Large round cones 18–25 cm, breaking up to release 100–150 nut-like seeds about 5 cm long",
+      "lookalike": "Monkey puzzle has broader leaves densely covering whole branches and no flat top"
+    }
+  },
+  "fact": {
+    "cs": "Patří mezi kriticky ohrožené druhy. Jeho semena, zvaná pinhão, jsou důležitou potravou zvířat a roznáší je hlavně sojka azurová.",
+    "en": "It is critically endangered. Its seeds, called pinhão, are an important food for wildlife and are dispersed mainly by the azure jay."
   },
   "images": [
     {

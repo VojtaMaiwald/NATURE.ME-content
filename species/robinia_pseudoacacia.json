@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q157417",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "north_america"
   ],
@@ -20,6 +21,24 @@
     "en": [
       "False acacia"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, s oválnými celokrajnými lístky; u báze listu párové trny",
+      "bark": "Šedohnědá, hluboce rozbrázděná do síťovitě propletených žeber",
+      "fruit": "Ploché hnědé lusky, často visí na stromě i přes zimu",
+      "lookalike": "Jasan ztepilý: listy vstřícné, lístky pilovité, bez trnů"
+    },
+    "en": {
+      "leaf": "Pinnate with oval, smooth-edged leaflets; paired spines at the leaf base",
+      "bark": "Grey-brown and deeply furrowed into interlacing ridges",
+      "fruit": "Flat brown pods that often stay on the tree through winter",
+      "lookalike": "Ash has opposite leaves with toothed leaflets and no thorns"
+    }
+  },
+  "fact": {
+    "cs": "Nejstarším stromem Paříže je akát na náměstí René-Viviani, vysazený kolem roku 1601.",
+    "en": "The oldest tree in Paris is a black locust in Square René-Viviani, planted around 1601."
   },
   "images": [
     {

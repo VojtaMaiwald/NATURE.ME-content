@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q106094",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Umbrella pine"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jehlice po dvou, ohebné, 10–20 cm dlouhé; mladé stromky mají krátké modrozelené jehlice jednotlivě",
+      "bark": "Silná červenohnědá borka, hluboce rozpraskaná do širokých podélných plátů",
+      "fruit": "Široké vejcovité šišky 8–15 cm, zrají tři roky a skrývají velká jedlá semena",
+      "lookalike": "Borovice halepská: nemá plochou deštníkovitou korunu, jehlice tenké, šišky úzké"
+    },
+    "en": {
+      "leaf": "Flexible mid-green needles in pairs, 10–20 cm long; young trees bear short single blue-green needles",
+      "bark": "Thick and red-brown, deeply fissured into broad vertical plates",
+      "fruit": "Broad egg-shaped cones 8–15 cm that take three years to ripen, holding large edible seeds",
+      "lookalike": "Aleppo pine lacks the flat umbrella crown and has slender needles and narrow cones"
+    }
+  },
+  "fact": {
+    "cs": "Šišky pinie dozrávají 36 měsíců, déle než u kterékoli jiné borovice. Její semena, piniové oříšky, lidé sbírají už od pravěku.",
+    "en": "Its cones take 36 months to mature, longer than any other pine. People have gathered its seeds, pine nuts, since prehistoric times."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q128116",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Čtyřhranné jehlice 8–13 mm, sivě modrozelené, rozemnuté nepříjemně páchnou",
+      "bark": "Tenká a šupinatá, odlupuje se v drobných okrouhlých destičkách",
+      "fruit": "Visící štíhlé šišky 2,5–7 cm s pružnými šupinami hladkého okraje",
+      "lookalike": "Smrk černý: šišky menší (1,5–4 cm), na stromě vydrží léta, letorosty chlupaté"
+    },
+    "en": {
+      "leaf": "Four-sided needles 8–13 mm, blue-green, with an unpleasant smell when crushed",
+      "bark": "Thin and scaly, flaking in small round plates",
+      "fruit": "Hanging slender cones 2.5–7 cm with flexible, smooth-edged scales",
+      "lookalike": "Black spruce has smaller cones (1.5–4 cm) that stay on for years, and hairy shoots"
+    }
+  },
+  "fact": {
+    "cs": "V Japonsku se z jeho dřeva pod názvem šin-kaja vyrábějí desky na hru go jako náhrada vzácného dřeva kaja.",
+    "en": "In Japan its wood, sold as \"shin-kaya\", is used to make go boards as a substitute for rare kaya wood."
   },
   "images": [
     {

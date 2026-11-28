@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q147426",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé ploché jehlice 15–25 mm, velmi ostré, nahoře modrozelené, vespod se dvěma modrobílými pruhy",
+      "bark": "Tenká a šupinatá, odlupuje se v okrouhlých destičkách 5–20 cm, pod nimi červenohnědá",
+      "fruit": "Visící štíhlé šišky 6–10 cm s tenkými, ohebnými, zvlněnými šupinami, zralé světle hnědé",
+      "lookalike": "Smrk omorika: jehlice tupější a tmavší, šišky menší, za mlada tmavě purpurové"
+    },
+    "en": {
+      "leaf": "Stiff flattened needles 15–25 mm, very sharp, blue-green above with two blue-white bands beneath",
+      "bark": "Thin and scaly, flaking in round plates 5–20 cm across, reddish-brown beneath",
+      "fruit": "Hanging slender cones 6–10 cm with thin, flexible, crinkled scales, ripening pale brown",
+      "lookalike": "Serbian spruce has blunter, darker needles and smaller cones that are dark purple when young"
+    }
+  },
+  "fact": {
+    "cs": "Z jeho dřeva byl postaven letoun bratří Wrightů. Za druhé světové války nahrazovalo strategicky důležitý hliník třeba u britského letadla Mosquito.",
+    "en": "The Wright brothers' Flyer was built from its wood, and in the Second World War aircraft such as the British Mosquito used it in place of aluminium."
   },
   "images": [
     {

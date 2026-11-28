@@ -5,6 +5,7 @@
   "family": "Araucariaceae",
   "wikidata": "Q161070",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "oceania"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Mladé listy měkké, šídlovité, 10–15 mm; na starších větvích kratší, šupinovité a dovnitř zahnuté",
+      "bark": "Šedohnědá, odlupuje se v jemných šupinkách",
+      "fruit": "Zavalité kulovité šišky 10–12 cm, dozrávají asi 18 měsíců a pak se rozpadají",
+      "lookalike": "Blahočet Cunninghamův: listy v chomáčcích jen na koncích větví, koruna řidší a nepravidelná"
+    },
+    "en": {
+      "leaf": "Young leaves soft and awl-shaped, 10–15 mm; on older branches shorter, scale-like and incurved",
+      "bark": "Grey-brown, shedding in fine scales",
+      "fruit": "Squat round cones 10–12 cm, maturing in about 18 months and then breaking apart",
+      "lookalike": "Hoop pine carries its foliage in tufts at the branch ends and has a sparser, less regular crown"
+    }
+  },
+  "fact": {
+    "cs": "V každém patře z kmene vyrůstá pět téměř vodorovných větví, které tvoří pravidelný pětiúhelník. Mladé stromky se pěstují jako pokojové rostliny.",
+    "en": "Each tier of branches has five almost horizontal limbs forming a perfect pentagon. Young trees are often grown as houseplants."
   },
   "images": [
     {

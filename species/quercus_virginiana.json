@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q1758722",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Téměř stálezelený, tuhý a kožovitý, celokrajný, svrchu lesklý, vespod šedě plstnatý",
+      "bark": "Tmavá, tlustá, podélně rozbrázděná; dolní větve se sklánějí k zemi a zase stoupají",
+      "fruit": "Drobné protáhlé žaludy 1–2,5 cm, lesklé, tmavě hnědé až černé, nejtmavší na špičce",
+      "lookalike": "Dub cesmínovitý: podobný stálezelený list, ale často zubatý; roste ve Středomoří"
+    },
+    "en": {
+      "leaf": "Nearly evergreen, stiff and leathery, untoothed, glossy above and grey-felted below",
+      "bark": "Dark, thick and furrowed; lower limbs sweep down towards the ground and curve up again",
+      "fruit": "Small oblong acorns 1–2.5 cm, glossy tan-brown to almost black, darkest at the tip",
+      "lookalike": "Holm oak has similar evergreen leaves, often toothed, and grows around the Mediterranean"
+    }
+  },
+  "fact": {
+    "cs": "Z jeho hustého dřeva je kostra americké válečné lodi USS Constitution. Odolala dělovým koulím, a tak loď dostala přezdívku Old Ironsides, „Staré železné boky“.",
+    "en": "The frame of the warship USS Constitution was built from its dense wood, which let her survive cannon fire and earned her the nickname 'Old Ironsides'."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Salicaceae",
   "wikidata": "Q156918",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia",
@@ -18,6 +19,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Úzce kopinatý, jemně pilovitý, zvlášť na rubu stříbřitě hedvábitý",
+      "bark": "Šedá, hluboce síťovitě rozbrázděná",
+      "fruit": "Jehnědy na jaře, později tobolky uvolňující semena s bílým chmýřím",
+      "lookalike": "Vrba křehká: list lesklý a téměř lysý, větvičky se u báze snadno lámou"
+    },
+    "en": {
+      "leaf": "Narrow and lance-shaped, finely toothed, silvery-silky especially beneath",
+      "bark": "Grey with deep criss-crossing fissures",
+      "fruit": "Catkins in spring, then capsules releasing fluffy white seeds",
+      "lookalike": "Crack willow has glossy, near-hairless leaves and twigs that snap off easily"
+    }
+  },
+  "fact": {
+    "cs": "Z dřeva odrůdy 'Caerulea' se v Británii vyrábějí kriketové pálky, protože je pevné, lehké a netřepí se.",
+    "en": "The 'Caerulea' variety is grown in Britain to make cricket bats, as its wood is tough, light and does not splinter easily."
   },
   "images": [
     {

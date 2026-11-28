@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q907118",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lesklý list na dlouhém řapíku, až 30 cm, tvarově proměnlivý: celistvý vejčitý nebo 3–5laločný jako javor",
+      "bark": "Hladká, zelená až šedozelená; kmen rovný a válcovitý, často nevětvený až k vrcholu",
+      "fruit": "Tmavě hnědé kožovité lodičkovité měchýřky asi 10 cm, uvnitř žlutá semena s dráždivými chloupky",
+      "lookalike": "Delonix královská: list je jemně dvakrát zpeřený a plodem je dlouhý plochý lusk"
+    },
+    "en": {
+      "leaf": "Glossy leaves on long stalks, up to 30 cm, variable: whole and oval or 3–5-lobed like a maple",
+      "bark": "Smooth, green to grey-green; the trunk is straight and cylindrical, often unbranched to the top",
+      "fruit": "Dark brown, leathery, boat-shaped pods about 10 cm with yellow seeds in irritating hairs",
+      "lookalike": "Flame tree (Delonix) has finely twice-pinnate leaves and long flat pods"
+    }
+  },
+  "fact": {
+    "cs": "Často kvete na holých větvích a celý strom se pokryje jasně červenými zvonky. Chloupky kolem semen při dotyku silně dráždí kůži.",
+    "en": "It often flowers while leafless, when bright red bells cover the whole tree. The stiff hairs around its seeds are very irritating if touched."
   },
   "images": [
     {

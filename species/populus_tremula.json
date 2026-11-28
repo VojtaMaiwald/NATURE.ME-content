@@ -5,6 +5,7 @@
   "family": "Salicaceae",
   "wikidata": "Q146110",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia",
@@ -23,6 +24,24 @@
       "European aspen",
       "Eurasian aspen"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Okrouhlý, zvlněně zubatý, na dlouhém zploštělém řapíku; třese se ve větru",
+      "bark": "Hladká, šedozelená s kosočtverečnými lenticelami, dole tmavá a rozpraskaná",
+      "fruit": "Jehnědy brzy na jaře, později tobolky s chmýřitými semeny",
+      "lookalike": "Bříza bělokorá: kůra bílá, list kosočtverečný a dvojitě pilovitý"
+    },
+    "en": {
+      "leaf": "Round with wavy teeth on a long flattened stalk, so it trembles in the breeze",
+      "bark": "Smooth, greenish-grey with diamond-shaped pores; dark and cracked at the base",
+      "fruit": "Catkins in early spring, followed by fluffy seeds in late spring",
+      "lookalike": "Silver birch has white bark and diamond-shaped, double-toothed leaves"
+    }
+  },
+  "fact": {
+    "cs": "Díky zploštělému řapíku se listy chvějí i v nejslabším vánku. Odtud pochází vědecké jméno tremula, tedy „třesoucí se“.",
+    "en": "Its flattened leaf stalks let the leaves tremble in the slightest breeze, which gave the tree its scientific name tremula, 'trembling'."
   },
   "images": [
     {

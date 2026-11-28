@@ -5,6 +5,7 @@
   "family": "Cannabaceae",
   "wikidata": "Q255375",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "europe",
     "asia",
@@ -20,6 +21,24 @@
     "en": [
       "Mediterranean hackberry"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Kopinatý, s dlouze protaženou špičkou, ostře pilovitý, svrchu drsný, vespod plstnatý",
+      "bark": "Hladká a šedá, připomíná sloní kůži",
+      "fruit": "Kulovité peckovice asi 1 cm na dlouhých stopkách, zrají do tmavě fialova a jsou sladké",
+      "lookalike": "Břestovec západní: borka s nápadnými korkovitými hřebínky a bradavkami, list širší"
+    },
+    "en": {
+      "leaf": "Narrow with a long drawn-out tip, sharply toothed, rough above and downy below",
+      "bark": "Smooth and grey, rather like elephant skin",
+      "fruit": "Round drupes about 1 cm on long stalks, ripening dark purple and sweet",
+      "lookalike": "Common hackberry has bark with corky warts and ridges and broader leaves"
+    }
+  },
+  "fact": {
+    "cs": "Bývá pokládán za bájný lotos antických autorů, jehož sladké plody popisoval Hérodotos a o jehož pojídačích vypráví Homérova Odyssea.",
+    "en": "It is thought to be the Lotus of the ancients, whose sweet fruit Herodotus described, and which the lotus-eaters of Homer's Odyssey enjoyed."
   },
   "images": [
     {

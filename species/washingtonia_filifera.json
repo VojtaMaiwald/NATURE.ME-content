@@ -5,6 +5,7 @@
   "family": "Arecaceae",
   "wikidata": "Q158389",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velké voskové vějíře; mezi segmenty visí dlouhá bílá vlákna jako chomáče bavlny",
+      "bark": "Mohutný sloupovitý kmen 0,3–0,6 m silný, často zakrytý sukní suchých listů",
+      "fruit": "Drobné černé peckovice ve velkých převislých latách, zrají na podzim",
+      "lookalike": "Washingtonie statná: štíhlejší, vyšší kmen rozšířený u báze a méně vláken v listech"
+    },
+    "en": {
+      "leaf": "Large waxy fan leaves with long white threads hanging between the segments",
+      "bark": "Stout columnar trunk 0.3–0.6 m thick, often hidden under a skirt of dead fronds",
+      "fruit": "Small black drupes in large drooping clusters, ripening in autumn",
+      "lookalike": "Mexican fan palm has a slimmer, taller trunk flared at the base and fewer leaf threads"
+    }
+  },
+  "fact": {
+    "cs": "Je jedinou palmou původní na jihozápadě USA. Tvoří háje kolem stálých pramenů v pouštích, například oázy v národním parku Joshua Tree.",
+    "en": "It is the only palm native to the southwestern United States, forming groves around permanent water in the deserts, such as the oases of Joshua Tree National Park."
   },
   "images": [
     {

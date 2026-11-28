@@ -5,6 +5,7 @@
   "family": "Betulaceae",
   "wikidata": "Q157624",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitý, 2–5 cm, jemně jednoduše pilovitý, na plstnatém řapíku",
+      "bark": "Matně šedobílá a hladká, s tmavými příčnými lenticelami, bez černých trhlin u báze",
+      "fruit": "Převislé válcovité jehnědy 1–4 cm, za zralosti se rozpadají na drobné křídlaté nažky",
+      "lookalike": "Bříza bělokorá: větvičky lysé s bradavkami, list dvojitě pilovitý, větve převislé"
+    },
+    "en": {
+      "leaf": "Oval, 2–5 cm, finely and evenly toothed, on downy stalks",
+      "bark": "Dull greyish white and smooth with dark horizontal lenticels, no black fissures at the base",
+      "fruit": "Hanging cylindrical catkins 1–4 cm long that break up into tiny winged seeds",
+      "lookalike": "Silver birch has hairless warty twigs, double-toothed leaves and drooping branches"
+    }
+  },
+  "fact": {
+    "cs": "Zasahuje dál na sever do Arktidy než kterýkoli jiný listnatý strom. Na Islandu je jediným původním stromem, který tvoří lesy.",
+    "en": "It reaches further north into the Arctic than any other broadleaf tree, and is the only native tree that forms woodland in Iceland."
   },
   "images": [
     {

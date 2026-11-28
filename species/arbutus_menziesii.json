@@ -5,6 +5,7 @@
   "family": "Ericaceae",
   "wikidata": "Q469695",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Stálezelený, kožovitý, eliptický, 7–15 cm, lesklý, celokrajný, rub šedozelený",
+      "bark": "Tenká, oranžovočervená, loupe se v plátech a odhaluje hladkou zelenavou kůru",
+      "fruit": "Hrozny drobných červených bobulí s bradavičnatým povrchem, zrají na podzim",
+      "lookalike": "Planika obecná: menší listy s pilovitým okrajem a větší plody podobné jahodám"
+    },
+    "en": {
+      "leaf": "Evergreen, leathery elliptical leaves 7–15 cm, glossy and untoothed, greyish beneath",
+      "bark": "Thin, orange-red, peeling in sheets to reveal smooth, greenish-silver bark beneath",
+      "fruit": "Clusters of small, red, warty berries ripening in autumn",
+      "lookalike": "Strawberry tree has smaller, toothed leaves and larger strawberry-like fruit"
+    }
+  },
+  "fact": {
+    "cs": "Přezdívá se jí „lednicový strom“, protože její kůra obsahuje vodu a v létě zůstává chladná.",
+    "en": "It is nicknamed the 'refrigerator tree' because its bark contains water and stays cool in summer."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q847304",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "south_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Patagonian cypress"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Drobné šupinovité listy 3–6 mm v přeslenech po třech, každý se dvěma bílými proužky",
+      "bark": "Silná, červenohnědá a vláknitá, odlupuje se v dlouhých podélných pruzích",
+      "fruit": "Drobné kulovité šištice 6–8 mm z devíti šupin ve třech přeslenech, rozevírají se až na 12 mm",
+      "lookalike": "Sekvojovec obrovský: listy ve spirále, ne v přeslenech po třech, šišky mnohem větší, 4–7 cm"
+    },
+    "en": {
+      "leaf": "Small scale leaves 3–6 mm in whorls of three, each marked with two white lines",
+      "bark": "Thick, red-brown and fibrous, peeling in long vertical strips",
+      "fruit": "Tiny round cones 6–8 mm of nine scales in three whorls, opening flat to about 12 mm",
+      "lookalike": "Giant sequoia has spirally arranged leaves, not in threes, and much larger cones, 4–7 cm"
+    }
+  },
+  "fact": {
+    "cs": "Exemplář Gran Abuelo v Chile je podle letokruhů starý 3 622 let. Jeho dřevo kdysi na souostroví Chiloé sloužilo dokonce jako platidlo.",
+    "en": "A Chilean tree called Gran Abuelo was found to be 3,622 years old by ring count. Its wood was once even used as currency in the Chiloé Archipelago."
   },
   "images": [
     {

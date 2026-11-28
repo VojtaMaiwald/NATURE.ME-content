@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q1135236",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Kopinatě eliptický list 10–15 cm, svrchu lesklý zelený, zespodu zlatavě až měděně šupinatý",
+      "bark": "Tmavá, červenohnědá, drsná a šupinatě se odlupující",
+      "fruit": "Durian: plod 15–25 cm pokrytý tvrdými trny, zelený až žlutohnědý, silně páchne",
+      "lookalike": "Chlebovník různolistý: plody mají jen tupé hrbolky, ne ostré trny, a rostou přímo z kmene"
+    },
+    "en": {
+      "leaf": "Lance-shaped leaves 10–15 cm, glossy green above and golden to coppery scaly beneath",
+      "bark": "Dark red-brown, rough and flaking in irregular scales",
+      "fruit": "Durian: fruit 15–25 cm covered in hard spines, green to yellow-brown, with a strong smell",
+      "lookalike": "Jackfruit has fruits with blunt knobs instead of sharp spines, growing from the trunk"
+    }
+  },
+  "fact": {
+    "cs": "Plody silně a vytrvale páchnou i přes neporušenou slupku. Proto je durian v některých hotelích a veřejné dopravě v jihovýchodní Asii zakázaný.",
+    "en": "The fruit’s smell is strong and persistent even with the husk intact, which has led to its banishment from some hotels and public transport in Southeast Asia."
   },
   "images": [
     {

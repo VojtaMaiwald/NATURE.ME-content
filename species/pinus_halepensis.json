@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q211457",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "europe",
     "asia",
@@ -18,6 +19,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velmi tenké jehlice po dvou, 6–12 cm dlouhé, nápadně žlutozelené",
+      "bark": "Oranžově červená, u paty kmene silná a rozbrázděná, v koruně tenká a odlupčivá",
+      "fruit": "Úzce kuželovité šišky 5–12 cm, lesklé červenohnědé, otevírají se pomalu i po letech",
+      "lookalike": "Borovice přímořská: jehlice mnohem silnější a delší (10–25 cm), šišky větší"
+    },
+    "en": {
+      "leaf": "Very slender needles in pairs, 6–12 cm long, distinctly yellowish green",
+      "bark": "Orange-red, thick and deeply fissured at the base, thin and flaky in the upper crown",
+      "fruit": "Narrow conical cones 5–12 cm, glossy red-brown, opening slowly over several years",
+      "lookalike": "Maritime pine has much stouter, longer needles (10–25 cm) and bigger cones"
+    }
+  },
+  "fact": {
+    "cs": "Pryskyřicí borovice halepské se ochucuje řecké víno retsina. Jméno nese po syrském Aleppu, kde botanik Philip Miller, který ji pojmenoval, nejspíš nikdy nebyl.",
+    "en": "Its resin is used to flavour the Greek wine retsina. It is named after Aleppo, though the botanist who named it, Philip Miller, probably never went there."
   },
   "images": [
     {

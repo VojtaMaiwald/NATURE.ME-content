@@ -5,6 +5,7 @@
   "family": "Platanaceae",
   "wikidata": "Q157739",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Široký, mělce 3–5laločný, 10–20 cm, s hrubými zuby; báze řapíku kryje pupen",
+      "bark": "Opadává ve velkých plátech, kmen je skvrnitý a výše téměř bílý",
+      "fruit": "Kulovitá plodenství asi 2,5 cm, obvykle jednotlivě na dlouhé stopce",
+      "lookalike": "Platan javorolistý: listy hlouběji laločnaté a plodenství obvykle po dvou"
+    },
+    "en": {
+      "leaf": "Broad, shallowly 3–5-lobed leaves 10–20 cm with coarse teeth; the stalk base hides the bud",
+      "bark": "Peels in large flakes, leaving a mottled trunk that is almost white higher up",
+      "fruit": "Round seed balls about 2.5 cm across, usually hanging singly on long stalks",
+      "lookalike": "London plane has more deeply lobed leaves and seed balls usually in pairs"
+    }
+  },
+  "fact": {
+    "cs": "Kmeny starých stromů bývají duté. Roku 1744 žil jeden osadník se dvěma syny většinu roku v dutém platanu ve Virginii.",
+    "en": "Old trunks are often hollow: in 1744 a settler and his two sons lived for most of the year inside a hollow sycamore in Virginia."
   },
   "images": [
     {

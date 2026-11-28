@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q806838",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Krátké tuhé jehlice po dvou, 2–4 cm, světle žlutozelené, mírně stočené a od sebe rozevřené",
+      "bark": "Tenká, zprvu červenohnědá, později tmavě šedá a rozpraskaná do šupin",
+      "fruit": "Šišky 3–5 cm, zahnuté a namířené po větvi dopředu, často zůstávají zavřené mnoho let",
+      "lookalike": "Borovice pokroucená: jehlice delší a tmavě zelené, šišky s ostny na šupinách"
+    },
+    "en": {
+      "leaf": "Short stiff needles in pairs, 2–4 cm, light yellowish-green, slightly twisted and spread apart",
+      "bark": "Thin, reddish-brown when young, later dark grey and cracked into scales",
+      "fruit": "Cones 3–5 cm, curved and pointing forward along the branch, often staying closed for many years",
+      "lookalike": "Lodgepole pine has longer, dark green needles and cones with prickly scales"
+    }
+  },
+  "fact": {
+    "cs": "Šišky mnoha stromů zůstávají zavřené řadu let, dokud je neotevře lesní požár. Ten pak spálenou půdu znovu oseje.",
+    "en": "Many trees keep their cones closed for years until a forest fire kills the old trees and opens the cones, reseeding the burnt ground."
   },
   "images": [
     {

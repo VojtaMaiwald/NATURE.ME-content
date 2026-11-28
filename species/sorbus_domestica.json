@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q159558",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia",
@@ -18,6 +19,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, s 13–21 lístky, které jsou pilovité jen v horních dvou třetinách",
+      "bark": "Hnědá, ve stáří drsná a rozpraskaná do šupin",
+      "fruit": "Hruškovité nebo jablkovité malvice 2–3 cm, zelenohnědé, na osluněné straně červené",
+      "lookalike": "Jeřáb ptačí: pupeny chlupaté, ne lepkavé, plody drobné a oranžově červené"
+    },
+    "en": {
+      "leaf": "Pinnate, with 13–21 leaflets that are toothed only on their outer two thirds",
+      "bark": "Brown, becoming rough and scaly on older trees",
+      "fruit": "Apple- or pear-shaped fruits 2–3 cm, greenish brown, often red on the sunny side",
+      "lookalike": "Rowan has hairy, non-sticky buds and small orange-red berries"
+    }
+  },
+  "fact": {
+    "cs": "Jedna z největších a pravděpodobně nejstarších známých oskeruší v Evropě roste na naučné stezce u Strážnice na jižní Moravě.",
+    "en": "One of the largest and probably oldest known service trees in Europe grows on an educational trail near the town of Strážnice in Moravia, Czech Republic."
   },
   "images": [
     {

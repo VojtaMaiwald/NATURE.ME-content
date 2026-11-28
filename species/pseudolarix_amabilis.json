@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q1458175",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Měkké ploché jehlice 3–6 cm, světle zelené, na zkrácených výhonech v hustých přeslenech, na podzim zlatožluté",
+      "bark": "Šedohnědá, rozpraskaná do úzkých šupinatých destiček",
+      "fruit": "Šišky 4–7 cm připomínající malé artyčoky, s trojúhelníkovitými šupinami, rozpadají se na stromě",
+      "lookalike": "Modřín opadavý: jehlice kratší a užší, drobné vejcovité šišky na větvích vydrží roky"
+    },
+    "en": {
+      "leaf": "Soft flat needles 3–6 cm, bright green, in dense whorls on short shoots, turning golden yellow in autumn",
+      "bark": "Grey-brown, cracked into narrow scaly plates",
+      "fruit": "Cones 4–7 cm like small globe artichokes, with pointed triangular scales, falling apart on the tree",
+      "lookalike": "European larch has shorter, narrower needles and small egg-shaped cones that stay on for years"
+    }
+  },
+  "fact": {
+    "cs": "Navzdory jménu není pravým modřínem, je bližším příbuzným jedlí a cedrů. Anglicky se mu podle zlatého podzimního zbarvení říká golden larch.",
+    "en": "Despite its name it is not a true larch but a closer relative of firs and cedars. Its brilliant golden autumn colour gives it the name golden larch."
   },
   "images": [
     {

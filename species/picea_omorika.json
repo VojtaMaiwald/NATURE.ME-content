@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q147824",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "europe"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Ploché jehlice 10–20 mm, nahoře tmavě zelené, vespod se dvěma modrobílými proužky",
+      "bark": "Tenká, oranžově až šedohnědá borka, odlupuje se v drobných šupinách",
+      "fruit": "Visící vřetenovité šišky 4–7 cm, za mlada tmavě purpurové, zralé tmavě hnědé",
+      "lookalike": "Smrk ztepilý: jehlice čtyřhranné bez bílých proužků, koruna mnohem širší"
+    },
+    "en": {
+      "leaf": "Flattened needles 10–20 mm, dark green above with two blue-white stripes beneath",
+      "bark": "Thin, orange-brown to grey-brown, flaking off in small scales",
+      "fruit": "Hanging spindle-shaped cones 4–7 cm, dark purple when young, ripening dark brown",
+      "lookalike": "Norway spruce has four-sided needles without white stripes and a much broader crown"
+    }
+  },
+  "fact": {
+    "cs": "Ve volné přírodě roste jen na zhruba 60 hektarech v údolí Driny. Objevil ho roku 1875 srbský botanik Josif Pančić na hoře Tara.",
+    "en": "In the wild it grows on only about 60 hectares in the Drina valley. Serbian botanist Josif Pančić discovered it on Mount Tara in 1875."
   },
   "images": [
     {

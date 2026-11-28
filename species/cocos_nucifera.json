@@ -5,6 +5,7 @@
   "family": "Arecaceae",
   "wikidata": "Q13187",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "asia",
     "oceania"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Zpeřené listy 4–6 m s lístky 60–90 cm; staré listy čistě opadávají",
+      "bark": "Hladký šedý kmen s prstencovými jizvami po listech, často šikmý nebo prohnutý",
+      "fruit": "Kokosové ořechy ve vláknitém obalu, zelené až hnědé, v trsech pod listy",
+      "lookalike": "Palma olejná: kmen pokrytý zbytky řapíků a plody drobné, červené, v hustých hroznech"
+    },
+    "en": {
+      "leaf": "Pinnate leaves 4–6 m long with leaflets 60–90 cm; old leaves fall away cleanly",
+      "bark": "Smooth grey trunk with ring-like leaf scars, often leaning or curved",
+      "fruit": "Coconuts in a fibrous husk, green to brown, in clusters below the leaves",
+      "lookalike": "Oil palm has a trunk covered in old leaf bases and small red fruits in dense bunches"
+    }
+  },
+  "fact": {
+    "cs": "Zdomácněly ho austronéské národy v ostrovní jihovýchodní Asii. Na svých plavbách ho rozšířily až na tichomořské ostrovy a na Madagaskar.",
+    "en": "It was domesticated by Austronesian peoples in Island Southeast Asia, who carried it on their sea voyages as far as the Pacific Islands and Madagascar."
   },
   "images": [
     {

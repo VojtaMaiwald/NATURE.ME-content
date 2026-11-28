@@ -5,6 +5,7 @@
   "family": "Anacardiaceae",
   "wikidata": "Q36071",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený list 10–20 cm s 3–5 širokými, tuhými, téměř kožovitými lístky",
+      "bark": "Šedá až šedohnědá, drsná, u starých stromů rozpraskaná",
+      "fruit": "Hrozny peckovic, při zrání žlutočervených; tvrdá skořápka se sama pootevře",
+      "lookalike": "Řečík terebintový: má více menších lístků a drobné fialové nejedlé plody"
+    },
+    "en": {
+      "leaf": "Pinnate leaves 10–20 cm with 3–5 broad, stiff, almost leathery leaflets",
+      "bark": "Grey to grey-brown, rough, fissured on old trees",
+      "fruit": "Clusters of drupes turning yellow-red when ripe; the hard shell splits open on its own",
+      "lookalike": "Terebinth has more, smaller leaflets and tiny purple fruits that are not eaten"
+    }
+  },
+  "fact": {
+    "cs": "Když plod dozraje, skořápka se náhle pootevře se slyšitelným lupnutím. Tuto vlastnost lidé záměrně vyšlechtili.",
+    "en": "When the fruit ripens, the shell abruptly splits partly open with an audible pop. Humans selected this trait."
   },
   "images": [
     {

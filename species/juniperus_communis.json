@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q26325",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia",
@@ -19,6 +20,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Pichlavé jehlice v přeslenech po třech, 1–2 cm, na vnitřní straně s jedním bílým proužkem",
+      "bark": "Šedohnědá až červenohnědá, odlupuje se v tenkých podélných pruzích",
+      "fruit": "Kulaté bobulovité šištice 4–12 mm, zrají asi 18 měsíců, zralé modročerné a ojíněné",
+      "lookalike": "Jalovec viržinský: dospělé větvičky mají drobné šupinovité listy, jehlice jen na mladých výhonech"
+    },
+    "en": {
+      "leaf": "Prickly needles in whorls of three, 1–2 cm long, with a single white band on the inner face",
+      "bark": "Grey-brown to reddish, peeling in thin vertical strips",
+      "fruit": "Round berry-like cones 4–12 mm, ripening over 18 months to blue-black with a waxy bloom",
+      "lookalike": "Eastern red cedar has mostly tiny scale leaves, with needles only on young shoots"
+    }
+  },
+  "fact": {
+    "cs": "Má největší areál ze všech dřevin na světě. Jeho šištice dávají chuť ginu, jehož jméno pochází ze starofrancouzského slova pro jalovec.",
+    "en": "It has the largest geographical range of any woody plant. Its berries flavour gin, a word derived from an Old French word for juniper."
   },
   "images": [
     {

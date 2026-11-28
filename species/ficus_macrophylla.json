@@ -5,6 +5,7 @@
   "family": "Moraceae",
   "wikidata": "Q1439079",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velký eliptický kožovitý list 15–30 cm, tmavě zelený, zespodu světlejší; při ulomení roní mléko",
+      "bark": "Šedohnědá, drsná, s různými skvrnami; masivní kmen s mohutnými deskovitými kořenovými náběhy",
+      "fruit": "Kulaté fíky 2–2,5 cm, ze zelených zrají do fialova se světlými tečkami",
+      "lookalike": "Fíkovník maloplodý: listy jsou mnohem menší, do 12 cm, a z větví visí záclony vzdušných kořenů"
+    },
+    "en": {
+      "leaf": "Large, oval, leathery leaves 15–30 cm, dark green and paler beneath; milky sap when broken",
+      "bark": "Grey-brown, rough and blemished; a massive trunk with huge plank-like buttress roots",
+      "fruit": "Round figs 2–2.5 cm, ripening from green to purple with lighter spots",
+      "lookalike": "Chinese banyan has much smaller leaves, up to 12 cm, and curtains of hanging aerial roots"
+    }
+  },
+  "fact": {
+    "cs": "Je to škrtič: semeno obvykle vyklíčí v koruně jiného stromu, kořeny sestoupí k zemi, hostitele obrostou a zadusí, a fíkovník pak stojí sám.",
+    "en": "It is a strangler fig: the seed usually germinates in the canopy of a host tree, its roots grow down to the ground, and it eventually strangles the host and stands alone."
   },
   "images": [
     {

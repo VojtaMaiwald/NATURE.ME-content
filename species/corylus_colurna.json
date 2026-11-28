@@ -5,6 +5,7 @@
   "family": "Betulaceae",
   "wikidata": "Q148939",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Okrouhlý, 7–13 cm, hrubě dvojitě pilovitý až mělce laločnatý, oboustranně měkce chlupatý",
+      "bark": "Světle šedohnědá, tlustá a korkovitá, s věkem se šupinovitě odlupuje",
+      "fruit": "Oříšky v trsech po 3–8, zahalené tlustou, třásnitě rozeklanou, štětinatou číškou",
+      "lookalike": "Líska obecná: mnohokmenný keř, ne strom s rovným kmenem; obal oříšku bez štětin"
+    },
+    "en": {
+      "leaf": "Rounded leaves 7–13 cm long, coarsely double-toothed to shallowly lobed, softly hairy on both sides",
+      "bark": "Pale grey-buff, thick and corky, flaking in scales with age",
+      "fruit": "Nuts in tight clusters of 3–8, wrapped in thick, fringed, bristly husks",
+      "lookalike": "Common hazel is a many-stemmed shrub, not a straight-trunked tree, with smooth leafy husks"
+    }
+  },
+  "fact": {
+    "cs": "Oříšky chutnají jako lískové, ale mají skořápku silnou až 3 mm. Protože netvoří kořenové výmladky, roubují se na ni pěstované odrůdy lísky.",
+    "en": "Its nuts taste like hazelnuts but have shells up to 3 mm thick. As it does not sucker, it is used as rootstock for grafting cultivated hazels."
   },
   "images": [
     {

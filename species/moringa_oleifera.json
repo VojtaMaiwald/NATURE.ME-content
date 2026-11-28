@@ -5,6 +5,7 @@
   "family": "Moringaceae",
   "wikidata": "Q234193",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Drumstick tree"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jemný třikrát zpeřený list 30–60 cm s drobnými oválnými celokrajnými lístky 1–2 cm",
+      "bark": "Bělavě šedá, obalená tlustým korkem; větve jsou křehké a převislé",
+      "fruit": "Visící trojhranné hnědé tobolky 20–45 cm; semena mají tři bělavá papírová křídla",
+      "lookalike": "Zederach hladký: lístky jsou pilovité a plody jsou kulaté žluté peckovice"
+    },
+    "en": {
+      "leaf": "Feathery, three times pinnate leaves 30–60 cm with small, oval, smooth-edged leaflets 1–2 cm",
+      "bark": "Whitish grey with thick cork; branches fragile and drooping",
+      "fruit": "Hanging three-sided brown capsules 20–45 cm; seeds with three whitish papery wings",
+      "lookalike": "Chinaberry has toothed leaflets and round yellow drupes"
+    }
+  },
+  "fact": {
+    "cs": "Anglicky se mu říká drumstick tree podle dlouhých tenkých lusků jako paličky na buben a horseradish tree, protože kořeny chutnají jako křen.",
+    "en": "It is called drumstick tree after its long, slender pods and horseradish tree because its roots taste like horseradish."
   },
   "images": [
     {

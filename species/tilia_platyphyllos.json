@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q156831",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -20,6 +21,24 @@
       "Large-leaved linden",
       "Broad-leaved lime"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velký, srdčitý, na rubu i řapíku chlupatý, v úžlabí žilek bělavé chomáčky",
+      "bark": "Šedá, ve stáří s mělkými podélnými brázdami",
+      "fruit": "Tvrdé oříšky se 3–5 výraznými žebry, visí na stopce s listenem",
+      "lookalike": "Lípa srdčitá: menší, vespod lysý list s rezavými chomáčky chlupů"
+    },
+    "en": {
+      "leaf": "Large heart-shaped leaves, downy beneath and on the stalk, with white tufts",
+      "bark": "Grey with shallow vertical fissures on older trees",
+      "fruit": "Hard, downy nuts with 3–5 prominent ribs, hanging below a leafy wing",
+      "lookalike": "Small-leaved lime has smaller hairless leaves with rusty tufts beneath"
+    }
+  },
+  "fact": {
+    "cs": "U zámku Bojnice na Slovensku roste asi 700 let stará lípa velkolistá, známá jako Lípa krále Matyáše.",
+    "en": "Next to Bojnice Castle in Slovakia grows a large-leaved lime about 700 years old, known as King Matthias's Linden."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q844835",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, 15–40 cm, se 7–15 hluboce zubatými až laločnatými lístky",
+      "bark": "Světle šedohnědá, mělce rozbrázděná v úzké hřebínky",
+      "fruit": "Nafouklé trojboké lucerničky 3–6 cm, ze zelené dozrávají do oranžové a růžové",
+      "lookalike": "Pajasan žláznatý: lístky celokrajné jen se 2–4 zuby u báze a plody křídlaté nažky"
+    },
+    "en": {
+      "leaf": "Pinnate leaves 15–40 cm with 7–15 deeply toothed to lobed leaflets",
+      "bark": "Light grey-brown, shallowly furrowed into narrow ridges",
+      "fruit": "Inflated, three-sided lantern pods 3–6 cm, green ripening to orange and pink",
+      "lookalike": "Tree of heaven has untoothed leaflets with only 2–4 teeth at the base and winged seeds"
+    }
+  },
+  "fact": {
+    "cs": "Pěstuje se od starověku. Za dynastie Čou patřil k pěti oficiálním pamětním stromům a sázel se u hrobů učenců.",
+    "en": "It has been grown since ancient times; in the Zhou dynasty it was one of five official memorial trees, planted beside the tombs of scholars."
   },
   "images": [
     {

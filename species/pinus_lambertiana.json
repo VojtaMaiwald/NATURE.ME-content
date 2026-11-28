@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q227779",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jehlice po pěti, 5–10 cm, modrozelené se světlými proužky",
+      "bark": "Hnědá až nachová, 5–10 cm silná, rozpraskaná do dlouhých šupinatých plátů",
+      "fruit": "Obří visící šišky obvykle 10–50 cm, jedny z nejdelších mezi jehličnany",
+      "lookalike": "Borovice vejmutovka: šišky mnohem kratší, nanejvýš kolem 16 cm"
+    },
+    "en": {
+      "leaf": "Needles in bundles of five, 5–10 cm, blue-green with whitish lines",
+      "bark": "Brown to purplish, 5–10 cm thick, broken into long scaly plates",
+      "fruit": "Huge hanging cones mostly 10–50 cm, among the longest of any conifer",
+      "lookalike": "Eastern white pine has much shorter cones, at most about 16 cm"
+    }
+  },
+  "fact": {
+    "cs": "Je nejvyšší borovicí světa, rekordní strom v Yosemitském národním parku měří 83,45 m. Anglické jméno sugar pine má podle sladké pryskyřice.",
+    "en": "It is the tallest pine in the world; the record tree in Yosemite National Park is 83.45 m. It is named sugar pine for its sweet resin."
   },
   "images": [
     {

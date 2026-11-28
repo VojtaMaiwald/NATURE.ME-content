@@ -5,6 +5,7 @@
   "family": "Euphorbiaceae",
   "wikidata": "Q156538",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "south_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Pará rubber tree"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Trojčetný list na dlouhém řapíku, lesklé eliptické lístky 10–25 cm, listy nahloučené v patrech",
+      "bark": "Hnědá, poměrně hladká; při poranění roní bílý latex, na plantážích nese šikmé zářezy",
+      "fruit": "Trojlaločná tobolka se třemi velkými skvrnitými semeny, za zralosti prudce pukne",
+      "lookalike": "Fíkovník pryžodárný: listy jsou jednoduché, velké a lesklé, ne trojčetné"
+    },
+    "en": {
+      "leaf": "Three-part leaves on long stalks with glossy oval leaflets 10–25 cm, clustered in tiers",
+      "bark": "Brown, fairly smooth, oozing white latex when cut; plantation trees show diagonal tapping cuts",
+      "fruit": "Three-lobed capsule with three large mottled seeds that bursts open explosively when ripe",
+      "lookalike": "Rubber fig has large, glossy, simple leaves, not three-part ones"
+    }
+  },
+  "fact": {
+    "cs": "V roce 1875 propašoval Henry Wickham z Brazílie do Kew asi 70 000 semen. Vyklíčila jen asi čtyři procenta a sazenice pak putovaly na Cejlon.",
+    "en": "In 1875 Henry Wickham smuggled some 70,000 seeds to Kew. About four percent germinated, and in 1876 around 2,000 seedlings were sent on to Ceylon."
   },
   "images": [
     {

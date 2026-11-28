@@ -5,6 +5,7 @@
   "family": "Myrtaceae",
   "wikidata": "Q311747",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "New Zealand Christmas tree"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Podlouhlý kožovitý list 5–10 cm, svrchu tmavě zelený, zespodu hustě bíle plstnatý",
+      "bark": "Šedohnědá, drsná a vláknitá; vícekmenný strom, z kmenů a větví visí spleti vzdušných kořenů",
+      "fruit": "Drobné dřevnaté chlupaté tobolky kolem 1 cm s velmi jemnými semeny",
+      "lookalike": "Železnec mnohotvarý: listy zespodu nemají hustou bílou plsť a strom nemívá vzdušné kořeny"
+    },
+    "en": {
+      "leaf": "Oblong, leathery leaves 5–10 cm, dark green above and densely white-hairy beneath",
+      "bark": "Grey-brown, rough and fibrous; a multi-trunked tree often hung with matted aerial roots",
+      "fruit": "Small woody, hairy capsules about 1 cm with very fine seeds",
+      "lookalike": "ʻŌhiʻa lehua lacks the dense white felt under the leaves and rarely has aerial roots"
+    }
+  },
+  "fact": {
+    "cs": "Na Novém Zélandu se mu říká vánoční strom, protože nejbohatěji kvete karmínově v polovině a koncem prosince. Poprvé tak byl nazván v tisku v roce 1857.",
+    "en": "It is called the New Zealand Christmas tree because its crimson flowers peak in mid to late December. It was first referred to as a Christmas tree in print in 1857."
   },
   "images": [
     {

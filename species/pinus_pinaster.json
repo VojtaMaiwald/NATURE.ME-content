@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q271582",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "europe",
     "africa"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jehlice po dvou, 10–25 cm dlouhé a velmi tuhé, nejdelší a nejsilnější z evropských borovic",
+      "bark": "Silná oranžově červená až hnědá borka, hluboce rozbrázděná do velkých plátů",
+      "fruit": "Velké kuželovité šišky 8–22 cm, lesklé červenohnědé, na stromě často vydrží roky",
+      "lookalike": "Borovice halepská: jehlice tenké a kratší (6–12 cm), šišky menší"
+    },
+    "en": {
+      "leaf": "Paired needles 10–25 cm long and very stout, the longest and sturdiest of any European pine",
+      "bark": "Thick, orange-red to brown, deeply fissured into large plates",
+      "fruit": "Large conical cones 8–22 cm, glossy red-brown, often staying on the tree for years",
+      "lookalike": "Aleppo pine has slender, shorter needles (6–12 cm) and smaller cones"
+    }
+  },
+  "fact": {
+    "cs": "Les Landes na jihozápadě Francie je největší uměle vysázený les borovice přímořské v Evropě.",
+    "en": "The Landes forest in south-west France is the largest man-made maritime pine forest in Europe."
   },
   "images": [
     {

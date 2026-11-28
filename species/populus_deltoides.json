@@ -5,6 +5,7 @@
   "family": "Salicaceae",
   "wikidata": "Q149319",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Trojúhelníkový, 4–10 cm, hrubě zubatý, s rovnou bází a zploštělým řapíkem",
+      "bark": "Za mlada stříbřitě bílá a hladká, ve stáří tmavě šedá a hluboce rozbrázděná",
+      "fruit": "Dlouhé jehnědy s tobolkami, začátkem léta uvolňují semena v bílém chmýří",
+      "lookalike": "Topol černý: listy menší, kosočtverečné, bez žlázek na bázi čepele"
+    },
+    "en": {
+      "leaf": "Triangular leaves 4–10 cm, coarsely toothed, with a straight base and a flattened stalk",
+      "bark": "Silvery-white and smooth when young, dark grey and deeply furrowed when old",
+      "fruit": "Long catkins of capsules that release seeds on cottony strands in early summer",
+      "lookalike": "Black poplar has smaller, diamond-shaped leaves without glands at the base"
+    }
+  },
+  "fact": {
+    "cs": "Kansas ho roku 1937 vyhlásil státním stromem jako „průkopníka prérie“. Je i státním stromem Wyomingu a Nebrasky.",
+    "en": "Calling it 'the pioneer of the prairie', Kansas made it the state tree in 1937. It is also the state tree of Wyoming and Nebraska."
   },
   "images": [
     {

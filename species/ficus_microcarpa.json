@@ -5,6 +5,7 @@
   "family": "Moraceae",
   "wikidata": "Q714180",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia",
     "oceania"
@@ -19,6 +20,24 @@
     "en": [
       "Indian laurel"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Malý lesklý eliptický list do 12 cm, tuhý, s 5–9 páry postranních žilek",
+      "bark": "Světle šedá a hladká; z větví visí husté záclony vzdušných kořenů",
+      "fruit": "Drobné kulaté fíky kolem 1 cm v párech, ze zelených zrají do růžova až černofialova",
+      "lookalike": "Fíkovník banyán: listy jsou mnohem větší, 10–20 cm, matné se světlými žilkami"
+    },
+    "en": {
+      "leaf": "Small, glossy, oval leaves up to 12 cm, stiff, with 5–9 pairs of side veins",
+      "bark": "Pale grey and smooth; dense curtains of aerial roots hang from the branches",
+      "fruit": "Tiny round figs about 1 cm in pairs, ripening from green to pink and purple-black",
+      "lookalike": "Banyan has much bigger leaves, 10–20 cm, dull with pale veins"
+    }
+  },
+  "fact": {
+    "cs": "Pěstuje se i jako pokojová rostlina a bonsaj. V Kalifornii jeho silné kořeny zvedají chodníky, a mnohá města ho proto už nedoporučují sázet.",
+    "en": "It is also grown as a houseplant and bonsai. In California its strong roots lift sidewalks, and many cities no longer recommend planting it."
   },
   "images": [
     {

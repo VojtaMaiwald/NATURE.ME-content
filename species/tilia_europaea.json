@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q163760",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Common linden"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Srdčitý, 6–15 cm, vespod řídce chlupatý, s bělavými chomáčky chlupů v paždí žilek",
+      "bark": "Šedá, jemně rozbrázděná; na bázi kmene boule a husté výmladky",
+      "fruit": "Plstnaté, slabě žebernaté oříšky asi 8 mm, visí na stopce s listenem",
+      "lookalike": "Lípa srdčitá: list menší, 3–8 cm, chomáčky chlupů v paždí žilek rezavé"
+    },
+    "en": {
+      "leaf": "Heart-shaped leaves 6–15 cm long, sparsely hairy beneath with pale tufts in the vein angles",
+      "bark": "Grey and finely furrowed; the trunk base usually has burrs and a mass of sprouts",
+      "fruit": "Downy, faintly ribbed nutlets about 8 mm across, hanging from a leafy bract",
+      "lookalike": "Small-leaved lime has smaller leaves, 3–8 cm, with rusty tufts in the vein angles"
+    }
+  },
+  "fact": {
+    "cs": "Lípa u zámku Malmvik ve Stockholmu byla vysazena v roce 1618 a stála 381 let, než v roce 1999 padl při bouři její poslední zbytek.",
+    "en": "The Malmvik lime in Stockholm was planted in 1618 and stood for 381 years, until its last remaining part fell in a storm in 1999."
   },
   "images": [
     {

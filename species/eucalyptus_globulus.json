@@ -5,6 +5,7 @@
   "family": "Myrtaceae",
   "wikidata": "Q159528",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "oceania"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dospělé listy srpovité 15–30 cm, lesklé, tmavě zelené a visící; mladé listy modrobílé, vstřícné a přisedlé",
+      "bark": "Hladká, bílá až krémová, odlupuje se v dlouhých pruzích; u paty kmene zůstávají drsné pláty",
+      "fruit": "Velké dřevnaté kuželovité tobolky 2–3 cm, obvykle jednotlivě v úžlabí listů",
+      "lookalike": "Blahovičník pobřežní: plody jsou drobné, do 1 cm, ve skupinách po 7–9 a listy matné šedozelené"
+    },
+    "en": {
+      "leaf": "Adult leaves sickle-shaped, 15–30 cm, glossy and hanging; young leaves bluish-white, opposite, stalkless",
+      "bark": "Smooth, white to cream, shedding in long ribbons; rough slabs remain at the base of the trunk",
+      "fruit": "Large woody conical capsules 2–3 cm, usually single where leaves join the twig",
+      "lookalike": "River red gum has tiny fruits under 1 cm in groups of 7–9 and dull grey-green leaves"
+    }
+  },
+  "fact": {
+    "cs": "Druhové jméno globulus znamená latinsky „kulička“ a odkazuje na tvar plodů. Od roku 1962 je tento blahovičník květinovým symbolem Tasmánie.",
+    "en": "The name globulus is Latin for “little ball”, after the shape of the fruit. The Tasmanian blue gum has been the floral emblem of Tasmania since 1962."
   },
   "images": [
     {

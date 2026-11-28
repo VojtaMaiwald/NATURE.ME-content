@@ -5,6 +5,7 @@
   "family": "Anacardiaceae",
   "wikidata": "Q855896",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "south_america"
   ],
@@ -18,6 +19,24 @@
       "Pepřovec obecný"
     ],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Převislý zpeřený list 8–25 cm s 19–41 úzkými lístky, po rozemnutí voní pepřem",
+      "bark": "Šedá, drsná, kmen bývá pokroucený a roní pryskyřičnou mízu",
+      "fruit": "Drobné růžové kulaté peckovice 5–7 mm v hustých visících hroznech",
+      "lookalike": "Vrba babylónská: má také převislé větve, ale listy jsou jednoduché a nemá růžové plody"
+    },
+    "en": {
+      "leaf": "Drooping pinnate leaves 8–25 cm with 19–41 narrow leaflets, peppery-smelling when crushed",
+      "bark": "Grey and rough; the trunk is often twisted and drips resinous sap",
+      "fruit": "Small round pink drupes 5–7 mm in dense hanging clusters",
+      "lookalike": "Weeping willow also has drooping branches, but simple leaves and no pink berries"
+    }
+  },
+  "fact": {
+    "cs": "Jeho růžové plody se prodávají jako „růžový pepř“, ačkoli s pravým pepřem nejsou příbuzné. Jméno molle pochází z kečuánského slova mulli.",
+    "en": "Its pink fruits are often sold as “pink peppercorns”, although it is unrelated to black pepper. The name molle comes from mulli, the Quechua word for the tree."
   },
   "images": [
     {

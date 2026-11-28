@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q623489",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "africa"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jehlice 1–2,5 cm ve svazečcích na zkrácených výhonech, zelené, u mnoha pěstovaných stromů modrostříbrné",
+      "bark": "Šedá, zprvu hladká, se stářím rozpraskaná do šupinatých destiček",
+      "fruit": "Vzpřímené soudkovité šišky obvykle 6–9 cm, rozpadají se na stromě",
+      "lookalike": "Cedr libanonský: větve v plochých vodorovných patrech, jehlice v průměru delší"
+    },
+    "en": {
+      "leaf": "Needles 1–2.5 cm in tufts on short shoots, green or, in many cultivated trees, silvery blue",
+      "bark": "Grey and smooth at first, cracking into scaly plates with age",
+      "fruit": "Upright barrel-shaped cones usually 6–9 cm, breaking apart on the tree",
+      "lookalike": "Cedar of Lebanon has flat horizontal tiers of branches and on average longer needles"
+    }
+  },
+  "fact": {
+    "cs": "Některé zdroje ho považují jen za poddruh cedru libanonského, od něhož se těžko rozlišuje. Nejvíce ho dnes roste v Maroku.",
+    "en": "Some sources treat it as a subspecies of the cedar of Lebanon, from which it is hard to tell apart. Morocco has the largest area of Atlas cedar today."
   },
   "images": [
     {

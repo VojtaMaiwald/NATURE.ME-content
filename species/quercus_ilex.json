@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q218155",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "africa"
@@ -19,6 +20,24 @@
     "en": [
       "Evergreen oak"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Stálezelený, kožovitý, svrchu tmavě lesklý, vespod šedě plstnatý, u mladých stromů ostnitě zubatý",
+      "bark": "Tmavě šedá až černavá, jemně rozpraskaná do drobných čtverečků",
+      "fruit": "Špičaté žaludy po 1–3 na krátké plstnaté stopce, dozrávají už první podzim",
+      "lookalike": "Dub korkový: podobné listy, ale borka je tlustá, měkká a korkovitá"
+    },
+    "en": {
+      "leaf": "Evergreen and leathery, glossy dark green above, grey-felted below, spiny-toothed on young trees",
+      "bark": "Dark grey to blackish, finely cracked into small squarish plates",
+      "fruit": "Pointed acorns, 1–3 on a short downy stalk, ripening in their first autumn",
+      "lookalike": "Cork oak has similar leaves but thick, soft, spongy cork bark"
+    }
+  },
+  "fact": {
+    "cs": "Patří mezi tři stromy nejčastěji vysazované v lanýžových sadech. Jeho žaludy se ve Španělsku a Portugalsku zkrmují prasaty chovanými na iberskou šunku.",
+    "en": "It is one of the top three trees planted in truffle orchards, and in Spain and Portugal its acorns are fed to pigs raised for Iberian ham."
   },
   "images": [
     {

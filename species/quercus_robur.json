@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q165145",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia"
@@ -21,6 +22,24 @@
     "en": [
       "Pedunculate oak"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Laločnatý, s velmi krátkým řapíkem a nápadnými oušky u báze",
+      "bark": "Šedá, hluboce podélně rozbrázděná borka",
+      "fruit": "Žaludy na dlouhé stopce, obvykle po 1–3, zrají na podzim",
+      "lookalike": "Dub zimní: list na zřetelném řapíku bez oušek, žaludy téměř přisedlé"
+    },
+    "en": {
+      "leaf": "Lobed leaves on very short stalks, with small ear-like lobes at the base",
+      "bark": "Grey, deeply furrowed into rugged vertical ridges",
+      "fruit": "Acorns on long stalks, usually 1–3 together, ripening in autumn",
+      "lookalike": "Sessile oak has stalked leaves without ear lobes and stalkless acorns"
+    }
+  },
+  "fact": {
+    "cs": "V Británii hostí víc druhů býložravého hmyzu než kterákoli jiná rostlina, nejméně 400 druhů.",
+    "en": "In Britain it supports more species of plant-eating insects than any other plant, at least 400 of them."
   },
   "images": [
     {

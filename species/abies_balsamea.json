@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q428023",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Ploché jehlice 15–30 mm ve dvou řadách, tmavozelené, vespod dva bílé pruhy, rozemnuté silně balzámově voní",
+      "bark": "Šedá a hladká, s pryskyřičnými puchýřky, které při prasknutí stříkají; stářím drsná",
+      "fruit": "Vzpřímené tmavě fialové šišky 4–8 cm, dozrávají do hnědé a v září se rozpadají",
+      "lookalike": "Jedle obrovská: jehlice delší (3–6 cm), lesklé, rozemnuté voní po citrusech"
+    },
+    "en": {
+      "leaf": "Flat needles 15–30 mm in two rows, dark green with two white bands beneath, strongly balsam-scented when crushed",
+      "bark": "Smooth and grey with resin blisters that squirt when burst, becoming rough with age",
+      "fruit": "Upright dark purple cones 4–8 cm, ripening brown and breaking apart in September",
+      "lookalike": "Grand fir has longer (3–6 cm), glossy needles with a citrus scent"
+    }
+  },
+  "fact": {
+    "cs": "Z její pryskyřice se vyrábí kanadský balzám, kterým se tradičně lepily části optických přístrojů a zalévaly mikroskopické preparáty.",
+    "en": "Its resin is made into Canada balsam, traditionally used to glue optical instrument parts and to make permanent microscope slides."
   },
   "images": [
     {

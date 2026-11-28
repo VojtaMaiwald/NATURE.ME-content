@@ -5,6 +5,7 @@
   "family": "Arecaceae",
   "wikidata": "Q165403",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "africa"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Zpeřené listy 3–5 m s nepravidelně rozmístěnými lístky a řapíky s trny",
+      "bark": "Kmen pokrytý zbytky starých řapíků, často porostlý kapradinami",
+      "fruit": "Červenooranžové plody velikosti švestky v hustých trnitých hroznech o 5–30 kg",
+      "lookalike": "Kokosovník ořechoplodý: kmen hladký, bez zbytků řapíků, a plody velké kokosy"
+    },
+    "en": {
+      "leaf": "Pinnate leaves 3–5 m long with irregularly arranged leaflets and spiny stalks",
+      "bark": "Trunk covered in old leaf bases, often with ferns growing on it",
+      "fruit": "Red-orange, plum-sized fruits in dense, spiny bunches weighing 5–30 kg",
+      "lookalike": "Coconut palm has a smooth trunk without old leaf bases and large coconuts"
+    }
+  },
+  "fact": {
+    "cs": "Je hlavním zdrojem palmového oleje. Z jednoho hektaru dá asi devětkrát víc oleje než sója a 4,5krát víc než řepka.",
+    "en": "It is the main source of palm oil, yielding about nine times more oil per hectare than soy and 4.5 times more than rapeseed."
   },
   "images": [
     {

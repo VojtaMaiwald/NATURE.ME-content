@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q157650",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jednou i dvakrát zpeřený, s drobnými lístky 1,5–3,5 cm; raší pozdě na jaře",
+      "bark": "Tmavá, rozpraskaná v pláty; na kmeni i větvích svazky rozvětvených trnů až 20 cm",
+      "fruit": "Ploché, často zkroucené tmavohnědé lusky 7–35 cm s nasládlou dření",
+      "lookalike": "Trnovník akát: list jen jednou zpeřený s většími oválnými lístky, trny krátké a párové"
+    },
+    "en": {
+      "leaf": "Once- or twice-pinnate leaves with small leaflets 1.5–3.5 cm, leafing out late in spring",
+      "bark": "Dark, cracked into plates; trunk and branches carry clusters of branched thorns up to 20 cm",
+      "fruit": "Flat, often twisted dark brown pods 7–35 cm long with sweet pulp around the seeds",
+      "lookalike": "Black locust has once-pinnate leaves with larger oval leaflets and only short paired spines"
+    }
+  },
+  "fact": {
+    "cs": "Anglický název honey locust („medový akát“) dostal podle nasládlé dřeně v luscích, které připomínají lusky rohovníku.",
+    "en": "The name honey locust comes from the sweet pulp in its pods, which resemble those of the carob or 'locust tree'."
   },
   "images": [
     {

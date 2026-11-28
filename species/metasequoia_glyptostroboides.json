@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q156800",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Měkké ploché jehlice 1–3 cm, vstřícně ve dvou řadách, na podzim rezavě hnědočervené a opadají",
+      "bark": "Červenohnědá a vláknitá, odlupuje se v páscích; pod každou větví tvoří kmen prohlubeň jako podpaží",
+      "fruit": "Drobné kulovité šišky 1,5–2,5 cm na dlouhých stopkách, šupiny vstřícně ve čtyřech řadách",
+      "lookalike": "Tisovec dvouřadý: jehlice střídavé, ne vstřícné, a z kořenů často vyrůstají kolenovité výběžky"
+    },
+    "en": {
+      "leaf": "Soft flat needles 1–3 cm, opposite in two rows, turning foxy red-brown before falling in autumn",
+      "bark": "Red-brown and fibrous, peeling in ribbons; the trunk forms an armpit-like hollow under each branch",
+      "fruit": "Small round cones 1.5–2.5 cm on long stalks, with scales in opposite pairs in four rows",
+      "lookalike": "Bald cypress has alternate, not opposite, needles and often grows knobbly root knees"
+    }
+  },
+  "fact": {
+    "cs": "Rod byl roku 1941 popsán podle zkamenělin jako vyhynulý. O pár let později se ve střední Číně našly živé stromy, proto je metasekvoje známou živoucí fosilií.",
+    "en": "The genus was described from fossils in 1941 as extinct. A few years later living trees were found in central China, making it a famous living fossil."
   },
   "images": [
     {

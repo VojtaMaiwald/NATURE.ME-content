@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q161511",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia",
@@ -18,6 +19,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Drobný, 2–4 cm, hluboce 3–7laločný, laloky rozevřené, někdy zaříznuté až k žilce",
+      "bark": "Matně hnědá s oranžovými podélnými prasklinami; větvičky s trny asi 1 cm",
+      "fruit": "Tmavě červené oválné malvičky asi 1 cm, uvnitř s jedinou peckou",
+      "lookalike": "Hloh obecný: list jen mělce laločnatý, plody se 2–3 peckami"
+    },
+    "en": {
+      "leaf": "Small, 2–4 cm, deeply 3–7-lobed, the lobes spreading, sometimes cut almost to the midrib",
+      "bark": "Dull brown with vertical orange cracks; twigs bear thorns about 1 cm long",
+      "fruit": "Oval dark red haws about 1 cm long, each with a single stone",
+      "lookalike": "Midland hawthorn has shallowly lobed leaves and haws with 2–3 stones"
+    }
+  },
+  "fact": {
+    "cs": "V Čechách se hloh dával na práh chlévů jako ochrana proti čarodějnicím. Jižní Slované zase věřili, že upíra probodne kůl z hlohového dřeva.",
+    "en": "In Bohemia, hawthorn was laid on the thresholds of cow houses to keep witches out, and South Slavs believed hawthorn stakes could impale vampires."
   },
   "images": [
     {

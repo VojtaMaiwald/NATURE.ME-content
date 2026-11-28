@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q218425",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Krátké tuhé čtyřhranné jehlice 6–15 mm, tmavě modrozelené",
+      "bark": "Tenká, šupinatá a šedohnědá",
+      "fruit": "Nejmenší šišky ze všech smrků, 1,5–4 cm, v hustých shlucích v horní části koruny, vydrží léta",
+      "lookalike": "Smrk sivý: šišky delší (2,5–7 cm) a letorosty lysé"
+    },
+    "en": {
+      "leaf": "Short stiff four-sided needles 6–15 mm, dark bluish green",
+      "bark": "Thin, scaly and greyish brown",
+      "fruit": "The smallest cones of any spruce, 1.5–4 cm, in dense clusters near the top, staying on for years",
+      "lookalike": "White spruce has longer cones (2.5–7 cm) and hairless shoots"
+    }
+  },
+  "fact": {
+    "cs": "Je oficiálním stromem kanadské provincie Newfoundland a Labrador, kde je také nejhojnějším stromem. Jméno mariana znamená „Panny Marie“.",
+    "en": "It is the official tree of Newfoundland and Labrador and that province's most abundant tree. The name mariana means \"of the Virgin Mary\"."
   },
   "images": [
     {

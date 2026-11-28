@@ -5,6 +5,7 @@
   "family": "Betulaceae",
   "wikidata": "Q76971",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitý, 5–10 cm, ostře dvojitě pilovitý, na rubu chlupatý na žilkách",
+      "bark": "Křídově bílá, odlupuje se v tenkých vodorovných pruzích a pod nimi je růžovooranžová",
+      "fruit": "Válcovité jehnědy 3–5 cm, visí a v zimě se rozpadají na drobné křídlaté nažky",
+      "lookalike": "Bříza bělokorá: převislé větvičky, kosočtverečný list a černě rozpukaná borka u báze"
+    },
+    "en": {
+      "leaf": "Oval leaves 5–10 cm with sharp double teeth, hairy on the veins beneath",
+      "bark": "Chalk-white, peeling in thin horizontal strips to show pinkish-orange inner bark",
+      "fruit": "Cylindrical catkins 3–5 cm, hanging and breaking up into tiny winged seeds",
+      "lookalike": "Silver birch has drooping twigs, diamond-shaped leaves and black, cracked bark at the base"
+    }
+  },
+  "fact": {
+    "cs": "Kůra je tak odolná vůči počasí, že po padlém kmeni často shnije dřevo a zůstane jen dutá trubka z kůry.",
+    "en": "Its bark is so weather-resistant that the wood of a fallen tree often rots away, leaving the hollow bark intact."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q146992",
   "leafType": "conifer",
+  "difficulty": 1,
   "regions": [
     "europe"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "European silver fir"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Ploché, měkké jehlice s vykrojenou špičkou a dvěma bílými proužky vespod",
+      "bark": "Hladká, světle šedá, ve stáří rozpraskaná do drobných šupin",
+      "fruit": "Vzpřímené šišky, rozpadají se na stromě, takže celé na zemi neleží",
+      "lookalike": "Smrk ztepilý: jehlice pichlavé a čtyřhranné, šišky visí a padají celé"
+    },
+    "en": {
+      "leaf": "Flat, soft needles with notched tips and two white bands underneath",
+      "bark": "Smooth pale grey, cracking into small plates on old trees",
+      "fruit": "Upright cones that fall apart on the tree, so they're never found whole",
+      "lookalike": "Norway spruce has prickly four-sided needles and hanging cones that fall whole"
+    }
+  },
+  "fact": {
+    "cs": "Jedle bělokorá byla vůbec prvním druhem stromu, který se zdobil o Vánocích. Později ji vytlačila jedle kavkazská a levnější smrk.",
+    "en": "Silver fir was the first species used as a Christmas tree, later largely replaced by Nordmann fir and the cheaper Norway spruce."
   },
   "images": [
     {

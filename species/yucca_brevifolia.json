@@ -5,6 +5,7 @@
   "family": "Asparagaceae",
   "wikidata": "Q1378081",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé, úzké listy 15–35 cm s ostrou špičkou, v hustých růžicích na koncích větví",
+      "bark": "Kmen pokrytý odumřelými listy, později šedý, rozpraskaný a korkovitý",
+      "fruit": "Polodužnaté zelenohnědé eliptické tobolky s mnoha plochými semeny",
+      "lookalike": "Dračinec dračí: širší, ploché a měkčí listy a hladký kmen, který roní červenou pryskyřici"
+    },
+    "en": {
+      "leaf": "Stiff, narrow, bayonet-like leaves 15–35 cm with sharp tips, in dense rosettes at branch ends",
+      "bark": "Trunk shaggy with dead leaves, later grey, cracked and corky",
+      "fruit": "Semi-fleshy, green-brown elliptical fruits containing many flat seeds",
+      "lookalike": "Canary Islands dragon tree has broader, flatter, softer leaves and a smooth trunk with red resin"
+    }
+  },
+  "fact": {
+    "cs": "Jméno Joshua tree jí prý dali mormonští osadníci v polovině 19. století, kterým připomínala Jozua při modlitbě. Přímý dobový doklad ale chybí.",
+    "en": "The name Joshua tree is said to come from Mormon settlers in the mid-19th century who saw in it Joshua praying, though no contemporary record confirms this."
   },
   "images": [
     {

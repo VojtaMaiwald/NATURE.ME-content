@@ -5,6 +5,7 @@
   "family": "Ulmaceae",
   "wikidata": "Q469382",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Střídavý, 7–20 cm, dvojitě pilovitý, s výrazně nesouměrnou bází",
+      "bark": "Šedá, hluboce rozbrázděná v ploché hřebínky, které se prolínají v síť",
+      "fruit": "Ploché oválné nažky asi 2 cm s brvitým okrajem, na dlouhých stopkách, zrají na jaře",
+      "lookalike": "Jilm sibiřský: listy jen 2–7 cm, jednoduše pilovité a s téměř souměrnou bází"
+    },
+    "en": {
+      "leaf": "Alternate leaves 7–20 cm with double-toothed margins and a strongly lopsided base",
+      "bark": "Grey, deeply furrowed into flat-topped, interlacing ridges",
+      "fruit": "Flat oval samaras about 2 cm with hairy fringes, on long stalks, ripening in spring",
+      "lookalike": "Siberian elm has small leaves 2–7 cm, singly toothed and nearly symmetrical at the base"
+    }
+  },
+  "fact": {
+    "cs": "Od 20. let 20. století jeho porosty ničí grafióza jilmů, houbová choroba šířená kůrovci. Je státním stromem Massachusetts a Severní Dakoty.",
+    "en": "Since the 1920s Dutch elm disease, a fungus spread by bark beetles, has devastated the American elm. It is the state tree of Massachusetts and North Dakota."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Elaeagnaceae",
   "wikidata": "Q157969",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Oleaster"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Úzce kopinatý, 4–9 cm, celokrajný, pokrytý stříbřitými šupinkami, hlavně na rubu",
+      "bark": "Tmavě hnědá, podélně rozpraskaná a odlupčivá; větve s trny 2–7 cm",
+      "fruit": "Žlutooranžové peckovice 1–1,7 cm se stříbřitými šupinkami, sladké a moučnaté",
+      "lookalike": "Olivovník evropský: listy kožovité, svrchu tmavě zelené, bez trnů, a plodem jsou olivy"
+    },
+    "en": {
+      "leaf": "Narrow lance-shaped leaves 4–9 cm, untoothed and covered in silvery scales, especially beneath",
+      "bark": "Dark brown, fissured and peeling in strips; branches carry thorns 2–7 cm long",
+      "fruit": "Yellow-orange drupes 1–1.7 cm covered in silvery scales, sweet and mealy",
+      "lookalike": "Olive has leathery leaves that are dark green above, no thorns, and olives as fruit"
+    }
+  },
+  "fact": {
+    "cs": "Anglický název „ruská oliva“ dostala pro podobnost s olivovníkem, i když s ním není příbuzná. V USA je invazní, protože prospívá i na chudých půdách.",
+    "en": "It is called Russian olive for its likeness to the olive, an unrelated tree. In the US it is invasive because it thrives on poor soil and outcompetes native plants."
   },
   "images": [
     {

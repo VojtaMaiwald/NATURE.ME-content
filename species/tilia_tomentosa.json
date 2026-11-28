@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q161382",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Silver linden"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Okrouhle srdčitý, hrubě pilovitý, svrchu tmavě zelený, vespod hustě bíle plstnatý",
+      "bark": "Šedá, dlouho hladká, později mělce síťovitě rozbrázděná",
+      "fruit": "Plstnaté oříšky 8–10 mm se slabými žebry, visí na stopce srostlé s listenem",
+      "lookalike": "Lípa velkolistá: list vespod zelený a jen pýřitý, nikdy stříbřitě bílý"
+    },
+    "en": {
+      "leaf": "Rounded heart-shaped leaves, coarsely toothed, dark green above, densely white-felted below",
+      "bark": "Grey, smooth for many years, later shallowly furrowed into a net pattern",
+      "fruit": "Downy, slightly ribbed nutlets 8–10 mm, hanging from a leafy bract",
+      "lookalike": "Large-leaved lime has leaves green and merely hairy beneath, never silvery white"
+    }
+  },
+  "fact": {
+    "cs": "Pod kvetoucími lípami stříbrnými leží často omámené včely. Nejde o jedovatý nektar, jak se traduje, ale o hlad: ve městech koncem léta chybějí jiné zdroje nektaru.",
+    "en": "Dazed bees are often found under flowering silver limes. Contrary to popular belief, the nectar is not toxic; the bees starve because late-summer cities offer little else."
   },
   "images": [
     {

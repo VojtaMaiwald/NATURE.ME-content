@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q840341",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Mountain ebony"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Okrouhlý list 10–20 cm, na špičce hluboce vykrojený do dvou laloků jako velbloudí kopyto",
+      "bark": "Šedohnědá a hladká, u starších stromů jemně podélně rozpukaná",
+      "fruit": "Plochý lusk 20–30 cm, při zrání se zkroutí do vývrtky a s hlasitým cvaknutím pukne",
+      "lookalike": "Zmarlika Jidášova: list je okrouhlý, ale nedělený, bez zářezu na špičce"
+    },
+    "en": {
+      "leaf": "Rounded leaves 10–20 cm, deeply cleft at the tip into two lobes like a camel’s hoof",
+      "bark": "Grey-brown and smooth, finely cracked lengthwise on older trees",
+      "fruit": "Flat pods 20–30 cm that twist into a corkscrew when ripe and burst open with a loud clack",
+      "lookalike": "Judas tree also has rounded leaves, but they are undivided with no notch at the tip"
+    }
+  },
+  "fact": {
+    "cs": "Uschlý lusk se na stromě stočí do vývrtky a nakonec s hlasitým cvaknutím pukne a rozmetá semena do okolí.",
+    "en": "The dried seedpod twists into a corkscrew on the tree and finally bursts open with a very audible clack, scattering its seeds."
   },
   "images": [
     {

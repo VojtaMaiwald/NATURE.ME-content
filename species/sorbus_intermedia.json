@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q27980",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "europe"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitý, 7–12 cm, na každé straně se 4–7 mělkými laloky, vespod šedobíle plstnatý",
+      "bark": "Šedá, dlouho hladká, ve stáří mělce rozpraskaná",
+      "fruit": "Oválné oranžově červené malvice asi 15 mm, moučnaté, zrají v polovině podzimu",
+      "lookalike": "Jeřáb muk: list jen zubatý, bez laloků, vespod sněhobílý"
+    },
+    "en": {
+      "leaf": "Oval, 7–12 cm, with 4–7 shallow lobes on each side, grey-white felted beneath",
+      "bark": "Grey, smooth for long, shallowly fissured with age",
+      "fruit": "Oval orange-red fruits about 15 mm long, dryish, ripening in mid-autumn",
+      "lookalike": "Common whitebeam has toothed but unlobed leaves, snow-white beneath"
+    }
+  },
+  "fact": {
+    "cs": "Je to trojitý kříženec jeřábu ptačího, jeřábu břeku a jeřábu muku nebo jeho blízkého příbuzného. Semena tvoří bez opylení, takže se rozmnožuje beze změn.",
+    "en": "It is a triple hybrid of rowan, wild service tree and common whitebeam or a close relative. It sets seed without fertilisation, so it breeds true."
   },
   "images": [
     {

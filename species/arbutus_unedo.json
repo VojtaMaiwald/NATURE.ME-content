@@ -5,6 +5,7 @@
   "family": "Ericaceae",
   "wikidata": "Q329046",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "africa"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Stálezelený, kožovitý, podobný vavřínu, svrchu lesklý, pilovitý; letorosty červenavé",
+      "bark": "Červenohnědá, tenká, odlupuje se v proužcích",
+      "fruit": "Kulaté červené bobule 15–20 mm s bradavičnatým povrchem, zrají rok, souběžně s květy",
+      "lookalike": "Planika Menziesova: vyšší strom s hladkou červenou kůrou, list většinou celokrajný"
+    },
+    "en": {
+      "leaf": "Evergreen, leathery and laurel-like, glossy above with a serrated edge; reddish twigs",
+      "bark": "Reddish brown and thin, peeling in shreds",
+      "fruit": "Round red berries 15–20 mm with a warty surface, ripening after a year alongside new flowers",
+      "lookalike": "Pacific madrone is a taller tree with smooth red peeling bark and mostly untoothed leaves"
+    }
+  },
+  "fact": {
+    "cs": "Planika je ve znaku Madridu spolu s medvědem. Socha medvěda, který pojídá její plody, stojí v centru města na náměstí Puerta del Sol.",
+    "en": "The strawberry tree appears with a bear on the coat of arms of Madrid, and a statue of a bear eating its fruit stands at the Puerta del Sol in the city centre."
   },
   "images": [
     {

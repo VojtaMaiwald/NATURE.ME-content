@@ -5,6 +5,7 @@
   "family": "Betulaceae",
   "wikidata": "Q1543689",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "europe"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Srdčitý až okrouhlý, 5–12 cm, jemně pilovitý, sytě lesklý, vydrží až do prosince",
+      "bark": "Hladká šedohnědá kůra, ve stáří jen mělce rozpraskaná",
+      "fruit": "Vejcovité dřevnaté šištice 2–3 cm dlouhé, zprvu zelené, později tmavě hnědé",
+      "lookalike": "Olše lepkavá: list na špičce tupý až vykrojený, matný, šištice menší"
+    },
+    "en": {
+      "leaf": "Heart-shaped to rounded, 5–12 cm, finely toothed and glossy, kept until December",
+      "bark": "Smooth greyish brown bark, only shallowly cracked with age",
+      "fruit": "Egg-shaped woody cones 2–3 cm long, green turning dark brown",
+      "lookalike": "Black alder has blunt or notched, dull leaves and smaller cones"
+    }
+  },
+  "fact": {
+    "cs": "Listy drží na stromě od dubna až do prosince a opadávají zelené, bez podzimního zbarvení.",
+    "en": "It stays in leaf from April until December, and its leaves fall while still green, without changing colour."
   },
   "images": [
     {

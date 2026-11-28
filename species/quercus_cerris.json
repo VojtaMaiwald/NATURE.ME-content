@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q157277",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lesklý a tuhý, s 6–12 trojúhelníkovitými špičatými laloky na každé straně",
+      "bark": "Tmavě šedá, hluboce rozbrázděná borka, v puklinách u báze často oranžová",
+      "fruit": "Velké žaludy v číšce hustě porostlé dlouhými měkkými štětinami, zrají druhým rokem",
+      "lookalike": "Dub letní: laloky listu zaoblené, číška žaludu hladká, bez štětin"
+    },
+    "en": {
+      "leaf": "Glossy, stiff leaves with 6–12 triangular, pointed lobes on each side",
+      "bark": "Dark grey and deeply furrowed, the fissures often streaked orange near the base",
+      "fruit": "Large acorns in cups covered with long, soft, mossy bristles, ripening in their second year",
+      "lookalike": "English oak has rounded leaf lobes and smooth acorn cups without bristles"
+    }
+  },
+  "fact": {
+    "cs": "Některé žlabatky potřebují ke svému vývoji dub cer i dub letní. Když cer zdomácněl v severozápadní Evropě, přibyly tam i nové druhy žlabatek.",
+    "en": "Some gall wasps need both Turkey oak and English oak to complete their life cycle, so when Turkey oak spread into north-western Europe, new gall wasps followed."
   },
   "images": [
     {

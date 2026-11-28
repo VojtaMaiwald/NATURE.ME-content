@@ -5,6 +5,7 @@
   "family": "Myrtaceae",
   "wikidata": "Q1542486",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Kopinatý až srpovitý list 9–23 cm, lesklý zelený na obou stranách, s načervenalým řapíkem",
+      "bark": "Nahoře hladká, krémová až šedá; spodních 5–20 m kmene kryje drsná vláknitá „punčocha“",
+      "fruit": "Drobné pohárkovité až kuželovité tobolky 5–8 mm ve skupinách po 9–15",
+      "lookalike": "Blahovičník kulatoplodý: plody jsou velké, 2–3 cm a jednotlivé, mladé listy modrobílé"
+    },
+    "en": {
+      "leaf": "Lance-shaped to sickle-shaped leaves 9–23 cm, glossy green on both sides, with a reddish stalk",
+      "bark": "Smooth, cream to grey above, with a rough, fibrous “stocking” over the lowest 5–20 m of trunk",
+      "fruit": "Small cup-shaped to conical capsules 5–8 mm in groups of 9–15",
+      "lookalike": "Tasmanian blue gum has large single fruits 2–3 cm and bluish-white young leaves"
+    }
+  },
+  "fact": {
+    "cs": "Je nejvyšší kvetoucí rostlinou na světě. Nejvyšší změřený žijící exemplář jménem Centurion na Tasmánii měří 100 m.",
+    "en": "It is the tallest of all flowering plants. The tallest measured living specimen, named Centurion, stands 100 m tall in Tasmania."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q161360",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Šupinovité listy 3–5 mm v jemných plochých vějířích, vespod s úzkými bílými kresbami, rozemnuté voní po petrželi",
+      "bark": "Stříbřitě hnědá, podélně rozbrázděná, u paty starých stromů silná 15–25 cm",
+      "fruit": "Kulovité šištice 7–14 mm se 6–10 šupinami, zprvu zelené, začátkem podzimu hnědnou",
+      "lookalike": "Cypřišek tupolistý: šupiny na konci tupé a větvičky nevoní po petrželi"
+    },
+    "en": {
+      "leaf": "Scale leaves 3–5 mm in lacy flat sprays with narrow white marks beneath, smelling of parsley when crushed",
+      "bark": "Silvery brown and vertically furrowed, 15–25 cm thick at the base of old trees",
+      "fruit": "Round cones 7–14 mm with 6–10 scales, green at first, turning brown in early autumn",
+      "lookalike": "Hinoki cypress has blunt-tipped scales and lacks the parsley smell"
+    }
+  },
+  "fact": {
+    "cs": "Do pěstování se dostal roku 1854 díky sběračům edinburské školky Charlese Lawsona, po kterém nese jméno. Dnes má několik set kultivarů.",
+    "en": "It was introduced into cultivation in 1854 by collectors for Charles Lawson's Edinburgh nursery, after whom it is named. Several hundred cultivars now exist."
   },
   "images": [
     {

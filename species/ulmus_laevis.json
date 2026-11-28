@@ -5,6 +5,7 @@
   "family": "Ulmaceae",
   "wikidata": "Q147492",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Fluttering elm"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tenký, skoro průsvitný, s výrazně nesouměrnou bází; žilky se k okraji nevětví",
+      "bark": "Zprvu hladká, pak se odlupuje v šedých šupinách; staré kmeny mají vysoké kořenové náběhy",
+      "fruit": "Nažky s brvitým okrajem křídla visí na dlouhých, asi 2 cm stopkách",
+      "lookalike": "Jilm habrolistý: plody na krátkých stopkách s lysým křídlem, list hladký a lesklý"
+    },
+    "en": {
+      "leaf": "Thin, almost translucent leaves with a strongly lopsided base; veins run to the edge unbranched",
+      "bark": "Smooth at first, then flaking in grey scales; old trunks have tall buttresses at the base",
+      "fruit": "Winged seeds with a fringed, hairy edge, hanging on long stalks of about 2 cm",
+      "lookalike": "Field elm has short-stalked fruit with hairless wings and smooth, glossy leaves"
+    }
+  },
+  "fact": {
+    "cs": "Jeden ze dvou největších známých vazů Evropy roste v polském Komorówě a říká se mu Zaklínač. Jeho kmen měl v roce 2011 průměr 2,96 m.",
+    "en": "One of the two largest European white elms grows at Komorów in Poland and is known as the Witcher. Its trunk measured 2.96 m across in 2011."
   },
   "images": [
     {

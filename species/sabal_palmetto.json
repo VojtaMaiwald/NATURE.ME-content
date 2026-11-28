@@ -5,6 +5,7 @@
   "family": "Arecaceae",
   "wikidata": "Q1088471",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vějířovité listy s výraznou střední žilkou, prohnuté, s vlákny mezi segmenty",
+      "bark": "Kmen pokrytý křížícími se zbytky řapíků („botami“), u starých palem hladký a šedý",
+      "fruit": "Černé kulovité peckovice asi 1,3 cm ve velkých latách přesahujících listy",
+      "lookalike": "Washingtonie vláknitá: pravé vějíře bez střední žilky a řapíky s ostny"
+    },
+    "en": {
+      "leaf": "Fan leaves with a distinct midrib, strongly curved, with threads between the segments",
+      "bark": "Trunk covered in crisscrossing old leaf bases ('boots'), smooth and grey on older palms",
+      "fruit": "Black drupes about 1.3 cm long in large clusters reaching beyond the leaves",
+      "lookalike": "California fan palm has true fan leaves without a midrib and spiny leaf stalks"
+    }
+  },
+  "fact": {
+    "cs": "Anglický název „zelná palma“ dostala podle jedlého vrcholového pupenu s rašícími listy, který chutná podobně jako srdíčko zelí nebo artyčoku.",
+    "en": "It is called the cabbage palm after its growing heart of new fronds, which is eaten as a vegetable and tastes like the heart of a cabbage or artichoke."
   },
   "images": [
     {

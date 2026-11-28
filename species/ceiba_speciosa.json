@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q1031120",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "south_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlanitě složený list s 5–7 dlouhými, jemně pilovitými lístky",
+      "bark": "U mladých stromů zelená, ve stáří šedá, posetá velkými ostrými kuželovitými ostny; kmen lahvovitý",
+      "fruit": "Hruškovité zelené tobolky kolem 15 cm, po puknutí plné hedvábného bílého chmýří",
+      "lookalike": "Vlnovec pětimužný: kmen je rovný s deskovitými kořenovými náběhy, květy drobné a bělavé"
+    },
+    "en": {
+      "leaf": "Palmate leaves with 5–7 long, finely toothed leaflets",
+      "bark": "Green on young trees, grey with age, studded with large sharp conical prickles; bottle-shaped trunk",
+      "fruit": "Pear-shaped green capsules about 15 cm that split to release silky white fluff",
+      "lookalike": "Kapok tree has a straight trunk with plank buttresses and small whitish flowers"
+    }
+  },
+  "fact": {
+    "cs": "Mladý kmen je zelený od chlorofylu, takže strom může fotosyntetizovat i bez listů. Španělsky se mu říká palo borracho, „opilá hůl“.",
+    "en": "Its young trunk is green with chlorophyll, so it can photosynthesise even when leafless. In Spanish it is called palo borracho, “drunken stick”."
   },
   "images": [
     {

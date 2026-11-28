@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q145954",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia",
@@ -20,6 +21,24 @@
     "en": [
       "Austrian pine"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jehlice po dvou, 10–18 cm, tuhé, tmavě zelené a pichlavé, hustě nahloučené",
+      "bark": "Šedá až žlutohnědá, ve stáří tmavá, hluboce rozpraskaná do šupinatých plátů",
+      "fruit": "Vejčité šišky 5–10 cm, lesklé žlutohnědé, přisedlé, odstávají vodorovně od větve",
+      "lookalike": "Borovice lesní: jehlice jsou kratší, 4–7 cm, modrozelené, a kůra v horní části kmene oranžová"
+    },
+    "en": {
+      "leaf": "Needles in pairs, 10–18 cm, stiff, dark green and sharp, densely crowded",
+      "bark": "Grey to yellow-brown, dark with age, deeply split into scaly plates",
+      "fruit": "Egg-shaped cones 5–10 cm, glossy yellow-brown, stalkless, held out horizontally",
+      "lookalike": "Scots pine has shorter, blue-green needles 4–7 cm and orange bark on the upper trunk"
+    }
+  },
+  "fact": {
+    "cs": "Nejstarší známá borovice černá roste v okrese Banaz v turecké provincii Uşak. Je stará odhadem 1000 let a obvod jejího kmene měří 9,6 m.",
+    "en": "The world’s oldest black pine, in the Banaz district of Uşak, Turkey, is estimated to be 1,000 years old, with a trunk 9.6 m round."
   },
   "images": [
     {

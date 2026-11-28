@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q61105",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé jehlice do 3,5 cm, na zkrácených výhonech v hustých svazečcích po 15–35, zelené až sivé",
+      "bark": "Tmavě šedá až černohnědá, hrubá a šupinatá, s hlubokými příčnými trhlinami",
+      "fruit": "Vzpřímené soudkovité šišky 8–12 cm, šedohnědé, rozpadají se na stromě a zůstane jen vřeteno",
+      "lookalike": "Cedr atlaský: konce větví a vrchol stromu míří vzhůru, větve netvoří plochá vodorovná patra"
+    },
+    "en": {
+      "leaf": "Stiff needles up to 3.5 cm, in dense tufts of 15–35 on short shoots, green to blue-grey",
+      "bark": "Dark grey to blackish-brown, rough and scaly, with deep horizontal fissures",
+      "fruit": "Upright barrel-shaped cones 8–12 cm, grey-brown, breaking up on the tree to leave a bare spike",
+      "lookalike": "Atlas cedar has upswept branch tips and leader instead of flat, level tiers of branches"
+    }
+  },
+  "fact": {
+    "cs": "Je národním symbolem Libanonu a najdeme ho na jeho vlajce i státním znaku. Už staří Féničané z jeho dřeva stavěli lodě.",
+    "en": "It is the national emblem of Lebanon and appears on its flag and coat of arms. The ancient Phoenicians built ships from its wood."
   },
   "images": [
     {

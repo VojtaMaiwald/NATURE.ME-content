@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q146281",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitý, 4–10 cm, jemně vroubkovaný, lesklý, na dlouhém řapíku",
+      "bark": "Tmavě šedohnědá, rozpraskaná do drobných čtvercových destiček",
+      "fruit": "Velké hruškovité plody, zelené až žluté, často s červeným líčkem",
+      "lookalike": "Jabloň domácí: borka se odlupuje v šupinách, list vespod plstnatý, plody kulaté"
+    },
+    "en": {
+      "leaf": "Oval, 4–10 cm, finely toothed, glossy, on a long stalk",
+      "bark": "Dark grey-brown, cracked into small square plates",
+      "fruit": "Large pear-shaped fruit, green to yellow, often with a red blush",
+      "lookalike": "Apple tree has flaking bark, leaves downy beneath and round fruit"
+    }
+  },
+  "fact": {
+    "cs": "Téměř všechny hrušky v obchodech patří jen k asi 20–25 evropským odrůdám. Nejrozšířenější na světě je odrůda 'Williamsova' (Bartlett).",
+    "en": "Only about 20–25 European cultivars make up virtually all the pears sold. 'Bartlett' (Williams) is the most common pear cultivar in the world."
   },
   "images": [
     {

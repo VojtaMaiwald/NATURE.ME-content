@@ -5,6 +5,7 @@
   "family": "Ulmaceae",
   "wikidata": "Q147498",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Scots elm"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velký, drsný, dvojitě pilovitý, s nesouměrnou bází; špička často trojhrotá",
+      "bark": "Mladá hladká a šedá, ve stáří šedohnědá s mělkými podélnými brázdami",
+      "fruit": "Okrouhlé křídlaté nažky se semenem uprostřed, zrají už v květnu a červnu",
+      "lookalike": "Habr obecný: menší list s hladkým povrchem a souměrnou bází"
+    },
+    "en": {
+      "leaf": "Large, rough, double-toothed, lopsided at the base; tip often three-pointed",
+      "bark": "Smooth and grey when young, later grey-brown with shallow ridges",
+      "fruit": "Round papery winged seeds with the seed in the centre, ripe by early summer",
+      "lookalike": "Hornbeam leaves are smaller, smooth and even at the base"
+    }
+  },
+  "fact": {
+    "cs": "Anglické jméno wych elm pochází ze staroanglického slova wice, které znamenalo ohebný, pružný.",
+    "en": "The 'wych' in its English name comes from the Old English wice, meaning pliant or supple."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q757123",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "oceania"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Mimosa"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jemný dvakrát zpeřený list, stříbřitě modrošedý, se 6–30 páry jařem a drobnými lístky do 5 mm",
+      "bark": "Hladká, šedá až tmavě hnědá, ve stáří hluboce zvrásněná",
+      "fruit": "Ploché, mírně zaškrcené modrofialové lusky s bílým ojíněním; kvete koncem zimy žlutými kuličkami",
+      "lookalike": "Albízie růžová: listy jsou zelené, ne stříbřité, a kvete v létě růžovými štětičkami"
+    },
+    "en": {
+      "leaf": "Feathery, twice-pinnate silvery blue-grey leaves with 6–30 pairs of side stalks and tiny leaflets",
+      "bark": "Smooth, grey to dark brown, deeply corrugated when old",
+      "fruit": "Flat, slightly pinched bluish-purple pods with a white bloom; yellow pompom flowers in late winter",
+      "lookalike": "Persian silk tree has green, not silvery, leaves and pink brush-like flowers in summer"
+    }
+  },
+  "fact": {
+    "cs": "Květináři ji prodávají pod jménem „mimóza“. V Itálii, Albánii, Rusku a Gruzii se jeho květy často dávají ženám na Mezinárodní den žen.",
+    "en": "Florists sell it as “mimosa”. In Italy, Albania, Russia and Georgia its flowers are often given to women on International Women’s Day."
   },
   "images": [
     {

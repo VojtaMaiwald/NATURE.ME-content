@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q158746",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia"
@@ -22,6 +23,24 @@
       "Small-leaved linden",
       "Littleleaf linden"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Malý, srdčitý, vespod sivý s rezavými chomáčky chlupů v úžlabí žilek",
+      "bark": "Šedá, ve stáří podélně rozbrázděná borka",
+      "fruit": "Drobné kulovité oříšky bez výrazných žeber, visí na stopce s listenem",
+      "lookalike": "Lípa velkolistá: větší list, vespod chlupatý, s bělavými chomáčky"
+    },
+    "en": {
+      "leaf": "Small heart-shaped leaves, bluish below with rusty tufts in the vein angles",
+      "bark": "Grey, becoming fissured into vertical ridges with age",
+      "fruit": "Small, round, crushable nuts without ribs, hanging below a leafy wing",
+      "lookalike": "Large-leaved lime has bigger, downy leaves with white tufts and ribbed nuts"
+    }
+  },
+  "fact": {
+    "cs": "Lípa srdčitá je národním stromem České republiky i Slovenska a jedním ze dvou národních stromů Lotyšska.",
+    "en": "Small-leaved lime is the national tree of the Czech Republic and Slovakia, and one of the two national trees of Latvia."
   },
   "images": [
     {

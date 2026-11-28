@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q163779",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlanitě složený z pěti velkých zubatých lístků, tmavě zelených, často zvrásněných",
+      "bark": "Šedohnědá, často znetvořená rakovinnými boulemi a prasklinami",
+      "fruit": "Po růžově červených květech kožovité tobolky asi 4 cm, téměř bez ostnů",
+      "lookalike": "Jírovec maďal: květy bílé, tobolky hustě ostnité, list hladší"
+    },
+    "en": {
+      "leaf": "Palmate, with five large toothed leaflets, dark green and often wrinkled",
+      "bark": "Grey-brown, often disfigured by canker swellings and cracks",
+      "fruit": "After pinkish red flowers, leathery capsules about 4 cm with few or no spines",
+      "lookalike": "Horse chestnut has white flowers, spiny husks and smoother leaves"
+    }
+  },
+  "fact": {
+    "cs": "Je to kříženec jírovce maďalu a amerického jírovce pávie, vzniklý kolem roku 1818 v Německu. Díky zdvojeným chromozomům je plodný a ze semen vyrůstá stejný strom.",
+    "en": "It is a hybrid of horse chestnut and the American red buckeye that arose in Germany around 1818. Its doubled chromosomes make it fertile, and its seeds breed true."
   },
   "images": [
     {

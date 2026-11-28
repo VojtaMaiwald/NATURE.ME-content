@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q156944",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Sycamore"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Pětilaločný, hrubě tupě pilovitý, vespod šedozelený; bez mléčné šťávy",
+      "bark": "Šedá, ve stáří se odlupuje v plochých šupinách",
+      "fruit": "Dvojnažky s křídly svírajícími zhruba pravý úhel",
+      "lookalike": "Javor mléč: laloky s dlouhými špičatými zuby, řapík roní mléko"
+    },
+    "en": {
+      "leaf": "Five-lobed with coarse, blunt teeth and a paler underside; no milky sap",
+      "bark": "Grey, flaking in irregular plates with age",
+      "fruit": "Paired winged keys held at roughly a right angle",
+      "lookalike": "Norway maple has sharply pointed lobes and milky sap in the leaf stalk"
+    }
+  },
+  "fact": {
+    "cs": "Jméno pseudoplatanus znamená „nepravý platan“, protože listy a borka připomínají platan. Oba rody jsou si však příbuzné jen vzdáleně.",
+    "en": "The name pseudoplatanus means 'false plane', as its leaves and bark resemble those of plane trees, although the two are only distantly related."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Araucariaceae",
   "wikidata": "Q1394414",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Mladé listy šídlovité 1–2 cm, na starých stromech šupinovité a zahnuté dovnitř, v chomáčcích na koncích větví",
+      "bark": "Hrubá, praská v příčných pásech jako obruče a snadno se odlupuje",
+      "fruit": "Vejcovité šišky 8–10 cm, dozrávají asi 18 měsíců a rozpadají se na jedlá oříškovitá semena",
+      "lookalike": "Blahočet ztepilý: koruna hustá a pravidelná, větve v patrech po pěti"
+    },
+    "en": {
+      "leaf": "Awl-shaped leaves 1–2 cm on young trees, incurved scale-like leaves on old ones, tufted at the branch ends",
+      "bark": "Rough, splitting into horizontal hoop-like bands and peeling easily",
+      "fruit": "Egg-shaped cones 8–10 cm, maturing in about 18 months and breaking up to release edible nut-like seeds",
+      "lookalike": "Norfolk Island pine has a dense, regular crown with branches in tiers of five"
+    }
+  },
+  "fact": {
+    "cs": "Dožívá se až 450 let a dorůstá výšky 60 m. Jeho kvalitní dřevo je zvlášť důležité pro výrobu překližky.",
+    "en": "It can live up to 450 years and grow 60 metres tall. Its high-quality timber is particularly important to the plywood industry."
   },
   "images": [
     {

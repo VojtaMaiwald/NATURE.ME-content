@@ -5,6 +5,7 @@
   "family": "Nothofagaceae",
   "wikidata": "Q571422",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "south_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Ñire"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Drobný list 2–4,5 cm, vejčitý až trojúhelníkový, zvlněný, jemně nepravidelně zubatý, lepkavě voní",
+      "bark": "Šedohnědá a šupinatá; kmen štíhlý, často pokroucený, strom roste i jako keř",
+      "fruit": "Drobná vonná tobolka asi 6 mm, pukající čtyřmi chlopněmi, se třemi malými oříšky",
+      "lookalike": "Bříza bělokorá: má bílou kůru a delší listy s dvojitě pilovitým okrajem a protaženou špičkou"
+    },
+    "en": {
+      "leaf": "Small leaves 2–4.5 cm, oval to triangular, crinkly, finely irregularly toothed, sticky and fragrant",
+      "bark": "Grey-brown and scaly; a slender trunk, often twisted, sometimes growing as a shrub",
+      "fruit": "A tiny fragrant capsule about 6 mm opening in four parts, holding three small nuts",
+      "lookalike": "Silver birch has white bark and longer, double-toothed leaves with a drawn-out tip"
+    }
+  },
+  "fact": {
+    "cs": "Díky výskytu na ostrově Hoste byl dlouho považován za nejjižnější strom na Zemi. V roce 2019 se ale ukázalo, že pabuk N. betuloides roste ještě o kousek jižněji.",
+    "en": "Its presence on Hoste Island once made it the southernmost tree on Earth, but in 2019 Nothofagus betuloides was found growing slightly further south."
   },
   "images": [
     {

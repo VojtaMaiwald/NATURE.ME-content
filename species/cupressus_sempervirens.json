@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q147513",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia",
@@ -20,6 +21,24 @@
     "en": [
       "Mediterranean cypress"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Drobné šupinovité listy 2–5 mm na oblých, nezploštělých větvičkách, v hustých tmavozelených snítkách",
+      "bark": "Tenká, šedohnědá, mělce podélně rozbrázděná do vláknitých pruhů",
+      "fruit": "Vejcovité šištice 25–40 mm s 10–14 štítky, zprvu zelené, za necelé dva roky hnědnou",
+      "lookalike": "Cypřiš velkoplodý: koruna široce rozložitá a rozemnuté listy voní po citronu"
+    },
+    "en": {
+      "leaf": "Tiny scale leaves 2–5 mm on rounded, not flattened, shoots, in dense dark green sprays",
+      "bark": "Thin and grey-brown, shallowly furrowed into fibrous vertical strips",
+      "fruit": "Oval cones 25–40 mm with 10–14 shield-like scales, green at first, brown after about two years",
+      "lookalike": "Monterey cypress has a broad spreading crown and lemon-scented foliage when crushed"
+    }
+  },
+  "fact": {
+    "cs": "Nejstarším žijícím cypřišem je možná Sarv-e-Abarkuh v Íránu. Jeho stáří se odhaduje zhruba na 4 000 let, přesně ale určeno není.",
+    "en": "The oldest living cypress may be the Sarv-e-Abarkuh in Iran, estimated at about 4,000 years old, though its exact age has not been determined."
   },
   "images": [
     {

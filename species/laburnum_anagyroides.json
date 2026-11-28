@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q147939",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Golden chain"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Trojčetný, s dlouhým řapíkem; vejčité lístky svrchu lysé, vespod chlupaté",
+      "bark": "Hladká, olivově zelená až hnědá; mladé větvičky převislé a chlupaté",
+      "fruit": "Ploché chlupaté lusky s černými jedovatými semeny, po visutých žlutých hroznech",
+      "lookalike": "Trnovník akát: list lichozpeřený s mnoha lístky, květy bílé, u listů párové trny"
+    },
+    "en": {
+      "leaf": "Trifoliate on a long stalk; oval leaflets smooth above and hairy beneath",
+      "bark": "Smooth, olive-green to brown; young twigs drooping and hairy",
+      "fruit": "Flat, hairy pods with poisonous black seeds, after hanging chains of yellow flowers",
+      "lookalike": "Black locust has pinnate leaves with many leaflets, white flowers and paired spines"
+    }
+  },
+  "fact": {
+    "cs": "Štědřenec inspiroval J. R. R. Tolkiena k Laurelin, jednomu ze dvou bájných stromů ze Silmarillionu.",
+    "en": "Laburnum inspired J. R. R. Tolkien's Laurelin, one of the two mythological trees in The Silmarillion."
   },
   "images": [
     {

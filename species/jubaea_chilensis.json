@@ -5,6 +5,7 @@
   "family": "Arecaceae",
   "wikidata": "Q290967",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "south_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Šedozelené zpeřené listy s mnoha tuhými lístky, řapíky bez trnů",
+      "bark": "Velmi tlustý šedý kmen, hladký, uprostřed často silnější než u báze",
+      "fruit": "Žluté vejčité plody s kulatým jedlým semenem zvaným coquito",
+      "lookalike": "Datlovník kanárský: kmen se vzorem jizev po listech, listy sytě zelené, u báze s trny"
+    },
+    "en": {
+      "leaf": "Grey-green pinnate leaves with many stiff leaflets and unarmed stalks",
+      "bark": "Very thick grey trunk, smooth and often fatter in the middle than at the base",
+      "fruit": "Yellow egg-shaped fruits holding a round edible seed, the coquito nut",
+      "lookalike": "Canary Island date palm has a trunk patterned with leaf scars and deep green, spiny-based leaves"
+    }
+  },
+  "fact": {
+    "cs": "Z mízy se vyrábí palmový sirup a víno, ale na rozdíl od jiných palem se kvůli tomu musí celý strom pokácet. Dnes to omezuje zákonná ochrana.",
+    "en": "Its sap makes palm wine and syrup, but unlike other palms the whole tree must be felled to get it, which is now restricted by law."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q158301",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Hluboce pětilaločný s úzkými ostrými zálivy, 8–16 cm, rub stříbřitě bělavý",
+      "bark": "Na mladých kmenech hladká stříbrošedá, ve stáří šedá a šupinatě odlupčivá",
+      "fruit": "Velké dvojnažky s křídly 3–5 cm, široce rozevřené, zrají už začátkem léta",
+      "lookalike": "Javor červený: listy jen mělce laločnaté s mělkými zálivy a s červenými řapíky"
+    },
+    "en": {
+      "leaf": "Deeply five-lobed leaves 8–16 cm with narrow, sharp notches and silvery-white undersides",
+      "bark": "Smooth and silver-grey when young, grey and shaggy with peeling strips on old trunks",
+      "fruit": "Large paired samaras with 3–5 cm wings, widely spread, ripening in early summer",
+      "lookalike": "Red maple has shallower lobes and notches and red leaf stalks"
+    }
+  },
+  "fact": {
+    "cs": "Po druhé světové válce se hojně sázel v amerických městech místo jilmů zničených grafiózou. Jeho rychlý růst ale dává křehké dřevo, které často lámou bouře.",
+    "en": "After World War II it was widely planted in American suburbs to replace the blighted American elm, but its fast growth makes brittle wood that storms often break."
   },
   "images": [
     {

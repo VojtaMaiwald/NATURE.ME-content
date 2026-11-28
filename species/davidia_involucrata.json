@@ -5,6 +5,7 @@
   "family": "Nyssaceae",
   "wikidata": "Q334697",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Handkerchief tree"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Srdčitě vejčitý, 10–20 cm dlouhý, ostře zubatý, podobný lipovému, ale se souměrnou bází",
+      "bark": "Šedohnědá, v mládí hladká, ve stáří se odlupuje v nepravidelných šupinách",
+      "fruit": "Tvrdý ořech v zelené slupce, asi 4 cm, visí na dlouhé stopce až do zimy",
+      "lookalike": "Lípa srdčitá: list má nesouměrnou bázi a plody jsou drobné kulaté oříšky na křídlatém listenu"
+    },
+    "en": {
+      "leaf": "Heart-shaped, 10–20 cm long, sharply toothed, like a lime leaf but with a symmetrical base",
+      "bark": "Grey-brown, smooth when young, flaking off in irregular scales with age",
+      "fruit": "A hard nut in a green husk about 4 cm long, hanging on a long stalk into winter",
+      "lookalike": "Small-leaved lime has a lop-sided leaf base and tiny round nutlets on a wing-like bract"
+    }
+  },
+  "fact": {
+    "cs": "V květnu pod větvemi visí páry velkých bílých listenů, 12–25 cm dlouhých. Ve větru se třepetají jako holubice nebo kapesníky, odtud anglická jména dove tree a handkerchief tree.",
+    "en": "In late spring pairs of large white bracts, 12–25 cm long, hang beneath the branches. Fluttering in the wind like doves or handkerchiefs, they give the tree its English names."
   },
   "images": [
     {

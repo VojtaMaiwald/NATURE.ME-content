@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q214733",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vstřícný, dlanitě pětilaločný, až 20 cm, s několika velkými zuby a zaoblenými zálivy",
+      "bark": "Šedohnědá, ve stáří rozpraskaná v dlouhé nepravidelné pláty s odstávajícími okraji",
+      "fruit": "Dvojnažky s křídly svírajícími úzký úhel, téměř rovnoběžnými; zrají na podzim",
+      "lookalike": "Javor mléč: utržený řapík roní bílé mléko a křídla nažek jsou rozevřená do široka"
+    },
+    "en": {
+      "leaf": "Opposite, five-lobed palmate leaves up to 20 cm, with a few large teeth and rounded notches",
+      "bark": "Grey-brown, breaking with age into long, irregular plates that curl out at the edges",
+      "fruit": "Paired samaras with almost parallel wings, ripening in autumn",
+      "lookalike": "Norway maple oozes milky sap from a broken leaf stalk and has widely spread samara wings"
+    }
+  },
+  "fact": {
+    "cs": "Je hlavním zdrojem javorového sirupu: ze čtyřiceti dílů mízy se svaří jediný díl sirupu. Jeho stylizovaný list je na kanadské vlajce.",
+    "en": "It is the main source of maple syrup: forty gallons of sap boil down to one gallon of syrup. A stylised sugar maple leaf appears on the flag of Canada."
   },
   "images": [
     {

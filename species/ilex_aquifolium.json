@@ -5,6 +5,7 @@
   "family": "Aquifoliaceae",
   "wikidata": "Q192190",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia",
@@ -18,6 +19,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Stálezelený, kožovitý, tmavě lesklý, s ostnitými zuby; na starých stromech nahoře celokrajný",
+      "bark": "Hladká a stříbřitě šedá, ve stáří jemně rozpraskaná",
+      "fruit": "Jasně červené kulaté bobule jen na samičích rostlinách, vydrží přes zimu",
+      "lookalike": "Dub cesmínovitý: ostnité listy jen u mladých stromů, vespod šedě plstnaté, plodí žaludy"
+    },
+    "en": {
+      "leaf": "Evergreen, leathery and glossy, with spiny teeth; often smooth-edged high on old trees",
+      "bark": "Smooth and silver-grey, developing small fissures with age",
+      "fruit": "Bright red round berries, only on female plants, lasting through winter",
+      "lookalike": "Holm oak has spiny leaves only when young, grey-felted beneath, and bears acorns"
+    }
+  },
+  "fact": {
+    "cs": "S Vánoci je cesmína spojena odedávna, předtím ji Římané používali o svátcích Saturnálií. Červené bobule nesou jen samičí rostliny.",
+    "en": "Holly has long been linked with Christmas, and before that with the Roman festival of Saturnalia. Only female plants bear the red berries."
   },
   "images": [
     {

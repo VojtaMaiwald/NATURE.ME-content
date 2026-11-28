@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q311325",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "africa"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlanitě složený list s 9–11 modrozelenými lístky, hustě pokrytými hvězdovitými chloupky",
+      "bark": "Hladká, červenošedá; kmen rovný a válcovitý jako sloup, až 3 m v průměru",
+      "fruit": "Velký vejčitý plod s tvrdou skořápkou porostlou rezavě hnědými chloupky",
+      "lookalike": "Baobab prstnatý: kmen je soudkovitý a mohutné větve začínají níž, listy mají 5–7 lístků"
+    },
+    "en": {
+      "leaf": "Palmate leaves with 9–11 bluish-green leaflets densely covered in star-shaped hairs",
+      "bark": "Smooth, reddish-grey; the trunk is straight and cylindrical like a column, up to 3 m across",
+      "fruit": "Large egg-shaped fruit with a hard shell covered in dense reddish-brown hairs",
+      "lookalike": "African baobab has a barrel-shaped trunk, massive branches starting lower and 5–7 leaflets"
+    }
+  },
+  "fact": {
+    "cs": "Je to strom slavné Aleje baobabů na Madagaskaru. Místní mu říkají renala, „matka lesa“.",
+    "en": "This is the tree of the famous Avenue of the Baobabs in Madagascar. Its local name renala means “mother of the forest”."
   },
   "images": [
     {

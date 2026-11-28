@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q146025",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Colorado spruce"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé čtyřhranné jehlice 1,6–3 cm, ostře pichlavé, často sivě modré, trčí kolem větvičky a stáčejí se vzhůru",
+      "bark": "Šedohnědá a šupinatá s nádechem skořicové červeně, u starých stromů hluboce rozbrázděná",
+      "fruit": "Visící válcovité šišky 6–11 cm s tenkými, zvlněnými, na okraji roztřepenými šupinami",
+      "lookalike": "Smrk sivý: jehlice kratší a měkčí, nepíchají a rozemnuté nepříjemně páchnou"
+    },
+    "en": {
+      "leaf": "Stiff four-sided needles 1.6–3 cm, sharply prickly, often silvery blue, radiating round the shoot and curving up",
+      "bark": "Grey-brown and scaly with a cinnamon-red tinge, deeply furrowed on old trees",
+      "fruit": "Hanging cylindrical cones 6–11 cm with thin, papery, wavy scales ragged at the tips",
+      "lookalike": "White spruce has shorter, softer, non-prickly needles with a skunky smell when crushed"
+    }
+  },
+  "fact": {
+    "cs": "Modré zbarvení způsobuje voskový povlak na jehlicích, který k létu bledne. Ve volné přírodě ho přitom má jen část stromů.",
+    "en": "Its blue colour comes from a waxy coating on the needles that fades towards summer. In the wild, only part of the population has it."
   },
   "images": [
     {

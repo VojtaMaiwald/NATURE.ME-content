@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q161166",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Ash-leaved maple"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vstřícný, lichozpeřený, se 3–7 nepravidelně zubatými lístky 5–10 cm",
+      "bark": "Světle šedohnědá, mělce rozbrázděná; mladé větvičky zelené, často ojíněné",
+      "fruit": "Dvojnažky s křídly v ostrém úhlu, v převislých svazcích visí i přes zimu",
+      "lookalike": "Jasan ztepilý: lístků 9–13, černé pupeny a jednotlivé, ne párové nažky"
+    },
+    "en": {
+      "leaf": "Opposite, pinnate leaves with 3–7 irregularly toothed leaflets 5–10 cm long",
+      "bark": "Pale grey-brown with shallow furrows; young twigs green, often with a whitish bloom",
+      "fruit": "Paired samaras with wings at a narrow angle, in drooping clusters that hang on into winter",
+      "lookalike": "European ash has 9–13 leaflets, black buds and single, not paired, winged seeds"
+    }
+  },
+  "fact": {
+    "cs": "Do Evropy se dostal jako parkový strom roku 1688. Dnes je invazní ve střední Evropě včetně Česka, hlavně v nížinách a podél řek.",
+    "en": "Brought to Europe as a park tree in 1688, it is now invasive in parts of Central Europe, including the Czech Republic, especially in lowlands and along rivers."
   },
   "images": [
     {

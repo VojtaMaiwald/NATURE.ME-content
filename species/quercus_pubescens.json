@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q161415",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Pubescent oak"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Kožovitý, různě hluboce laločnatý, vespod jemně plstnatý, na krátkém chlupatém řapíku",
+      "bark": "Světle šedá, velmi drsná, rozpraskaná do drobných šupin",
+      "fruit": "Drobné špičaté žaludy po 2–5 na krátké plstnaté stopce, číška šedobílá",
+      "lookalike": "Dub zimní: mladé větévky lysé, list vespod jen řídce chlupatý"
+    },
+    "en": {
+      "leaf": "Leathery, variably lobed leaves, softly downy beneath, on short hairy stalks",
+      "bark": "Light grey and very rough, broken into small flakes",
+      "fruit": "Small pointed acorns, 2–5 on a short hairy stalk, in pale grey felted cups",
+      "lookalike": "Sessile oak has hairless young twigs and leaves only sparsely hairy beneath"
+    }
+  },
+  "fact": {
+    "cs": "Lidově se mu říká šípák. V Česku roste jen v nejteplejších oblastech, například v Českém krasu, Českém středohoří nebo na Pálavě.",
+    "en": "Czechs also call it šípák. In the Czech Republic it grows only in the warmest areas, such as the Bohemian Karst, the Central Bohemian Uplands or the Pálava hills."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Araucariaceae",
   "wikidata": "Q955413",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé kožovité listy 3–7 cm dlouhé a asi 1 cm široké, bez střední žilky, vstřícné nebo po třech",
+      "bark": "Hladká a šedá, odlupuje se v šupinách, které se u paty kmene hromadí i do výšky 2 m",
+      "fruit": "Kulovité šišky 5–7 cm, dozrávají 18–20 měsíců a rozpadají se na okřídlená semena",
+      "lookalike": "Nohoplod totara: listy jehlicovité, jen asi 2 cm, místo šišek červené dužnaté plody"
+    },
+    "en": {
+      "leaf": "Tough leathery leaves 3–7 cm long and about 1 cm wide, without a midrib, opposite or in threes",
+      "bark": "Smooth and grey, flaking in scales that can pile up 2 m high around the base of the trunk",
+      "fruit": "Round cones 5–7 cm that mature in 18–20 months and break up to release winged seeds",
+      "lookalike": "Tōtara has needle-like leaves only about 2 cm long and red fleshy fruits instead of cones"
+    }
+  },
+  "fact": {
+    "cs": "Je objemem největším stromem Nového Zélandu, nejslavnější exemplář se jmenuje Tāne Mahuta. Jeho polozkamenělá pryskyřice se kdysi těžila na laky.",
+    "en": "It is New Zealand's largest tree by volume; the most famous one is Tāne Mahuta. Its semi-fossilised resin, kauri gum, was once dug up for varnish."
   },
   "images": [
     {

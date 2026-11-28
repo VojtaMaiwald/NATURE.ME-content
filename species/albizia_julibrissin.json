@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q750307",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Mimosa"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dvakrát zpeřený, s velkým množstvím drobných lístků, které se v noci sklápějí",
+      "bark": "Šedohnědá, hladká, s drobnými lenticelami",
+      "fruit": "Ploché, papírovité světle hnědé lusky 10–20 cm s prosvítajícími semeny",
+      "lookalike": "Akácie sivozelená: listy stříbřitě šedé a květy jsou drobné žluté kuličky"
+    },
+    "en": {
+      "leaf": "Twice-pinnate leaves with a great many tiny leaflets that fold up at night",
+      "bark": "Grey-brown and smooth, with small lenticels",
+      "fruit": "Flat, papery, pale brown pods 10–20 cm long with the seeds showing through",
+      "lookalike": "Silver wattle has silvery-grey leaves and small yellow pompom flowers"
+    }
+  },
+  "fact": {
+    "cs": "Druhové jméno julibrissin je zkomolené perské gul-i abrisham, „hedvábný květ“. Listy se v noci a za deště zavírají, persky se jí proto říká „noční spáč“.",
+    "en": "Its name julibrissin is a corruption of the Persian gul-i abrisham, 'silk flower'. Its leaves close at night and in rain, so in modern Persian it is called 'night sleeper'."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q3079266",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Oválný, 4–8 cm, lesklý tmavě zelený, jemně vroubkovaný, na podzim červený až fialový",
+      "bark": "Šedohnědá, za mlada hladká, později rozpraskaná v podélné pláty",
+      "fruit": "Drobné tvrdé hruštičky menší než 1 cm, hnědé a tečkované, změknou až po mrazu",
+      "lookalike": "Hrušeň obecná: listy větší a matnější, kvete později a plodí velké hrušky"
+    },
+    "en": {
+      "leaf": "Glossy dark green oval leaves 4–8 cm with finely scalloped margins, red to purple in autumn",
+      "bark": "Grey-brown, smooth when young, later cracked into vertical plates",
+      "fruit": "Tiny hard pears under 1 cm, brown and speckled, softening only after frost",
+      "lookalike": "Common pear has larger, duller leaves, flowers later and bears full-sized pears"
+    }
+  },
+  "fact": {
+    "cs": "Odrůdu 'Bradford' kdysi chválil The New York Times jako téměř ideální strom. Dnes se v USA stále víc považuje za invazní a její květy podle některých páchnou po hnijících rybách.",
+    "en": "The New York Times once praised the 'Bradford' cultivar as close to the ideal tree. Today it is increasingly seen as invasive in the US, and some liken its flowers' smell to rotting fish."
   },
   "images": [
     {

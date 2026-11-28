@@ -5,6 +5,7 @@
   "family": "Bignoniaceae",
   "wikidata": "Q522883",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "africa"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Zpeřený list až 50 cm se 3–6 páry drsných oválných lístků a koncovým lístkem",
+      "bark": "Šedá, v mládí hladká, u starších stromů šupinatá a odlupující se",
+      "fruit": "Šedohnědé plody jako klobásy, až 60 cm dlouhé a 5–10 kg těžké, visí na dlouhých stopkách",
+      "lookalike": "Spatodea zvonkovitá: plody jsou vzpřímené lodičkovité tobolky, ne visící „klobásy“"
+    },
+    "en": {
+      "leaf": "Pinnate leaves up to 50 cm with 3–6 pairs of rough oval leaflets and one at the tip",
+      "bark": "Grey, smooth when young, scaly and peeling on older trees",
+      "fruit": "Grey-brown sausage-like fruits up to 60 cm long and 5–10 kg, hanging on long rope-like stalks",
+      "lookalike": "African tulip tree has upright, boat-shaped seed capsules instead of hanging “sausages”"
+    }
+  },
+  "fact": {
+    "cs": "Plody měří až 60 cm a váží 5–10 kg. Syrové jsou pro lidi jedovaté, v Keni se z nich ale vyrábí alkoholický nápoj.",
+    "en": "Its fruits are up to 60 cm long and weigh 5–10 kg. They are poisonous to humans when raw, but tribes in Kenya make them into an alcoholic drink."
   },
   "images": [
     {

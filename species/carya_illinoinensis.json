@@ -5,6 +5,7 @@
   "family": "Juglandaceae",
   "wikidata": "Q333877",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, 30–45 cm, s 9–17 úzkými, srpovitě prohnutými pilovitými lístky",
+      "bark": "Šedohnědá, rozbrázděná v úzké hřebínky, které se šupinatě odlupují",
+      "fruit": "Podlouhlé hladké pekanové ořechy v tenké slupce se čtyřmi lištami, v hroznech",
+      "lookalike": "Ořešák černý: lístky rovné, ne srpovité, a ořech kulatý, hluboce vrásčitý"
+    },
+    "en": {
+      "leaf": "Pinnate leaves 30–45 cm with 9–17 narrow, sickle-curved, toothed leaflets",
+      "bark": "Grey-brown, furrowed into narrow ridges that flake off in scales",
+      "fruit": "Oblong, smooth pecan nuts in a thin, four-ridged husk, borne in clusters",
+      "lookalike": "Black walnut has straight, not curved, leaflets and a round, deeply ridged nut"
+    }
+  },
+  "fact": {
+    "cs": "Slovo pekan pochází z algonkinských jazyků. Patří k nejpozději zdomácnělým velkým plodinám: v USA se komerčně pěstuje až od 80. let 19. století.",
+    "en": "The word pecan comes from the Algonquian languages. It is one of the most recently domesticated major crops, grown commercially in the US only since the 1880s."
   },
   "images": [
     {

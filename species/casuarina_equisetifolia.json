@@ -5,6 +5,7 @@
   "family": "Casuarinaceae",
   "wikidata": "Q857220",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia",
     "oceania"
@@ -19,6 +20,24 @@
     "en": [
       "Beach she-oak"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Převislé zelené jehlicovité větévky až 30 cm, článkované, s přesleny 7–8 drobných šupinovitých listů",
+      "bark": "U mladých stromů hladká a šedá, u starých šupinatá, šedohnědá až černá",
+      "fruit": "Oválné dřevnaté „šišky“ 10–24 mm, z nichž vypadávají drobná křídlatá semena",
+      "lookalike": "Borovice lesní: má skutečné jehlice po dvou ve svazečku a pravé šišky, větévky nejsou článkované"
+    },
+    "en": {
+      "leaf": "Drooping green needle-like twigs up to 30 cm, jointed, with whorls of 7–8 tiny scale leaves",
+      "bark": "Smooth and grey on young trees, scaly and grey-brown to black on old ones",
+      "fruit": "Oval woody “cones” 10–24 mm that release small winged seeds",
+      "lookalike": "Scots pine has true needles in pairs and real cones; its twigs are not jointed"
+    }
+  },
+  "fact": {
+    "cs": "Co vypadá jako jehlice, jsou zelené větévky. Skutečné listy jsou jen drobné šupinky 0,3–0,5 mm v přeslenech kolem větévek.",
+    "en": "What look like needles are slender green twigs. The real leaves are reduced to tiny scale-like teeth 0.3–0.5 mm long, in whorls around the twigs."
   },
   "images": [
     {

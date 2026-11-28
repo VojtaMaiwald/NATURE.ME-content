@@ -5,6 +5,7 @@
   "family": "Magnoliaceae",
   "wikidata": "Q794061",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Obvejčitý, asi 15 cm dlouhý a 8 cm široký, jasně zelený, s krátkou špičkou",
+      "bark": "Hrubá, tmavě šedá kůra; v zimě velké chlupaté pupeny",
+      "fruit": "Válcovité, nepravidelně hrbolaté souplodí s červenými semeny",
+      "lookalike": "Šácholan japonský: menší, plošší květy s užšími plátky a pod květem obvykle lístek"
+    },
+    "en": {
+      "leaf": "Obovate, bright green leaves about 15 cm long and 8 cm wide with a short tip",
+      "bark": "Coarse, dark grey bark; large, furry buds in winter",
+      "fruit": "Cylindrical, knobbly fruit cluster with red seeds",
+      "lookalike": "Kobus magnolia has smaller, flatter flowers with narrower tepals and usually a small leaf below"
+    }
+  },
+  "fact": {
+    "cs": "V zahradách čínských buddhistických chrámů se pěstuje od roku 600. Za dynastie Tchang byly jeho květy symbolem čistoty a dnes jsou květinou Šanghaje.",
+    "en": "It has been grown in Chinese Buddhist temple gardens since 600 AD. Under the Tang dynasty its flowers symbolised purity, and it is now the city flower of Shanghai."
   },
   "images": [
     {

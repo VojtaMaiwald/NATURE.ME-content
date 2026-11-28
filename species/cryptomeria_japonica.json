@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q147388",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Sugi"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Šídlovité jehlice 0,5–1 cm, dopředu zahnuté, ve spirále hustě kolem větvičky",
+      "bark": "Červenohnědá a vláknitá, odlupuje se v dlouhých podélných pruzích",
+      "fruit": "Kulovité šištice 1–2 cm s 20–40 šupinami zakončenými drobnými ostny",
+      "lookalike": "Sekvojovec obrovský: jehlice kratší než 0,5 cm, šišky 4–6 cm a borka měkká, houbovitá"
+    },
+    "en": {
+      "leaf": "Awl-shaped needles 0.5–1 cm, curving forwards, set spirally all round the shoot",
+      "bark": "Red-brown and fibrous, peeling in long vertical strips",
+      "fruit": "Round cones 1–2 cm with 20–40 scales tipped with small spiky points",
+      "lookalike": "Giant sequoia has needles under 0.5 cm, cones 4–6 cm and soft, spongy bark"
+    }
+  },
+  "fact": {
+    "cs": "Strom Džómon sugi na ostrově Jakušima je nejstarší a největší z tamních starých kryptomerií. Jeho stáří se odhaduje na 2 170 až 7 200 let.",
+    "en": "Jōmon Sugi on the island of Yakushima is the oldest and largest of its old-growth cryptomerias, estimated to be 2,170 to 7,200 years old."
   },
   "images": [
     {

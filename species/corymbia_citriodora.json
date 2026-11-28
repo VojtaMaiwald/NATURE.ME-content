@@ -5,6 +5,7 @@
   "family": "Myrtaceae",
   "wikidata": "Q2549523",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -18,6 +19,24 @@
       "Blahovičník citroníkový"
     ],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Úzce kopinatý list 10–23 cm, lesklý, po rozemnutí silně voní po citronu",
+      "bark": "Hladká a práškovitá, bílá až růžová nebo měděná, odlupuje se v tenkých šupinkách",
+      "fruit": "Dřevnaté tobolky 8–15 mm ve tvaru urny či soudku, s chlopněmi skrytými uvnitř",
+      "lookalike": "Blahovičník pobřežní: listy nevoní citronem a plody jsou polokulovité s vyčnívajícími chlopněmi"
+    },
+    "en": {
+      "leaf": "Narrow lance-shaped leaves 10–23 cm, glossy, strongly lemon-scented when crushed",
+      "bark": "Smooth and powdery, white to pink or coppery, shed in thin flakes",
+      "fruit": "Urn-shaped or barrel-shaped woody capsules 8–15 mm with the valves hidden inside",
+      "lookalike": "River red gum has leaves without a lemon scent and rounded fruits with protruding valves"
+    }
+  },
+  "fact": {
+    "cs": "Silice z listů tvoří asi z 80 % citronelal. Rafinovaná se používá v repelentech, hlavně proti komárům.",
+    "en": "The essential oil of its leaves is about 80% citronellal. A refined form of the oil is used in insect repellents, especially against mosquitoes."
   },
   "images": [
     {

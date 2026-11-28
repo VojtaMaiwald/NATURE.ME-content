@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q1116374",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Krátké tuhé jehlice po pěti, 2,5–4 cm, hustě kryjí výhony jako liščí ocas a vydrží až 45 let",
+      "bark": "Tenká a šupinatá, u paty jasně oranžovožlutá; staré kmeny bývají z velké části holé",
+      "fruit": "Šišky 5–10 cm, za mlada tmavě purpurové, každá šupina s tenkým ostnem 2–5 mm",
+      "lookalike": "Borovice limba: jehlice delší (5–8 cm) a šišky se neotevírají, opadávají celé"
+    },
+    "en": {
+      "leaf": "Short stiff needles in fives, 2.5–4 cm, crowded along the shoot like a foxtail and lasting up to 45 years",
+      "bark": "Thin and scaly, bright orange-yellow at the base; old trunks are often largely bare wood",
+      "fruit": "Cones 5–10 cm, dark purple when young, each scale with a slender bristle 2–5 mm long",
+      "lookalike": "Swiss pine has longer needles (5–8 cm) and cones that fall whole without opening"
+    }
+  },
+  "fact": {
+    "cs": "Borovice Metuzalém v kalifornských White Mountains je stará 4 858 let a platí za nejstarší známý žijící neklonální organismus na Zemi.",
+    "en": "Methuselah, a bristlecone pine in California's White Mountains, is 4,858 years old and is credited as the oldest known living non-clonal organism on Earth."
   },
   "images": [
     {

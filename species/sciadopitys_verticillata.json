@@ -5,6 +5,7 @@
   "family": "Sciadopityaceae",
   "wikidata": "Q161648",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,22 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lesklé tmavozelené jehlicovité útvary 6–13 cm v přeslenech jako dráty deštníku na koncích výhonů",
+      "bark": "Červenohnědá, odlupuje se v dlouhých podélných pruzích",
+      "fruit": "Vejcovité až válcovité šišky 6–11 cm, dozrávají asi dva roky"
+    },
+    "en": {
+      "leaf": "Glossy dark green needle-like structures 6–13 cm in whorls like umbrella spokes at the shoot tips",
+      "bark": "Reddish-brown, peeling in long vertical strips",
+      "fruit": "Egg-shaped to cylindrical cones 6–11 cm, taking about two years to ripen"
+    }
+  },
+  "fact": {
+    "cs": "Je jediným žijícím zástupcem své čeledi. Podle některých studií mohl být hlavním zdrojem baltského jantaru jeho evropský příbuzný.",
+    "en": "It is the only living member of its family. Some studies suggest a European relative may have been the main source of Baltic amber."
   },
   "images": [
     {

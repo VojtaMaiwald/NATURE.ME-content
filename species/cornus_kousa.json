@@ -5,6 +5,7 @@
   "family": "Cornaceae",
   "wikidata": "Q728441",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vstřícný vejčitý list 4–11 cm se zvlněným okrajem a žilkami obloukovitě sbíhavými ke špičce",
+      "bark": "Skvrnitá, odlupuje se v plátech, takže kmen vypadá jako maskáč šedé, béžové a hnědé",
+      "fruit": "Růžová až červená kulovitá plodenství asi 2 cm na dlouhé stopce, připomínají malinu",
+      "lookalike": "Dřín květnatý: listeny okrouhlé s vykrojenou špičkou, kvete asi o měsíc dřív, ještě před olistěním"
+    },
+    "en": {
+      "leaf": "Opposite, oval leaves 4–11 cm with wavy edges and veins curving towards the tip",
+      "bark": "Mottled, peeling in patches into a camouflage pattern of grey, tan and brown",
+      "fruit": "Round, pink to red compound fruits about 2 cm across on long stalks, like a raspberry",
+      "lookalike": "Flowering dogwood has rounded, notched bracts and blooms about a month earlier"
+    }
+  },
+  "fact": {
+    "cs": "Plodenství velké asi 2 cm má sladkou jedlou dužninu, která se jí za syrova. Slupka se obvykle vyhazuje.",
+    "en": "Its fruits, about 2 cm across, have a sweet pulp that is edible raw. The rind is usually discarded."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Salicaceae",
   "wikidata": "Q147064",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia",
@@ -18,6 +19,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Kosočtverečný až trojúhelníkovitý, 5–8 cm, dlouze zašpičatělý, oboustranně zelený",
+      "bark": "Šedohnědá, tlustá a hluboce rozbrázděná, kmen často s velkými boulemi",
+      "fruit": "Tobolky v převislých jehnědách, začátkem léta uvolňují semena v bílém chmýří",
+      "lookalike": "Topol kanadský: list větší, 8–14 cm, s jemně brvitým okrajem a žlázkami u báze"
+    },
+    "en": {
+      "leaf": "Diamond-shaped to triangular, 5–8 cm, long-pointed, green on both sides",
+      "bark": "Grey-brown, thick and deeply furrowed, the trunk often with large burrs",
+      "fruit": "Capsules in hanging catkins, shedding seeds in white fluff in early summer",
+      "lookalike": "Canadian poplar has bigger leaves, 8–14 cm, with finely hairy edges and glands at the base"
+    }
+  },
+  "fact": {
+    "cs": "Štíhlý sloupovitý topol vlašský je odrůda topolu černého ('Italica'), kterou vybrali v 17. století v italské Lombardii.",
+    "en": "The slender, columnar Lombardy poplar is a variety of black poplar ('Italica') selected in Lombardy, northern Italy, in the 17th century."
   },
   "images": [
     {

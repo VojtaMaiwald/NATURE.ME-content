@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q145939",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlouhé ploché jehlice 2,5–8 cm, z obou stran sivě modrozelené, obloukovitě prohnuté vzhůru",
+      "bark": "Šedá, u starých stromů silná 10 cm i více a hluboce rozbrázděná",
+      "fruit": "Vzpřímené šišky 6–12 cm, zelené nebo fialové, zralé světle hnědé, rozpadají se na stromě",
+      "lookalike": "Jedle obrovská: jehlice nahoře lesklé tmavozelené, bílé pruhy jen vespod"
+    },
+    "en": {
+      "leaf": "Long flat needles 2.5–8 cm, blue-grey on both sides, curving upwards",
+      "bark": "Grey, becoming 10 cm or more thick and deeply furrowed on old trees",
+      "fruit": "Upright cones 6–12 cm, green or purple ripening pale brown, breaking up on the tree",
+      "lookalike": "Grand fir has glossy dark green needles, with white bands only beneath"
+    }
+  },
+  "fact": {
+    "cs": "Druhové jméno concolor znamená „stejnobarevná“, protože jehlice jsou sivé z horní i ze spodní strany.",
+    "en": "The name concolor means \"all one colour\" and refers to the needles being blue-grey on both sides."
   },
   "images": [
     {

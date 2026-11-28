@@ -5,6 +5,7 @@
   "family": "Salicaceae",
   "wikidata": "Q156307",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "asia"
   ],
@@ -18,6 +19,22 @@
     "en": [
       "Babylon willow"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Úzce kopinatý, 4–16 cm, jemně pilovitý, s dlouhou špičkou, světle zelený",
+      "bark": "Šedohnědá, hrubě rozbrázděná; žlutohnědé větvičky visí dlouze až k zemi",
+      "lookalike": "Vrba bílá: větve nepřevislé, listy oboustranně stříbřitě hedvábné"
+    },
+    "en": {
+      "leaf": "Narrow, lance-shaped, 4–16 cm, finely toothed with a long tip, light green",
+      "bark": "Grey-brown and coarsely furrowed; yellowish brown twigs hang down to the ground",
+      "lookalike": "White willow has upright branches and leaves silvery-silky on both sides"
+    }
+  },
+  "fact": {
+    "cs": "Jméno babylonica vzniklo omylem: Linné ji považoval za vrbu z biblického žalmu „U řek babylónských“. Tam však rostly topoly eufratské, ne vrby.",
+    "en": "The name babylonica is a mistake: Linnaeus took it for the willow of Psalm 137, 'By the rivers of Babylon', but the trees there were Euphrates poplars."
   },
   "images": [
     {

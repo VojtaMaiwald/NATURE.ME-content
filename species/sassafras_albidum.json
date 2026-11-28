@@ -5,6 +5,7 @@
   "family": "Lauraceae",
   "wikidata": "Q584469",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Na jedné větvi tři tvary: celistvý, dvoulaločný jako palčák a trojlaločný; voní",
+      "bark": "Červenohnědá, hluboce rozbrázděná; mladé větvičky jsou zelené",
+      "fruit": "Tmavomodré peckovice asi 1 cm na jasně červených kyjovitých stopkách",
+      "lookalike": "Morušovník bílý: listy také různě laločnaté, ale pilovité a roní mléčnou šťávu"
+    },
+    "en": {
+      "leaf": "Three leaf shapes on one branch: unlobed, mitten-shaped and three-lobed, all aromatic",
+      "bark": "Red-brown and deeply furrowed; young twigs are green",
+      "fruit": "Dark blue drupes about 1 cm on bright red, club-shaped stalks",
+      "lookalike": "White mulberry also has variously lobed leaves, but they are toothed and leak milky sap"
+    }
+  },
+  "fact": {
+    "cs": "Ze sušených mletých listů je filé, koření a zahušťovadlo louisianského kreolského gumba. Patřil také do tradičního root beeru.",
+    "en": "Its dried, ground leaves make filé powder, the spice and thickener in Louisiana Creole gumbo, and it was a key ingredient of traditional root beer."
   },
   "images": [
     {

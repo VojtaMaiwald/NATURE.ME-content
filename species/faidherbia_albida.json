@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q483240",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia",
     "africa"
@@ -19,6 +20,24 @@
     "en": [
       "Winter thorn"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Šedozelený dvakrát zpeřený list s drobnými lístky; opadává v období dešťů, v suchu je olistěný",
+      "bark": "Šedá, ve stáří rozpraskaná; na větvích párové rovné bělavé trny",
+      "fruit": "Oranžové nepukavé lusky stočené do kroužku, podobné sušeným jablečným kroužkům",
+      "lookalike": "Akácie zkroucená: plochá deštníkovitá koruna, trny rovné i hákovité a lusky stočené jako pružina"
+    },
+    "en": {
+      "leaf": "Grey-green, twice-pinnate leaves with tiny leaflets, shed in the rainy season and worn in the dry season",
+      "bark": "Grey, fissured when old; paired straight, pale thorns on the twigs",
+      "fruit": "Orange pods that do not split, curled into rings like dried apple rings",
+      "lookalike": "Umbrella thorn has a flat umbrella crown, both straight and hooked thorns and spring-like coiled pods"
+    }
+  },
+  "fact": {
+    "cs": "Listy shazuje v období dešťů, takže nestíní plodinám. Proto se v Nigeru oblíbeně pěstuje přímo mezi plodinami na polích.",
+    "en": "It drops its leaves during the rainy season, so it does not compete with crops for sunlight. This makes it popular for intercropping in parts of Niger."
   },
   "images": [
     {

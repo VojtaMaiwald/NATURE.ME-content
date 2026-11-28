@@ -5,6 +5,7 @@
   "family": "Lecythidaceae",
   "wikidata": "Q81671",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "south_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velký podlouhlý kožovitý list 20–35 cm, střídavý, celokrajný nebo vroubkovaný",
+      "bark": "Šedá a hladká; rovný kmen bývá bez větví víc než do poloviny výšky stromu",
+      "fruit": "Kulatá dřevnatá tobolka 10–15 cm, až 2 kg, jako kokosový ořech, uvnitř 8–24 klínovitých semen",
+      "lookalike": "Vlnovec pětimužný: listy dlanitě složené a kmen s mohutnými deskovitými kořenovými náběhy"
+    },
+    "en": {
+      "leaf": "Large, oblong, leathery leaves 20–35 cm, alternate, smooth-edged or with rounded teeth",
+      "bark": "Grey and smooth; the straight trunk is often unbranched for over half the tree’s height",
+      "fruit": "Round woody capsule 10–15 cm, up to 2 kg, like a coconut, holding 8–24 wedge-shaped seeds",
+      "lookalike": "Kapok tree has palmate leaves and a trunk with huge plank-like buttress roots"
+    }
+  },
+  "fact": {
+    "cs": "Tvrdou tobolku umí prokousat hlodavec aguti. Část semen sní a část zahrabe do zásoby, z nezapomenutých pak vyrostou nové stromy.",
+    "en": "Large rodents such as the agouti gnaw the hard capsule open. They eat some of the seeds and bury others for later, and some of these grow into new trees."
   },
   "images": [
     {

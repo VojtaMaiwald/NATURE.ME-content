@@ -5,6 +5,7 @@
   "family": "Bignoniaceae",
   "wikidata": "Q163831",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Indian bean tree"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velký, srdčitý, 20–30 cm, vstřícný nebo po třech, po rozemnutí nepříjemně páchne",
+      "bark": "Světle šedohnědá, tenká, rozpraskaná v nepravidelné šupiny",
+      "fruit": "Tenké lusky 20–40 cm, které na stromě často visí celou zimu",
+      "lookalike": "Pavlovnie plstnatá: listy plstnaté, květy fialové a plodem jsou vejčité tobolky"
+    },
+    "en": {
+      "leaf": "Large heart-shaped leaves 20–30 cm, opposite or in threes, smelling unpleasant when crushed",
+      "bark": "Light grey-brown, thin, breaking into irregular scales",
+      "fruit": "Thin, bean-like pods 20–40 cm long that often hang on the tree all winter",
+      "lookalike": "Empress tree has felted leaves, violet flowers and egg-shaped capsules instead of long pods"
+    }
+  },
+  "fact": {
+    "cs": "Listy vylučují nektar ze žlázek v paždí žilek. Když je okusují housenky, tvoří ho víc a lákají mravence, kteří strom chrání.",
+    "en": "Its leaves secrete nectar from tiny glands where the veins meet; when caterpillars feed, they make more and attract ants that guard the tree."
   },
   "images": [
     {

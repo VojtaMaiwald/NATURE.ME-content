@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q159165",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Australian baobab"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlanitě složený list s 5–9 lístky; v suché zimě strom stojí bez listů",
+      "bark": "Šedá, hladká a lesklá; kmen baňatý jako láhev, až 5 m v průměru",
+      "fruit": "Vejčitý dřevnatý plod 10–20 cm, uvnitř bílá prášková dužnina chutnající nakysle",
+      "lookalike": "Brachychiton skalní: listy jsou úzké, jednoduché nebo dělené, a plodem jsou lodičkovité měchýřky"
+    },
+    "en": {
+      "leaf": "Palmate leaves with 5–9 leaflets; the tree is leafless in the dry winter",
+      "bark": "Grey, smooth and shiny; a swollen, bottle-shaped trunk up to 5 m across",
+      "fruit": "Egg-shaped woody fruit 10–20 cm filled with a white, powdery, tangy pulp",
+      "lookalike": "Queensland bottle tree has narrow, simple or divided leaves and boat-shaped pods"
+    }
+  },
+  "fact": {
+    "cs": "Některé nejstarší a největší stromy dokážou v kmeni uchovat přes 100 000 litrů vody.",
+    "en": "Some of the oldest and largest boabs can hold more than 100,000 litres of water in their trunks."
   },
   "images": [
     {

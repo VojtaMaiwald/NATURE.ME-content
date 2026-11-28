@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q80235",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "africa"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Sudozpeřený list s 10–20 páry drobných podlouhlých lístků kolem 1–3 cm, svěže zelený",
+      "bark": "Tmavě šedá, drsná, šupinatá a hluboce rozpraskaná",
+      "fruit": "Hnědé, mírně zahnuté hrbolaté lusky 12–15 cm s křehkou skořápkou a lepkavou dužninou",
+      "lookalike": "Rohovník obecný: lístků je méně a jsou větší, okrouhlé a kožovité, lusky ploché"
+    },
+    "en": {
+      "leaf": "Even-pinnate leaves with 10–20 pairs of small oblong leaflets about 1–3 cm, bright green",
+      "bark": "Dark grey, rough, scaly and deeply fissured",
+      "fruit": "Brown, slightly curved, lumpy pods 12–15 cm with a brittle shell and sticky pulp",
+      "lookalike": "Carob has fewer, larger, rounded leathery leaflets and flat pods"
+    }
+  },
+  "fact": {
+    "cs": "Sladkokyselá dužnina z lusků se používá v kuchyních po celém světě. Mladé listy se jedí v indické a filipínské kuchyni.",
+    "en": "The sweet and tangy pulp of its pods is used in cuisines around the world. Its young leaves are used in Indian and Filipino cooking."
   },
   "images": [
     {

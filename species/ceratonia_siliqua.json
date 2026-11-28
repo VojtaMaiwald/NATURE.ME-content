@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q68763",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia",
@@ -18,6 +19,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Zpeřený, se 2–5 páry okrouhlých, kožovitých a lesklých lístků, stálezelený",
+      "bark": "Hnědá a drsná; květy vyrůstají i přímo ze starého dřeva a kmene",
+      "fruit": "Ploché lusky 10–30 cm, dozrávají celý rok, zralé tmavě hnědé a sladké",
+      "lookalike": "Dřezovec trojtrnný: opadavý, list dvakrát zpeřený, kmen s větvenými trny"
+    },
+    "en": {
+      "leaf": "Evergreen and pinnate, with 2–5 pairs of rounded, leathery, glossy leaflets",
+      "bark": "Rough and brown; flowers sprout even straight from old wood and the trunk",
+      "fruit": "Flat pods 10–30 cm long that take a year to ripen, dark brown and sweet when ripe",
+      "lookalike": "Honey locust is deciduous, with twice-pinnate leaves and branched thorns on the trunk"
+    }
+  },
+  "fact": {
+    "cs": "Jednotka karát, kterou se váží drahokamy a udává ryzost zlata, má jméno přes arabštinu z řeckého názvu semene rohovníku.",
+    "en": "The carat, the unit for weighing gemstones and measuring the purity of gold, takes its name via Arabic from the Greek word for the carob seed."
   },
   "images": [
     {

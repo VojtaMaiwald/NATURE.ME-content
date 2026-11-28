@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q390100",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Krátké jehlice 1–2 cm, mírně vykrojené, nahoře lesklé tmavozelené, vespod se dvěma sněhobílými pruhy",
+      "bark": "Šedohnědá a hladká, s pryskyřičnými puchýřky",
+      "fruit": "Vzpřímené šišky 4–7 cm, před dozráním tmavě fialovomodré, s vyčnívajícími šupinami",
+      "lookalike": "Jedle balzámová: šišky bez vyčnívajících podpůrných šupin, jehlice vespod méně bílé"
+    },
+    "en": {
+      "leaf": "Short needles 1–2 cm, slightly notched, glossy dark green above with two vivid white bands beneath",
+      "bark": "Smooth and grey-brown, with resin blisters",
+      "fruit": "Upright cones 4–7 cm, dark violet-blue before ripening, with protruding bracts",
+      "lookalike": "Balsam fir has cones without protruding bracts and needles less white beneath"
+    }
+  },
+  "fact": {
+    "cs": "Divoce roste jen ve vyšších horách Jižní Koreje včetně ostrova Čedžu, v nadmořské výšce 1 000–1 900 m.",
+    "en": "In the wild it grows only in the higher mountains of South Korea, including Jeju Island, at 1,000–1,900 m."
   },
   "images": [
     {

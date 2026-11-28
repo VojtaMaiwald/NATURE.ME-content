@@ -5,6 +5,7 @@
   "family": "Oleaceae",
   "wikidata": "Q37083",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia",
@@ -18,6 +19,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Stálezelený, úzce kopinatý, kožovitý, svrchu šedozelený, vespod stříbřitě bělavý",
+      "bark": "Šedá; kmen ve stáří silně pokroucený, rozbrázděný a často dutý",
+      "fruit": "Olivy: peckovice 1–2,5 cm, zelené, při zrání černofialové",
+      "lookalike": "Hlošina úzkolistá: podobné listy, ale opadavé, větve trnité, plody žlutavé"
+    },
+    "en": {
+      "leaf": "Evergreen, narrow and leathery, grey-green above and silvery white below",
+      "bark": "Grey; old trunks become strongly gnarled, twisted, furrowed and often hollow",
+      "fruit": "Olives: drupes 1–2.5 cm long, green ripening to purplish black",
+      "lookalike": "Russian olive has similar but deciduous leaves, thorny twigs and yellowish fruit"
+    }
+  },
+  "fact": {
+    "cs": "O některých olivovnících se tvrdí, že jsou staré několik tisíc let. Datování letokruhů a radiokarbonem ale ukazuje nejvýše 300–500 let, výjimečně kolem 700.",
+    "en": "Several olive trees are reputed to be thousands of years old, but tree-ring and radiocarbon dating suggest maximum ages of 300–500 years, some up to 700."
   },
   "images": [
     {

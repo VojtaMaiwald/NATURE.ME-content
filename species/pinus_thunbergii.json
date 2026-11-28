@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q854884",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé tmavozelené jehlice po dvou, 6–12 cm, s šedobílou pochvou u báze; pupeny stříbřitě bílé",
+      "bark": "Na mladých kmenech šedohnědá, se stářím černošedá a rozpraskaná do silných plátů",
+      "fruit": "Vejcovité šišky 4–7 cm, zralé světle šedohnědé, šupiny s drobným hrotem",
+      "lookalike": "Borovice hustokvětá: jehlice měkčí a tenčí, borka v horní části kmene oranžově červená"
+    },
+    "en": {
+      "leaf": "Stiff dark green needles in pairs, 6–12 cm, with a grey-white basal sheath; buds silvery white",
+      "bark": "Grey-brown when young, becoming blackish-grey and thickly plated on older trunks",
+      "fruit": "Egg-shaped cones 4–7 cm, ripening pale grey-brown, scales with a tiny point",
+      "lookalike": "Japanese red pine has softer, thinner needles and orange-red bark on the upper trunk"
+    }
+  },
+  "fact": {
+    "cs": "Japonsky se jmenuje kuromatsu. Je oblíbeným stromem japonských zahrad, kde se často tvaruje řezem jako niwaki.",
+    "en": "In Japanese it is called kuromatsu. It is widely used as a garden tree in Japan, often trained by pruning as niwaki."
   },
   "images": [
     {

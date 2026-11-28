@@ -5,6 +5,7 @@
   "family": "Anacardiaceae",
   "wikidata": "Q675778",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "africa"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Zpeřený list s 3–7 páry lístků a koncovým lístkem, nahloučený na koncích silných větví",
+      "bark": "Šedá a skvrnitá, odlupuje se v okrouhlých plátech",
+      "fruit": "Žluté plody jako švestka, 3–4 cm; padají ještě zelené a dozrávají až na zemi",
+      "lookalike": "Lannea schweinfurthii (falešná marula): plody jsou drobné, asi 1 cm, a za zralosti červenofialové"
+    },
+    "en": {
+      "leaf": "Pinnate leaves with 3–7 pairs of leaflets plus one at the tip, crowded at the ends of stout twigs",
+      "bark": "Grey and mottled, flaking in rounded patches",
+      "fruit": "Plum-like yellow fruits 3–4 cm that fall while still green and ripen on the ground",
+      "lookalike": "False marula has small fruits about 1 cm across that ripen reddish-purple"
+    }
+  },
+  "fact": {
+    "cs": "Plody hojně požírají sloni a semena roznášejí v trusu. V Jihoafrické republice se z plodů vyrábí krémový likér Amarula.",
+    "en": "Elephants are major consumers of the fruit and spread the seeds in their dung. In South Africa the Amarula cream liqueur is made from the fruit."
   },
   "images": [
     {

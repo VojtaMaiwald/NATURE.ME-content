@@ -5,6 +5,7 @@
   "family": "Paulowniaceae",
   "wikidata": "Q157393",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -20,6 +21,24 @@
     "en": [
       "Foxglove tree"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Obrovský, srdčitý až mělce laločnatý, 15–40 cm, vstřícný a plstnatý",
+      "bark": "Šedohnědá, hladká, s nápadnými světlými lenticelami, ve stáří mělce rozpraskaná",
+      "fruit": "Vejčité dřevnaté tobolky 3–4 cm s mnoha drobnými křídlatými semeny, visí přes zimu",
+      "lookalike": "Katalpa trubačovitá: listy bez plsti, květy bílé a plody dlouhé tenké lusky"
+    },
+    "en": {
+      "leaf": "Huge heart-shaped to shallowly lobed leaves 15–40 cm, opposite and felted",
+      "bark": "Grey-brown and smooth with conspicuous pale lenticels, shallowly fissured with age",
+      "fruit": "Egg-shaped woody capsules 3–4 cm full of tiny winged seeds, hanging through winter",
+      "lookalike": "Southern catalpa has non-felted leaves, white flowers and long thin pods"
+    }
+  },
+  "fact": {
+    "cs": "Rod nese jméno Anny Pavlovny, ruské velkokněžny a nizozemské královny. Listy na výmladcích z pařezu mohou být až 98 cm široké.",
+    "en": "The genus honours Anna Pavlovna of Russia, Queen of the Netherlands. Leaves on stump shoots can reach 98 cm across."
   },
   "images": [
     {

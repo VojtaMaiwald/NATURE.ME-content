@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q41505",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhý kožovitý list 10–25 cm se zubatým okrajem a výraznými žilkami, zespodu rezavě plstnatý",
+      "bark": "Šedohnědá, poměrně hladká; mladé větévky hustě vlnaté",
+      "fruit": "Žluté až oranžové oválné plody 3–5 cm v hroznech, s 1–4 velkými hnědými semeny; zrají na jaře",
+      "lookalike": "Šácholan velkokvětý: list je také zespodu rezavý, ale má hladký, nezubatý okraj"
+    },
+    "en": {
+      "leaf": "Stiff, leathery leaves 10–25 cm with toothed edges and deep veins, rusty-woolly underneath",
+      "bark": "Grey-brown and fairly smooth; young twigs densely woolly",
+      "fruit": "Yellow to orange oval fruits 3–5 cm in clusters, with 1–4 large brown seeds, ripe in spring",
+      "lookalike": "Southern magnolia also has rusty undersides, but its leaf edges are smooth, not toothed"
+    }
+  },
+  "fact": {
+    "cs": "Na rozdíl od většiny ovocných stromů kvete na podzim nebo začátkem zimy a plody dozrávají od časného jara do začátku léta.",
+    "en": "Unlike most fruit trees, the loquat flowers in autumn or early winter, and its fruits ripen from early spring to early summer."
   },
   "images": [
     {

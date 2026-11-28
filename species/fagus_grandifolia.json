@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q149219",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Podlouhle vejčitý, 6–12 cm, s drobným ostrým zubem na konci každé rovné žilky",
+      "bark": "Hladká, stříbřitě šedá i na starých kmenech",
+      "fruit": "Ostře trojhranné bukvice po dvou v měkce ostnité, čtyřdílné číšce",
+      "lookalike": "Buk lesní: okraj listu jen vlnitý, téměř bez zubů, a méně párů žilek"
+    },
+    "en": {
+      "leaf": "Oblong-oval leaves 6–12 cm long, with a small sharp tooth at the end of each straight vein",
+      "bark": "Smooth, silver-grey bark, even on old trunks",
+      "fruit": "Sharply three-angled nuts in pairs, in a soft-spined, four-lobed husk",
+      "lookalike": "European beech has wavy, almost toothless leaf margins and fewer pairs of veins"
+    }
+  },
+  "fact": {
+    "cs": "Bukvice patřily k hlavní potravě dnes vyhynulého holuba stěhovavého. Kácení bukových a dubových lesů mohlo přispět k jeho vyhynutí.",
+    "en": "Beechnuts were one of the main foods of the now-extinct passenger pigeon, and clearing beech and oak forests may have helped drive the bird to extinction."
   },
   "images": [
     {

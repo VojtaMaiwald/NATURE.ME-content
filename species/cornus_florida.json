@@ -5,6 +5,7 @@
   "family": "Cornaceae",
   "wikidata": "Q887221",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vstřícný, vejčitý, 6–13 cm, celokrajný; žilky se obloukem sbíhají ke špičce",
+      "bark": "Tmavě šedá, rozpraskaná v drobné hranaté destičky jako aligátoří kůže",
+      "fruit": "Svazečky 2–10 lesklých červených peckovic 10–15 mm, zrají koncem léta a na podzim",
+      "lookalike": "Dřín japonský: listeny špičaté, kvete o měsíc později a plody jsou srostlé v kuličku"
+    },
+    "en": {
+      "leaf": "Opposite, oval, untoothed leaves 6–13 cm whose veins curve toward the tip",
+      "bark": "Dark grey, broken into small square blocks like alligator skin",
+      "fruit": "Clusters of 2–10 glossy red drupes 10–15 mm long, ripening in late summer and autumn",
+      "lookalike": "Kousa dogwood has pointed bracts, flowers a month later and has fused, ball-shaped fruit"
+    }
+  },
+  "fact": {
+    "cs": "Čtyři velké bílé „okvětní plátky“ jsou ve skutečnosti listeny. Pravé květy jsou drobné, zelenožluté a sedí uprostřed.",
+    "en": "What look like four big white petals are actually bracts; the real flowers are tiny and greenish-yellow, clustered in the centre."
   },
   "images": [
     {

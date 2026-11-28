@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q147459",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia",
@@ -18,6 +19,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Javorovitě laločnatý, s 5–9 špičatými laloky, spodní pár odstává, oboustranně lesklý",
+      "bark": "Zprvu hladká a šedá, později se odlupuje ve čtvercových šupinách",
+      "fruit": "Kulovité až vejčité malvice 10–15 mm, hnědé s drobnými světlými tečkami",
+      "lookalike": "Javor babyka: listy vstřícné, řapík roní mléko, plody jsou křídlaté nažky"
+    },
+    "en": {
+      "leaf": "Maple-like, with 5–9 pointed lobes, the lowest pair spreading, glossy on both sides",
+      "bark": "Smooth and grey at first, later flaking away in squarish plates",
+      "fruit": "Round to oval fruits 10–15 mm, russet-brown with small pale dots",
+      "lookalike": "Field maple has opposite leaves with milky sap and winged fruit"
+    }
+  },
+  "fact": {
+    "cs": "Než se začal používat chmel, ochucovalo se jeho plody pivo. Anglické jméno service tree se odvozuje od latinského cervesa, tedy pivo.",
+    "en": "Before hops came into use, its fruit was used to flavour beer, and the English name 'service tree' is thought to come from the Latin cervesa, beer."
   },
   "images": [
     {

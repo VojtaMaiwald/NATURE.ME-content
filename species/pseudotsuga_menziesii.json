@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q156687",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -20,6 +21,24 @@
     "en": [
       "Oregon pine"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Měkké ploché jehlice, po rozemnutí voní citrusově; pupeny špičaté",
+      "bark": "Mladá hladká s pryskyřičnými puchýřky, ve stáří silná a hluboce rozbrázděná",
+      "fruit": "Visící šišky s vyčnívajícími trojklanými podpůrnými šupinami",
+      "lookalike": "Jedle bělokorá: šišky vzpřímené a rozpadavé, jehlice s vykrojenou špičkou"
+    },
+    "en": {
+      "leaf": "Soft flat needles smelling citrusy when crushed; buds pointed like beech buds",
+      "bark": "Smooth with resin blisters when young, later very thick and deeply furrowed",
+      "fruit": "Hanging cones with three-pointed bracts sticking out between the scales",
+      "lookalike": "Silver fir has upright cones that break up and needles with notched tips"
+    }
+  },
+  "fact": {
+    "cs": "Douglaska je nejvyšším stromem čeledi borovicovitých. Kdyby dnes žily douglasky vyšší než 120 m, o kterých existují záznamy, byla by nejvyšším druhem stromu na Zemi.",
+    "en": "Douglas fir is the tallest tree in the pine family. Recorded trees of over 120 m, if alive today, would make it the tallest tree species on Earth."
   },
   "images": [
     {

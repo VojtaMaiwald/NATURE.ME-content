@@ -5,6 +5,7 @@
   "family": "Ulmaceae",
   "wikidata": "Q147487",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia",
@@ -18,6 +19,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Menší, s nesouměrnou bází, dvojitě pilovitý, na líci hladký a lesklý, do 12 párů žilek",
+      "bark": "Drsná, ve stáří rozpraskaná do políček; mladé větvičky někdy s korkovými lištami",
+      "fruit": "Oválné křídlaté nažky 12–15 mm, semeno leží těsně u zářezu na špičce",
+      "lookalike": "Jilm horský: list větší a drsný, často se třemi cípy, semeno uprostřed křídla"
+    },
+    "en": {
+      "leaf": "Smallish leaves with a lopsided base, double-toothed, smooth and glossy above, under 12 vein pairs",
+      "bark": "Rough, cracking into blocks on old trees; young twigs sometimes have corky wings",
+      "fruit": "Oval winged seeds 12–15 mm long, notched at the tip, with the seed close to the notch",
+      "lookalike": "Wych elm has larger, rough leaves, often three-pointed, with the seed in the middle of the wing"
+    }
+  },
+  "fact": {
+    "cs": "Jilm v centru francouzského Biscarrosse byl údajně starší než 650 let. Až v létě 2010 podlehl grafióze, holandské nemoci jilmů.",
+    "en": "An elm in the centre of Biscarrosse, France, was reputedly over 650 years old. It finally succumbed to Dutch elm disease in the summer of 2010."
   },
   "images": [
     {

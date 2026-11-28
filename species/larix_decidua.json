@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q146048",
   "leafType": "conifer",
+  "difficulty": 1,
   "regions": [
     "europe"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Common larch"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Měkké světle zelené jehlice ve svazečcích, na podzim žloutnou a opadají",
+      "bark": "Šedohnědá až červenohnědá, silná a hluboce rozbrázděná",
+      "fruit": "Malé vejčité šišky vzpřímené na větvičkách, zůstávají i několik let",
+      "lookalike": "Modřín japonský: šupiny šišek ven ohnuté jako růžička, letorosty červenavé"
+    },
+    "en": {
+      "leaf": "Soft, bright green needles in tufts; turn yellow and fall in autumn",
+      "bark": "Grey-brown to reddish-brown, thick and deeply fissured",
+      "fruit": "Small egg-shaped cones held upright on the twigs, staying for years",
+      "lookalike": "Japanese larch has rose-like cones with outcurved scales and reddish twigs"
+    }
+  },
+  "fact": {
+    "cs": "Nejvyšší památný modřín opadavý v Česku, Troják u Habrůvky, měří 47 metrů.",
+    "en": "The tallest protected European larch in the Czech Republic, Troják near Habrůvka, is 47 metres tall."
   },
   "images": [
     {

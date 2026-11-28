@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q148950",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Měkké ploché jehlice 1,3–1,9 cm, střídavě ve dvou řadách, na podzim měděně červené a opadávají",
+      "bark": "Šedohnědá až červenohnědá, tenká a vláknitá; kolem kmene často vyrůstají kořenová kolena",
+      "fruit": "Kulovité šišky 2–3,5 cm, zelené, při zrání hnědofialové, za zralosti se rozpadají",
+      "lookalike": "Metasekvoje čínská: jehlice stojí vstřícně proti sobě, ne střídavě"
+    },
+    "en": {
+      "leaf": "Soft flat needles 1.3–1.9 cm, alternate in two rows, turning copper-red before falling in autumn",
+      "bark": "Grey-brown to reddish, thin and stringy; the trunk is often ringed by knobbly cypress knees",
+      "fruit": "Round cones 2–3.5 cm, green turning brownish-purple, breaking apart when ripe",
+      "lookalike": "Dawn redwood has its needles in opposite pairs, not alternate"
+    }
+  },
+  "fact": {
+    "cs": "Nejstarší známý žijící exemplář roste u řeky Black River v Severní Karolíně. Je starý nejméně 2 624 let, což z něj dělá nejstarší strom východu Severní Ameriky.",
+    "en": "The oldest known living specimen, on the Black River in North Carolina, is at least 2,624 years old, the oldest living tree in eastern North America."
   },
   "images": [
     {

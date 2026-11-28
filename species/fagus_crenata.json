@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q1078985",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -18,6 +19,24 @@
       "Buk Sieboldův"
     ],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Obvejčitý, 7,5–15 cm, s mělce vlnitým okrajem a drobnými oblými zuby",
+      "bark": "Hladká, světle šedá až bělavá, skvrnitá šedými a zelenavými ploškami",
+      "fruit": "Trojhranné bukvice v ostnité číšce na krátké tlusté stopce s plochými zelenými přívěsky",
+      "lookalike": "Buk lesní: listy menší a kůra stejnoměrně šedá, bez výrazných skvrn"
+    },
+    "en": {
+      "leaf": "Obovate leaves 7.5–15 cm with a wavy margin and small rounded teeth",
+      "bark": "Smooth, light grey to whitish, mottled with grey and greenish patches",
+      "fruit": "Three-angled nuts in a spiny husk on a short thick stalk with flat green whiskers",
+      "lookalike": "European beech has smaller leaves and evenly grey, unmottled bark"
+    }
+  },
+  "fact": {
+    "cs": "Roste jen v Japonsku, kde často převládá v chladnějších listnatých lesích. Jméno crenata odkazuje na drobné oblé zuby na okraji listu.",
+    "en": "It grows only in Japan, where it often dominates the cool-temperate deciduous forests. Its name crenata refers to the small rounded teeth of its leaves."
   },
   "images": [
     {

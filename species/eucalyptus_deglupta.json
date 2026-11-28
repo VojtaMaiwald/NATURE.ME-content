@@ -5,6 +5,7 @@
   "family": "Myrtaceae",
   "wikidata": "Q2704355",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia",
     "oceania"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vstřícný vejčitě kopinatý list 7,5–15 cm na krátkém řapíku; větévky jsou čtyřhranné",
+      "bark": "Hladká, odlupuje se v pruzích a odhaluje pásy světle zelené, červené, oranžové, šedé a fialové",
+      "fruit": "Drobné hnědé polokulovité tobolky 3–5 mm s vyčnívajícími chlopněmi, v rozvětvených svazcích",
+      "lookalike": "Platan javorolistý: kůra se také odlupuje, ale jen v šedých, olivových a krémových skvrnách"
+    },
+    "en": {
+      "leaf": "Opposite, oval to lance-shaped leaves 7.5–15 cm on short stalks; twigs are square in section",
+      "bark": "Smooth, shedding in strips to reveal streaks of pale green, red, orange, grey and purple",
+      "fruit": "Tiny brown hemispherical capsules 3–5 mm with protruding valves, in branched clusters",
+      "lookalike": "London plane also has peeling bark, but only in grey, olive and cream patches"
+    }
+  },
+  "fact": {
+    "cs": "Je jedním z mála blahovičníků, které rostou v deštném pralese, a jeho areál zasahuje až na severní polokouli. Pěstuje se hlavně na papírovinu pro bílý papír.",
+    "en": "It is one of very few eucalypts that grow in rainforest, with a range reaching into the Northern Hemisphere. It is grown mainly for pulpwood used to make white paper."
   },
   "images": [
     {

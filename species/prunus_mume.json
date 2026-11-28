@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q157763",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Oválný, 4–8 cm, s protaženou špičkou a jemně pilovitým okrajem; raší až po odkvětu",
+      "bark": "Tmavě šedá a drsná, větve často pokroucené, mladé letorosty zelené",
+      "fruit": "Kulaté žlutozelené peckovice 2–3 cm s jemně plstnatou slupkou, zrají začátkem léta",
+      "lookalike": "Slivoň myrobalán: kvete až v březnu a dubnu, ne v zimě, a plody má lysé a lesklé"
+    },
+    "en": {
+      "leaf": "Oval leaves 4–8 cm with a drawn-out tip and finely toothed margin, appearing after flowering",
+      "bark": "Dark grey and rough, with often twisted branches and green young twigs",
+      "fruit": "Round yellow-green fruits 2–3 cm with downy skin, ripening in early summer",
+      "lookalike": "Cherry plum flowers in March and April rather than midwinter and has smooth, glossy fruit"
+    }
+  },
+  "fact": {
+    "cs": "Plody dozrávají v červnu a červenci, v době východoasijských dešťů, kterým se proto říká meiyu, „švestkové deště“.",
+    "en": "Its fruit ripens in June and July, during the East Asian rainy season, which is called meiyu, 'plum rain'."
   },
   "images": [
     {

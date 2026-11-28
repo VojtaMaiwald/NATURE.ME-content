@@ -5,6 +5,7 @@
   "family": "Bignoniaceae",
   "wikidata": "Q387442",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "africa"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený list 30–50 cm s 9–19 vejčitými, lesklými tmavě zelenými lístky",
+      "bark": "Světle šedohnědá, v mládí hladká, později jemně rozpraskaná",
+      "fruit": "Vzpřímené lodičkovité dřevnaté tobolky 15–25 cm s papírovitými křídlatými semeny",
+      "lookalike": "Delonix královská: list je jemně dvakrát zpeřený s drobnými lístky a plodem je dlouhý plochý lusk"
+    },
+    "en": {
+      "leaf": "Pinnate leaves 30–50 cm with 9–19 oval, glossy dark green leaflets",
+      "bark": "Pale grey-brown, smooth when young, finely fissured later",
+      "fruit": "Upright, boat-shaped woody capsules 15–25 cm full of papery winged seeds",
+      "lookalike": "Flame tree has finely twice-pinnate leaves with tiny leaflets and long flat pods"
+    }
+  },
+  "fact": {
+    "cs": "Poupata mají tvar ampulky a jsou plná vody. Když se zmáčknou, voda z nich vystříkne, a tak si s nimi lidé rádi hrají.",
+    "en": "Its flower buds are ampule-shaped and contain water. People sometimes play with them because they can squirt water."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Moraceae",
   "wikidata": "Q3071706",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Bodhi tree"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Srdčitý list 10–17 cm s dlouhou protaženou špičkou, na dlouhém řapíku, ve větru se chvěje",
+      "bark": "Světle šedá, hladká, místy se odlupuje v plátcích",
+      "fruit": "Drobné fíky 1–1,5 cm v párech, ze zelených zrají do fialova",
+      "lookalike": "Fíkovník banyán: list oválný bez protažené špičky, z větví visí mnoho vzdušných kořenů"
+    },
+    "en": {
+      "leaf": "Heart-shaped leaves 10–17 cm with a long drip tip on a long stalk, trembling in the wind",
+      "bark": "Pale grey and smooth, peeling in small patches",
+      "fruit": "Small figs 1–1.5 cm in pairs, ripening from green to purple",
+      "lookalike": "Banyan has oval leaves without a long tip and many hanging aerial roots"
+    }
+  },
+  "fact": {
+    "cs": "Pod tímto druhem fíkovníku dosáhl Buddha osvícení. Strom Jaya Sri Maha Bodhi na Srí Lance je podle odhadů starý přes 2250 let.",
+    "en": "The Buddha attained enlightenment under a tree of this species. The Jaya Sri Maha Bodhi tree in Sri Lanka is estimated to be more than 2,250 years old."
   },
   "images": [
     {

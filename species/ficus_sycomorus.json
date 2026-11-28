@@ -5,6 +5,7 @@
   "family": "Moraceae",
   "wikidata": "Q750217",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia",
     "africa"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Srdčitý list kolem 14 cm se zaoblenou špičkou, na obou stranách drsný, podobný moruši",
+      "bark": "Zelenožlutá až oranžová, odlupuje se v papírových proužcích a odhaluje žlutou vnitřní kůru",
+      "fruit": "Fíky 2–3 cm v hustých hroznech na krátkých větévkách, ze zelenavých zrají do žluta či červena",
+      "lookalike": "Fíkovník smokvoň: listy jsou hluboce 3–5laločnaté a fíky rostou jednotlivě v úžlabí listů"
+    },
+    "en": {
+      "leaf": "Heart-shaped leaves about 14 cm with a rounded tip, rough on both sides, like a mulberry leaf",
+      "bark": "Green-yellow to orange, peeling in papery strips to show yellow inner bark",
+      "fruit": "Figs 2–3 cm in thick clusters on short twigs, ripening from buff-green to yellow or red",
+      "lookalike": "Common fig has deeply 3–5-lobed leaves and figs borne singly at the leaf bases"
+    }
+  },
+  "fact": {
+    "cs": "Pro staré Egypťany byl stromem života. Jeho plody, dřevo i větvičky se hojně nacházejí v hrobkách Staré, Střední i Nové říše.",
+    "en": "It was the ancient Egyptian tree of life. Its fruit, timber and even twigs are richly represented in Egyptian tombs of the Early, Middle and Late Kingdoms."
   },
   "images": [
     {

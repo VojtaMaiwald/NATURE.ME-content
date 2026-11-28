@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q26899",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe"
   ],
@@ -21,6 +22,24 @@
     "en": [
       "Conker tree"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlanitě složený z 5–7 velkých pilovitých lístků na dlouhém řapíku",
+      "bark": "Šedohnědá, ve stáří odlupčivá v tenkých šupinách",
+      "fruit": "Lesklá hnědá semena (kaštany) v ostnité zelené tobolce, padají na podzim",
+      "lookalike": "Kaštanovník setý: list jednoduchý, plody v hustě a jemně ostnité číšce"
+    },
+    "en": {
+      "leaf": "Palmate, with 5–7 large toothed leaflets radiating from a long stalk",
+      "bark": "Grey-brown, flaking into scaly plates with age",
+      "fruit": "Shiny brown conkers in a spiky green husk, falling in autumn",
+      "lookalike": "Sweet chestnut has single toothed leaves and husks densely covered in fine spines"
+    }
+  },
+  "fact": {
+    "cs": "Jírovec rostl před oknem zadního domu v Amsterdamu, kde se skrývala Anne Franková, a ta se o něm zmiňuje ve svém deníku.",
+    "en": "A horse chestnut grew outside the window of Anne Frank's secret annex in Amsterdam, and she mentioned it in her diary."
   },
   "images": [
     {

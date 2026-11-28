@@ -5,6 +5,7 @@
   "family": "Betulaceae",
   "wikidata": "Q157641",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitý a špičatý, 5–11 cm, dvojitě pilovitý, vespod šedozelený a chlupatý",
+      "bark": "Světle šedá a hladká i ve stáří",
+      "fruit": "Drobné dřevnaté šištičky asi 1,5 cm, přisedlé, v hroznech, vytrvávají přes zimu",
+      "lookalike": "Olše lepkavá: list na špičce tupý až vykrojený a lepkavý, borka tmavá a rozpraskaná"
+    },
+    "en": {
+      "leaf": "Oval and pointed, 5–11 cm, double-toothed, grey-green and hairy beneath",
+      "bark": "Light grey and smooth even in old age",
+      "fruit": "Small woody cones about 1.5 cm, stalkless and clustered, staying on over winter",
+      "lookalike": "Black alder has blunt or notched, sticky leaves and dark, fissured bark"
+    }
+  },
+  "fact": {
+    "cs": "Na kořenech hostí bakterie, které poutají vzdušný dusík. Proto obohacuje chudé půdy a vysazuje se při zalesňování neúrodných nebo podmáčených míst.",
+    "en": "Bacteria in its root nodules fix nitrogen from the air, so it enriches poor soils and is planted to reforest infertile or wet ground."
   },
   "images": [
     {

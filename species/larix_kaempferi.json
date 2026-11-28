@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q147439",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Měkké sivozelené jehlice 2–5 cm ve svazečcích, před opadem na podzim žloutnou až oranžovějí",
+      "bark": "Červenohnědá a šupinatá, odlupuje se v dlouhých plátcích",
+      "fruit": "Vzpřímené šišky 2–3,5 cm se šupinami ohnutými ven jako drobné růžičky, na větvích vydrží roky",
+      "lookalike": "Modřín opadavý: letorosty žlutavé, ne růžovohnědé, šupiny šišek rovné, neohnuté"
+    },
+    "en": {
+      "leaf": "Soft blue-green needles 2–5 cm in tufts, turning yellow to orange before falling in autumn",
+      "bark": "Reddish-brown and scaly, peeling in long strips",
+      "fruit": "Upright cones 2–3.5 cm with scales curled outwards like small rosettes, staying on for years",
+      "lookalike": "European larch has yellowish shoots, not pinkish-brown, and straight, not curled, cone scales"
+    }
+  },
+  "fact": {
+    "cs": "Japonsky se mu říká karamatsu. Je oblíbeným materiálem pro bonsaje a vědecké jméno nese na počest Engelberta Kaempfera.",
+    "en": "In Japanese it is called karamatsu. It is widely used for bonsai, and its scientific name honours Engelbert Kaempfer."
   },
   "images": [
     {

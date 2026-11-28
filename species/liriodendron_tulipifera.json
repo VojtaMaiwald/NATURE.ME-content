@@ -5,6 +5,7 @@
   "family": "Magnoliaceae",
   "wikidata": "Q158783",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Tulip poplar"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Čtyřlaločný, 12–15 cm, s vrcholem jakoby rovně uříznutým; obrysem připomíná tričko",
+      "bark": "Šedá, u starších stromů s mělkými propletenými hřebínky a světlými brázdami",
+      "fruit": "Úzké vzpřímené šištice z křídlatých nažek, přes zimu se rozpadají",
+      "lookalike": "Liliovník čínský: listy hlouběji laločnaté s užším pasem, květy bez oranžového pruhu"
+    },
+    "en": {
+      "leaf": "Four-lobed leaves 12–15 cm across with a squared-off tip, shaped like a T-shirt",
+      "bark": "Grey, with shallow interlacing ridges and pale furrows on older trees",
+      "fruit": "Narrow, upright cone-like clusters of winged seeds that fall apart over winter",
+      "lookalike": "Chinese tulip tree has more deeply lobed, narrow-waisted leaves and no orange band on the flowers"
+    }
+  },
+  "fact": {
+    "cs": "Indiáni z jeho kmenů tak běžně dlabali kánoe, že mu první osadníci za Apalačskými horami říkali „kánoové dřevo“.",
+    "en": "Native Americans so often made dugout canoes from its trunk that early settlers west of the Appalachians called it canoewood."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q22699",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia"
@@ -22,6 +23,24 @@
     "en": [
       "Spanish chestnut"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlouze kopinatý, s ostrými osinkatými zuby a rovnoběžnými žilkami",
+      "bark": "Šedohnědá, podélně rozbrázděná, na starých kmenech často spirálovitě stočená",
+      "fruit": "Jedlé kaštany po 1–3 v hustě ostnité číšce, padají na podzim",
+      "lookalike": "Jírovec maďal: list dlanitě složený, tobolka s řídkými silnými ostny"
+    },
+    "en": {
+      "leaf": "Long and lance-shaped, with bristle-tipped teeth and parallel veins",
+      "bark": "Grey-brown with long fissures that often twist spirally on old trunks",
+      "fruit": "Edible chestnuts, 1–3 in a densely spiny husk, falling in autumn",
+      "lookalike": "Horse chestnut has palmate leaves and fewer, stouter spines on the husk"
+    }
+  },
+  "fact": {
+    "cs": "Slavný kaštanovník zvaný Sto koní na Sicílii měl podle historických záznamů kmen o průměru 18 m, nad zemí se však dělí na více kmenů.",
+    "en": "The famous Hundred Horse Chestnut in Sicily was historically recorded at 18 m in diameter, although above ground it has split into several trunks."
   },
   "images": [
     {

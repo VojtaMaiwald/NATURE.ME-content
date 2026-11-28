@@ -5,6 +5,7 @@
   "family": "Simaroubaceae",
   "wikidata": "Q159570",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, 30–90 cm, s 10–41 celokrajnými lístky; u báze lístku 2–4 zuby se žlázkou",
+      "bark": "Hladká, světle šedá, ve stáří se světlými podélnými prasklinami",
+      "fruit": "Svazky zkroucených křídlatých nažek asi 2,5 cm, na podzim červenohnědé",
+      "lookalike": "Ořešák černý: lístky pilovité po celém okraji, bez žlázek, a plodem jsou velké ořechy"
+    },
+    "en": {
+      "leaf": "Pinnate leaves 30–90 cm with 10–41 untoothed leaflets, each with 2–4 glandular teeth at the base",
+      "bark": "Smooth, light grey, developing pale tan fissures with age",
+      "fruit": "Clusters of twisted winged seeds about 2.5 cm long, reddish-brown in autumn",
+      "lookalike": "Black walnut has leaflets toothed all round, without glands, and bears large nuts"
+    }
+  },
+  "fact": {
+    "cs": "Do Evropy se dostal ve 40. letech 18. století, když jezuita Pierre d'Incarville poslal semena z Pekingu přes Sibiř. Myslel si přitom, že jde o čínský lakovník.",
+    "en": "It reached Europe in the 1740s, when the Jesuit Pierre d'Incarville sent seeds from Beijing via Siberia, believing them to be the Chinese varnish tree."
   },
   "images": [
     {

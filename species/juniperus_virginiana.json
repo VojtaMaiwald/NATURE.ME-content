@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q157522",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Drobné přitisklé šupinovité listy 2–4 mm; mladé rostliny a stinné výhony mají pichlavé jehlice 5–10 mm",
+      "bark": "Červenohnědá a vláknitá, odlupuje se v úzkých pruzích",
+      "fruit": "Bobulovité šištice 3–7 mm, tmavě modrofialové s bílým voskem, takže působí nebesky modře",
+      "lookalike": "Zerav západní: větvičky ploché, vějířovité, a místo bobulí suché šupinaté šištice"
+    },
+    "en": {
+      "leaf": "Tiny scale leaves 2–4 mm pressed to the shoot; young plants and shaded shoots have sharp needles 5–10 mm",
+      "bark": "Reddish-brown and fibrous, peeling in narrow strips",
+      "fruit": "Berry-like cones 3–7 mm, dark purple-blue with a white wax that makes them look sky blue",
+      "lookalike": "Northern white cedar has flat, fan-like sprays and dry scaly cones instead of berries"
+    }
+  },
+  "fact": {
+    "cs": "Podle načervenalých kůlů z jeho dřeva pojmenovali francouzští obchodníci město Baton Rouge, tedy „červená hůl“.",
+    "en": "French traders named Baton Rouge, Louisiana, meaning \"red stick\", after the reddish colour of poles made from its wood."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Lauraceae",
   "wikidata": "Q37153",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -18,6 +19,22 @@
       "Avokádo"
     ],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Střídavý, eliptický, 8–25 cm, kožovitý, celokrajný, svrchu tmavě zelený a lesklý",
+      "fruit": "Hruškovitá bobule 7–20 cm se zelenou až černou slupkou a jedním velkým semenem",
+      "lookalike": "Mangovník indický: listy úzce kopinaté, mladé načervenalé, plody s vláknitou peckou"
+    },
+    "en": {
+      "leaf": "Alternate, elliptic, leathery, untoothed leaves 8–25 cm, dark green and glossy above",
+      "fruit": "Pear-shaped berry 7–20 cm long, green to black skinned, with one large seed",
+      "lookalike": "Mango has narrow, lance-shaped leaves, reddish when young, and fruit with a fibrous stone"
+    }
+  },
+  "fact": {
+    "cs": "Slovo avokádo pochází ze španělského aguacate, odvozeného z nahuatlského āhuacatl. Anglicky ho poprvé zapsal Hans Sloane roku 1696.",
+    "en": "The word avocado comes from Spanish aguacate, from the Nahuatl āhuacatl. Hans Sloane first recorded it in English in 1696."
   },
   "images": [
     {

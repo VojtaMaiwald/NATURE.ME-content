@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q1510186",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "europe",
     "africa"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Drobné šupinovité listy 0,6–3 mm ve vstřícných párech, rozemnuté kořenitě pryskyřičně voní",
+      "bark": "Šedohnědá, vláknitá, odlupuje se v dlouhých podélných pruzích",
+      "fruit": "Kulaté modročerné šištice 7–12 mm s bělavým ojíněním, zrají asi 18 měsíců",
+      "lookalike": "Jalovec obecný: má jen pichlavé jehlice po třech, nikdy šupinovité listy"
+    },
+    "en": {
+      "leaf": "Tiny scale leaves 0.6–3 mm in opposite pairs, with a spicy, resinous scent when crushed",
+      "bark": "Grey-brown and fibrous, peeling in long vertical strips",
+      "fruit": "Round blue-black berry-like cones 7–12 mm with a whitish bloom, ripening in about 18 months",
+      "lookalike": "Common juniper has only prickly needles in threes, never scale leaves"
+    }
+  },
+  "fact": {
+    "cs": "Druhové jméno thurifera pochází z latinského slova turifer, které znamená „nesoucí kadidlo“.",
+    "en": "The name thurifera comes from the Latin turifer, meaning \"bearer of incense\"."
   },
   "images": [
     {

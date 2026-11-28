@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q1137183",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Šupinovité listy 2–5 mm na oblých větvičkách v hustých jasně zelených snítkách, rozemnuté voní po citronu",
+      "bark": "Šedohnědá až červenohnědá, vláknitá, mělce rozbrázděná do pruhů",
+      "fruit": "Kulovité šištice 20–40 mm se 6–14 štítkovitými šupinami, dozrávají asi dva roky",
+      "lookalike": "Cypřiš stálezelený: koruna obvykle úzce sloupovitá a rozemnuté listy nevoní po citronu"
+    },
+    "en": {
+      "leaf": "Scale leaves 2–5 mm on rounded shoots in dense bright green sprays, lemon-scented when crushed",
+      "bark": "Grey-brown to reddish, fibrous and shallowly ridged into strips",
+      "fruit": "Round to oblong cones 20–40 mm with 6–14 shield-like scales, ripening over about two years",
+      "lookalike": "Italian cypress usually has a narrow columnar crown and no lemon scent"
+    }
+  },
+  "fact": {
+    "cs": "Divoce roste jen ve dvou malých reliktních porostech u Carmelu v Kalifornii. Stromy prý bývají až 2 000 let staré, doložený věk je však jen 284 let.",
+    "en": "In the wild it survives only in two small relict groves near Carmel, California. Trees are said to be up to 2,000 years old, but the oldest proven is 284."
   },
   "images": [
     {

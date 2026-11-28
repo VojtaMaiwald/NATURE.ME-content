@@ -5,6 +5,7 @@
   "family": "Platanaceae",
   "wikidata": "Q161374",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe"
   ],
@@ -21,6 +22,24 @@
       "London planetree",
       "Hybrid plane"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlanitě 3–5laločný, podobný javoru, ale střídavý; báze řapíku kryje pupen",
+      "bark": "Odlupuje se v plátech, kmen je skvrnitý šedě, zelenavě a krémově",
+      "fruit": "Kulovitá ježatá plodenství, obvykle po dvou na stopce, visí přes zimu",
+      "lookalike": "Javor klen: listy vstřícné, plody křídlaté nažky, ne kuličky"
+    },
+    "en": {
+      "leaf": "Maple-like, 3–5 lobed but alternate; the stalk base hides the bud",
+      "bark": "Flakes off in patches, leaving a mottled grey, olive and cream trunk",
+      "fruit": "Spiky ball-shaped seed heads, usually in pairs, hanging on through winter",
+      "lookalike": "Sycamore has opposite leaves and winged keys rather than seed balls"
+    }
+  },
+  "fact": {
+    "cs": "Je to kříženec platanu východního a platanu západního, který vznikl v 17. století. Dobře snáší znečištěné ovzduší, a proto lemuje ulice velkoměst.",
+    "en": "It is a 17th-century hybrid of the oriental plane and the American sycamore. It copes well with polluted air, so it lines streets in many cities."
   },
   "images": [
     {

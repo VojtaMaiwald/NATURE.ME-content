@@ -5,6 +5,7 @@
   "family": "Magnoliaceae",
   "wikidata": "Q942409",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Obvejčitý, 8–15 cm, se špičkou, celokrajný a na rubu lysý",
+      "bark": "Šedohnědá, hladká; mladé větvičky zelené s hnědými tečkami, zlomené silně voní",
+      "fruit": "Nepravidelná souplodí 2,5–7,5 cm s jasně červenými semeny",
+      "lookalike": "Šácholan Soulangeův: květy větší, miskovité, zvenku obvykle růžové až fialové"
+    },
+    "en": {
+      "leaf": "Obovate leaves 8–15 cm with a pointed tip, untoothed and smooth beneath",
+      "bark": "Grey-brown and smooth; young twigs green with brown dots, strongly scented when broken",
+      "fruit": "Knobbly fruit clusters 2.5–7.5 cm long with bright red seeds",
+      "lookalike": "Saucer magnolia has larger, cup-shaped flowers, usually pink to purple outside"
+    }
+  },
+  "fact": {
+    "cs": "Podle zpráv tisku našel japonský vědec roku 1982 v pravěké vesnici semena odhadem 2 000 let stará. Po zasetí z nich vyrostly rostliny.",
+    "en": "News outlets reported that in 1982 a Japanese researcher found seeds estimated to be 2,000 years old in an ancient village site, and they grew when planted."
   },
   "images": [
     {

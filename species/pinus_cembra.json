@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q147278",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "europe"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Arolla pine"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jehlice po pěti, 5–9 cm, tuhé, tmavě zelené, na vnitřních stranách s modrobílými proužky",
+      "bark": "V mládí šedozelená a hladká, ve stáří šedohnědá, rozpraskaná na šupiny; koruna hustá a válcovitá",
+      "fruit": "Vzpřímené vejčité šišky 4–8 cm, fialové, zralé hnědé; neotevírají se a padají celé",
+      "lookalike": "Borovice vejmutovka: jehlice jsou také po pěti, ale tenké a měkké, šišky dlouhé a visící"
+    },
+    "en": {
+      "leaf": "Needles in bundles of five, 5–9 cm, stiff, dark green with bluish-white lines on the inner sides",
+      "bark": "Grey-green and smooth when young, grey-brown and scaly with age; a dense, columnar crown",
+      "fruit": "Upright, egg-shaped cones 4–8 cm, purple, brown when ripe; they do not open and fall whole",
+      "lookalike": "Eastern white pine also has needles in fives, but they are thin and soft and its cones long and hanging"
+    }
+  },
+  "fact": {
+    "cs": "Roste velmi pomalu: dosáhnout výšky 1,3 m mu může trvat 30 let. Jeho semena téměř bez křídel roznášejí ořešníci kropenatí.",
+    "en": "It grows very slowly and may take 30 years to reach 1.3 m. Its seeds have only a vestigial wing and are dispersed by spotted nutcrackers."
   },
   "images": [
     {

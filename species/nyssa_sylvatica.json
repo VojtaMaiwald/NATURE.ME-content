@@ -5,6 +5,7 @@
   "family": "Nyssaceae",
   "wikidata": "Q3179665",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Eliptický až obvejčitý, 5–12 cm, lesklý, celokrajný, na podzim jasně šarlatový",
+      "bark": "Tmavě šedá, ve stáří hluboce rozbrázděná v hranaté bloky jako aligátoří kůže",
+      "fruit": "Modročerné peckovice asi 10 mm, po 1–3 na dlouhé tenké stopce",
+      "lookalike": "Tomel japonský: listy větší a kožovité, plody jsou velké oranžové bobule"
+    },
+    "en": {
+      "leaf": "Glossy, untoothed, elliptic leaves 5–12 cm, turning brilliant scarlet in autumn",
+      "bark": "Dark grey, with age deeply furrowed into blocks like alligator hide",
+      "fruit": "Blue-black drupes about 10 mm long, 1–3 together on a long slender stalk",
+      "lookalike": "Japanese persimmon has larger, leathery leaves and big orange fruits"
+    }
+  },
+  "fact": {
+    "cs": "Patří k nejdéle žijícím neklonálním kvetoucím rostlinám východu Severní Ameriky a může se dožít přes 650 let.",
+    "en": "It is among the longest-living non-clonal flowering plants in eastern North America, capable of reaching ages of over 650 years."
   },
   "images": [
     {

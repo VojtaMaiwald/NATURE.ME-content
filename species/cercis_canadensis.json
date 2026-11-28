@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q2452407",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Srdčitý, 5–13 cm, celokrajný, špičatý, s 5–7 žilkami vybíhajícími od báze",
+      "bark": "Tmavě šedá až černavá, hladká, ve stáří jemně šupinatá",
+      "fruit": "Ploché lusky 5–8 cm, z růžové hnědnou a visí do zimy",
+      "lookalike": "Zmarlika Jidášova: listy na vrcholu zaoblené až vykrojené, ne špičaté"
+    },
+    "en": {
+      "leaf": "Heart-shaped, untoothed, pointed leaves 5–13 cm with 5–7 veins from the base",
+      "bark": "Dark grey to blackish, smooth, becoming finely scaly",
+      "fruit": "Flat pods 5–8 cm long, pinkish turning brown and hanging into winter",
+      "lookalike": "Judas tree has leaves rounded or notched at the tip, not pointed"
+    }
+  },
+  "fact": {
+    "cs": "Růžové květy rozkvétají před olistěním na větvích i přímo na kmeni. Květy i pražená semena jsou jedlé.",
+    "en": "Its pink flowers open before the leaves, on the branches and even straight from the trunk. The flowers and roasted seeds are edible."
   },
   "images": [
     {

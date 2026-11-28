@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q1429751",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Ahuehuete"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Ploché jehlice 1–2 cm ve dvou řadách na převislých větvičkách, stálezelené nebo poloopadavé",
+      "bark": "Červenohnědá až šedá, vláknitá, odlupuje se v pruzích; staré kmeny bývají nesmírně tlusté",
+      "fruit": "Vejcovité šišky 1,5–2,5 cm, za zralosti se rozpadají",
+      "lookalike": "Tisovec dvouřadý: na zimu zcela opadává a kolem kmene tvoří kořenová kolena"
+    },
+    "en": {
+      "leaf": "Flat needles 1–2 cm in two rows on drooping twigs, evergreen or semi-evergreen",
+      "bark": "Reddish-brown to grey and fibrous, peeling in strips; old trunks can be enormously stout",
+      "fruit": "Egg-shaped cones 1.5–2.5 cm that break apart when ripe",
+      "lookalike": "Bald cypress drops all its leaves in winter and grows knobbly root knees"
+    }
+  },
+  "fact": {
+    "cs": "Strom Árbol del Tule v mexické Oaxace je s průměrem 11,42 m nejtlustším stromem světa. Od roku 1910 je tento druh národním stromem Mexika.",
+    "en": "The Árbol del Tule in Oaxaca, Mexico, is the stoutest tree in the world, 11.42 m across. The species became Mexico's national tree in 1910."
   },
   "images": [
     {

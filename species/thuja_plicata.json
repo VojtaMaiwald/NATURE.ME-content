@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q147417",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lesklé šupinovité listy v plochých vějířích, vespod s bílými kresbami, rozemnuté voní po ananasu",
+      "bark": "Tenká, šedohnědá, rozpraskaná do svislých vláknitých pásů; kmen je u paty rozšířený",
+      "fruit": "Štíhlé vzpřímené šištice 10–18 mm s 8–12 tenkými šupinami, zralé hnědé",
+      "lookalike": "Zerav západní: menší strom, větvičky vespod matné, bez výrazných bílých kreseb"
+    },
+    "en": {
+      "leaf": "Glossy scale leaves in flat sprays with white markings beneath, smelling of pineapple when crushed",
+      "bark": "Thin and grey-brown, split into vertical fibrous bands; the trunk swells at the base",
+      "fruit": "Slender upright cones 10–18 mm with 8–12 thin overlapping scales, ripening brown",
+      "lookalike": "Northern white cedar is smaller, with dull sprays lacking clear white markings beneath"
+    }
+  },
+  "fact": {
+    "cs": "Mnoho původních národů severozápadu Ameriky ho považuje za strom života. Z jeho dřeva stavěly kánoe, domy i totemy.",
+    "en": "Many First Nations of the Pacific Northwest consider it the Tree of Life. Its wood has been used for canoes, houses and totem poles."
   },
   "images": [
     {

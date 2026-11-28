@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q238486",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "africa"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Royal poinciana"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jemný kapradinovitý dvakrát zpeřený list s 8–25 páry jařem a drobnými lístky 4–12 mm",
+      "bark": "Světle hnědá až šedá, hladká, s nápadnými lenticelami",
+      "fruit": "Tmavě hnědé dřevnaté ploché lusky až 60 cm dlouhé a 5 cm široké, visí přes zimu",
+      "lookalike": "Žakaranda mimózolistá: lístky jsou zašpičatělé, kvete modrofialově a plodem je plochá kulatá tobolka"
+    },
+    "en": {
+      "leaf": "Fine, fern-like twice-pinnate leaves with 8–25 pairs of side stalks and tiny leaflets 4–12 mm",
+      "bark": "Light brown to grey and smooth, with prominent lenticels",
+      "fruit": "Dark brown, woody, flat pods up to 60 cm long and 5 cm wide, hanging on through winter",
+      "lookalike": "Blue jacaranda has pointed leaflets, blue-purple flowers and round, flat seed capsules"
+    }
+  },
+  "fact": {
+    "cs": "Pěstuje se po staletí, ale jeho domovina dlouho nebyla známa. Teprve v roce 1932 byla divoká populace objevena na západním pobřeží Madagaskaru.",
+    "en": "It was cultivated for centuries while its origin was unknown. Only in 1932 was a natural colony discovered on the west coast of Madagascar."
   },
   "images": [
     {

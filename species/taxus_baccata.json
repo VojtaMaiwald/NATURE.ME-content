@@ -5,6 +5,7 @@
   "family": "Taxaceae",
   "wikidata": "Q179729",
   "leafType": "conifer",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia",
@@ -21,6 +22,24 @@
       "European yew",
       "English yew"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Ploché tmavozelené jehlice, vespod světlejší, bez bílých proužků, nepichlavé",
+      "bark": "Tenká, červenohnědá, odlupuje se v plátech",
+      "fruit": "Semeno v červeném míšku, jen na samičích stromech; vše kromě míšku je jedovaté",
+      "lookalike": "Jedle bělokorá: jehlice vespod se dvěma bílými proužky, šišky vzpřímené"
+    },
+    "en": {
+      "leaf": "Flat, dark green needles, paler beneath with no white bands; not prickly",
+      "bark": "Thin, reddish-brown, flaking in patches",
+      "fruit": "Red fleshy cups round a seed, on female trees; all but the red flesh is poisonous",
+      "lookalike": "Silver fir needles have two white bands beneath, and it bears upright cones"
+    }
+  },
+  "fact": {
+    "cs": "Fortingallský tis ve Skotsku může být starý 2 000 let i více, a patří tak k nejstarším rostlinám Evropy.",
+    "en": "The Fortingall Yew in Scotland may be 2,000 years old or more, placing it among the oldest plants in Europe."
   },
   "images": [
     {

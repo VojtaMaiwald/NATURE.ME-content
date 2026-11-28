@@ -5,6 +5,7 @@
   "family": "Arecaceae",
   "wikidata": "Q1069046",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Asi 15 zpeřených listů až 4 m, lístky vyrůstají ve více řadách a převisají",
+      "bark": "Hladký šedobílý kmen s nápadným ztluštěním, nahoře zelená lesklá pochva listů",
+      "fruit": "Drobné kulovité až oválné plody kolem 1 cm ve velkých latách pod pochvou listů",
+      "lookalike": "Kokosovník ořechoplodý: kmen často šikmý, bez ztluštění a zelené pochvy, plody kokosy"
+    },
+    "en": {
+      "leaf": "About 15 pinnate leaves up to 4 m long, with leaflets in several ranks, drooping",
+      "bark": "Smooth grey-white trunk with a marked bulge, topped by a glossy green crownshaft",
+      "fruit": "Small round to oval fruits about 1 cm long in large clusters below the crownshaft",
+      "lookalike": "Coconut palm often leans, has no bulge or green crownshaft, and bears coconuts"
+    }
+  },
+  "fact": {
+    "cs": "Je národním stromem Kuby. Má náboženskou roli v santeríi i v křesťanství, kde se používá při oslavách Květné neděle.",
+    "en": "It is the national tree of Cuba and has a religious role in both Santería and Christianity, where it is used on Palm Sunday."
   },
   "images": [
     {

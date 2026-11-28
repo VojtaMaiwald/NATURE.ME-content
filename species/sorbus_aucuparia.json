@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q146198",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia"
@@ -22,6 +23,24 @@
       "Mountain ash",
       "European rowan"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, s mnoha podlouhlými pilovitými lístky; listy střídavé",
+      "bark": "Hladká, lesklá, stříbřitě šedá s příčnými lenticelami",
+      "fruit": "Oranžově červené malvice v hustých chocholících, zrají koncem léta",
+      "lookalike": "Jasan ztepilý: listy vstřícné, pupeny černé, plody křídlaté nažky"
+    },
+    "en": {
+      "leaf": "Pinnate with many narrow, toothed leaflets; leaves alternate",
+      "bark": "Smooth, shiny silver-grey with horizontal pores",
+      "fruit": "Clusters of orange-red berries ripening in late summer",
+      "lookalike": "Ash has opposite leaves, black buds and winged seeds instead of berries"
+    }
+  },
+  "fact": {
+    "cs": "Podle severské Eddy se bůh Thor zachránil z dravé řeky tím, že se chytil jeřábu. Lidé pak věřili, že jeřáb chrání před zlými duchy a čarodějnicemi.",
+    "en": "In the Norse Edda, the god Thor saved himself from a raging river by grabbing a rowan, and people long believed rowan kept away evil spirits and witches."
   },
   "images": [
     {

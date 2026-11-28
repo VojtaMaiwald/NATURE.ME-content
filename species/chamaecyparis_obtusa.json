@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q917187",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tupé šupinovité listy 2–4 mm v plochých vějířích, vespod s bílými proužky u báze šupin",
+      "bark": "Tmavě červenohnědá a vláknitá, odlupuje se v dlouhých úzkých pruzích",
+      "fruit": "Kulovité šištice 8–12 mm z 8–12 štítkovitých šupin, zralé hnědé",
+      "lookalike": "Cypřišek Lawsonův: šupiny špičaté, ne tupé, a rozemnuté větvičky voní po petrželi"
+    },
+    "en": {
+      "leaf": "Blunt scale leaves 2–4 mm in flat sprays, with white markings at the base of each scale beneath",
+      "bark": "Dark red-brown and fibrous, peeling in long narrow strips",
+      "fruit": "Round cones 8–12 mm with 8–12 shield-like scales, ripening brown",
+      "lookalike": "Lawson cypress has pointed, not blunt, scales and parsley-scented foliage when crushed"
+    }
+  },
+  "fact": {
+    "cs": "Z jeho dřeva se v Japonsku stavějí paláce, chrámy, svatyně i divadla nó. Stromy z oblasti Kiso pro svatyni Ise se nazývají „božské stromy“.",
+    "en": "In Japan its wood is used to build palaces, temples, shrines and noh theatres. The Kiso trees used for Ise Shrine are called \"divine trees\"."
   },
   "images": [
     {

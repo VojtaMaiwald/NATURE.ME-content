@@ -5,6 +5,7 @@
   "family": "Moraceae",
   "wikidata": "Q14677",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia",
     "oceania"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velký tlustý lesklý list, často přes 40 cm, hluboce zpeřeně laločnatý",
+      "bark": "Šedavá, hladká až mírně drsná; při poranění roní bílé mléko",
+      "fruit": "Kulaté zelené plodenství 10–30 cm s povrchem rozděleným na šestiúhelníková políčka",
+      "lookalike": "Chlebovník různolistý: listy jsou nedělené a obří plody rostou přímo z kmene"
+    },
+    "en": {
+      "leaf": "Large, thick, glossy leaves, often over 40 cm, deeply cut into pinnate lobes",
+      "bark": "Greyish, smooth to slightly rough, oozing white latex when cut",
+      "fruit": "Round green fruit 10–30 cm with a skin divided into hexagon-like patches",
+      "lookalike": "Jackfruit has undivided leaves and giant fruits growing straight from the trunk"
+    }
+  },
+  "fact": {
+    "cs": "Kvůli chlebovníku se plavila loď Bounty Williama Blighe. Po nezdaru vedl Bligh v roce 1791 druhou výpravu, která sazenice z Tahiti dovezla do Karibiku.",
+    "en": "HMS Bounty sailed to collect breadfruit. After that failed voyage, William Bligh led a second expedition in 1791 that took seedless breadfruit from Tahiti to the Caribbean."
   },
   "images": [
     {

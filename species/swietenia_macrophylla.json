@@ -5,6 +5,7 @@
   "family": "Meliaceae",
   "wikidata": "Q12955947",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america",
     "south_america"
@@ -19,6 +20,24 @@
       "Mahagon velkolistý"
     ],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Sudozpeřený, až 45 cm, s několika páry lesklých, nesouměrných, špičatých lístků",
+      "bark": "Šedohnědá, rozpraskaná v podélné šupinaté pláty",
+      "fruit": "Vzpřímené dřevnaté tobolky až 40 cm, pukají a uvolňují křídlatá semena",
+      "lookalike": "Zederach hladký: listy dvakrát zpeřené s pilovitými lístky, plody drobné žluté peckovice"
+    },
+    "en": {
+      "leaf": "Even-pinnate leaves up to 45 cm with several pairs of glossy, lopsided, pointed leaflets",
+      "bark": "Grey-brown, breaking into long, scaly plates",
+      "fruit": "Upright woody capsules up to 40 cm long that split open to release winged seeds",
+      "lookalike": "Chinaberry has twice-pinnate leaves with toothed leaflets and small yellow berries"
+    }
+  },
+  "fact": {
+    "cs": "Je jedním ze tří druhů, které dávají pravé mahagonové dřevo. To je pevné a vyrábí se z něj nábytek, hudební nástroje i lodě.",
+    "en": "It is one of three species that yield genuine mahogany, a strong wood used for furniture, musical instruments and ships."
   },
   "images": [
     {

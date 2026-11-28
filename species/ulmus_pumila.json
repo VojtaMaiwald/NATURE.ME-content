@@ -5,6 +5,7 @@
   "family": "Ulmaceae",
   "wikidata": "Q1079824",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Drobný, eliptický, 2–8 cm, jednoduše pilovitý, s téměř souměrnou bází",
+      "bark": "Tmavě šedá, nepravidelně podélně rozbrázděná",
+      "fruit": "Okrouhlé bělavé nažky 1–2 cm se semenem uprostřed, zrají na jaře",
+      "lookalike": "Jilm habrolistý: listy větší, dvojitě pilovité a s výrazně nesouměrnou bází"
+    },
+    "en": {
+      "leaf": "Small elliptic leaves 2–8 cm, singly toothed, with an almost symmetrical base",
+      "bark": "Dark grey with irregular vertical fissures",
+      "fruit": "Round, pale tan samaras 1–2 cm with the seed in the middle, ripening in spring",
+      "lookalike": "Field elm has larger, double-toothed leaves with a clearly lopsided base"
+    }
+  },
+  "fact": {
+    "cs": "Na rozdíl od většiny jilmů se dokáže sám opylit. V Severní Americe se stal invazním druhem od středního Mexika až po kanadské Ontario.",
+    "en": "Unlike most elms, it can pollinate itself. In North America it has become invasive from central Mexico all the way to Ontario."
   },
   "images": [
     {

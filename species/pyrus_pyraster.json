@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q149332",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Okrouhle vejčitý, 2–7 cm, jemně pilovitý, lesklý, na dlouhém řapíku",
+      "bark": "Tmavě šedohnědá, rozpraskaná do drobných čtverečků; větvičky s trny",
+      "fruit": "Drobné kulovité hruštičky 1–4 cm, tvrdé a trpké, jedlé až po opadu a dozrání",
+      "lookalike": "Hrušeň obecná: větve bez trnů, plody velké a hruškovité"
+    },
+    "en": {
+      "leaf": "Rounded oval, 2–7 cm, finely toothed, glossy, on a long stalk",
+      "bark": "Dark grey-brown, cracked into small square plates; twigs bear thorns",
+      "fruit": "Small round pears 1–4 cm, hard and astringent, edible only when fully ripe and fallen",
+      "lookalike": "Common pear has thornless branches and large, pear-shaped fruit"
+    }
+  },
+  "fact": {
+    "cs": "Spolu s hrušní kavkazskou je považována za předka pěstovaných hrušní. S nimi se volně kříží, takže je od nich někdy těžké ji odlišit.",
+    "en": "Together with the Caucasian pear, it is thought to be an ancestor of the cultivated pear. It crosses freely with orchard pears, so the two can be hard to tell apart."
   },
   "images": [
     {

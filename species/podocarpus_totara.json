@@ -5,6 +5,7 @@
   "family": "Podocarpaceae",
   "wikidata": "Q164276",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé kožovité jehlicovité listy asi 2 cm, ostře špičaté, matně zelené",
+      "bark": "Odlupuje se v papírovitých šupinách, nafialovělá až zlatohnědá",
+      "fruit": "Dužnaté šťavnaté plody ze 2–4 srostlých šupin, zralé jasně červené, se semenem na vrcholu",
+      "lookalike": "Tis červený: listy měkčí, ploché a nepíchají, semeno obklopuje červený míšek"
+    },
+    "en": {
+      "leaf": "Stiff, leathery needle-like leaves about 2 cm long, sharply pointed and dull green",
+      "bark": "Peels in papery flakes, purplish to golden brown",
+      "fruit": "Fleshy, juicy berry-like cones of 2–4 fused scales, bright red when ripe, with a seed on top",
+      "lookalike": "Yew has softer, flat leaves that don't prick and a red cup-shaped aril around its seed"
+    }
+  },
+  "fact": {
+    "cs": "Jeho dřevo bylo hlavním materiálem maorských řezbářů a stavitelů kánoí waka. Po smrti významné osobnosti Maorové říkají: „Padla mohutná totara v lese boha Tāneho.“",
+    "en": "It was the main wood for Māori carving and waka canoes. When a prominent person dies, Māori often say \"A mighty tōtara has fallen in the forest of Tāne\"."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q1283223",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jehlice 1–3,5 cm, z obou stran sivě modrozelené, esovitě prohnuté a nad výhonem zahnuté vzhůru",
+      "bark": "U mladých stromů hladká a šedá s pryskyřičnými puchýřky, u starých červenohnědá a rozpraskaná",
+      "fruit": "Mohutné vzpřímené šišky 11–22 cm, téměř celé zakryté dlouhými žlutozelenými podpůrnými šupinami",
+      "lookalike": "Jedle ojíněná: jehlice delší, až 8 cm, a šišky menší bez vyčnívajících šupin"
+    },
+    "en": {
+      "leaf": "Needles 1–3.5 cm, blue-grey on both sides, S-curved and swept up above the shoot",
+      "bark": "Smooth and grey with resin blisters when young, red-brown and fissured on old trees",
+      "fruit": "Massive upright cones 11–22 cm, almost hidden under long yellow-green bracts",
+      "lookalike": "White fir has longer needles, up to 8 cm, and smaller cones without protruding bracts"
+    }
+  },
+  "fact": {
+    "cs": "Objevil ji na počátku 19. století David Douglas a nazval ji noble fir, tedy vznešená jedle. Dnes je oblíbeným vánočním stromkem.",
+    "en": "David Douglas discovered it in the early 19th century and called it the noble fir. Today it is a popular Christmas tree."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q288558",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, s 9–21 vejčitými, špičatými lístky, na rubu sivými",
+      "bark": "Šedohnědá, hluboce rozbrázděná; mladé větvičky jasně zelené",
+      "fruit": "Dužnaté lusky zaškrcené mezi semeny jako korále, visí do zimy",
+      "lookalike": "Trnovník akát: trny u pupenů, kvete v květnu a lusky má ploché, ne zaškrcené"
+    },
+    "en": {
+      "leaf": "Pinnate leaves with 9–21 oval, pointed leaflets, greyish beneath",
+      "bark": "Grey-brown and deeply furrowed; young twigs bright green",
+      "fruit": "Fleshy pods pinched between the seeds like a string of beads, hanging into winter",
+      "lookalike": "Black locust has spines at the buds, flowers in May and has flat, not beaded, pods"
+    }
+  },
+  "fact": {
+    "cs": "Bíle kvete až koncem léta, kdy většina ostatních stromů dávno odkvetla. Proto se oblíbeně sází v parcích Evropy, Severní Ameriky i Jižní Afriky.",
+    "en": "It flowers white in late summer, long after most other trees have finished, which makes it a popular park tree in Europe, North America and South Africa."
   },
   "images": [
     {

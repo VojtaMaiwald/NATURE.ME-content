@@ -5,6 +5,7 @@
   "family": "Moraceae",
   "wikidata": "Q160576",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Rubber plant"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velký tlustý lesklý oválný list 10–35 cm; nový list se rozvine z červené pochvy",
+      "bark": "Šedá a hladká; při poranění roní bílý latex, kmen tvoří vzdušné a opěrné kořeny",
+      "fruit": "Drobné oválné žlutozelené fíky asi 1 cm, v párech",
+      "lookalike": "Fíkovník banyán: list je matný se světlými žilkami a bez červené pochvy na konci větve"
+    },
+    "en": {
+      "leaf": "Large, thick, glossy oval leaves 10–35 cm; each new leaf unfurls from a red sheath",
+      "bark": "Grey and smooth, oozing white latex when cut; the trunk forms aerial and buttress roots",
+      "fruit": "Small oval yellow-green figs about 1 cm, in pairs",
+      "lookalike": "Banyan has dull leaves with pale veins and no red sheath at the shoot tip"
+    }
+  },
+  "fact": {
+    "cs": "Jméno nese po tom, že se z něj kdysi získával kaučuk. Pro dnešní průmyslovou výrobu přírodního kaučuku se ale nepoužívá.",
+    "en": "Its names reflect its historical use as a source of rubber, but it is not used in modern commercial production of natural rubber."
   },
   "images": [
     {

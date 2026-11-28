@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q549418",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velmi velký, dvakrát zpeřený, s mnoha vejčitými lístky; rašící lístky jsou růžové",
+      "bark": "Šedá, s úzkými šupinatými hřebínky, jejichž okraje odstávají",
+      "fruit": "Tlusté, tvrdé hnědé lusky 13–25 cm s tvrdými semeny v lepkavé dřeni",
+      "lookalike": "Dřezovec trojtrnný: mnohem drobnější lístky, trnité větve a tenké zkroucené lusky"
+    },
+    "en": {
+      "leaf": "Very large, twice-pinnate leaves with many oval leaflets; young leaflets are pink",
+      "bark": "Grey, with narrow, scaly ridges that curl out at the edges",
+      "fruit": "Thick, woody brown pods 13–25 cm long with hard seeds in sticky pulp",
+      "lookalike": "Honey locust has much smaller leaflets, thorny branches and thin, twisted pods"
+    }
+  },
+  "fact": {
+    "cs": "Rodové jméno znamená řecky „holá větev“: strom shazuje listy brzy na podzim a až šest měsíců stojí holý.",
+    "en": "Its Greek genus name means 'naked branch': it drops its leaves early in autumn and stands bare for up to six months."
   },
   "images": [
     {

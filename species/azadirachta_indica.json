@@ -5,6 +5,7 @@
   "family": "Meliaceae",
   "wikidata": "Q170461",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Zpeřený list 20–40 cm s 20–30 srpovitými pilovitými lístky, koncový lístek často chybí",
+      "bark": "Šedohnědá, středně tlustá, podélně rozbrázděná",
+      "fruit": "Hladké žluté peckovice velikosti olivy, 1,5–3 cm, s hořkosladkou dužninou",
+      "lookalike": "Zederach hladký: list je dvakrát až třikrát zpeřený, ne jednoduše zpeřený"
+    },
+    "en": {
+      "leaf": "Pinnate leaves 20–40 cm with 20–30 sickle-shaped toothed leaflets, often lacking an end leaflet",
+      "bark": "Grey-brown, moderately thick, furrowed lengthwise",
+      "fruit": "Smooth, olive-sized yellow drupes 1.5–3 cm with bittersweet pulp",
+      "lookalike": "Chinaberry has leaves that are twice or three times pinnate, not once pinnate"
+    }
+  },
+  "fact": {
+    "cs": "Větvičky nimbu se v jižní Indii a na Blízkém východě tradičně používají k čištění zubů. Látka azadirachtin ze semen slouží jako přírodní insekticid.",
+    "en": "In southern India and the Middle East, neem twigs are traditionally used as teeth-cleaning twigs. Azadirachtin from the seeds is used as a natural insecticide."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Sapotaceae",
   "wikidata": "Q379746",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "africa"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Drobný oválný list 2–4 cm se zaoblenou špičkou, kožovitý, ve svazečcích na trnitých větévkách",
+      "bark": "Šedá a drsná; kmen je pokroucený a sukovitý, větve trnité a často skloněné k zemi",
+      "fruit": "Oválné plody 2–4 cm jako oliva, ze zelených žloutnou; zrají déle než rok",
+      "lookalike": "Olivovník evropský: větve nemají trny a listy jsou úzce kopinaté, zespodu stříbřité"
+    },
+    "en": {
+      "leaf": "Small oval leaves 2–4 cm with a rounded tip, leathery, in clusters on thorny twigs",
+      "bark": "Grey and rough; the trunk is twisted and gnarled, branches thorny and often bending to the ground",
+      "fruit": "Olive-like oval fruits 2–4 cm turning from green to yellow; they take over a year to ripen",
+      "lookalike": "Olive has no thorns and narrow, lance-shaped leaves that are silvery beneath"
+    }
+  },
+  "fact": {
+    "cs": "Kozy šplhají vysoko do korun arganií, aby se dostaly k plodům. Ze semen se lisuje arganový olej.",
+    "en": "Goats climb high into the branches of argan trees to reach the fruit. The seeds give argan oil."
   },
   "images": [
     {

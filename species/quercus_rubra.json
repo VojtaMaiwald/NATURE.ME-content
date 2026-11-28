@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q147525",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "north_america"
   ],
@@ -19,6 +20,24 @@
       "Red oak",
       "Champion oak"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velký, s ostrými laloky zakončenými osinkou; na podzim červený až hnědý",
+      "bark": "Šedá, dlouho hladká; později mělce rozbrázděná s plochými žebry",
+      "fruit": "Soudkovitý žalud s mělkou miskou, dozrává až druhým rokem",
+      "lookalike": "Dub letní a zimní mají laloky zaoblené, bez osinek"
+    },
+    "en": {
+      "leaf": "Large leaves with pointed, bristle-tipped lobes; often turn red in autumn",
+      "bark": "Grey and smooth for years, later with shallow fissures and flat ridges",
+      "fruit": "Squat acorns in a shallow saucer-like cup, ripening in the second year",
+      "lookalike": "Native English and sessile oaks have rounded lobes without bristle tips"
+    }
+  },
+  "fact": {
+    "cs": "Žaludy mu dozrávají až za zhruba 18 měsíců po opylení, takže na stromě rostou dvě vegetační sezóny.",
+    "en": "Its acorns take about 18 months to mature after pollination, spending two growing seasons on the tree."
   },
   "images": [
     {

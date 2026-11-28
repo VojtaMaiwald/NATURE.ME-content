@@ -5,6 +5,7 @@
   "family": "Myrtaceae",
   "wikidata": "Q2710783",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Kožovitý list 1–8 cm, velmi proměnlivý, oválný až okrouhlý, hladký nebo chlupatý; mladé listy červené",
+      "bark": "Šedá, drsná a šupinatá; kmen bývá rovný a hladký, nebo pokroucený a žebrovaný",
+      "fruit": "Drobné tobolky kolem 0,5–1 cm s velmi jemnými semeny, které roznáší vítr",
+      "lookalike": "Železnec ztepilý: listy jsou zespodu hustě bíle plstnaté a z větví visí vzdušné kořeny"
+    },
+    "en": {
+      "leaf": "Leathery leaves 1–8 cm, very variable, oval to round, smooth or hairy; new leaves are red",
+      "bark": "Grey, rough and scaly; the trunk may be straight and smooth or twisted and fluted",
+      "fruit": "Small capsules about 0.5–1 cm with very fine, wind-blown seeds",
+      "lookalike": "Pōhutukawa has leaves densely white-felted beneath and hanging aerial roots"
+    }
+  },
+  "fact": {
+    "cs": "Snadno roste na lávě a bývá první rostlinou na čerstvých lávových proudech. Havajské tradice ho spojují s bohyní sopek Pele.",
+    "en": "It grows easily on lava and is usually the first plant to grow on new lava flows. Hawaiian traditions hold it sacred to Pele, the volcano goddess."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q469555",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Laločnatý, se 7–9 zaoblenými laloky bez štětinek, vespod sivý, na podzim vínově červený",
+      "bark": "Světle popelavě šedá, odlupuje se v plochých šupinách",
+      "fruit": "Žaludy asi 2 cm, bradavičnatá číška kryje čtvrtinu žaludu, zrají první rok",
+      "lookalike": "Dub letní: list s oušky u báze a velmi krátkým řapíkem, žaludy na dlouhé stopce"
+    },
+    "en": {
+      "leaf": "Lobed, with 7–9 rounded lobes lacking bristles, pale beneath, wine-red in autumn",
+      "bark": "Light ash-grey, peeling in loose flat scales",
+      "fruit": "Acorns about 2 cm, a warty cup covering a quarter of the nut, ripening in one year",
+      "lookalike": "English oak has ear-lobed leaves on very short stalks and acorns on long stalks"
+    }
+  },
+  "fact": {
+    "cs": "Jeho dřevo nepropouští tekutiny, a proto se z něj vyrábějí sudy na víno a whisky. Bourbon musí podle amerických předpisů zrát v nových vypálených dubových sudech.",
+    "en": "Its wood resists leaking, so it is used for wine and whiskey barrels; by US law, bourbon must be aged in new charred oak barrels, generally of American white oak."
   },
   "images": [
     {

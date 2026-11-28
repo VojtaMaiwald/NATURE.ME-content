@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q146021",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "europe"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jehlice po pěti, 6–11 cm dlouhé, rovné, šedozelené s bělavými vnitřními stranami",
+      "bark": "Zprvu hladká a šedozelená, se stářím šedohnědá a rozpraskaná do drobných šupin",
+      "fruit": "Visící válcovité šišky 8–16 cm, zprvu zelené, zralé žlutohnědé",
+      "lookalike": "Borovice vejmutovka: jehlice tenčí, měkké a převislé, šišky štíhlejší a zahnuté"
+    },
+    "en": {
+      "leaf": "Needles in bundles of five, 6–11 cm long, straight, grey-green with whitish inner faces",
+      "bark": "Smooth and grey-green when young, later grey-brown and cracked into small scales",
+      "fruit": "Hanging cylindrical cones 8–16 cm, green at first, ripening yellow-brown",
+      "lookalike": "Eastern white pine has thinner, softer drooping needles and slimmer, curved cones"
+    }
+  },
+  "fact": {
+    "cs": "Snese mrazy nejméně do −45 °C a odolává rzi vejmutovkové, proto ji vědci využívají při šlechtění odolných amerických borovic.",
+    "en": "It survives frosts down to at least −45 °C and resists white pine blister rust, so it is used in research to breed rust resistance into American pines."
   },
   "images": [
     {

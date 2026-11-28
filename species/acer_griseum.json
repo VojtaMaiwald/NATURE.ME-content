@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q203985",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Trojčetný; lístky 3–10 cm s několika tupými zuby, na rubu sivě modrozelené",
+      "bark": "Lesklá skořicově oranžová, loupe se v tenkých průsvitných papírovitých plátcích",
+      "fruit": "Dvojnažky s chlupatými semeny asi 1 cm a křídly kolem 3 cm",
+      "lookalike": "Javor jasanolistý: listy se 3–7 lístky a šedohnědá kůra, která se neloupe"
+    },
+    "en": {
+      "leaf": "Trifoliate leaves; leaflets 3–10 cm with a few blunt teeth, blue-green beneath",
+      "bark": "Shiny cinnamon-orange, peeling in thin, translucent, papery curls",
+      "fruit": "Paired samaras with downy seeds about 1 cm and wings about 3 cm long",
+      "lookalike": "Box elder has 3–7 leaflets and grey-brown bark that does not peel"
+    }
+  },
+  "fact": {
+    "cs": "Do Evropy ho roku 1901 přivezl sběratel rostlin Ernest Henry Wilson. Průsvitné plátky kůry často zůstávají viset na větvích, dokud se neodřou.",
+    "en": "Plant hunter Ernest Henry Wilson brought it to Europe in 1901. Translucent flakes of its bark often stay attached to the branches until worn away."
   },
   "images": [
     {

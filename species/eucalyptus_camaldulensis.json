@@ -5,6 +5,7 @@
   "family": "Myrtaceae",
   "wikidata": "Q162822",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Úzce kopinatý až srpovitý list 5–30 cm, matně zelený až šedozelený na obou stranách",
+      "bark": "Hladká, bílá až krémová se skvrnami žluté, růžové a hnědé; mohutný kmen často nakloněný",
+      "fruit": "Drobné polokulovité tobolky 4–10 mm s chlopněmi vyčnívajícími nad okraj, ve skupinách po 7–9",
+      "lookalike": "Blahovičník kulatoplodý: listy jsou lesklé tmavě zelené a plody velké, 2–3 cm, jednotlivé"
+    },
+    "en": {
+      "leaf": "Narrow lance-shaped to sickle-shaped leaves 5–30 cm, dull green to grey-green on both sides",
+      "bark": "Smooth, white to cream with patches of yellow, pink and brown; the massive trunk often leans",
+      "fruit": "Tiny hemispherical capsules 4–10 mm with valves raised above the rim, in groups of 7–9",
+      "lookalike": "Tasmanian blue gum has glossy dark green leaves and large single fruits 2–3 cm across"
+    }
+  },
+  "fact": {
+    "cs": "Ačkoli roste podél australských řek, jméno camaldulensis má podle zahrady u kláštera Camaldoli v Neapoli, kde rostl exemplář, podle kterého byl druh popsán.",
+    "en": "Although it lines Australian rivers, it is named after a garden near the Camaldoli monastery in Naples, where the type specimen was grown."
   },
   "images": [
     {

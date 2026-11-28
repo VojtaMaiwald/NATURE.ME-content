@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q734085",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "American larch"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Měkké sivozelené jehlice kolem 2,5 cm ve svazečcích po 10–20, na podzim jasně žloutnou a opadají",
+      "bark": "U mladých stromů hladká a šedá, u starých načervenalá a šupinatá",
+      "fruit": "Nejmenší šišky ze všech modřínů, jen 1–2,3 cm, zprvu jasně červené, později hnědé",
+      "lookalike": "Modřín opadavý: šišky větší, 2–4 cm, a jehlice delší"
+    },
+    "en": {
+      "leaf": "Soft blue-green needles about 2.5 cm in tufts of 10–20, turning bright yellow before falling in autumn",
+      "bark": "Smooth and grey on young trees, reddish and scaly on mature ones",
+      "fruit": "The smallest cones of any larch, only 1–2.3 cm, bright red at first, later brown",
+      "lookalike": "European larch has bigger cones, 2–4 cm, and longer needles"
+    }
+  },
+  "fact": {
+    "cs": "Jeho dřevo dobře odolává hnilobě, proto se z kmínků stavěly povalové cesty a vyrábělo se z nich potrubí prvních vodovodů.",
+    "en": "Its wood resists rot, so tamarack poles were used for corduroy roads and in early water distribution systems."
   },
   "images": [
     {

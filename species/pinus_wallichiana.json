@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q747652",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Himalayan pine"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jehlice po pěti, 12–18 cm dlouhé, ohebné, šedozelené a ladně převislé",
+      "bark": "Zprvu hladká a šedá, později tmavě šedohnědá a rozpraskaná do malých destiček",
+      "fruit": "Dlouhé štíhlé visící šišky 16–32 cm, zralé žlutohnědé, s tenkými pryskyřičnatými šupinami",
+      "lookalike": "Borovice vejmutovka: jehlice kratší a méně převislé, šišky kratší, nanejvýš kolem 16 cm"
+    },
+    "en": {
+      "leaf": "Needles in bundles of five, 12–18 cm long, flexible, blue-green and gracefully drooping",
+      "bark": "Smooth and grey when young, later dark grey-brown and cracked into small plates",
+      "fruit": "Long, slender hanging cones 16–32 cm, yellow-buff when ripe, with thin resinous scales",
+      "lookalike": "Eastern white pine has shorter, less drooping needles and shorter cones, up to about 16 cm"
+    }
+  },
+  "fact": {
+    "cs": "Roste v horských údolích Himálaje ve výškách 1 800–4 300 m, často na sutích a předpolích ledovců, a místy vystupuje až k horní hranici lesa.",
+    "en": "It grows in Himalayan valleys at 1,800–4,300 m, often on screes and glacier forelands, and in places reaches the tree line."
   },
   "images": [
     {

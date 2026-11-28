@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q33482",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Chinese thuja"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Drobné šupinovité listy 2–4 mm na plochých větvičkách postavených svisle jako listy knihy",
+      "bark": "Tenká a hnědá, odlupuje se v úzkých podélných pruzích",
+      "fruit": "Dužnaté modrozelené šištice 1,5–2,5 cm, šupiny s hákovitým výrůstkem, zralé hnědé",
+      "lookalike": "Zerav západní: větvičky vodorovné, rozemnuté silně voní, šištice úzké s tenkými šupinami"
+    },
+    "en": {
+      "leaf": "Tiny scale leaves 2–4 mm on flat sprays held upright like the pages of a book",
+      "bark": "Thin and brown, peeling in narrow vertical strips",
+      "fruit": "Fleshy blue-green cones 1.5–2.5 cm with hooked scale tips, ripening brown",
+      "lookalike": "Northern white cedar has horizontal sprays, strongly scented when crushed, and slim thin-scaled cones"
+    }
+  },
+  "fact": {
+    "cs": "Ve své domovině je symbolem dlouhého života a vitality. Jeho dřevo se v buddhistických chrámech používá na stavby i jako kadidlo.",
+    "en": "In its homeland it is associated with long life and vitality. Buddhist temples use its wood both for building and, chipped, as incense."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q1044186",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Měkké tenké jehlice po dvou, 8–12 cm, jemně pilovité; letorosty bělavě ojíněné",
+      "bark": "Oranžově červená, rozpraskaná do nepravidelných šupin, nejnápadnější v horní části kmene",
+      "fruit": "Vejcovité šišky 4–7 cm, zralé světle žlutohnědé, s tenkými šupinami",
+      "lookalike": "Borovice lesní: jehlice kratší, tužší, modrozelené a stočené"
+    },
+    "en": {
+      "leaf": "Soft slender needles in pairs, 8–12 cm, finely toothed; young shoots with a whitish bloom",
+      "bark": "Orange-red, cracking into irregular scales, brightest on the upper trunk",
+      "fruit": "Egg-shaped cones 4–7 cm, ripening light yellow-brown, with thin scales",
+      "lookalike": "Scots pine has shorter, stiffer, blue-green twisted needles"
+    }
+  },
+  "fact": {
+    "cs": "Japonsky se jmenuje akamatsu, tedy „červená borovice“. V severovýchodní Číně na ní závisí houba matsutake.",
+    "en": "Its Japanese name, akamatsu, means \"red pine\". In north-east China the matsutake mushroom relies on it."
   },
   "images": [
     {

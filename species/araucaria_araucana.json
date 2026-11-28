@@ -5,6 +5,7 @@
   "family": "Araucariaceae",
   "wikidata": "Q158780",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "south_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Chilean pine"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé trojúhelníkovité listy 3–4 cm s ostrými okraji a špičkou, střechovitě kryjí větve",
+      "bark": "Velmi silná, až 15 cm, šedohnědá a drsná, s jizvami po opadlých větvích",
+      "fruit": "Kulovité šišky 12–20 cm na samičích stromech, rozpadají se a uvolní asi 200 semen dlouhých 3–4 cm",
+      "lookalike": "Blahočet úzkolistý: listy užší (5–10 mm) a koruna svícnovitá, nahoře plochá"
+    },
+    "en": {
+      "leaf": "Tough triangular leaves 3–4 cm with sharp edges and tips, overlapping to cover the branches",
+      "bark": "Very thick, up to 15 cm, grey-brown and rough, marked with scars of fallen branches",
+      "fruit": "Round cones 12–20 cm on female trees, breaking up to release about 200 nut-like seeds 3–4 cm long",
+      "lookalike": "Paraná pine has narrower leaves (5–10 mm) and a flat-topped, candelabra-like crown"
+    }
+  },
+  "fact": {
+    "cs": "Je národním stromem Chile. Anglické jméno monkey puzzle vzniklo z poznámky, že vylézt na něj by byl hlavolam i pro opici.",
+    "en": "It is the national tree of Chile. Its English name comes from a remark in Cornwall that \"it would puzzle a monkey to climb that\"."
   },
   "images": [
     {

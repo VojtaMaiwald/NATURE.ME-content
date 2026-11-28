@@ -5,6 +5,7 @@
   "family": "Moraceae",
   "wikidata": "Q161040",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Srdčitý, 10–20 cm, svrchu drsný, na rubu stejnoměrně chlupatý",
+      "bark": "Oranžově hnědá, rozpraskaná; kmen krátký a často pokroucený",
+      "fruit": "Tmavě fialová až černá plodenství asi 2,5 cm, šťavnatá a výrazně aromatická",
+      "lookalike": "Morušovník bílý: listy lesklé a hladké, na rubu chlupaté jen na žilkách"
+    },
+    "en": {
+      "leaf": "Heart-shaped leaves 10–20 cm, rough above and evenly hairy beneath",
+      "bark": "Orange-brown and fissured, on a short, often gnarled trunk",
+      "fruit": "Dark purple to black fruit clusters about 2.5 cm, juicy and richly flavoured",
+      "lookalike": "White mulberry has glossy, smooth leaves, hairy beneath only on the veins"
+    }
+  },
+  "fact": {
+    "cs": "Do Británie se v 17. století dovážel kvůli chovu bource morušového. Pokus se nezdařil, protože housenky dávají přednost morušovníku bílému.",
+    "en": "It was brought to Britain in the 17th century in the hope of raising silkworms, but the venture failed because silkworms prefer the white mulberry."
   },
   "images": [
     {

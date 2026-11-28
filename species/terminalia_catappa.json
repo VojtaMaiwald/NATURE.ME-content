@@ -5,6 +5,7 @@
   "family": "Combretaceae",
   "wikidata": "Q271179",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia",
     "oceania"
@@ -21,6 +22,24 @@
     "en": [
       "Indian almond"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velký obvejčitý list 15–25 cm, lesklý a kožovitý, nahloučený na koncích větví, před opadem červená",
+      "bark": "Šedohnědá, rozpraskaná, odlupuje se; větve vyrůstají ve vodorovných patrech",
+      "fruit": "Zploštělá peckovice 5–7 cm jako mandle, ze zelené žloutne a červená, je korkovitá a plave",
+      "lookalike": "Plumérie červená: listy jsou užší, větve tlusté a tupé a při poranění roní mléko"
+    },
+    "en": {
+      "leaf": "Large obovate leaves 15–25 cm, glossy and leathery, crowded at branch tips, turning red before falling",
+      "bark": "Grey-brown, fissured and flaking; branches spread in horizontal tiers",
+      "fruit": "Flattened almond-like drupe 5–7 cm, green then yellow then red, corky and able to float",
+      "lookalike": "Frangipani has narrower leaves, thick blunt branches and milky sap"
+    }
+  },
+  "fact": {
+    "cs": "Při klíčení rozvine největší pár listovitých děloh ze všech rostlin, až 8,5 cm široký.",
+    "en": "When the seed germinates, it unfolds the largest pair of leafy cotyledons of any plant, up to 8.5 cm wide."
   },
   "images": [
     {

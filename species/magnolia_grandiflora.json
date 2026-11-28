@@ -5,6 +5,7 @@
   "family": "Magnoliaceae",
   "wikidata": "Q161116",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Stálezelený, kožovitý, 12–20 cm, celokrajný, svrchu lesklý, rub často rezavě plstnatý",
+      "bark": "Šedohnědá, hladká, ve stáří jemně šupinatá",
+      "fruit": "Šišticovité souplodí 7–10 cm, puká a ukazuje jasně červená semena",
+      "lookalike": "Šácholan přišpičatělý: listy opadavé, tenké a bez rezavé plsti, květy nenápadné"
+    },
+    "en": {
+      "leaf": "Evergreen, leathery, untoothed leaves 12–20 cm, glossy above and often rusty-felted beneath",
+      "bark": "Grey-brown and smooth, becoming finely scaly with age",
+      "fruit": "Cone-like fruit 7–10 cm long that splits open to show bright red seeds",
+      "lookalike": "Cucumber tree is deciduous, with thin leaves lacking rusty felt and small greenish flowers"
+    }
+  },
+  "fact": {
+    "cs": "Je státním stromem Mississippi a státní květinou Louisiany. Nejvyšší exemplář v USA roste v Mississippi a měří 37 m.",
+    "en": "It is the state tree of Mississippi and the state flower of Louisiana. The US champion, in Mississippi, stands 37 m tall."
   },
   "images": [
     {

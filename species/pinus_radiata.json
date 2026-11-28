@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q748888",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jasně zelené tenké jehlice po třech, 8–15 cm, s tupou špičkou",
+      "bark": "Tmavě šedá až hnědá, hluboce rozbrázděná",
+      "fruit": "Hnědé vejcovité šišky 7–17 cm, nesouměrné, šikmo přisedlé k větvi, bez ostnů",
+      "lookalike": "Borovice přímořská: jehlice po dvou, tuhé a delší, šišky souměrné"
+    },
+    "en": {
+      "leaf": "Bright green slender needles in threes, 8–15 cm, with blunt tips",
+      "bark": "Dark grey to brown, deeply fissured",
+      "fruit": "Brown egg-shaped cones 7–17 cm, lopsided and set at an angle on the branch, without spines",
+      "lookalike": "Maritime pine has stiffer, longer needles in pairs and symmetrical cones"
+    }
+  },
+  "fact": {
+    "cs": "Za rok vyroste až o 2 metry, proto se hojně pěstuje na plantážích. V Chile jí v roce 2021 patřilo 1,3 milionu z 2,3 milionu hektarů lesních plantáží.",
+    "en": "It can grow up to 2 m in a year and is widely planted for timber. In 2021 it covered 1.3 million of Chile's 2.3 million hectares of forest plantations."
   },
   "images": [
     {

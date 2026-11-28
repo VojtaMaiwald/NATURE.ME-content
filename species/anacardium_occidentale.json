@@ -5,6 +5,7 @@
   "family": "Anacardiaceae",
   "wikidata": "Q34007",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "south_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Kožovitý obvejčitý list 4–22 cm se zaoblenou špičkou, hladkým okrajem a výraznými žilkami",
+      "bark": "Šedohnědá a drsná; kmen krátký, nepravidelný, s nízkou rozložitou korunou",
+      "fruit": "Žlutá až červená hruškovitá „kešu jablka“ 5–11 cm, pod každým visí ořech ve tvaru ledviny",
+      "lookalike": "Mangovník indický: list je úzký a kopinatý a plodem je velká peckovice bez ořechu pod ní"
+    },
+    "en": {
+      "leaf": "Leathery, obovate leaves 4–22 cm with a rounded tip, smooth edges and prominent veins",
+      "bark": "Grey-brown and rough; a short, irregular trunk with a low, spreading crown",
+      "fruit": "Yellow to red pear-shaped “cashew apples” 5–11 cm, each with a kidney-shaped nut hanging below",
+      "lookalike": "Mango has narrow, lance-shaped leaves and a large drupe without a nut hanging below"
+    }
+  },
+  "fact": {
+    "cs": "Největší kešu strom na světě roste v Parnamirimu v Brazílii a jeho koruna pokrývá asi 7500 m².",
+    "en": "The largest cashew tree in the world, in Parnamirim, Brazil, covers an area of around 7,500 m²."
   },
   "images": [
     {

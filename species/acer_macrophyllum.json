@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q599523",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Největší list ze všech javorů, obvykle 15–30 cm, hluboce pětilaločný",
+      "bark": "Šedohnědá, rozbrázděná, ve vlhku porostlá mechy a kapradinami",
+      "fruit": "Dvojnažky s hustě chlupatými semeny a křídly svírajícími ostrý úhel",
+      "lookalike": "Javor mléč: listy jen 10–15 cm, laloky zakončené jemnými špičatými zuby"
+    },
+    "en": {
+      "leaf": "The largest leaves of any maple, usually 15–30 cm across, deeply five-lobed",
+      "bark": "Grey-brown and furrowed, in wet areas often covered with mosses and ferns",
+      "fruit": "Paired samaras with bristly-hairy seeds and wings at a narrow angle",
+      "lookalike": "Norway maple has leaves only 10–15 cm across, with fine, pointed teeth on the lobes"
+    }
+  },
+  "fact": {
+    "cs": "Neoficiálně největší javorový list na světě, nalezený kolem roku 1990 na ostrově Vancouver, měřil 63,4 cm na šířku a 52,3 cm na výšku.",
+    "en": "The unofficial world's largest maple leaf, found around 1990 on Vancouver Island, measured 63.4 cm wide and 52.3 cm high."
   },
   "images": [
     {

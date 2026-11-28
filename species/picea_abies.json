@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q145992",
   "leafType": "conifer",
+  "difficulty": 1,
   "regions": [
     "europe"
   ],
@@ -20,6 +21,24 @@
     "en": [
       "European spruce"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jehlice čtyřhranné, tuhé a pichlavé, jednotlivě na dřevnatých kolíčcích",
+      "bark": "Červenohnědá, tenká, odlupuje se v drobných šupinách",
+      "fruit": "Dlouhé válcovité šišky visící dolů, opadávají vcelku",
+      "lookalike": "Jedle bělokorá: ploché měkké jehlice s bílými proužky, šišky vzpřímené"
+    },
+    "en": {
+      "leaf": "Stiff, four-sided, prickly needles, each on a small woody peg",
+      "bark": "Thin, reddish-brown, flaking in small rounded scales",
+      "fruit": "Long cylindrical cones hanging down, falling whole",
+      "lookalike": "Silver fir has soft flat needles with white stripes and upright cones"
+    }
+  },
+  "fact": {
+    "cs": "Smrk zvaný Old Tjikko vyrůstá z kořenového systému, jehož část je podle radiokarbonového datování stará asi 9 550 let.",
+    "en": "The Norway spruce known as Old Tjikko grows from a root system, part of which carbon dating puts at about 9,550 years old."
   },
   "images": [
     {

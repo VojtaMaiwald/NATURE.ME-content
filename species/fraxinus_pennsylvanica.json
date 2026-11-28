@@ -5,6 +5,7 @@
   "family": "Oleaceae",
   "wikidata": "Q161164",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Red ash"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vstřícný, lichozpeřený, 15–30 cm, obvykle se 7–9 pilovitými lístky na krátkých stopkách",
+      "bark": "Šedohnědá, s mělkými brázdami a hřebínky v kosočtverečné síti",
+      "fruit": "Úzké jednokřídlé nažky 3–5 cm ve svazcích, často visí přes zimu",
+      "lookalike": "Jasan ztepilý: pupeny černé a lístky přisedlé, téměř bez stopek"
+    },
+    "en": {
+      "leaf": "Opposite, pinnate leaves 15–30 cm, usually with 7–9 toothed leaflets on short stalks",
+      "bark": "Grey-brown, with shallow furrows and ridges forming a diamond pattern",
+      "fruit": "Narrow single-winged seeds 3–5 cm long in clusters, often hanging through winter",
+      "lookalike": "European ash has black buds and stalkless leaflets"
+    }
+  },
+  "fact": {
+    "cs": "Ohrožuje ho krasec jasanový z Asie, jehož larvy zahubí přes 99 % napadených stromů. Jeho šíření pomohlo, že se tento jasan hojně sázel místo jilmů padlých grafióze.",
+    "en": "It is threatened by the emerald ash borer from Asia, whose larvae kill over 99% of infested trees. Its spread was helped by planting green ash to replace elms lost to Dutch elm disease."
   },
   "images": [
     {

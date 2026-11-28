@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q1399164",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Šupinovité listy zdánlivě v přeslenech po čtyřech, z obou stran jasně zelené, rozemnuté voní po krému na boty",
+      "bark": "Oranžovohnědá, stářím šedne, hluboce rozbrázděná, odlupuje se v dlouhých vláknitých pruzích",
+      "fruit": "Šištice 20–35 mm ze čtyř šupin, světle zelené až žluté, po otevření připomínají kachní zobák",
+      "lookalike": "Zerav obrovský: větvičky vespod s bílými kresbami a rozemnuté voní po ananasu"
+    },
+    "en": {
+      "leaf": "Scale leaves in apparent whorls of four, bright green on both sides, smelling of shoe polish when crushed",
+      "bark": "Orange-brown weathering greyish, deeply fissured and peeling in long fibrous strips",
+      "fruit": "Cones 20–35 mm of four scales, pale green to yellow, opening like a duck's bill",
+      "lookalike": "Western red cedar has white markings under the sprays and a pineapple scent"
+    }
+  },
+  "fact": {
+    "cs": "Jeho měkké dřevo se snadno ořezává a netřepí se, proto bylo kdysi hlavním materiálem na dřevěné tužky.",
+    "en": "Its soft wood sharpens easily without splintering, so it was once the main material for wooden pencils."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Ebenaceae",
   "wikidata": "Q158482",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -18,6 +19,24 @@
       "Kaki"
     ],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Střídavý široce eliptický list 7–15 cm, tuhý a lesklý, na podzim se barví oranžově a červeně",
+      "bark": "Šedohnědá, rozpraskaná na drobné hranaté destičky",
+      "fruit": "Oranžová bobule jako rajče, až 500 g, se čtyřmi kališními lístky; zraje na holých větvích",
+      "lookalike": "Tomel viržinský: plody jsou mnohem menší, jen 2–5 cm, a listy užší"
+    },
+    "en": {
+      "leaf": "Alternate, broadly oval leaves 7–15 cm, stiff and glossy, turning orange and red in autumn",
+      "bark": "Grey-brown, broken into small square blocks",
+      "fruit": "Orange, tomato-like berry up to 500 g with four leafy sepals, ripening on bare branches",
+      "lookalike": "American persimmon has much smaller fruits, only 2–5 cm, and narrower leaves"
+    }
+  },
+  "fact": {
+    "cs": "Plody dozrávají neobvykle pozdě, až když listy většinou opadají, obvykle v říjnu a listopadu. V Číně se tomel pěstuje přes 2000 let.",
+    "en": "Unusually, the fruits ripen when the leaves have mostly fallen, typically in October and November. It has been cultivated in China for more than 2000 years."
   },
   "images": [
     {

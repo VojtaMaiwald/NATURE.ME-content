@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q1137143",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Ploché jehlice 15–20 mm na krátkých stopkách, ve dvou řadách, vespod se dvěma bílými proužky",
+      "bark": "Hnědá a šupinatá, se stářím hluboce rozbrázděná",
+      "fruit": "Drobné visící vejcovité šišky 1,5–2,5 cm na koncích větviček",
+      "lookalike": "Tis červený: jehlice delší, vespod bez bílých proužků, místo šišek červené míšky"
+    },
+    "en": {
+      "leaf": "Flat needles 15–20 mm on short stalks, in two rows, with two white bands beneath",
+      "bark": "Brown and scaly, becoming deeply furrowed with age",
+      "fruit": "Tiny hanging egg-shaped cones 1.5–2.5 cm at the twig tips",
+      "lookalike": "Yew has longer needles without white bands beneath and red berry-like arils instead of cones"
+    }
+  },
+  "fact": {
+    "cs": "Je státním stromem Pensylvánie. Nejstarší známý exemplář, nalezený v pensylvánské Tionestě, byl starý nejméně 554 let.",
+    "en": "It is the state tree of Pennsylvania. The oldest recorded specimen, found in Tionesta, Pennsylvania, was at least 554 years old."
   },
   "images": [
     {

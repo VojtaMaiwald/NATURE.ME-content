@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q150129",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Ploché jehlice 15–25 mm ve dvou řadách, nahoře tmavozelené, vespod se dvěma bílými pruhy",
+      "bark": "Velmi silná, měkká a vláknitá, čerstvě odkrytá jasně červenohnědá, později tmavne",
+      "fruit": "Malé vejcovité šišky 15–32 mm s 15–25 šupinami, dozrávají za 8–9 měsíců",
+      "lookalike": "Metasekvoje čínská: na zimu opadává a její jehlice stojí vstřícně proti sobě"
+    },
+    "en": {
+      "leaf": "Flat needles 15–25 mm in two rows, dark green above with two blue-white bands beneath",
+      "bark": "Very thick, soft and fibrous, bright red-brown when freshly exposed, weathering darker",
+      "fruit": "Small egg-shaped cones 15–32 mm with 15–25 scales, ripening in 8–9 months",
+      "lookalike": "Dawn redwood drops its needles in winter and they grow in opposite pairs"
+    }
+  },
+  "fact": {
+    "cs": "Patří k ní nejvyšší žijící stromy na Zemi, vysoké až 116,22 m. Dožívá se až zhruba 2 000 let.",
+    "en": "It includes the tallest living trees on Earth, up to 116.22 m high, and has reached ages of about 2,000 years."
   },
   "images": [
     {

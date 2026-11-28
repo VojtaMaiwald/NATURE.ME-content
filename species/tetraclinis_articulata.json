@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q918555",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "europe",
     "africa"
@@ -19,6 +20,24 @@
     "en": [
       "Arar"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Ploché článkované větvičky s drobnými šupinami 1–8 mm, zdánlivě v přeslenech po čtyřech",
+      "bark": "Šedohnědá a vláknitá; staré, opakovaně zmlazované stromy mají u paty velké hrbolaté nádory",
+      "fruit": "Šištice 10–15 mm ze čtyř silných šupin ve dvou párech, zelené, za asi 8 měsíců hnědnou",
+      "lookalike": "Zeravec východní: větvičky ve svislých plochých vějířích, šupiny šištic s hákovitými výrůstky"
+    },
+    "en": {
+      "leaf": "Flat, jointed sprays of tiny scale leaves 1–8 mm, seemingly in whorls of four",
+      "bark": "Grey-brown and fibrous; old, repeatedly resprouted trees form large burls at the base",
+      "fruit": "Cones 10–15 mm of four thick scales in two pairs, green, ripening brown in about 8 months",
+      "lookalike": "Oriental arborvitae has vertical flat sprays and cone scales with hooked tips"
+    }
+  },
+  "fact": {
+    "cs": "Je národním stromem Malty. Jeho pryskyřice, sandarak, se používá na laky a fermeže, zvlášť ceněné při ochraně obrazů.",
+    "en": "It is the national tree of Malta. Its resin, sandarac, is used to make varnish and lacquer and is especially valued for preserving paintings."
   },
   "images": [
     {

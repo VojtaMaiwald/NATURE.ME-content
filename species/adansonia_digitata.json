@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q158742",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "africa"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlanitě složený list s 5–7 lístky, na mladých výhonech jednoduchý; strom je většinu roku bez listů",
+      "bark": "Šedá a hladká; obrovský soudkovitý, často žebrovaný kmen až 10 m v průměru",
+      "fruit": "Vejčitý plod až 25 cm s tvrdou skořápkou a zelenožlutým sametem, visí na dlouhé stopce",
+      "lookalike": "Baobab Grandidiérův: rovný válcovitý kmen jako sloup a plochá koruna až na samém vrcholu"
+    },
+    "en": {
+      "leaf": "Palmate leaves with 5–7 leaflets, simple on young shoots; the tree is leafless most of the year",
+      "bark": "Grey and smooth; a huge barrel-shaped, often fluted trunk up to 10 m across",
+      "fruit": "Egg-shaped fruit up to 25 cm with a hard, velvety yellow-green shell, hanging on a long stalk",
+      "lookalike": "Grandidier’s baobab has a straight, column-like trunk with a flat crown only at the very top"
+    }
+  },
+  "fact": {
+    "cs": "Radiokarbonové datování ukázalo, že nejméně jeden baobab je starý 1275 let. Bez listů stojí asi osm měsíců v roce.",
+    "en": "Radiocarbon dating has shown at least one African baobab to be 1,275 years old. The trees stay leafless for about eight months of the year."
   },
   "images": [
     {

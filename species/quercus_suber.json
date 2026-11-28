@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q156137",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "africa"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Stálezelený, kožovitý, s 5–7 ostrými zuby na každé straně, vespod bělavě plstnatý",
+      "bark": "Velmi tlustá, měkká a pružná korková borka; po sloupání je kmen červenohnědý",
+      "fruit": "Protáhlé žaludy 2–4,5 cm dlouhé v hluboké číšce s prodlouženými šupinami",
+      "lookalike": "Dub cesmínovitý: podobné listy, ale borka je tenká, tvrdá a bez korku"
+    },
+    "en": {
+      "leaf": "Evergreen and leathery, with 5–7 sharp teeth on each side and whitish felt beneath",
+      "bark": "Very thick, soft, spongy cork bark; reddish brown where freshly stripped",
+      "fruit": "Oblong acorns 2–4.5 cm long in deep cups with elongated scales",
+      "lookalike": "Holm oak has similar leaves but thin, hard bark with no cork"
+    }
+  },
+  "fact": {
+    "cs": "Asi od 25 let věku se z něj každých 9–12 let sloupává korek, aniž by to strom vážně poškodilo. Jeden strom lze takto sklidit pětkrát až sedmnáctkrát.",
+    "en": "From about 25 years of age its bark can be stripped for cork every 9–12 years without harming the tree, five to seventeen times in its life."
   },
   "images": [
     {

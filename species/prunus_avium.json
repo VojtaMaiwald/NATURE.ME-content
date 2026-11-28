@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q165137",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia",
@@ -23,6 +24,24 @@
       "Sweet cherry",
       "Gean"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Podlouhle vejčitý, pilovitý; na řapíku u čepele dvě červené žlázky",
+      "bark": "Lesklá, červenohnědá, s příčnými pruhy lenticel, odlupuje se v pásech",
+      "fruit": "Drobné třešně, tmavě červené až černé, zrají v červnu a červenci",
+      "lookalike": "Střemcha obecná: květy i drobné černé plody v dlouhých převislých hroznech"
+    },
+    "en": {
+      "leaf": "Oval and toothed, with two small red glands on the stalk below the blade",
+      "bark": "Shiny reddish-brown with horizontal bands; peels in ribbons around the trunk",
+      "fruit": "Small red to black cherries on long stalks, ripening in early summer",
+      "lookalike": "Bird cherry has flowers and small black fruit in long hanging spikes"
+    }
+  },
+  "fact": {
+    "cs": "Pecky planých třešní se nacházejí v osadách z doby bronzové po celé Evropě, takže lidé jejich plody jedí už několik tisíc let.",
+    "en": "Wild cherry stones turn up at Bronze Age settlements across Europe: people have been eating the fruit for several thousand years."
   },
   "images": [
     {

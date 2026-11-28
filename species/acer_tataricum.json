@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q162728",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Tatarian maple"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitý, nedělený nebo jen mělce laločnatý, nepravidelně pilovitý, řapík často růžový",
+      "bark": "Tenká, šedohnědá, dlouho hladká, ve stáří mělce rozpraskaná",
+      "fruit": "Červené dvounažky s téměř rovnoběžnými křídly, zbarvené už koncem léta",
+      "lookalike": "Javor babyka: list zřetelně pětilaločný, řapík roní mléko, křídla v přímce"
+    },
+    "en": {
+      "leaf": "Oval leaves, unlobed or only shallowly lobed, irregularly toothed, on often pinkish stalks",
+      "bark": "Thin, pale brown to grey, smooth for long, shallowly fissured on old plants",
+      "fruit": "Red paired samaras with almost parallel wings, coloured by late summer",
+      "lookalike": "Field maple has clearly five-lobed leaves with milky sap and wings spread in a straight line"
+    }
+  },
+  "fact": {
+    "cs": "Jméno dostal podle Tatarů z jižního Ruska. V angličtině se často chybně píše „Tartar maple“.",
+    "en": "It is named after the Tatar peoples of southern Russia, and its English name is often misspelled 'Tartar maple'."
   },
   "images": [
     {

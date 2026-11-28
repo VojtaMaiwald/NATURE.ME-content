@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q163822",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "europe",
     "africa"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Široký, 7–13 cm, mělce tří- až pětilaločný s tupými zuby, svrchu leskle zelený",
+      "bark": "Šedá s narůžovělým nádechem, odlupuje se ve čtvercových destičkách",
+      "fruit": "Dvounažky s křídly 1,5–2,5 cm; žluté květy rozkvétají ještě před olistěním",
+      "lookalike": "Javor klen: list větší a hlouběji laločnatý, kvete až po olistění v dlouhých hroznech"
+    },
+    "en": {
+      "leaf": "Broad leaves 7–13 cm, shallowly 3–5-lobed with blunt teeth, glossy green above",
+      "bark": "Grey with a pinkish tinge, peeling off in square plates",
+      "fruit": "Paired samaras with 1.5–2.5 cm wings, after yellow flowers that open before the leaves",
+      "lookalike": "Sycamore maple has larger, more deeply lobed leaves and flowers in long clusters after leafing"
+    }
+  },
+  "fact": {
+    "cs": "Roste od úrovně moře až do nadmořské výšky 2 100 m, nejraději na vápencových půdách.",
+    "en": "It grows from sea level up to 2,100 m, preferring limestone soils."
   },
   "images": [
     {

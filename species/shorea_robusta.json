@@ -5,6 +5,7 @@
   "family": "Dipterocarpaceae",
   "wikidata": "Q909828",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Střídavý lesklý kožovitý list 12–25 cm, široce vejčitý se zašpičatělou špičkou",
+      "bark": "Tmavě hnědá až šedá, tlustá, hluboce podélně brázditá",
+      "fruit": "Drobný oříšek s pěti křídly z kalicha, tři delší a dvě kratší, roztáčí se v pádu",
+      "lookalike": "Teka obrovská: listy jsou vstřícné, mnohem větší a drsné jako smirkový papír"
+    },
+    "en": {
+      "leaf": "Alternate, glossy, leathery leaves 12–25 cm, broadly oval with a pointed tip",
+      "bark": "Dark brown to grey, thick, deeply furrowed lengthwise",
+      "fruit": "A small nut with five wings from the sepals, three long and two short, spinning as it falls",
+      "lookalike": "Teak has opposite leaves that are much larger and rough like sandpaper"
+    }
+  },
+  "fact": {
+    "cs": "Podle buddhistické tradice porodila královna Mája Buddhu, když se držela větve salu nebo stromu ašóka. Buddha prý také zemřel mezi dvěma saly.",
+    "en": "Buddhist tradition holds that Queen Maya gave birth to the Buddha while grasping a branch of a sal or an Ashoka tree, and that he died lying between a pair of sal trees."
   },
   "images": [
     {

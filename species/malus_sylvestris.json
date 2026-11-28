@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q47161",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Okrouhle vejčitý, vroubkovaný, tuhý a lesklý, vespod lysý nebo jen slabě chlupatý",
+      "bark": "Světle hnědá, odlupuje se v šupinách; větvičky často trnité",
+      "fruit": "Drobná kyselá jablíčka do 3 cm, žlutozelená až načervenalá, na podzim opadávají",
+      "lookalike": "Jabloň domácí: koruna řidší, list větší a vespod plstnatý, plody větší"
+    },
+    "en": {
+      "leaf": "Roundish oval, toothed, stiff and glossy, hairless or barely hairy beneath",
+      "bark": "Light brown, breaking up in flakes; twigs are often spiny",
+      "fruit": "Small sour apples under 3 cm, yellow-green to reddish, falling in autumn",
+      "lookalike": "Apple tree has a looser crown, larger leaves felted beneath and bigger fruit"
+    }
+  },
+  "fact": {
+    "cs": "Dlouho byla považována za hlavního předka jabloně domácí. Tím je ale asijská jabloň Sieversova; jabloň lesní do genomu jabloní přispěla jako druhá nejvíc.",
+    "en": "It was long thought to be the main ancestor of the cultivated apple, which in fact comes mostly from the Asian M. sieversii; the crab apple is the largest secondary contributor."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q148920",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Ploché jehlice 1,8–3,5 cm, tupé a vykrojené, nahoře lesklé tmavozelené, vespod se dvěma bílými pruhy",
+      "bark": "Šedá, dlouho hladká, u starých stromů rozpraskaná do destiček",
+      "fruit": "Vzpřímené šišky 10–20 cm s vyčnívajícími podpůrnými šupinami, na stromě se rozpadají",
+      "lookalike": "Jedle bělokorá: jehlice rozčísnuté do dvou plochých řad, horní stranu větvičky hustě nekryjí"
+    },
+    "en": {
+      "leaf": "Flat needles 1.8–3.5 cm, blunt and notched, glossy dark green above with two white bands beneath",
+      "bark": "Grey and smooth for many years, cracking into plates on old trees",
+      "fruit": "Upright cones 10–20 cm with protruding bracts, disintegrating on the tree",
+      "lookalike": "Silver fir has needles parted into two flat rows that leave the top of the shoot uncovered"
+    }
+  },
+  "fact": {
+    "cs": "Patří k nejoblíbenějším vánočním stromkům, protože její jehlice nepíchají a ani při vysychání snadno neopadávají.",
+    "en": "It is one of the most important Christmas trees, because its needles are not sharp and do not drop readily when the tree dries out."
   },
   "images": [
     {

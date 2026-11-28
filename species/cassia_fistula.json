@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q161117",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Zpeřený list 15–60 cm se 3–8 páry velkých vejčitých lístků 7–21 cm",
+      "bark": "Mladá hladká a světle šedá, ve stáří tmavě hnědá a drsná",
+      "fruit": "Válcovité černohnědé lusky 30–60 cm, visí ze stromu, nepříjemně páchnou",
+      "lookalike": "Štědřenec odvislý: list je trojčetný a lusky jsou krátké a ploché"
+    },
+    "en": {
+      "leaf": "Pinnate leaves 15–60 cm with 3–8 pairs of large oval leaflets 7–21 cm long",
+      "bark": "Smooth and pale grey when young, dark brown and rough with age",
+      "fruit": "Cylindrical dark brown pods 30–60 cm hanging from the tree, with a pungent smell",
+      "lookalike": "Common laburnum has three-part leaves and short, flat pods"
+    }
+  },
+  "fact": {
+    "cs": "Je národním stromem a květinou Thajska. Zlaté květy visí v hroznech dlouhých 20–40 cm.",
+    "en": "It is the national tree and flower of Thailand. Its yellow flowers hang in clusters 20–40 cm long."
   },
   "images": [
     {

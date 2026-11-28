@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q641513",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "africa"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "List ze dvou lístků jako motýlí křídla, každý 4–10 cm, po rozemnutí voní po terpentýnu",
+      "bark": "Tmavě šedá, hluboce podélně rozbrázděná, odlupuje se v úzkých pruzích",
+      "fruit": "Tenký plochý lusk ve tvaru ledviny až půlkruhu, asi 4 cm, s jediným semenem",
+      "lookalike": "Bauhínie pestrá: list je jeden celistvý, jen na špičce vykrojený, ne ze dvou samostatných lístků"
+    },
+    "en": {
+      "leaf": "Each leaf has two leaflets like butterfly wings, 4–10 cm each, smelling of turpentine when crushed",
+      "bark": "Dark grey, deeply furrowed lengthwise, flaking in narrow strips",
+      "fruit": "Thin, flat pods shaped like a kidney or half-moon, about 4 cm, holding a single seed",
+      "lookalike": "Orchid tree has one whole leaf with a notch at the tip, not two separate leaflets"
+    }
+  },
+  "fact": {
+    "cs": "Je důležitou potravou housenek zvaných mopane worm. Tyto housenky jsou bohaté na bílkoviny a lidé v jižní Africe je jedí.",
+    "en": "It is a major food source for the mopane worm, a moth caterpillar rich in protein that people eat."
   },
   "images": [
     {

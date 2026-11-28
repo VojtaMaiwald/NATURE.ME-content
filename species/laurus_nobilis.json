@@ -5,6 +5,7 @@
   "family": "Lauraceae",
   "wikidata": "Q26006",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Sweet bay"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Stálezelený, kopinatý, 6–12 cm, celokrajný, často zvlněný, po rozemnutí silně voní",
+      "bark": "Hladká, tmavě šedá až olivově zelená",
+      "fruit": "Lesklé černé bobule asi 1 cm s jedním semenem, jen na samičích stromech",
+      "lookalike": "Bobkovišeň lékařská: list větší, řídce zubatý, po rozemnutí voní hořkými mandlemi"
+    },
+    "en": {
+      "leaf": "Evergreen, lance-shaped, 6–12 cm, untoothed and often wavy, strongly aromatic when crushed",
+      "bark": "Smooth, dark grey to olive green",
+      "fruit": "Shiny black berries about 1 cm with one seed, only on female trees",
+      "lookalike": "Cherry laurel has larger, sparsely toothed leaves that smell of bitter almonds when crushed"
+    }
+  },
+  "fact": {
+    "cs": "Vavřínový věnec byl ve starém Řecku symbolem nejvyšší pocty a cenou na Pýthijských hrách. Odtud pochází i slovo laureát.",
+    "en": "In ancient Greece the laurel wreath was a symbol of highest status and the prize at the Pythian Games, which is where the words laureate and baccalaureate come from."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q158608",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -21,6 +22,24 @@
     "en": [
       "Durmast oak"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Pravidelně laločnatý, na zřetelném řapíku 1–2,5 cm, báze bez oušek",
+      "bark": "Šedá, podélně rozbrázděná borka",
+      "fruit": "Žaludy přisedlé nebo na velmi krátké stopce, často v hloučcích",
+      "lookalike": "Dub letní: list téměř bez řapíku s oušky, žaludy na dlouhé stopce"
+    },
+    "en": {
+      "leaf": "Evenly lobed, on a clear stalk 1–2.5 cm long; base without ear lobes",
+      "bark": "Grey with long vertical fissures",
+      "fruit": "Acorns stalkless or nearly so, sitting in clusters on the twig",
+      "lookalike": "English oak has near-stalkless leaves with ear lobes and long-stalked acorns"
+    }
+  },
+  "fact": {
+    "cs": "Dub zimní je národním stromem Irska. Velšský dub Pontfadog měl obvod kmene přes 16 m a byl považován za nejstarší dub Spojeného království.",
+    "en": "Sessile oak is the national tree of Ireland. The Pontfadog Oak in Wales had a girth of over 16 m and was considered the oldest oak in the UK."
   },
   "images": [
     {

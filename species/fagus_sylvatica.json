@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q146149",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Common beech"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitý, celokrajný až mírně zvlněný, mladý na okraji brvitý",
+      "bark": "Hladká, tenká, stříbřitě šedá i ve stáří",
+      "fruit": "Trojhranné bukvice, obvykle po dvou v ostnité čtyřchlopňové číšce",
+      "lookalike": "Habr obecný: list dvojitě pilovitý a zvrásněný, kmen žebrovitý"
+    },
+    "en": {
+      "leaf": "Oval with a smooth, wavy edge; young leaves have silky hairs at the margin",
+      "bark": "Smooth, thin and silver-grey, even on old trees",
+      "fruit": "Triangular beechnuts, usually in pairs, in a bristly four-lobed husk",
+      "lookalike": "Hornbeam leaves are double-toothed and ribbed; its trunk is fluted"
+    }
+  },
+  "fact": {
+    "cs": "Buky se běžně dožívají asi 300 let. Jeden buk v lokalitě Valle Cervara měl přes 500 let a je nejstarším známým bukem severní polokoule.",
+    "en": "Beeches usually live about 300 years. One tree at the Valle Cervara site was more than 500 years old, the oldest known in the Northern Hemisphere."
   },
   "images": [
     {

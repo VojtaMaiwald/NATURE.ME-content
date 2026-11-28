@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q854892",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "europe"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé ploché jehlice 1,5–3 cm, ostře špičaté, nahoře lesklé tmavozelené, vespod se dvěma bílými pruhy",
+      "bark": "Šedá, dlouho hladká, se stářím rozpraskaná do hranatých destiček",
+      "fruit": "Vzpřímené válcovité šišky 10–20 cm s vyčnívajícími podpůrnými šupinami, rozpadají se na stromě",
+      "lookalike": "Jedle kavkazská: jehlice na konci tupé a vykrojené, nepíchají"
+    },
+    "en": {
+      "leaf": "Stiff flat needles 1.5–3 cm, sharply pointed, glossy dark green above with two white bands beneath",
+      "bark": "Grey and smooth for a long time, cracking into squarish plates with age",
+      "fruit": "Upright cylindrical cones 10–20 cm with protruding bracts, breaking apart on the tree",
+      "lookalike": "Nordmann fir has blunt, notched needle tips that do not prick"
+    }
+  },
+  "fact": {
+    "cs": "Druhové jméno odkazuje na Kefalonii, největší z Jónských ostrovů, kde tato jedle roste.",
+    "en": "Its species name refers to Kefalonia, the largest of the Ionian Islands, which lies within its native range."
   },
   "images": [
     {

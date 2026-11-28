@@ -5,6 +5,7 @@
   "family": "Lauraceae",
   "wikidata": "Q158722",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lesklý voskový eliptický list 6–12 cm se třemi hlavními žilkami, po rozemnutí voní kafrem",
+      "bark": "Světlá, velmi drsná, hluboce podélně rozpraskaná",
+      "fruit": "Černé lesklé bobulovité plody asi 1 cm v hroznech",
+      "lookalike": "Vavřín vznešený: list má jen jednu hlavní žilku a po rozemnutí voní jako bobkový list, ne kafr"
+    },
+    "en": {
+      "leaf": "Glossy, waxy, oval leaves 6–12 cm with three main veins, smelling of camphor when crushed",
+      "bark": "Pale, very rough and deeply fissured lengthwise",
+      "fruit": "Glossy black, berry-like fruits about 1 cm in clusters",
+      "lookalike": "Bay laurel has a single main vein and smells of bay, not camphor, when crushed"
+    }
+  },
+  "fact": {
+    "cs": "V Japonsku roste pět kafrovníků s obvodem kmene přes 20 m. Největší z nich, Kamó no Ókusu, měří 24,22 m.",
+    "en": "In Japan five camphor trees have a trunk circumference above 20 m. The largest, Kamō no Ōkusu, reaches 24.22 m."
   },
   "images": [
     {

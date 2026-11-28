@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q1144409",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Ploché jehlice různé délky, 5–25 mm, s jemně pilovitým okrajem, vespod se dvěma bílými pruhy",
+      "bark": "Hnědá, tenká a rozbrázděná, podobná borce douglasky",
+      "fruit": "Drobné visící válcovité šišky 14–30 mm, rostou na stromech starších asi 25 let",
+      "lookalike": "Douglaska tisolistá: vrchol stromu vzpřímený, ne převislý, šišky 5–10 cm s trojklanými šupinami"
+    },
+    "en": {
+      "leaf": "Flat needles of mixed lengths, 5–25 mm, finely toothed, with two white bands beneath",
+      "bark": "Brown, thin and furrowed, similar to Douglas fir bark",
+      "fruit": "Small hanging cylindrical cones 14–30 mm, borne on trees over about 25 years old",
+      "lookalike": "Douglas fir has an upright, not drooping, leader and 5–10 cm cones with three-pointed bracts"
+    }
+  },
+  "fact": {
+    "cs": "Je státním stromem Washingtonu. Nejvyšší známý exemplář v kalifornském parku Prairie Creek Redwoods měří 82,83 m.",
+    "en": "It is the state tree of Washington. The tallest known specimen, in California's Prairie Creek Redwoods State Park, is 82.83 m tall."
   },
   "images": [
     {

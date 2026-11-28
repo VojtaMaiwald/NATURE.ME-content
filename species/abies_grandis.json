@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q147434",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lesklé ploché jehlice 3–6 cm ve dvou plochých řadách, vespod dva bílé pruhy, rozemnuté voní po citrusech",
+      "bark": "Šedá až načervenalá, uvnitř nachová, rozbrázděná do úzkých plátů",
+      "fruit": "Vzpřímené zelené až načervenalé šišky 6–12 cm se skrytými podpůrnými šupinami",
+      "lookalike": "Jedle bělokorá: jehlice kratší (2–3 cm) a rozemnuté nevoní po citrusech"
+    },
+    "en": {
+      "leaf": "Glossy flat needles 3–6 cm in two flat rows, with two white bands beneath, citrus-scented when crushed",
+      "bark": "Grey to reddish, purple within, furrowed into narrow plates",
+      "fruit": "Upright green to reddish cones 6–12 cm with hidden bracts",
+      "lookalike": "Silver fir has shorter needles (2–3 cm) without the citrus scent"
+    }
+  },
+  "fact": {
+    "cs": "Možná je nejvyšší jedlí na světě. V roce 2022 se ukázalo, že exemplář nedaleko Bergenu je s výškou 53,7 m nejvyšším stromem Norska.",
+    "en": "It may be the tallest fir in the world. In 2022 a tree near Bergen, 53.7 m tall, was found to be Norway's tallest tree."
   },
   "images": [
     {

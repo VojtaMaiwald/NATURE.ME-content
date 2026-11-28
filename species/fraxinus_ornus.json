@@ -5,6 +5,7 @@
   "family": "Oleaceae",
   "wikidata": "Q161421",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Flowering ash"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, 5–9 širokých lístků, jemně vlnitě pilovitých, na krátkých stopkách",
+      "bark": "Tmavě šedá a hladká i u starých stromů",
+      "fruit": "Úzké nažky 1,5–2,5 cm; předchází jim husté laty vonných krémově bílých květů",
+      "lookalike": "Jasan ztepilý: pupeny černé, nenápadné květy bez korunních lístků, borka rozbrázděná"
+    },
+    "en": {
+      "leaf": "Pinnate, with 5–9 broad, short-stalked leaflets, finely toothed and wavy-edged",
+      "bark": "Dark grey and smooth even on old trees",
+      "fruit": "Slender samaras 1.5–2.5 cm long, after dense plumes of fragrant creamy white flowers",
+      "lookalike": "European ash has black buds, inconspicuous petal-less flowers and furrowed bark"
+    }
+  },
+  "fact": {
+    "cs": "Z jeho kůry vytéká sladká míza, kterou lidé ve středověku přirovnávali k biblické maně. Odtud anglické jméno manna ash i název cukerného alkoholu manitolu.",
+    "en": "Its bark yields a sugary sap that people in the late Middle Ages compared to biblical manna, hence the name manna ash and the sugar alcohol mannitol."
   },
   "images": [
     {

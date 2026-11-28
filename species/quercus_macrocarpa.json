@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q1082365",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dolní dvě třetiny úzké a hluboce laločnaté, horní třetina široká, mělce laločnatá",
+      "bark": "Šedá a tlustá, s výraznými podélnými žebry; větvičky často s korkovými lištami",
+      "fruit": "Velmi velké žaludy 2,5–5 cm, číška je z velké části halí a má třásnitý okraj",
+      "lookalike": "Dub bílý: list s pravidelnými laloky po celé délce, číška malá a bez třásní"
+    },
+    "en": {
+      "leaf": "Lower two thirds narrow and deeply lobed, upper third broad with shallow lobes",
+      "bark": "Grey and thick with distinct vertical ridges; twigs often have corky wings",
+      "fruit": "Very large acorns 2.5–5 cm, the cup wrapping much of the nut, with a fringed rim",
+      "lookalike": "White oak has evenly lobed leaves and a small cup without a fringe"
+    }
+  },
+  "fact": {
+    "cs": "Má největší žaludy ze všech severoamerických dubů, odtud jméno macrocarpa, „velkoplodý“. Medvědi baribalové kvůli nim někdy strhávají celé větve.",
+    "en": "It has the largest acorns of any North American oak, hence the name macrocarpa, 'large fruit'. Black bears sometimes tear off branches to reach them."
   },
   "images": [
     {

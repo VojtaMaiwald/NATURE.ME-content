@@ -5,6 +5,7 @@
   "family": "Lamiaceae",
   "wikidata": "Q156938",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Obrovský vstřícný vejčitý list 15–45 cm, svrchu drsný jako smirkový papír, zespodu chlupatý",
+      "bark": "Šedohnědá, vláknitá, odlupuje se v dlouhých úzkých pruzích",
+      "fruit": "Kulaté plody 1,2–1,8 cm uzavřené v nafouklém papírovitém kalichu",
+      "lookalike": "Pavlovnie plstnatá: list je srdčitý a sametový, plodem je dřevnatá tobolka"
+    },
+    "en": {
+      "leaf": "Huge, opposite, oval leaves 15–45 cm, rough as sandpaper above and hairy beneath",
+      "bark": "Grey-brown and fibrous, peeling in long narrow strips",
+      "fruit": "Round fruits 1.2–1.8 cm enclosed in an inflated, papery calyx",
+      "lookalike": "Empress tree has heart-shaped, velvety leaves and woody seed capsules"
+    }
+  },
+  "fact": {
+    "cs": "Čerstvě nařezané teakové dřevo voní jako kůže. Pro svou trvanlivost a odolnost vůči vodě se používá třeba na stavbu lodí.",
+    "en": "Freshly milled teak wood has a leather-like smell. It is valued for its durability and water resistance and used for boat building."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Salicaceae",
   "wikidata": "Q159565",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Pussy willow"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Široce eliptický, 3–12 cm, mnohem širší než u jiných vrb, svrchu matný, vespod šedě plstnatý",
+      "bark": "Šedá, dlouho hladká, ve stáří kosočtverečně rozpraskaná",
+      "fruit": "Stříbřité hedvábné kočičky rozkvétají brzy na jaře před listy; semena v chmýří",
+      "lookalike": "Vrba bílá: list úzce kopinatý, oboustranně stříbřitě hedvábný"
+    },
+    "en": {
+      "leaf": "Broadly oval, 3–12 cm, much wider than most willows, dull above and grey-woolly beneath",
+      "bark": "Grey and smooth for long, later cracked into diamond-shaped fissures",
+      "fruit": "Silky silver 'pussy willow' catkins in early spring before the leaves; seeds in fluff",
+      "lookalike": "White willow has narrow, lance-shaped leaves, silvery-silky on both sides"
+    }
+  },
+  "fact": {
+    "cs": "Jméno caprea znamená „kozí“. Pochází pravděpodobně z první známé kresby druhu v herbáři Hieronyma Bocka z roku 1546, kde ji okusuje koza.",
+    "en": "The name caprea means 'goat', probably from the first known picture of the species, in Hieronymus Bock's 1546 herbal, showing it browsed by a goat."
   },
   "images": [
     {

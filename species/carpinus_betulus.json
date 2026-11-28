@@ -5,6 +5,7 @@
   "family": "Betulaceae",
   "wikidata": "Q158776",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Common hornbeam"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitý, ostře dvojitě pilovitý, s rovnoběžnými žilkami, jakoby zvrásněný",
+      "bark": "Hladká, šedá; kmen typicky nepravidelně žebrovitý",
+      "fruit": "Oříšky na trojlaločném listenu, v převislých plodenstvích",
+      "lookalike": "Buk lesní: list celokrajný, kmen hladký a válcovitý, ne žebrovitý"
+    },
+    "en": {
+      "leaf": "Oval, sharply double-toothed, with parallel veins giving a pleated look",
+      "bark": "Smooth and grey; the trunk is typically fluted",
+      "fruit": "Small nuts on three-lobed leafy wings, in hanging clusters",
+      "lookalike": "Beech has smooth-edged leaves and a round, unfluted trunk"
+    }
+  },
+  "fact": {
+    "cs": "Jediný strom, který přežil zkázu bitvy u Delville Wood v roce 1916, byl habr. Dodnes stojí u jihoafrického válečného památníku.",
+    "en": "The only tree to survive the Battle of Delville Wood in 1916 was a hornbeam. It still stands at the South African National Memorial there."
   },
   "images": [
     {

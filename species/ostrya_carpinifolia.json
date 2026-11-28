@@ -5,6 +5,7 @@
   "family": "Betulaceae",
   "wikidata": "Q1367533",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "europe",
     "asia"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitý, dvojitě pilovitý, s 11–15 páry souběžných žilek, podobný habru",
+      "bark": "Hnědošedá a drsná, s věkem se odlupuje v úzkých šupinách",
+      "fruit": "Převislá plodenství 3–8 cm podobná chmelu, nažky ukryté v blanitých měchýřcích",
+      "lookalike": "Habr obecný: hladká šedá borka, plody s trojlaločným listenem místo měchýřku"
+    },
+    "en": {
+      "leaf": "Oval, double-toothed leaves with 11–15 pairs of parallel veins, like hornbeam",
+      "bark": "Brownish grey and rough, flaking off in narrow scales with age",
+      "fruit": "Hanging hop-like clusters 3–8 cm long, each nutlet enclosed in a papery bladder",
+      "lookalike": "European hornbeam has smooth grey bark and three-lobed bracts on the fruit, not bladders"
+    }
+  },
+  "fact": {
+    "cs": "Má velmi těžké a tvrdé dřevo, ze kterého se dříve vyráběly spodky hoblíků i dřevěná ozubená kola.",
+    "en": "Its very heavy, hard wood was once used to make the soles of woodworking planes and wooden cogs and gears."
   },
   "images": [
     {

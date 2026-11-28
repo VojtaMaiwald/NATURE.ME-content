@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q158987",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Úzce vejčitý, 5–13 cm, lesklý, jemně pilovitý, na rubu u hlavní žilky rezavé chloupky",
+      "bark": "Za mlada hladká s příčnými lenticelami jako u břízy, ve stáří tmavá a rozlámaná v šupiny",
+      "fruit": "Převislé hrozny drobných peckovic, z červené dozrávají do černa koncem léta",
+      "lookalike": "Střemcha obecná: listy matné a měkké, bez rezavých chloupků, kvete dřív"
+    },
+    "en": {
+      "leaf": "Narrow, glossy, finely toothed leaves 5–13 cm, with rusty hairs along the midrib beneath",
+      "bark": "Smooth with horizontal lenticels like a birch when young, later dark and broken into scales",
+      "fruit": "Drooping clusters of small cherries ripening from red to black in late summer",
+      "lookalike": "Bird cherry has dull, soft leaves without rusty hairs and flowers earlier"
+    }
+  },
+  "fact": {
+    "cs": "Její dřevo je snad nejceněnějším nábytkovým dřevem v USA a obchoduje se prostě jako „cherry“, třešeň.",
+    "en": "Its timber is perhaps the premier cabinetry wood of the United States, traded simply as 'cherry'."
   },
   "images": [
     {

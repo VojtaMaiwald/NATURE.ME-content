@@ -5,6 +5,7 @@
   "family": "Juglandaceae",
   "wikidata": "Q852572",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, 30–60 cm, s 15–23 jemně pilovitými lístky; koncový lístek často chybí",
+      "bark": "Tmavě hnědá až černavá, hluboce rozbrázděná v kosočtverečnou síť hřebínků",
+      "fruit": "Kulaté plody 4–5 cm v zelené nepukavé slupce; ořech uvnitř hluboce vrásčitý",
+      "lookalike": "Ořešák královský: jen 5–9 celokrajných lístků a ořech s hladší skořápkou"
+    },
+    "en": {
+      "leaf": "Pinnate leaves 30–60 cm with 15–23 finely toothed leaflets; the end leaflet is often missing",
+      "bark": "Dark brown to blackish, deeply furrowed into a diamond pattern of ridges",
+      "fruit": "Round fruits 4–5 cm in a green husk that does not split; the nut inside is deeply ridged",
+      "lookalike": "Common walnut has only 5–9 untoothed leaflets and a smoother nut"
+    }
+  },
+  "fact": {
+    "cs": "Z kořenů a dalších částí uvolňuje látky, které mohou škodit jiným rostlinám. Zda je to pro něj hlavní výhoda v konkurenci, ale vědci jisté nemají.",
+    "en": "It releases chemicals from its roots and other tissues that can harm other plants, though scientists do not agree that this is a major competitive advantage."
   },
   "images": [
     {

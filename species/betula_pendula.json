@@ -5,6 +5,7 @@
   "family": "Betulaceae",
   "wikidata": "Q156895",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia"
@@ -23,6 +24,24 @@
       "Warty birch",
       "European white birch"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Kosočtverečný, dlouze zašpičatělý, dvojitě pilovitý",
+      "bark": "Bílá, odlupuje se v tenkých proužcích, dole černá a rozpraskaná",
+      "fruit": "Válcovité jehnědy rozpadající se na drobné křídlaté nažky",
+      "lookalike": "Bříza pýřitá: list vejčitější, mladé větvičky chlupaté, koruna nepřevislá"
+    },
+    "en": {
+      "leaf": "Diamond-shaped to triangular, long-pointed, double-toothed",
+      "bark": "White and peeling, with black, deeply cracked patches near the base",
+      "fruit": "Cylindrical catkins that break up into tiny winged seeds",
+      "lookalike": "Downy birch has rounder leaves, hairy twigs and branches that don't droop"
+    }
+  },
+  "fact": {
+    "cs": "Bříza bělokorá je národním stromem Finska. Z jarní mízy, která obsahuje asi 1 % cukru, lze svařit sirup nebo ji nechat zkvasit na „víno“.",
+    "en": "Silver birch is Finland's national tree. Its spring sap holds about 1% sugar and can be boiled down into syrup or fermented into a 'wine'."
   },
   "images": [
     {

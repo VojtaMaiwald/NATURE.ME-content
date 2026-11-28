@@ -5,6 +5,7 @@
   "family": "Juglandaceae",
   "wikidata": "Q2601238",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, 30–60 cm, obvykle s 5 lístky; horní tři jsou mnohem větší než spodní pár",
+      "bark": "Na starých stromech šedá, odchlípnutá v dlouhých zakřivených pruzích; mladé stromy ji mají hladkou",
+      "fruit": "Ořech 2,5–4 cm v tlusté zelené slupce, která na podzim puká na čtyři díly",
+      "lookalike": "Ořešák černý: 15–23 lístků, slupka plodu nepuká a borka je rozbrázděná, ne odchlípnutá"
+    },
+    "en": {
+      "leaf": "Pinnate leaves 30–60 cm, usually with 5 leaflets, the top three much larger than the lower pair",
+      "bark": "On old trees grey and peeling in long, curling strips; young trees have smooth bark",
+      "fruit": "Nut 2.5–4 cm in a thick green husk that splits into four parts in autumn",
+      "lookalike": "Black walnut has 15–23 leaflets, a husk that does not split and furrowed, not shaggy, bark"
+    }
+  },
+  "fact": {
+    "cs": "Může žít přes 350 let a nejvyšší změřený exemplář v Tennessee má přes 46 m. Z jeho kůry se dochucuje sirup podobný javorovému.",
+    "en": "It can live more than 350 years, and the tallest measured one, in Tennessee, is over 46 m. Its bark is used to flavour a maple-style syrup."
   },
   "images": [
     {

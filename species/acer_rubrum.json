@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q161364",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vstřícný, 3–5laločný, 9–11 cm, s pilovitým okrajem a často červeným řapíkem",
+      "bark": "Za mlada hladká světle šedá, později tmavší a rozpraskaná v dlouhé ploché pláty",
+      "fruit": "Drobné červenavé dvojnažky 15–25 mm, zrají už na jaře",
+      "lookalike": "Javor stříbrný: listy s hlubokými zálivy a stříbřitým rubem, řapíky zelené"
+    },
+    "en": {
+      "leaf": "Opposite, 3–5-lobed leaves 9–11 cm long with toothed margins, often on red stalks",
+      "bark": "Smooth and pale grey when young, later darker and cracked into long, slightly raised plates",
+      "fruit": "Small reddish paired samaras 15–25 mm long, ripening in spring",
+      "lookalike": "Silver maple has deeply cut notches, silvery undersides and green leaf stalks"
+    }
+  },
+  "fact": {
+    "cs": "Květy, řapíky, větvičky i semena má v různé míře červené. Jeho listy, hlavně uschlé, jsou velmi jedovaté pro koně.",
+    "en": "Its flowers, leaf stalks, twigs and seeds are all red to some degree, and its leaves, especially when wilted, are extremely toxic to horses."
   },
   "images": [
     {

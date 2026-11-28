@@ -5,6 +5,7 @@
   "family": "Anacardiaceae",
   "wikidata": "Q3919027",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Kopinatý kožovitý list 15–35 cm, mladý načervenalý a svěšený, po rozemnutí voní po terpentýnu",
+      "bark": "Tmavě šedohnědá, podélně rozpraskaná a šupinatá",
+      "fruit": "Mango: vejčitá peckovice 8–12 cm visící na dlouhé stopce, zelená až žlutočervená",
+      "lookalike": "Ledvinovník západní: list je širší, zaoblený, a ořech ve tvaru ledviny visí pod dužnatou stopkou"
+    },
+    "en": {
+      "leaf": "Lance-shaped, leathery leaves 15–35 cm, reddish and drooping when young, smelling of turpentine when crushed",
+      "bark": "Dark grey-brown, fissured lengthwise and scaly",
+      "fruit": "Mangoes: egg-shaped drupes 8–12 cm hanging on long stalks, green to yellow-red",
+      "lookalike": "Cashew has broader, rounded leaves and a kidney-shaped nut hanging below a fleshy stalk"
+    }
+  },
+  "fact": {
+    "cs": "Mango je národním ovocem Indie, Pákistánu a Filipín a mangovník je národním stromem Bangladéše.",
+    "en": "The mango is the national fruit of India, Pakistan and the Philippines, and the national tree of Bangladesh."
   },
   "images": [
     {

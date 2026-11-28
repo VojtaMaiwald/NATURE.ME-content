@@ -5,6 +5,7 @@
   "family": "Platanaceae",
   "wikidata": "Q161105",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlanitý, hluboce 5–7laločný, úzké laloky zaříznuté přes polovinu čepele",
+      "bark": "Odlupuje se v plátech a odhaluje skvrnitou šedou, olivovou a krémovou kůru",
+      "fruit": "Kulovitá ježatá plodenství po 2–6 na jedné dlouhé stopce",
+      "lookalike": "Platan javorolistý: laloky listu mělčí a širší, plodenství obvykle po 1–2"
+    },
+    "en": {
+      "leaf": "Palmate and deeply 5–7-lobed, the narrow lobes cut more than halfway in",
+      "bark": "Peels in plates, leaving a mottled patchwork of grey, olive and cream",
+      "fruit": "Round bristly fruit balls, 2–6 strung together on one long stalk",
+      "lookalike": "London plane has shallower, broader leaf lobes and usually only 1–2 fruit balls per stalk"
+    }
+  },
+  "fact": {
+    "cs": "Hippokratův strom na ostrově Kós, pod nímž měl „otec medicíny“ učit své žáky, byl podle tradice platan východní.",
+    "en": "The Tree of Hippocrates on Kos, under which the 'Father of Medicine' is said to have taught, is reputed to have been an oriental plane."
   },
   "images": [
     {

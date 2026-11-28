@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q138617",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "africa",
     "north_america",
@@ -20,6 +21,24 @@
       "Kapok"
     ],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlanitě složený list s 5–9 kopinatými lístky 5–21 cm na dlouhém řapíku",
+      "bark": "Šedá a hladká, mladý kmen s kuželovitými trny; obrovské deskovité kořenové náběhy",
+      "fruit": "Visící hnědé eliptické tobolky 10–20 cm, pukají pěti chlopněmi a jsou plné bílého chmýří",
+      "lookalike": "Vlnovec nádherný: kmen je lahvovitě vyboulený a hustě trnitý, květy velké a růžové"
+    },
+    "en": {
+      "leaf": "Palmate leaves with 5–9 lance-shaped leaflets 5–21 cm on a long stalk",
+      "bark": "Grey and smooth, the young trunk with conical spines; huge plank-like buttress roots",
+      "fruit": "Hanging brown elliptic capsules 10–20 cm that split into five parts, full of white fluff",
+      "lookalike": "Silk floss tree has a bulging, bottle-shaped, densely prickly trunk and large pink flowers"
+    }
+  },
+  "fact": {
+    "cs": "V mayské mytologii byl posvátným stromem. Dnes je národním symbolem Guatemaly, Portorika a Rovníkové Guineje.",
+    "en": "It is a sacred symbol in Maya mythology and the national emblem of Guatemala, Puerto Rico and Equatorial Guinea."
   },
   "images": [
     {

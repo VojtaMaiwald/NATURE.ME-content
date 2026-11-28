@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q157230",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Weymouth pine"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Měkké tenké jehlice po pěti, 5–13 cm, modrozelené a jemně pilovité",
+      "bark": "Zprvu hladká a šedozelená, se stářím tmavě šedá a hluboce rozbrázděná",
+      "fruit": "Štíhlé visící šišky 8–16 cm, často pryskyřičnaté, s tenkými šupinami",
+      "lookalike": "Borovice himálajská: jehlice delší (12–18 cm) a výrazně převislé, šišky až 32 cm"
+    },
+    "en": {
+      "leaf": "Soft slender needles in bundles of five, 5–13 cm, blue-green and finely toothed",
+      "bark": "Smooth and grey-green when young, dark grey and deeply furrowed with age",
+      "fruit": "Slender hanging cones 8–16 cm, often resinous, with thin scales",
+      "lookalike": "Bhutan pine has longer (12–18 cm), drooping needles and cones up to 32 cm"
+    }
+  },
+  "fact": {
+    "cs": "V Británii se jí říká Weymouth pine podle kapitána George Weymoutha, který roku 1605 přivezl její semena z Maine do Anglie.",
+    "en": "In Britain it is called Weymouth pine, after Captain George Weymouth, who brought its seeds from Maine to England in 1605."
   },
   "images": [
     {

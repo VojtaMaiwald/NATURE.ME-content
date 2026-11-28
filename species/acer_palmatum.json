@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q269224",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlanitě 5–9laločný, 4–12 cm, laloky úzké, ostře špičaté a pilovité",
+      "bark": "Hladká, šedohnědá až zelenavá, často se světlými podélnými proužky",
+      "fruit": "Drobné dvojnažky s křídly 1–2,5 cm rozevřenými do tupého úhlu, často červené",
+      "lookalike": "Javor babyka: listy jen 3–5laločné s tupými laloky a utržený řapík roní mléko"
+    },
+    "en": {
+      "leaf": "Palmate leaves 4–12 cm with 5–9 narrow, sharply pointed, toothed lobes",
+      "bark": "Smooth, grey-brown to greenish, often with pale vertical stripes",
+      "fruit": "Small paired samaras with 1–2.5 cm wings spread at a wide angle, often red",
+      "lookalike": "Field maple has 3–5 blunt lobes and a leaf stalk that oozes milky sap"
+    }
+  },
+  "fact": {
+    "cs": "Druhové jméno palmatum mu dal Carl Peter Thunberg podle listů podobných dlani. Stará japonská jména kaede a momiji odkazují na ručky žab a miminek.",
+    "en": "Carl Peter Thunberg named it palmatum after its hand-shaped leaves, like the old Japanese names kaede and momiji, which refer to the hands of frogs and babies."
   },
   "images": [
     {

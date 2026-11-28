@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q158785",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia",
@@ -22,6 +23,24 @@
     "en": [
       "Hedge maple"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Malý, 3–5laločný, s tupými zaoblenými laloky; řapík roní mléko",
+      "bark": "Šedohnědá, jemně síťovitě rozpraskaná; větvičky často s korkovými lištami",
+      "fruit": "Dvojnažky s křídly rozevřenými vodorovně do přímky",
+      "lookalike": "Javor mléč: list mnohem větší, laloky s dlouhými špičatými zuby"
+    },
+    "en": {
+      "leaf": "Small leaves with 3–5 rounded lobes; the stalk has milky sap",
+      "bark": "Light brown-grey with a fine network of fissures; twigs often corky-winged",
+      "fruit": "Paired winged keys spread out horizontally in a straight line",
+      "lookalike": "Norway maple leaves are much larger, with long, pointed teeth"
+    }
+  },
+  "fact": {
+    "cs": "Má bílé, tvrdé a pevné dřevo, ze kterého se vyrábí nábytek i hudební nástroje. Díky drobným listům je oblíbený také jako bonsaj.",
+    "en": "Its white, hard and strong wood is used for furniture and musical instruments, and its small leaves make it popular for bonsai."
   },
   "images": [
     {

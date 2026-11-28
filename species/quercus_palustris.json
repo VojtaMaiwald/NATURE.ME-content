@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q161253",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Hluboce 5–7laločný, se zaoblenými hlubokými zářezy, laloky s ostrými štětinkatými zuby",
+      "bark": "Šedohnědá, dlouho hladká; dolní větve visí k zemi, horní míří vzhůru",
+      "fruit": "Drobné polokulovité žaludy 10–16 mm v mělké tenké číšce, zrají druhým rokem",
+      "lookalike": "Dub červený: list větší a méně hluboce laločnatý, žaludy výrazně větší"
+    },
+    "en": {
+      "leaf": "Deeply 5–7-lobed with deep U-shaped sinuses and bristle-tipped teeth on the lobes",
+      "bark": "Grey-brown and smooth for long; lower branches droop, upper ones point upwards",
+      "fruit": "Small hemispherical acorns 10–16 mm in a shallow thin cup, ripening in their second year",
+      "lookalike": "Northern red oak has larger, less deeply lobed leaves and much bigger acorns"
+    }
+  },
+  "fact": {
+    "cs": "Anglické jméno pin oak dostal možná podle množství tenkých větviček. Může ale pocházet i z toho, že se z jeho tvrdého dřeva dříve vyráběly kolíky do dřevěných staveb.",
+    "en": "The name 'pin oak' may come from its many slender twigs, or from the old use of its hard wood for pins in wooden buildings."
   },
   "images": [
     {

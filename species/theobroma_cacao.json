@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q42385",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america",
     "south_america"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velký celokrajný eliptický list 10–50 cm, mladé listy načervenalé a svěšené",
+      "bark": "Světle šedohnědá, poměrně hladká; drobné růžovobílé květy vyrůstají přímo z kmene",
+      "fruit": "Žebrované oválné plody 15–30 cm přímo na kmeni, žluté až oranžové, s 20–60 semeny v bílé dužnině",
+      "lookalike": "Chlebovník různolistý: plody na kmeni jsou obří a hrbolaté a strom roní bílé mléko"
+    },
+    "en": {
+      "leaf": "Large, smooth-edged oval leaves 10–50 cm; young leaves reddish and drooping",
+      "bark": "Pale grey-brown, fairly smooth; tiny pinkish-white flowers grow straight from the trunk",
+      "fruit": "Ribbed oval pods 15–30 cm right on the trunk, yellow to orange, with 20–60 seeds in white pulp",
+      "lookalike": "Jackfruit also fruits on the trunk, but its fruits are giant and knobbly and it has milky sap"
+    }
+  },
+  "fact": {
+    "cs": "Rodové jméno Theobroma znamená řecky „pokrm bohů“. Jeho drobné květy neopylují včely, ale malé mušky z rodu Forcipomyia.",
+    "en": "The name Theobroma comes from the Greek for “food of the gods”. Its tiny flowers are pollinated not by bees but by tiny Forcipomyia midges."
   },
   "images": [
     {

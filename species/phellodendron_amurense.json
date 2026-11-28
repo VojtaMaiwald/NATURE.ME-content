@@ -5,6 +5,7 @@
   "family": "Rutaceae",
   "wikidata": "Q481711",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vstřícný lichozpeřený list s 5–13 lístky, po rozemnutí voní po citrusech a terpentýnu",
+      "bark": "Šedohnědá, tlustá, měkká a korkovitá, hluboce brázditá; pod ní jasně žlutý lýk",
+      "fruit": "Černé kulovité peckovice asi 1 cm v hroznech, jen na samičích stromech, aromatické",
+      "lookalike": "Jasan ztepilý: má černé pupeny, tvrdou borku a plody jsou křídlaté nažky, ne černé peckovice"
+    },
+    "en": {
+      "leaf": "Opposite, pinnate leaves with 5–13 leaflets, smelling of citrus and turpentine when crushed",
+      "bark": "Grey-brown, thick, soft and corky with deep furrows; the inner bark is bright yellow",
+      "fruit": "Black, round, aromatic drupes about 1 cm in clusters, only on female trees",
+      "lookalike": "European ash has black buds, hard bark and winged seeds instead of black berries"
+    }
+  },
+  "fact": {
+    "cs": "Žluté barvivo z kůry se ve východní Asii používalo k barvení papíru pro sútry, například Diamantovou sútru. Barvivo chránilo papír před hmyzem.",
+    "en": "Yellow dye from the bark was used across East Asia to colour paper for sutras, including the Diamond Sutra. The dye protected the paper against insect damage."
   },
   "images": [
     {

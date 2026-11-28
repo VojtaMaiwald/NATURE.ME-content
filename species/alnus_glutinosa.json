@@ -5,6 +5,7 @@
   "family": "Betulaceae",
   "wikidata": "Q156904",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia",
@@ -23,6 +24,24 @@
       "Common alder",
       "European alder"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Okrouhlý, na špičce tupý až vykrojený, mladý lepkavý",
+      "bark": "Tmavě šedohnědá, rozpraskaná do hranatých šupin",
+      "fruit": "Drobné dřevnaté šištice, zelené a později hnědé, zůstávají přes zimu",
+      "lookalike": "Olše šedá: list zašpičatělý a vespod šedý, borka hladká"
+    },
+    "en": {
+      "leaf": "Rounded, with a blunt or notched tip; sticky when young",
+      "bark": "Dark grey-brown, cracked into squarish plates",
+      "fruit": "Small woody cone-like catkins, green then brown, staying on through winter",
+      "lookalike": "Grey alder has pointed leaves, greyish beneath, and smooth bark"
+    }
+  },
+  "fact": {
+    "cs": "Olšové dřevo pod vodou nehnije. Z olše jsou piloty pod mostem Rialto v Benátkách i základy několika středověkých katedrál.",
+    "en": "Alder wood lasts well under water: the piles beneath the Rialto in Venice and the foundations of several medieval cathedrals are made of alder."
   },
   "images": [
     {

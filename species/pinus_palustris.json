@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q148542",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velmi dlouhé tmavozelené jehlice po třech, 20–45 cm, často stočené",
+      "bark": "Silná, červenohnědá a šupinatá, rozpraskaná do plátů",
+      "fruit": "Velké šišky 15–25 cm, zralé žlutohnědé, dozrávají asi 20 měsíců",
+      "lookalike": "Borovice těžká: jehlice kratší, obvykle do 24 cm, a šišky menší, 8–13 cm"
+    },
+    "en": {
+      "leaf": "Very long dark green needles in threes, 20–45 cm, often twisted",
+      "bark": "Thick, reddish-brown and scaly, broken into plates",
+      "fruit": "Large cones 15–25 cm, yellow-brown when ripe, taking about 20 months to mature",
+      "lookalike": "Ponderosa pine has shorter needles, usually under 24 cm, and smaller cones, 8–13 cm"
+    }
+  },
+  "fact": {
+    "cs": "Mladé stromky stráví 5–12 let v takzvaném travním stadiu: rostou jako hustý trs jehlic, do výšky téměř nepřibývají a snesou slabé požáry.",
+    "en": "Young trees spend 5–12 years in a \"grass stage\", a dense tuft of needles that barely grows upwards but resists low-intensity fires."
   },
   "images": [
     {

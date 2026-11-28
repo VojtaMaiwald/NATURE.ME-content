@@ -5,6 +5,7 @@
   "family": "Asparagaceae",
   "wikidata": "Q133560",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé mečovité listy 30–60 cm v hustých svazcích jen na koncích nejmladších větví",
+      "bark": "Šedavý hladký kmen; větve se opakovaně vidličnatě dělí do husté koruny jako obrácený deštník",
+      "fruit": "Drobné bobule, ze zelených černají a zrají do oranžova; roní tmavě červenou pryskyřici",
+      "lookalike": "Dračinec dračí: koruna je řidší a méně pravidelná, listy delší a šedozelené"
+    },
+    "en": {
+      "leaf": "Stiff, sword-shaped leaves 30–60 cm in dense tufts only at the tips of the youngest branches",
+      "bark": "Greyish, smooth trunk; branches fork again and again into a dense, upturned umbrella crown",
+      "fruit": "Small berries turning from green to black, then orange when ripe; they ooze dark red resin",
+      "lookalike": "Canary Islands dragon tree has a looser, less regular crown and longer, grey-green leaves"
+    }
+  },
+  "fact": {
+    "cs": "Jméno dostal podle tmavě červené pryskyřice, které se říká dračí krev. Je národním stromem Jemenu.",
+    "en": "It is named after its blood-red resin, known as dragon’s blood. It is also the national tree of Yemen."
   },
   "images": [
     {

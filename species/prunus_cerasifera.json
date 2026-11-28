@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q146951",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Myrobalan plum"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitý, 3–7 cm, lysý, jemně vroubkovaný; u okrasných odrůd tmavě purpurový",
+      "bark": "Tmavě šedohnědá a hladká, s vodorovnými lenticelami; větve někdy trnité",
+      "fruit": "Kulaté jedlé peckovice 2–3 cm, žluté nebo červené, zrají od července do září",
+      "lookalike": "Trnka obecná: nízký trnitý keř s drobnými modročernými ojíněnými plody"
+    },
+    "en": {
+      "leaf": "Oval, 3–7 cm, hairless and finely toothed; dark purple in ornamental varieties",
+      "bark": "Dark grey-brown and smooth with horizontal lenticels; branches sometimes spiny",
+      "fruit": "Round edible plums 2–3 cm, yellow or red, ripening from July to September",
+      "lookalike": "Blackthorn is a low, thorny shrub with small blue-black sloes"
+    }
+  },
+  "fact": {
+    "cs": "Patří k vůbec prvním evropským stromům, které na jaře kvetou. Často kvete už od poloviny února, ještě před rašením listů.",
+    "en": "It is one of the first European trees to flower in spring, often from mid-February, before its leaves open."
   },
   "images": [
     {

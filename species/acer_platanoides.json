@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q26745",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dlanitě laločnatý, laloky s dlouhými špičatými zuby; řapík roní mléko",
+      "bark": "Tmavě šedá, jemně a pravidelně podélně rozbrázděná, neodlupuje se",
+      "fruit": "Dvojnažky s křídly rozevřenými téměř do přímky",
+      "lookalike": "Javor klen: laloky tupě zubaté, bez mléka, borka se odlupuje v šupinách"
+    },
+    "en": {
+      "leaf": "Palmately lobed with long, pointed teeth; the stalk bleeds milky sap",
+      "bark": "Dark grey with fine, regular vertical ridges; doesn't flake",
+      "fruit": "Paired winged keys spread almost in a straight line",
+      "lookalike": "Sycamore has blunt-toothed lobes, no milky sap, and flaking bark"
+    }
+  },
+  "fact": {
+    "cs": "Do Severní Ameriky ho dovezli v letech 1750–1760 jako stínící strom. Dnes tam vytlačuje původní dřeviny a v některých státech je jeho prodej zakázán.",
+    "en": "It was brought to North America between 1750 and 1760 as a shade tree. It now crowds out native plants there and is banned from sale in some states."
   },
   "images": [
     {

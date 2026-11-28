@@ -5,6 +5,7 @@
   "family": "Arecaceae",
   "wikidata": "Q25292",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "asia",
     "africa"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Šedozelené zpeřené listy 4–6 m s asi 150 tuhými lístky, řapík s trny",
+      "bark": "Štíhlý kmen pokrytý kosočtverečnými zbytky řapíků, u báze často odnože",
+      "fruit": "Datle: podlouhlé sladké plody v těžkých hroznech, každý s jednou podlouhlou peckou",
+      "lookalike": "Datlovník kanárský: kmen mnohem tlustší, koruna hustší a listy sytě zelené"
+    },
+    "en": {
+      "leaf": "Grey-green pinnate leaves 4–6 m long with about 150 stiff leaflets and spiny stalks",
+      "bark": "Slender trunk covered in diamond-patterned leaf bases, often with suckers at the base",
+      "fruit": "Dates: oblong sweet fruits in heavy bunches, each with a single long stone",
+      "lookalike": "Canary Island date palm has a much thicker trunk, a denser crown and deep green leaves"
+    }
+  },
+  "fact": {
+    "cs": "Datle se pěstují tisíce let. Archeologické doklady jejich pěstování v Arábii sahají až do 6. tisíciletí před naším letopočtem.",
+    "en": "Dates have been grown for thousands of years: there is archaeological evidence of date cultivation in Arabia since the 6th millennium BCE."
   },
   "images": [
     {

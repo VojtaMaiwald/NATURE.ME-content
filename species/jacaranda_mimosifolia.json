@@ -5,6 +5,7 @@
   "family": "Bignoniaceae",
   "wikidata": "Q838818",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "south_america"
   ],
@@ -18,6 +19,24 @@
       "Žakaranda citlivkolistá"
     ],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Kapradinovitý dvakrát zpeřený list až 45 cm s drobnými zašpičatělými lístky kolem 1 cm",
+      "bark": "Tenká, šedohnědá, v mládí hladká, ve stáří jemně šupinatá",
+      "fruit": "Ploché okrouhlé dřevnaté tobolky 5–8 cm jako mušle, s plochými křídlatými semeny",
+      "lookalike": "Delonix královská: lístky jsou zaoblené, kvete červeně a plodem je až 60 cm dlouhý lusk"
+    },
+    "en": {
+      "leaf": "Fern-like, twice-pinnate leaves up to 45 cm with tiny pointed leaflets about 1 cm",
+      "bark": "Thin, grey-brown, smooth when young, finely scaly with age",
+      "fruit": "Flat, round woody capsules 5–8 cm like clam shells, with flat winged seeds",
+      "lookalike": "Flame tree has rounded leaflets, red flowers and pods up to 60 cm long"
+    }
+  },
+  "fact": {
+    "cs": "Pro fialové květy se vysazuje po celém světě, ale v původním areálu v Jižní Americe je podle IUCN zranitelným druhem.",
+    "en": "It is planted around the world for its violet flowers, yet in its native range in the wild it is listed as Vulnerable by the IUCN."
   },
   "images": [
     {

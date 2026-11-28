@@ -5,6 +5,7 @@
   "family": "Oleaceae",
   "wikidata": "Q156907",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Common ash"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vstřícný, lichozpeřený ze 7–13 pilovitých lístků; zimní pupeny černé",
+      "bark": "Mladá hladká a světle šedá, ve stáří s hustou síťovitou brázditostí",
+      "fruit": "Jazykovité nažky v hustých převislých svazcích, visí i přes zimu",
+      "lookalike": "Jeřáb ptačí: listy střídavé, pupeny fialové a chlupaté, ne černé"
+    },
+    "en": {
+      "leaf": "Opposite, pinnate with 7–13 toothed leaflets; winter buds are black",
+      "bark": "Pale grey; smooth when young, later with a tight network of ridges",
+      "fruit": "Single-winged keys in dense hanging bunches, often held into winter",
+      "lookalike": "Rowan has alternate leaves and purplish, hairy buds rather than black ones"
+    }
+  },
+  "fact": {
+    "cs": "Yggdrasil, obrovský strom nesoucí ve větvích a kořenech devět světů severské mytologie, byl jasan.",
+    "en": "Yggdrasil, the vast tree of Norse mythology holding the nine worlds in its roots and branches, was an ash."
   },
   "images": [
     {

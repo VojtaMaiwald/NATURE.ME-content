@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q163981",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Široce srdčitý, nesouměrný, 10–15 cm i více, hrubě pilovitý, dlouze zašpičatělý",
+      "bark": "Šedohnědá, ve stáří rozbrázděná v úzké ploché hřebínky",
+      "fruit": "Kulovité oříšky 8–10 mm na stopce srostlé s jazykovitým listenem",
+      "lookalike": "Lípa velkolistá: listy menší, na rubu chlupaté, a oříšky s výraznými žebry"
+    },
+    "en": {
+      "leaf": "Broad, lopsided heart-shaped leaves 10–15 cm or more, coarsely toothed and long-pointed",
+      "bark": "Grey-brown, becoming furrowed into narrow, flat-topped ridges",
+      "fruit": "Round nutlets 8–10 mm on a stalk joined to a strap-like leafy bract",
+      "lookalike": "Large-leaved lime has smaller leaves, hairy beneath, and nutlets with prominent ribs"
+    }
+  },
+  "fact": {
+    "cs": "Z jejího lýka se dříve pletly koše, provazy a rybářské sítě. Včely z jejích květů dělají vynikající, jemně kořeněný med.",
+    "en": "Its inner bark was once used for baskets, rope and fishing nets, and bees make an excellent, mildly spicy honey from its flowers."
   },
   "images": [
     {

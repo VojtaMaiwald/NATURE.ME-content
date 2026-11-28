@@ -5,6 +5,7 @@
   "family": "Lythraceae",
   "wikidata": "Q1148692",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Malý celokrajný oválný až okrouhlý list 3–7 cm, na podzim žlutý, oranžový až červený",
+      "bark": "Tenká, hladká, růžovošedá a skvrnitá, každý rok se odlupuje v plátech",
+      "fruit": "Hnědé kulaté tobolky kolem 1 cm, pukají šesti chlopněmi, drží se přes zimu",
+      "lookalike": "Pukol Fauriův: má větší listy, skořicově hnědou kůru a kvete jen bíle"
+    },
+    "en": {
+      "leaf": "Small, smooth-edged, oval to round leaves 3–7 cm, turning yellow, orange and red in autumn",
+      "bark": "Thin, smooth, pinkish-grey and mottled, shedding in patches every year",
+      "fruit": "Round brown capsules about 1 cm that split into six parts, staying on through winter",
+      "lookalike": "Japanese crape myrtle has larger leaves, cinnamon-brown bark and only white flowers"
+    }
+  },
+  "fact": {
+    "cs": "Drastickému zimnímu zkracování větví se v USA přezdívá „crape murder“, vražda pukolu. Profesionální arboristé ho nedoporučují.",
+    "en": "Drastic winter lopping of its branches is known in the US as \"crape murder\". It is not recommended by many professional arboricultural organizations."
   },
   "images": [
     {

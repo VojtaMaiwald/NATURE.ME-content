@@ -5,6 +5,7 @@
   "family": "Apocynaceae",
   "wikidata": "Q1097328",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america",
     "south_america"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velké, podlouhlé listy 30–50 cm, nahloučené na koncích tlustých větví",
+      "bark": "Tenká šedá kůra na tlustých, dužnatých, tupě zakončených větvích, které roní mléko",
+      "fruit": "Vzácně tvořené válcovité měchýřky asi 17 cm s 20–60 křídlatými semeny",
+      "lookalike": "Plumérie tupolistá: listy na konci zaoblené, tmavší a lesklé, květy obvykle bílé"
+    },
+    "en": {
+      "leaf": "Large oblong leaves 30–50 cm long, clustered at the ends of thick branches",
+      "bark": "Thin grey bark on thick, succulent, blunt branches that ooze white latex",
+      "fruit": "Rarely formed cylindrical pods about 17 cm long holding 20–60 winged seeds",
+      "lookalike": "Plumeria obtusa has round-tipped, darker, glossy leaves and usually white flowers"
+    }
+  },
+  "fact": {
+    "cs": "Název frangipani pochází od italského rodu Frangipani, jehož markýz v 16. století vynalezl parfém s její vůní. V Nikaragui je národní květinou.",
+    "en": "The name frangipani comes from the Italian Frangipani family, one of whom invented a plumeria-scented perfume in the 16th century. It is Nicaragua's national flower."
   },
   "images": [
     {

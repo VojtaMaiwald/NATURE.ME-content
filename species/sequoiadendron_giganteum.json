@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q149851",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Šídlovité šupinovité listy 3–6 mm, šedozelené, ve spirále těsně kolem větvičky",
+      "bark": "Rezavě červenohnědá, měkká a vláknitá, u paty kmene až 90 cm silná",
+      "fruit": "Vejcovité šišky 4–7 cm, mohou zůstat zelené a zavřené až 20 let, otevře je hlavně požár",
+      "lookalike": "Sekvoje vždyzelená: jehlice ploché, ve dvou řadách, vespod s bílými pruhy"
+    },
+    "en": {
+      "leaf": "Awl-shaped scale leaves 3–6 mm, grey-green, spiralling tightly around the shoot",
+      "bark": "Rusty red-brown, soft and fibrous, up to 90 cm thick at the base of the trunk",
+      "fruit": "Egg-shaped cones 4–7 cm that can stay green and closed for up to 20 years, opening after fire",
+      "lookalike": "Coast redwood has flat needles in two rows with white bands beneath"
+    }
+  },
+  "fact": {
+    "cs": "Patří k nejmohutnějším stromům na světě. Nejstarší známý exemplář je podle letokruhů starý 3 200–3 266 let.",
+    "en": "Giant sequoias are the most massive individual trees in the world. The oldest known one is 3,200–3,266 years old, based on its tree rings."
   },
   "images": [
     {

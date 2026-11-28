@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q133128",
   "leafType": "conifer",
+  "difficulty": 1,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "Scotch pine"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jehlice po dvou ve svazečku, šedozelené, mírně stočené, dlouhé 3–7 cm",
+      "bark": "Nahoře oranžová a odlupčivá, dole šedohnědá a hluboce rozbrázděná",
+      "fruit": "Malé vejčité šišky, dozrávají až druhým rokem",
+      "lookalike": "Borovice černá: jehlice delší a tužší, borka tmavá, bez oranžové barvy"
+    },
+    "en": {
+      "leaf": "Needles in pairs, blue-green and slightly twisted, 3–7 cm long",
+      "bark": "Orange and flaking high up, grey-brown and deeply fissured lower down",
+      "fruit": "Small egg-shaped cones that take two years to ripen",
+      "lookalike": "Black pine has longer, stiffer needles and dark bark without the orange"
+    }
+  },
+  "fact": {
+    "cs": "Borovice lesní je národním stromem Skotska. Nejstarší známé exempláře z finského Laponska mají přes 760 let.",
+    "en": "Scots pine is the national tree of Scotland. The oldest recorded specimens, in Finnish Lapland, are over 760 years old."
   },
   "images": [
     {

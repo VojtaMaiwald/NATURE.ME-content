@@ -5,6 +5,7 @@
   "family": "Meliaceae",
   "wikidata": "Q162171",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia",
     "oceania"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dvakrát až třikrát zpeřený list až 50 cm, s pilovitými lístky, svrchu tmavě zelenými",
+      "bark": "Tmavě šedohnědá až červenohnědá, podélně rozbrázděná",
+      "fruit": "Žluté peckovice velikosti kuličky, visí na holých větvích celou zimu a vrásčitě blednou",
+      "lookalike": "Azadirachta indická: list je jen jednou zpeřený a strom je stálezelený"
+    },
+    "en": {
+      "leaf": "Leaves twice or three times pinnate, up to 50 cm, with toothed dark green leaflets",
+      "bark": "Dark grey-brown to reddish-brown, furrowed lengthwise",
+      "fruit": "Marble-sized yellow drupes hanging on bare branches all winter, wrinkling and fading",
+      "lookalike": "Neem has once-pinnate leaves and is evergreen"
+    }
+  },
+  "fact": {
+    "cs": "Tvrdá rýhovaná semena se dříve hojně používala jako korálky do růženců. Plody i listy jsou přitom silně jedovaté.",
+    "en": "The tough, grooved seeds were once widely used as beads for rosaries. The leaves and fruits are highly poisonous."
   },
   "images": [
     {

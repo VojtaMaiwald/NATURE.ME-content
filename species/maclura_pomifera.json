@@ -5,6 +5,7 @@
   "family": "Moraceae",
   "wikidata": "Q1066106",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitý, 8–12 cm, celokrajný, dlouze zašpičatělý a velmi lesklý",
+      "bark": "Tmavá, hluboce rozbrázděná a šupinatá, v brázdách často oranžová; větve s trny",
+      "fruit": "Hrbolatá žlutozelená koule 8–15 cm připomínající pomeranč, roní bílý latex",
+      "lookalike": "Morušovník bílý: listy pilovité, často laločnaté, a plody drobné jako ostružiny"
+    },
+    "en": {
+      "leaf": "Glossy, untoothed oval leaves 8–12 cm with a long-pointed tip",
+      "bark": "Dark, deeply furrowed and scaly, often orange in the cracks; branches carry thorns",
+      "fruit": "Bumpy yellow-green ball 8–15 cm across, like an unripe orange, oozing white latex",
+      "lookalike": "White mulberry has toothed, often lobed leaves and small blackberry-like fruits"
+    }
+  },
+  "fact": {
+    "cs": "Osadníci z ní sázeli husté trnité živé ploty proti volně se pasoucímu dobytku. Tento způsob skončil až s vynálezem ostnatého drátu roku 1874.",
+    "en": "Settlers planted it as dense, thorny hedges to keep free-range livestock out, until barbed wire was invented in 1874."
   },
   "images": [
     {

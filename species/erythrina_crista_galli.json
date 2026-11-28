@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q162849",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "south_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Trojčetný list s eliptickými kožovitými lístky 5–10 cm, řapík a žilky s drobnými ostny",
+      "bark": "Šedohnědá, tlustá a korkovitá, rozpraskaná; větve jsou trnité",
+      "fruit": "Tmavě hnědý suchý lusk mezi semeny zaškrcený, s 8–10 kaštanově hnědými semeny",
+      "lookalike": "Zarděnice kaferská: kvete na holých větvích ještě před olistěním, zarděnice hřebenitá mezi listy"
+    },
+    "en": {
+      "leaf": "Three-part leaves with oval, leathery leaflets 5–10 cm; the stalk and veins carry small prickles",
+      "bark": "Grey-brown, thick, corky and fissured; the branches are thorny",
+      "fruit": "Dark brown, dry pods pinched between the seeds, holding 8–10 chestnut-brown seeds",
+      "lookalike": "Coast coral tree flowers on bare branches before the leaves, cockspur coral tree among its leaves"
+    }
+  },
+  "fact": {
+    "cs": "Je národním stromem Argentiny a jeho květ je národní květinou Argentiny i Uruguaye. Jméno crista-galli znamená latinsky „kohoutí hřebínek“.",
+    "en": "It is the national tree of Argentina, and its flower is the national flower of Argentina and Uruguay. Crista-galli means “cock’s comb” in Latin."
   },
   "images": [
     {

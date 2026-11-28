@@ -5,6 +5,7 @@
   "family": "Arecaceae",
   "wikidata": "Q161747",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "africa"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tuhé vějířovité listy s 10–20 segmenty na řapících s jehlicovitými ostny",
+      "bark": "Několik nízkých kmenů 2–5 m z jedné báze, pokrytých vlákny a zbytky řapíků",
+      "fruit": "Kulovité až oválné plody, zelené, na podzim dozrávají matně žluté až hnědé",
+      "lookalike": "Trachykarpus žíněný: jediný vysoký kmen bez odnoží a řapíky jen s drobnými zoubky"
+    },
+    "en": {
+      "leaf": "Stiff fan leaves with 10–20 segments on stalks armed with needle-like spines",
+      "bark": "Several short trunks 2–5 m tall from one base, covered with fibre and old leaf bases",
+      "fruit": "Round to oval fruits, green, ripening dull yellow to brown in autumn",
+      "lookalike": "Chinese windmill palm has a single tall trunk without suckers and only small teeth on its stalks"
+    }
+  },
+  "fact": {
+    "cs": "Je jednou ze dvou palem původních v kontinentální Evropě; tou druhou je datlovník Theophrastův.",
+    "en": "It is one of only two palms native to continental Europe, the other being the Cretan date palm, Phoenix theophrasti."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Cupressaceae",
   "wikidata": "Q147468",
   "leafType": "conifer",
+  "difficulty": 1,
   "regions": [
     "north_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Eastern arborvitae"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Šupinovité listy 3–5 mm v plochých vějířích, vespod matně žlutozelené, rozemnuté voní po jablku",
+      "bark": "Červenohnědá, rozbrázděná, odlupuje se v úzkých podélných pruzích",
+      "fruit": "Štíhlé vzpřímené šištice 9–14 mm se 6–8 tenkými šupinami, zralé hnědé",
+      "lookalike": "Zerav obrovský: větvičky lesklé, vespod s výraznými bílými kresbami, rozemnuté voní po ananasu"
+    },
+    "en": {
+      "leaf": "Scale leaves 3–5 mm in flat sprays, dull yellow-green beneath, apple-scented when crushed",
+      "bark": "Red-brown and furrowed, peeling in narrow vertical strips",
+      "fruit": "Slender upright cones 9–14 mm with 6–8 thin scales, ripening brown",
+      "lookalike": "Western red cedar has glossy sprays with clear white markings beneath and a pineapple scent"
+    }
+  },
+  "fact": {
+    "cs": "Zeravy rostoucí na útesech jižního Ontaria jsou nejstarší stromy východní Severní Ameriky i celé Kanady, staré přes 1 653 let.",
+    "en": "Trees growing on cliff faces in southern Ontario are the oldest in eastern North America and all of Canada, with ages over 1,653 years."
   },
   "images": [
     {

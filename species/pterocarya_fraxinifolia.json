@@ -5,6 +5,7 @@
   "family": "Juglandaceae",
   "wikidata": "Q121749",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Lichozpeřený, často přes 60 cm dlouhý, se 7–27 přisedlými pilovitými lístky",
+      "bark": "Šedá, hluboce podélně rozbrázděná, kolem báze často výmladky",
+      "fruit": "Převislé řetězy zelených okřídlených oříšků, 30–50 cm dlouhé",
+      "lookalike": "Ořešák královský: jen 5–9 celokrajných lístků a plody jsou velké ořechy"
+    },
+    "en": {
+      "leaf": "Pinnate leaves often over 60 cm long with 7–27 stalkless, toothed leaflets",
+      "bark": "Grey and deeply furrowed, often with suckers around the base",
+      "fruit": "Hanging chains of green winged nuts, 30–50 cm long",
+      "lookalike": "Common walnut has only 5–9 untoothed leaflets and large single nuts"
+    }
+  },
+  "fact": {
+    "cs": "Do Evropy se dostala roku 1784 do Francie a po roce 1800 do Británie. Její fosilie jsou známy z raného pliocénu v Turecku.",
+    "en": "It reached France in 1784 and Great Britain after 1800. Fossils of the species are known from early Pliocene deposits in Turkey."
   },
   "images": [
     {

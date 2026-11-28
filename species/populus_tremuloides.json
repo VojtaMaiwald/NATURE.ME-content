@@ -5,6 +5,7 @@
   "family": "Salicaceae",
   "wikidata": "Q469576",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Téměř okrouhlý, 4–6 cm, jemně vroubkovaný, na zploštělém řapíku se třese",
+      "bark": "Hladká, bělavá až zelenavá, s černými vodorovnými jizvami a suky",
+      "fruit": "Jehnědy z drobných tobolek, které na jaře uvolňují semena s bílým chmýřím",
+      "lookalike": "Topol osika: listy s hrubšími zuby a borka spíš šedá než bělavá"
+    },
+    "en": {
+      "leaf": "Nearly round leaves 4–6 cm with fine rounded teeth, trembling on flattened stalks",
+      "bark": "Smooth, whitish to pale green, marked with black horizontal scars and knots",
+      "fruit": "Catkins of small capsules that release fluffy white seeds in spring",
+      "lookalike": "Common aspen has more coarsely toothed leaves and greyer bark"
+    }
+  },
+  "fact": {
+    "cs": "Kolonie klonů zvaná Pando, propojená společnými kořeny, je považována za nejtěžší a nejstarší žijící organismus: zabírá 43 ha a váží šest milionů kilogramů.",
+    "en": "Pando, a clonal colony sharing one root system, is considered the heaviest and oldest living organism on Earth: it covers 43 hectares and weighs six million kilograms."
   },
   "images": [
     {

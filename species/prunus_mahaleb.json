@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q161920",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia"
@@ -19,6 +20,24 @@
     "en": [
       "St Lucie cherry"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Drobný, 1,5–5 cm, okrouhle vejčitý až srdčitý, lesklý a lysý, jemně vroubkovaný",
+      "bark": "Šedohnědá, s nápadnými lenticelami, ve stáří mělce rozpraskaná",
+      "fruit": "Drobné peckovice 8–10 mm, z červené dozrávají do černa, velmi hořké",
+      "lookalike": "Třešeň ptačí: list mnohem větší, 6–15 cm, plody sladké, na dlouhých stopkách"
+    },
+    "en": {
+      "leaf": "Small, 1.5–5 cm, rounded oval to heart-shaped, glossy, hairless and finely toothed",
+      "bark": "Grey-brown with conspicuous lenticels, shallowly fissured on old trunks",
+      "fruit": "Small cherries 8–10 mm, red ripening to purplish black, very bitter",
+      "lookalike": "Wild cherry has much larger leaves, 6–15 cm, and sweet, long-stalked fruit"
+    }
+  },
+  "fact": {
+    "cs": "Z jader jejích pecek se vyrábí koření mahleb s chutí hořkých mandlí. Přidává se do sladkého pečiva, například do řeckého tsoureki.",
+    "en": "The kernels of its stones give mahleb, a spice tasting of bitter almonds, used in sweet breads such as Greek tsoureki."
   },
   "images": [
     {

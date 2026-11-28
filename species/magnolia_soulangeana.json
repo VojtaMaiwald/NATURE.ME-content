@@ -5,6 +5,7 @@
   "family": "Magnoliaceae",
   "wikidata": "Q731443",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "europe"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Oválný až obvejčitý, tmavě zelený, lesklý, celokrajný; raší až po odkvětu",
+      "bark": "Hladká, světle šedá; v zimě nápadné velké chlupaté pupeny",
+      "fruit": "Nepravidelné šišticovité souplodí, na podzim puká a ukáže červená semena",
+      "lookalike": "Šácholan obnažený: květy čistě bílé, zvenku bez růžové nebo fialové barvy"
+    },
+    "en": {
+      "leaf": "Oval to obovate, glossy dark green, untoothed leaves that open after flowering",
+      "bark": "Smooth, light grey; large, furry flower buds stand out in winter",
+      "fruit": "Knobbly cone-like fruit that splits in autumn to show red seeds",
+      "lookalike": "Yulan magnolia has pure white flowers without pink or purple on the outside"
+    }
+  },
+  "fact": {
+    "cs": "Vyšlechtil ho roku 1820 Étienne Soulange-Bodin, bývalý důstojník Napoleonovy jízdy, na zámku Fromont u Paříže. Poprvé vykvetl roku 1826.",
+    "en": "It was bred in 1820 by Étienne Soulange-Bodin, a retired cavalry officer of Napoleon's army, at his château near Paris. It first flowered in 1826."
   },
   "images": [
     {

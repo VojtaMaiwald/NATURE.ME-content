@@ -5,6 +5,7 @@
   "family": "Altingiaceae",
   "wikidata": "Q469652",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Střídavý, lesklý, hvězdovitý s 5–7 špičatými laloky, při rozemnutí voní pryskyřicí",
+      "bark": "Šedohnědá, hluboce brázditá; větvičky často s korkovými lištami",
+      "fruit": "Tvrdé ostnité kuličky 2–4 cm na dlouhé stopce, visí na stromě i v zimě",
+      "lookalike": "Javor červený: listy vstřícné, ne střídavé, a plodem jsou křídlaté nažky"
+    },
+    "en": {
+      "leaf": "Alternate, glossy star-shaped leaves with 5–7 pointed lobes, resin-scented when crushed",
+      "bark": "Grey-brown and deeply furrowed; twigs often carry corky ridges",
+      "fruit": "Hard, spiky balls 2–4 cm across on long stalks, hanging on through winter",
+      "lookalike": "Red maple has opposite, not alternate, leaves and winged samaras instead of spiky balls"
+    }
+  },
+  "fact": {
+    "cs": "Rodové jméno spojuje latinské liquidus (tekutý) a arabské ambar (jantar) podle vonné pryskyřice, která ze stromu vytéká.",
+    "en": "Its genus name joins Latin liquidus ('fluid') and Arabic ambar ('amber'), after the fragrant resin that oozes from the tree."
   },
   "images": [
     {

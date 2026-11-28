@@ -5,6 +5,7 @@
   "family": "Salicaceae",
   "wikidata": "Q146269",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "europe",
     "asia",
@@ -18,6 +19,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Na dlouhých výhonech dlanitě 3–5laločný, svrchu tmavě zelený, vespod sněhobíle plstnatý",
+      "bark": "Šedobílá až zelenavě bílá s tmavými kosočtverečnými lenticelami, u báze černá a rozpukaná",
+      "fruit": "Tobolky v jehnědách 8–10 cm dlouhých, uvolňují semena v bílém chmýří",
+      "lookalike": "Topol osika: list okrouhlý a zubatý, oboustranně lysý, bez bílé plsti"
+    },
+    "en": {
+      "leaf": "Palmately 3–5-lobed on long shoots, dark green above and snow-white felted beneath",
+      "bark": "Greyish to greenish white with dark diamond-shaped marks, blackish and fissured at the base",
+      "fruit": "Capsules in catkins 8–10 cm long, releasing seeds in white fluff",
+      "lookalike": "Common aspen has rounded, toothed leaves, hairless on both sides, with no white felt"
+    }
+  },
+  "fact": {
+    "cs": "Podle řeckého mýtu se Hádés zamiloval do nymfy Leuké. Po její smrti z jejího těla v Elysiu nechal vyrůst bílý topol.",
+    "en": "In Greek myth, Hades fell in love with the nymph Leuce. When she died, he made a white poplar grow from her body in the Elysian Fields."
   },
   "images": [
     {

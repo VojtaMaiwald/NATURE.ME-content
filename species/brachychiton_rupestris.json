@@ -5,6 +5,7 @@
   "family": "Malvaceae",
   "wikidata": "Q2662709",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "oceania"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Úzký list 4–11 cm, jednoduchý nebo hluboce dělený na úzké úkrojky, svrchu lesklý, zespodu světlý",
+      "bark": "Tmavě šedá, mělce políčkovitě rozpraskaná; kmen lahvovitě ztluštělý, až 3,5 m v průměru",
+      "fruit": "Dřevnaté lodičkovité měchýřky po 3–5, zvenku hladké a uvnitř chlupaté, se 4–8 semeny",
+      "lookalike": "Baobab Gregorův: listy jsou dlanitě složené a plodem je velká vejčitá dřevnatá tobolka"
+    },
+    "en": {
+      "leaf": "Narrow leaves 4–11 cm, simple or deeply divided into narrow lobes, glossy above and pale beneath",
+      "bark": "Dark grey with shallow, tile-like cracks; a bulging bottle-shaped trunk up to 3.5 m across",
+      "fruit": "Woody, boat-shaped pods in groups of 3–5, smooth outside and hairy inside, with 4–8 seeds",
+      "lookalike": "Boab has palmate leaves and a large, egg-shaped woody fruit"
+    }
+  },
+  "fact": {
+    "cs": "Jméno dostal podle baňatého kmene, který může mít v průměru až 3,5 m. Farmáři ho nechávají růst na vykácených pozemcích kvůli stínu a krmivu.",
+    "en": "It is named for its bulbous trunk, up to 3.5 m across. Farmers often leave it standing on cleared land for shade, fodder and as a home for birds and animals."
   },
   "images": [
     {

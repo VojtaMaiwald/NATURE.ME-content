@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q42675898",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "south_america"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Pau-brasil"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Dvakrát zpeřený list, dílky s drobnými kožovitými podlouhlými lístky; větve nesou drobné trny",
+      "bark": "Tmavě hnědá, odlupuje se ve velkých plátech a odhaluje lesklé krvavě červené dřevo",
+      "fruit": "Oválné dřevnaté lusky do 7 cm pokryté ostny, po vypadnutí semen se zkroutí",
+      "lookalike": "Tamarind indický: lusky jsou hladké, hnědé a nepukavé, bez ostnů"
+    },
+    "en": {
+      "leaf": "Bipinnate leaves, each division with small, leathery, oblong leaflets; twigs carry small thorns",
+      "bark": "Dark brown, flaking in large patches to reveal glossy blood-red wood beneath",
+      "fruit": "Oval woody pods up to 7 cm covered in prickles, twisting after the seeds are expelled",
+      "lookalike": "Tamarind has smooth brown pods that do not split and carry no prickles"
+    }
+  },
+  "fact": {
+    "cs": "Podle tohoto stromu dostala jméno Brazílie: Terra do Brasil znamená „země brazilského dřeva“. Z jeho dřeva se vyrábějí nejlepší smyčce pro housle.",
+    "en": "Brazil is named after this tree: Terra do Brasil means “land of brazilwood”. Its wood is the premier choice for bows of stringed instruments."
   },
   "images": [
     {

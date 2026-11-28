@@ -5,6 +5,7 @@
   "family": "Rosaceae",
   "wikidata": "Q165321",
   "leafType": "broadleaf",
+  "difficulty": 1,
   "regions": [
     "asia"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitě kopinatý, 5–13 cm, ostře až osinkatě pilovitý, na podzim žlutý až karmínový",
+      "bark": "Hladká, lesklá, kaštanově hnědá, s nápadnými vodorovnými lenticelami",
+      "fruit": "Drobné kulovité černé peckovice 8–10 mm, hořké; plnokvěté odrůdy plodí málo",
+      "lookalike": "Třešeň ptačí: listy větší a tupěji pilovité, květy jen bílé a plody velké a sladké"
+    },
+    "en": {
+      "leaf": "Ovate-lance-shaped leaves 5–13 cm with sharp, often bristle-tipped teeth, red or yellow in autumn",
+      "bark": "Smooth, glossy chestnut-brown, with prominent horizontal lenticels",
+      "fruit": "Small round black cherries 8–10 mm across, bitter; double-flowered cultivars rarely fruit",
+      "lookalike": "Wild cherry has larger, more bluntly toothed leaves, only white flowers and large sweet fruit"
+    }
+  },
+  "fact": {
+    "cs": "V japonském období Edo bylo zaznamenáno přes 200 odrůd ozdobných sakur, mezi nimi i dodnes známá 'Kanzan'.",
+    "en": "In Japan's Edo period more than 200 cultivars of ornamental cherry were recorded, including 'Kanzan', which is still known today."
   },
   "images": [
     {

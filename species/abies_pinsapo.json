@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q849381",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "europe",
     "africa"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Krátké tuhé jehlice 1,5–2 cm trčí kolem celé větvičky, z obou stran sivě modrozelené",
+      "bark": "Tmavě šedá, zprvu hladká, se stářím rozpraskaná do drobných destiček",
+      "fruit": "Vzpřímené válcovité šišky 9–18 cm, hladké, bez vyčnívajících šupin, rozpadají se na stromě",
+      "lookalike": "Jedle řecká: jehlice delší, ploché, nahoře lesklé zelené a šišky s vyčnívajícími šupinami"
+    },
+    "en": {
+      "leaf": "Short stiff needles 1.5–2 cm stick out all round the shoot, waxy blue-grey on both sides",
+      "bark": "Dark grey, smooth at first, cracking into small plates with age",
+      "fruit": "Upright cylindrical cones 9–18 cm, smooth with hidden bracts, breaking up on the tree",
+      "lookalike": "Greek fir has longer, flat, glossy green needles and cones with protruding bracts"
+    }
+  },
+  "fact": {
+    "cs": "Divoce roste jen v několika pohořích jižního Španělska a v marockém Rífu. Jméno pinsapo pochází ze španělského lidového názvu.",
+    "en": "It grows wild only in a few mountain ranges of southern Spain and in Morocco's Rif. The name pinsapo comes from its Spanish common name."
   },
   "images": [
     {

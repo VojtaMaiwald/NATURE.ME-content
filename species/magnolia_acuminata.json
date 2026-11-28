@@ -5,6 +5,7 @@
   "family": "Magnoliaceae",
   "wikidata": "Q1249099",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Opadavý, oválný, 12–25 cm, celokrajný, přišpičatělý, na rubu jemně chlupatý",
+      "bark": "Šedohnědá, úzce podélně rozbrázděná, ve stáří šupinatá",
+      "fruit": "Nezralé zelené souplodí 6–8 cm podobné okurce, zraje do červena",
+      "lookalike": "Liliovník tulipánokvětý: list čtyřlaločný s rovně uříznutým vrcholem"
+    },
+    "en": {
+      "leaf": "Deciduous oval leaves 12–25 cm, untoothed, sharply pointed and softly downy beneath",
+      "bark": "Grey-brown with narrow furrows, becoming flaky on older trees",
+      "fruit": "Unripe green, cucumber-like fruit 6–8 cm long, ripening red",
+      "lookalike": "Tulip tree has four-lobed leaves with a squared-off tip"
+    }
+  },
+  "fact": {
+    "cs": "Anglický název „okurkovník“ dostal podle nezralých plodů, které jsou zelené a často tvarem připomínají malou okurku.",
+    "en": "The name cucumber tree comes from its unripe fruit, which is green and often shaped like a small cucumber."
   },
   "images": [
     {

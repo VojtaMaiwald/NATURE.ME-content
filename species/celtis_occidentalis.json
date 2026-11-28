@@ -5,6 +5,7 @@
   "family": "Cannabaceae",
   "wikidata": "Q470006",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Vejčitý, 5–12 cm, s velmi nesouměrnou bází a protaženou špičkou, pilovitý mimo bázi",
+      "bark": "Šedohnědá, s nápadnými korkovitými hřebínky a bradavkami jako vrstvy skal",
+      "fruit": "Kulaté peckovice velikosti hrášku na tenkých stopkách, zrají v září do tmavě purpurové",
+      "lookalike": "Břestovec jižní: borka hladká a šedá, bez korkovitých hřebínků"
+    },
+    "en": {
+      "leaf": "Oval, 5–12 cm, very lopsided at the base with a pointed tip, toothed except near the base",
+      "bark": "Grey-brown with striking corky ridges and warts, like layered rock seen edge-on",
+      "fruit": "Pea-sized round drupes on slender stalks, ripening dark purple in September",
+      "lookalike": "European nettle tree has smooth grey bark without corky ridges"
+    }
+  },
+  "fact": {
+    "cs": "Bratislava je známá tím, že ho hojně vysazuje jako uliční strom. V kanadském Montrealu roste v ulicích přes 10 000 břestovců západních.",
+    "en": "Bratislava is known for its many hackberry street trees, and the Canadian city of Montreal has over 10,000 of them along its streets."
   },
   "images": [
     {

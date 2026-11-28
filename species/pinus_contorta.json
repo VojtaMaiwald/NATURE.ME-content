@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q165091",
   "leafType": "conifer",
+  "difficulty": 3,
   "regions": [
     "north_america"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Tmavě zelené jehlice po dvou, 4–8 cm, špičaté a podél osy stočené",
+      "bark": "Tenká, šupinatá a šedohnědá; u pobřežních stromů silnější a rozpraskaná do políček",
+      "fruit": "Malé šišky 3–7 cm s ostny na šupinách, u horských stromů často zůstávají zavřené až do požáru",
+      "lookalike": "Borovice Banksova: jehlice kratší (2–4 cm), světle žlutozelené, šišky zahnuté a bez ostnů"
+    },
+    "en": {
+      "leaf": "Dark green needles in pairs, 4–8 cm, pointed and twisted along their length",
+      "bark": "Thin, scaly and grey-brown; thicker and checkered on coastal trees",
+      "fruit": "Small cones 3–7 cm with prickly scales; inland trees often keep them closed until a fire",
+      "lookalike": "Jack pine has shorter (2–4 cm), yellowish-green needles and curved cones without prickles"
+    }
+  },
+  "fact": {
+    "cs": "Anglické jméno lodgepole pine vzniklo podle toho, že původní obyvatelé Skalistých hor stavěli z jejích rovných kmenů týpí.",
+    "en": "The name lodgepole pine comes from Native Americans in the Rocky Mountains using its tall, straight trunks to build lodges (tepees)."
   },
   "images": [
     {

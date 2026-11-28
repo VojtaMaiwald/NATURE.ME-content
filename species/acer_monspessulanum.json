@@ -5,6 +5,7 @@
   "family": "Sapindaceae",
   "wikidata": "Q161388",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "europe",
     "asia",
@@ -18,6 +19,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Malý, 3–6 cm, kožovitý, se třemi tupými celokrajnými laloky, svrchu leskle tmavozelený",
+      "bark": "Tmavě šedá, v mládí hladká, ve stáří jemně rozpraskaná",
+      "fruit": "Červenohnědé dvounažky 2–3 cm, křídla téměř rovnoběžná, často se překrývají",
+      "lookalike": "Javor babyka: list pětilaločný, řapík po nalomení roní mléčnou šťávu"
+    },
+    "en": {
+      "leaf": "Small leaves, 3–6 cm, leathery, with three blunt smooth-edged lobes, glossy dark green above",
+      "bark": "Dark grey, smooth when young, finely fissured on old trees",
+      "fruit": "Reddish brown samaras 2–3 cm long, wings nearly parallel and often overlapping",
+      "lookalike": "Field maple has five-lobed leaves and milky sap in the leaf stalk"
+    }
+  },
+  "fact": {
+    "cs": "Od podobných javorů se nejsnáze odliší malými trojlaločnými listy. Ty na stromě drží dlouho a opadávají obvykle až v listopadu.",
+    "en": "It is most easily told from similar maples by its small three-lobed leaves, which stay on the tree late and usually fall only in November."
   },
   "images": [
     {

@@ -5,6 +5,7 @@
   "family": "Fabaceae",
   "wikidata": "Q14933877",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "asia",
     "africa"
@@ -17,6 +18,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Drobný dvakrát zpeřený list kolem 2,5 cm se 4–10 páry jařem a malými lístky",
+      "bark": "Šedá až tmavá, rozpraskaná; na větvích páry trnů, jeden dlouhý rovný bělavý, druhý krátký zahnutý",
+      "fruit": "Ploché lusky stočené do spirály jako pružina; koruna je plochá jako deštník",
+      "lookalike": "Akácie bělavá: má jen rovné trny a oranžové lusky stočené do kroužku, listy shazuje v období dešťů"
+    },
+    "en": {
+      "leaf": "Tiny, twice-pinnate leaves about 2.5 cm with 4–10 pairs of side stalks and small leaflets",
+      "bark": "Grey to dark and fissured; paired thorns on twigs, one long, straight and pale, one short and hooked",
+      "fruit": "Flat pods coiled into a spring-like spiral; the crown is flat like an umbrella",
+      "lookalike": "Apple-ring acacia has only straight thorns and orange ring-shaped pods, and drops its leaves in the rains"
+    }
+  },
+  "fact": {
+    "cs": "Jedlou gumu z tohoto stromu lze použít jako arabskou gumu. Lusky a listy jsou v poušti důležitým krmivem pro pasoucí se zvířata.",
+    "en": "Gum from the tree is edible and can be used as gum arabic. The pods and foliage are fodder for desert grazing animals."
   },
   "images": [
     {

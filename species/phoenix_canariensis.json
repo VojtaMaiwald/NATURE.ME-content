@@ -5,6 +5,7 @@
   "family": "Arecaceae",
   "wikidata": "Q27657",
   "leafType": "broadleaf",
+  "difficulty": 2,
   "regions": [
     "africa"
   ],
@@ -16,6 +17,24 @@
   "altNames": {
     "cs": [],
     "en": []
+  },
+  "features": {
+    "cs": {
+      "leaf": "Sytě zelené zpeřené listy 4–6 m, na každé straně 80–100 lístků, u báze trny",
+      "bark": "Velmi tlustý kmen s kosočtverečným vzorem jizev po listech, pod korunou ananasovitý",
+      "fruit": "Oválné žluté až oranžové peckovice asi 2 cm v převislých hroznech",
+      "lookalike": "Datlovník pravý: kmen štíhlý, listy šedozelené a koruna řidší"
+    },
+    "en": {
+      "leaf": "Deep green pinnate leaves 4–6 m with 80–100 leaflets on each side, spiny at the base",
+      "bark": "Very thick trunk patterned with diamond-shaped leaf scars, pineapple-like below the crown",
+      "fruit": "Oval yellow to orange drupes about 2 cm long in drooping bunches",
+      "lookalike": "Date palm has a slender trunk, grey-green leaves and a sparser crown"
+    }
+  },
+  "fact": {
+    "cs": "Spolu s kanárem je přírodním symbolem Kanárských ostrovů. Rekordní palma na Francouzské riviéře nesla najednou 443 zelených listů.",
+    "en": "Together with the canary, it is the natural symbol of the Canary Islands. A record tree on the French Riviera bore 443 green leaves at once."
   },
   "images": [
     {

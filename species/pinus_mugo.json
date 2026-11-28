@@ -5,6 +5,7 @@
   "family": "Pinaceae",
   "wikidata": "Q147475",
   "leafType": "conifer",
+  "difficulty": 2,
   "regions": [
     "europe"
   ],
@@ -18,6 +19,24 @@
     "en": [
       "Dwarf mountain pine"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Jehlice po dvou, 3–8 cm, tmavě zelené, mírně srpovitě zahnuté, hustě obrůstají větvičky",
+      "bark": "Hnědošedá, neodlupuje se; poléhavý keř s větvemi stoupajícími od země, bez hlavního kmene",
+      "fruit": "Vejčitě kuželovité šišky 2,5–6 cm, za růstu červenofialové, zralé oříškově hnědé",
+      "lookalike": "Borovice lesní: roste jako strom s rovným kmenem, kůra v koruně je oranžová a jehlice modrozelené"
+    },
+    "en": {
+      "leaf": "Needles in pairs, 3–8 cm, dark green, slightly curved, densely clothing the twigs",
+      "bark": "Brown-grey, not flaking; a creeping shrub with branches rising from the ground, no main trunk",
+      "fruit": "Egg-shaped to conical cones 2.5–6 cm, reddish-purple while growing, nut-brown when ripe",
+      "lookalike": "Scots pine grows as a tree with a straight trunk, orange upper bark and blue-green needles"
+    }
+  },
+  "fact": {
+    "cs": "Roste hlavně nad horní hranicí lesa. U nás se přirozeně vyskytuje na Šumavě, v Jizerských horách a v Krkonoších.",
+    "en": "It grows mainly above the tree line. In Czechia it is native to the Šumava, Jizera and Krkonoše mountains."
   },
   "images": [
     {

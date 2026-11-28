@@ -5,6 +5,7 @@
   "family": "Fagaceae",
   "wikidata": "Q857075",
   "leafType": "broadleaf",
+  "difficulty": 3,
   "regions": [
     "europe"
   ],
@@ -20,6 +21,24 @@
     "en": [
       "Italian oak"
     ]
+  },
+  "features": {
+    "cs": {
+      "leaf": "Velký, až 25 cm, s 6–10 páry hlubokých souběžných laloků, nejširší u špičky",
+      "bark": "Světle šedá borka, rozpraskaná do drobných čtvercových destiček",
+      "fruit": "Vejčité žaludy po 2–8 na koncích větviček, číška se šupinami a rezavými chlupy",
+      "lookalike": "Dub cer: list menší a lesklý s trojúhelníkovitými laloky, číška s dlouhými štětinami"
+    },
+    "en": {
+      "leaf": "Large leaves up to 25 cm, with 6–10 pairs of deep parallel lobes, widest near the tip",
+      "bark": "Light grey bark cracking into small square plates",
+      "fruit": "Egg-shaped acorns in groups of 2–8 at twig tips, cups scaly with russet hairs",
+      "lookalike": "Turkey oak has smaller, glossy leaves with triangular lobes and bristly acorn cups"
+    }
+  },
+  "fact": {
+    "cs": "Navzdory anglickému jménu Hungarian oak je v dnešním Maďarsku velmi vzácný, protože nesnáší vápnité půdy. Jádro jeho areálu leží na Balkáně.",
+    "en": "Despite its name, the Hungarian oak is very rare in modern Hungary, as it cannot stand lime-rich soils. Its range is centred on the Balkans."
   },
   "images": [
     {
