@@ -1,0 +1,107 @@
+{
+  "id": "salix_alba",
+  "category": "tree",
+  "scientificName": "Salix alba",
+  "family": "Salicaceae",
+  "wikidata": "Q156918",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Vrba bílá",
+    "en": "White willow"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/salix_alba/tree_1.webp",
+      "season": "spring",
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drzewo_po%C5%9Br%C3%B3d_staw%C3%B3w_w_G%C3%B3rkach_pod_Wi%C5%9Blic%C4%85,_20250413_1052_3741.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_alba/tree_2.webp",
+      "season": "autumn",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20161128Salix_alba5.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_alba/tree_3.webp",
+      "author": "Burkhard Mücke",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salix_alba_an_der_Isar.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/salix_alba/leaf_1.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160721Salix_alba1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/salix_alba/leaf_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130628Salix_alba.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/salix_alba/bark_1.webp",
+      "author": "Andreas Plank",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salix_alba_bark_(Andreas_Plank).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/salix_alba/fruit_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8F%D0%BB%D0%B0_%D0%B2%D1%8A%D1%80%D0%B1%D0%B0_%E2%80%93_%D0%BF%D0%BB%D0%BE%D0%B4%D0%BE%D0%B2%D0%B5_3.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/salix_alba/flower_1.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150421Salix_alba2.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

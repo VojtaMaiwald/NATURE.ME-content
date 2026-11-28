@@ -1,0 +1,106 @@
+{
+  "id": "salix_babylonica",
+  "category": "tree",
+  "scientificName": "Salix babylonica",
+  "family": "Salicaceae",
+  "wikidata": "Q156307",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Vrba babylónská",
+    "en": "Weeping willow"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Babylon willow"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/salix_babylonica/tree_1.webp",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willow_tree_on_northwest_side_of_the_Forbidden_City.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_babylonica/tree_2.webp",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornjum,_Martenastate,_(tuin)_03.jpg",
+      "width": 794,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_babylonica/tree_3.webp",
+      "season": "winter",
+      "author": "5snake5",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salix_babylonica_-_Trauerweide.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/salix_babylonica/leaf_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-07-04_16_46_26_Leaves_in_mid-summer_on_a_Weeping_Willow_along_Tranquility_Court_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/salix_babylonica/leaf_2.webp",
+      "author": "Alvesgaspar",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willow_Salix_babylonica.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/salix_babylonica/leaf_3.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-10-15_16_39_34_Weeping_Willow_leaves_turning_yellow_in_autumn_along_Tranquility_Court_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/salix_babylonica/bark_1.webp",
+      "author": "Threecharlie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parco_della_Cittadella_Socio_Sanitaria,_salice_piangente_(Rovigo)_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/salix_babylonica/flower_1.webp",
+      "author": "Alexander Rahm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trauerweide_(Haager_Stra%C3%9Fe,_Neuendettelsau_20250413_162908.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

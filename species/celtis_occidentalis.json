@@ -1,0 +1,104 @@
+{
+  "id": "celtis_occidentalis",
+  "category": "tree",
+  "scientificName": "Celtis occidentalis",
+  "family": "Cannabaceae",
+  "wikidata": "Q470006",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Břestovec západní",
+    "en": "Common hackberry"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/celtis_occidentalis/tree_1.webp",
+      "author": "Nadele",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C5%99estovec_na_n%C3%A1dra%C5%BE%C3%AD_ve_St%C5%99elic%C3%ADch.jpg",
+      "width": 900,
+      "height": 758
+    },
+    {
+      "kind": "tree",
+      "asset": "images/celtis_occidentalis/tree_2.webp",
+      "season": "winter",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-18_08_09_27_Rime_on_a_small_tree_after_freezing_fog_in_Elko,_Nevada.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/celtis_occidentalis/leaf_1.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-10-06_08_01_01_Small_tree_during_autumn_leaf_coloration_in_Elko,_Nevada.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/celtis_occidentalis/leaf_2.webp",
+      "author": "Dan Keck from Ohio",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hackberry_(43107336674).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/celtis_occidentalis/leaf_3.webp",
+      "author": "Dan Keck from Ohio",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hackberry_(28887865037).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bark",
+      "asset": "images/celtis_occidentalis/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Celtis_occidentalis_Wi%C4%85zowiec_zachodni_2021-10-02_11.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/celtis_occidentalis/fruit_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Celtis_occidentalis_Wi%C4%85zowiec_zachodni_2021-10-02_08.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/celtis_occidentalis/flower_1.webp",
+      "author": "Sten Porse",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Celtis-occidentalis-flower.jpg",
+      "width": 900,
+      "height": 601
+    }
+  ]
+}

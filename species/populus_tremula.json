@@ -1,0 +1,112 @@
+{
+  "id": "populus_tremula",
+  "category": "tree",
+  "scientificName": "Populus tremula",
+  "family": "Salicaceae",
+  "wikidata": "Q146110",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Topol osika",
+    "en": "Common aspen"
+  },
+  "altNames": {
+    "cs": [
+      "Osika"
+    ],
+    "en": [
+      "European aspen",
+      "Eurasian aspen"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/populus_tremula/tree_1.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_tremula_-_Eurasian_Aspen_01.jpg",
+      "width": 618,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_tremula/tree_2.webp",
+      "author": "Øyvind Holmstad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ospeholt_i_Hurdal.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_tremula/tree_3.webp",
+      "season": "autumn",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autumn_aspens_in_%C3%96hed.jpg",
+      "width": 900,
+      "height": 878
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_tremula/tree_4.webp",
+      "season": "winter",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150309Populus_tremula06.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_tremula/leaf_1.webp",
+      "author": "Šarūnas Šimkus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PopulusTremula001.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_tremula/leaf_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130803Populus_tremula2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/populus_tremula/bark_1.webp",
+      "author": "Flo89 ( Diskussion )",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baumbestimmung.Stamm.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/populus_tremula/fruit_1.webp",
+      "season": "spring",
+      "author": "Wolfmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aspen_(Populus_tremula)_wind-pollinated_catkins_pollination_shedding_pollen_tiny_seeds_embedded_in_downy_fluff_in_spring_(pappus)_(osp_rakler_fr%C3%B8spredning_med_vind_fra_hunnrakler_om_v%C3%A5ren)_Tj%C3%B8me,_Norway_2019-05-16_DSC02247.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "malus_sylvestris",
+  "category": "tree",
+  "scientificName": "Malus sylvestris",
+  "family": "Rosaceae",
+  "wikidata": "Q47161",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Jabloň lesní",
+    "en": "European crab apple"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/malus_sylvestris/tree_1.webp",
+      "author": "Szabi237",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malus_sylvestris_tree.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/malus_sylvestris/tree_2.webp",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malus_sylvestris_-_Botanical_Garden_in_Kaisaniemi,_Helsinki_-_DSC03467.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/malus_sylvestris/leaf_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B8%D0%B2%D0%B0_%D1%8F%D0%B1%D1%8A%D0%BB%D0%BA%D0%B0_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82%D0%B0_2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/malus_sylvestris/leaf_2.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malus_sylvestris_sl2.jpg",
+      "width": 745,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/malus_sylvestris/leaf_3.webp",
+      "season": "autumn",
+      "author": "GerritR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zweige_eines_Wildapfelbaums_im_September_II.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/malus_sylvestris/bark_1.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malus_sylvestris_sl8.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/malus_sylvestris/fruit_1.webp",
+      "author": "( Hans Hillewaert )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malus_sylvestris_fruit,_Vosseslag.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/malus_sylvestris/flower_1.webp",
+      "season": "spring",
+      "author": "Watercrate",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flower_from_a_Malus_sylvestris_(Crab_apple)_tree.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

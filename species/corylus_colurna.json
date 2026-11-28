@@ -1,0 +1,105 @@
+{
+  "id": "corylus_colurna",
+  "category": "tree",
+  "scientificName": "Corylus colurna",
+  "family": "Betulaceae",
+  "wikidata": "Q148939",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Líska turecká",
+    "en": "Turkish hazel"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/corylus_colurna/tree_1.webp",
+      "author": "Martinus KE",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corylus_colurna_WOR_-_2021-07-23_-_041a.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/corylus_colurna/tree_2.webp",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosengarten_Forst,_Baumhasel_beim_historischen_Haupteingang,_Sommer,_03.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/corylus_colurna/tree_3.webp",
+      "season": "winter",
+      "author": "Lukas Beck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Sch%C3%B6ningstra%C3%9Fe_lub_2026-03-03_Baum-Hasel_img02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/corylus_colurna/leaf_1.webp",
+      "author": "Hladac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Corylus_colurna_3.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/corylus_colurna/leaf_2.webp",
+      "author": "Hladac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Corylus_colurna_1.jpg",
+      "width": 900,
+      "height": 811
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/corylus_colurna/leaf_3.webp",
+      "season": "autumn",
+      "author": "Alexander Rahm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bl%C3%A4tter_der_Baumhasel_20241130_083834.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/corylus_colurna/bark_1.webp",
+      "author": "Spiritia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corylus_colurna_bark_3.jpg",
+      "width": 508,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/corylus_colurna/fruit_1.webp",
+      "author": "hedera.baltica from Wrocław, Poland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkish_hazelnuts_(52614712433).jpg",
+      "width": 900,
+      "height": 900
+    }
+  ]
+}

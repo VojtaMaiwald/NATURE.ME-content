@@ -1,0 +1,104 @@
+{
+  "id": "ostrya_carpinifolia",
+  "category": "tree",
+  "scientificName": "Ostrya carpinifolia",
+  "family": "Betulaceae",
+  "wikidata": "Q1367533",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Habrovec habrolistý",
+    "en": "European hop-hornbeam"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ostrya_carpinifolia/tree_1.webp",
+      "author": "Gerd Eichmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baden-Baden-Ostrya_carpinifolia-08-Hopfenbuche-2012-gje.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ostrya_carpinifolia/tree_2.webp",
+      "author": "Antonio Cunico",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calvene_2.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ostrya_carpinifolia/tree_3.webp",
+      "season": "winter",
+      "author": "Johann Jaritz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Klagenfurt_Villacher_Vorstadt_Botanischer_Garten_Hopfenbuche_18012018_9354.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ostrya_carpinifolia/leaf_1.webp",
+      "author": "Milanaranim",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230727_100136_Ostrya_carpinifolia_Scop.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ostrya_carpinifolia/leaf_2.webp",
+      "author": "M J Richardson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hop_Hornbeam_-_Ostrya_carpinifolia_-_geograph.org.uk_-_7531072.jpg",
+      "width": 899,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ostrya_carpinifolia/bark_1.webp",
+      "author": "Marija Gajić",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostrya_carpinifolia_(13).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ostrya_carpinifolia/fruit_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostrya_carpinifolia_Chmielograb_europejski_2019-07-20_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ostrya_carpinifolia/flower_1.webp",
+      "author": "PLAKLE",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%CE%9F%CE%B9_%CE%AC%CF%81%CF%81%CE%B5%CE%BD%CE%B5%CF%82_%CE%AF%CE%BF%CF%85%CE%BB%CE%BF%CE%B9_%CF%84%CE%B7%CF%82_%CE%BF%CF%83%CF%84%CF%81%CF%85%CE%AC%CF%82_(Ostrya_carpinifolia),_%CE%8C%CE%BB%CF%85%CE%BC%CF%80%CE%BF%CF%82,_%CE%A0%CE%B9%CE%B5%CF%81%CE%AF%CE%B1,_23-3-2019.jpg",
+      "width": 598,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "betula_pendula",
+  "category": "tree",
+  "scientificName": "Betula pendula",
+  "family": "Betulaceae",
+  "wikidata": "Q156895",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Bříza bělokorá",
+    "en": "Silver birch"
+  },
+  "altNames": {
+    "cs": [
+      "Bříza bradavičnatá",
+      "Bříza převislá"
+    ],
+    "en": [
+      "Warty birch",
+      "European white birch"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/betula_pendula/tree_1.webp",
+      "author": "Michielverbeek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tussen_Uddel_en_Elspeet,_boom_in_het_veld_IMG_4672_2020-04-16_14.42.jpg",
+      "width": 590,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pendula/tree_2.webp",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Popk%C3%B3w,_G%C3%B3ry_Bialskie,_Sudety_7.jpg",
+      "width": 728,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pendula/tree_3.webp",
+      "season": "autumn",
+      "author": "Jörg Braukmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birke_bei_Ebersburg_im_Herbst.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pendula/tree_4.webp",
+      "season": "winter",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Put_van_Nederhorst_in_de_mist._28-02-2021._(d.j.b)_18.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_pendula/leaf_1.webp",
+      "author": "Marija Gajić",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pendula_(15).JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_pendula/leaf_2.webp",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pendula_(14167944738).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/betula_pendula/bark_1.webp",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_a_birch_(39179702445).jpg",
+      "width": 518,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/betula_pendula/flower_1.webp",
+      "author": "DimiTalen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pendula_male_catkins_2.jpg",
+      "width": 606,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "alnus_cordata",
+  "category": "tree",
+  "scientificName": "Alnus cordata",
+  "family": "Betulaceae",
+  "wikidata": "Q1543689",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Olše srdčitá",
+    "en": "Italian alder"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/alnus_cordata/tree_1.webp",
+      "author": "AnemoneProjectors ( Flickr )",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_cordata_alder_tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/alnus_cordata/tree_2.webp",
+      "author": "Jonathan Thacker",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diana_Street_-_geograph.org.uk_-_3204649.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/alnus_cordata/leaf_1.webp",
+      "author": "Douglas Goldman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AlnusCordata2.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/alnus_cordata/leaf_2.webp",
+      "author": "Sten Porse",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus-cordata-catkins.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/alnus_cordata/fruit_1.webp",
+      "author": "AnemoneProjectors",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Italian_Alder_(Alnus_cordata),_cultivated,_Hertfordshire_(25621878754).jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "flower",
+      "asset": "images/alnus_cordata/flower_1.webp",
+      "author": "Douglas Goldman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AlnusCordata4.jpg",
+      "width": 603,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "populus_alba",
+  "category": "tree",
+  "scientificName": "Populus alba",
+  "family": "Salicaceae",
+  "wikidata": "Q146269",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Topol bílý",
+    "en": "White poplar"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/populus_alba/tree_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8F%D0%BB%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_9.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_alba/tree_2.webp",
+      "season": "spring",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8F%D0%BB%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%E2%80%93_%D1%85%D1%80%D0%B0%D1%81%D1%82.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_alba/tree_3.webp",
+      "season": "autumn",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_alba_Topola_bia%C5%82a_2020-10-25_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_alba/tree_4.webp",
+      "season": "winter",
+      "author": "Zblagojevic",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brzansko-Moravi%C5%A1te-De-Bella-Alba_20170121_2239.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_alba/leaf_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_alba_003.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_alba/leaf_2.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_alba_002.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/populus_alba/bark_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_poplar_bark.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/populus_alba/flower_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8F%D0%BB%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%E2%80%93_%D0%BC%D1%8A%D0%B6%D0%BA%D0%BE_%D1%81%D1%8A%D1%86%D0%B2%D0%B5%D1%82%D0%B8%D0%B5_6.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

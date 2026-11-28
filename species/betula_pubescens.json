@@ -1,0 +1,105 @@
+{
+  "id": "betula_pubescens",
+  "category": "tree",
+  "scientificName": "Betula pubescens",
+  "family": "Betulaceae",
+  "wikidata": "Q157624",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Bříza pýřitá",
+    "en": "Downy birch"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/betula_pubescens/tree_1.webp",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ballo%C3%ABrveld,_natuurgebied_in_Drenthe_32.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pubescens/tree_2.webp",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ballo%C3%ABrveld,_natuurgebied_in_Drenthe_08.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pubescens/tree_3.webp",
+      "season": "autumn",
+      "author": "Ximonic (Simo Räsänen)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pubescens_czerepanovii_in_autumn_colors_on_the_lower_peak_of_Sallatunturit_in_Salla,_Lapland,_Finland.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pubescens/tree_4.webp",
+      "season": "winter",
+      "author": "Arild Vågen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torkilst%C3%B6ten_December_2013_10.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_pubescens/leaf_1.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pubescens_sl89.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_pubescens/leaf_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pubescens_in_Eastwoodhill_Arboretum_(3).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/betula_pubescens/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pubescens_var._pubescens_2023-05-05_05.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/betula_pubescens/flower_1.webp",
+      "author": "Jojoo64",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abisko_naturvetenskapliga_station_Betula_pubescens_2.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

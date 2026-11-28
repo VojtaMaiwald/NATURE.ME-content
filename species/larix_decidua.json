@@ -1,0 +1,106 @@
+{
+  "id": "larix_decidua",
+  "category": "tree",
+  "scientificName": "Larix decidua",
+  "family": "Pinaceae",
+  "wikidata": "Q146048",
+  "leafType": "conifer",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Modřín opadavý",
+    "en": "European larch"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Common larch"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/larix_decidua/tree_1.webp",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bergtocht_van_Peio_Paese_naar_Lago_Covel_in_het_Nationaal_park_Stelvio_(Itali%C3%AB)._Europese_lariks_(Larix_decidua)_op_een_rotswand_02.jpg",
+      "width": 900,
+      "height": 711
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_decidua/tree_2.webp",
+      "author": "Sciadopitys from UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_decidua_Aletschwald.jpg",
+      "width": 676,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_decidua/tree_3.webp",
+      "season": "winter",
+      "author": "Crusjer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Modrzew_-_Larch_-_Marki_-_panoramio.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/larix_decidua/leaf_1.webp",
+      "author": "Hans Gasperl ( Gaha )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_decidua-Nadelansatz.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/larix_decidua/leaf_2.webp",
+      "author": "Gilles San Martin from Namur, Belgium",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larch_young_needles_(31068823903).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/larix_decidua/leaf_3.webp",
+      "season": "autumn",
+      "author": "Juan Rubiano",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Die_Farben_der_Schweizer_Herbst.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bark",
+      "asset": "images/larix_decidua/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_decidua_Modrzew_europejski_2022-08-10_Rezerwat_Dziki_Staw_08.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/larix_decidua/fruit_1.webp",
+      "author": "Kroton",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_decidua_-_cones_-_Kroton_001.jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

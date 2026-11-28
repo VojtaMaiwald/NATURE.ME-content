@@ -1,0 +1,104 @@
+{
+  "id": "sorbus_intermedia",
+  "category": "tree",
+  "scientificName": "Sorbus intermedia",
+  "family": "Rosaceae",
+  "wikidata": "Q27980",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Jeřáb prostřední",
+    "en": "Swedish whitebeam"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_intermedia/tree_1.webp",
+      "author": "Afanasovich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_intermedia_Peterburg.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_intermedia/tree_2.webp",
+      "author": "Afanasovich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Sorbus_intermedia_Peterburg.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_intermedia/tree_3.webp",
+      "season": "winter",
+      "author": "Achird",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karleby_g%C3%A5nggrifter_(Ra%C3%A4-nr_Karleby_58-1)_0276.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_intermedia/leaf_1.webp",
+      "author": "RhinoMind",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scandosorbus_intermedia_(close-up_03).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_intermedia/leaf_2.webp",
+      "author": "Alexander Rahm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schwedische_Eberesche_(Bahnhofstra%C3%9Fe,_Neuendettelsau)_20250903_144049.jpg",
+      "width": 822,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_intermedia/leaf_3.webp",
+      "season": "autumn",
+      "author": "ИринаЯ",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%8F%D0%B1%D0%B8%D0%BD%D0%B0_%D0%BF%D1%80%D0%BE%D0%BC%D0%B5%D0%B6%D1%83%D1%82%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D0%BF%D0%BB%D0%BE%D0%B4%D1%8B_%D0%B8_%D0%BB%D0%B8%D1%81%D1%82%D1%8C%D1%8F_(1)_28-10-2024_%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sorbus_intermedia/bark_1.webp",
+      "author": "Hladac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Scandosorbus_intermedia_6.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sorbus_intermedia/fruit_1.webp",
+      "author": "Rosenzweig",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_intermedia_fruit_Weinsberg_20070825_2.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

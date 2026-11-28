@@ -1,0 +1,108 @@
+{
+  "id": "celtis_australis",
+  "category": "tree",
+  "scientificName": "Celtis australis",
+  "family": "Cannabaceae",
+  "wikidata": "Q255375",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Břestovec jižní",
+    "en": "European nettle tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Mediterranean hackberry"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/celtis_australis/tree_1.webp",
+      "author": "Friedrich Haag",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_D%C3%BCrkheim_Kurpark_Z%C3%BCrgelbaum_001_2021_10_10.jpg",
+      "width": 899,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/celtis_australis/tree_2.webp",
+      "author": "Christian Ferrer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Celtis_australis,_Castelnau-de-Guers,_H%C3%A9rault.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "tree",
+      "asset": "images/celtis_australis/tree_3.webp",
+      "season": "winter",
+      "author": "Forbes Johnston from Winchester, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avenue_of_trees_and_shadows,_Lisbon,_Portugal_(32993139860).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/celtis_australis/leaf_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%B6%D0%BD%D0%B0_%D0%BA%D0%BE%D0%BF%D1%80%D0%B8%D0%B2%D0%BA%D0%B0_-_%D0%BB%D0%B8%D1%81%D1%82%D0%B0.jpg",
+      "width": 900,
+      "height": 762
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/celtis_australis/leaf_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%B6%D0%BD%D0%B0_%D0%BA%D0%BE%D0%BF%D1%80%D0%B8%D0%B2%D0%BA%D0%B0_-_%D0%BB%D0%B8%D1%81%D1%82.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/celtis_australis/leaf_3.webp",
+      "season": "autumn",
+      "author": "This picture is a work by Emmanuel Douzery . Please credit this with : Picture : Emmanuel Douzery in the immediate vi...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Celtis_australis-StSauveur-4925~2015_10_31.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/celtis_australis/bark_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%B6%D0%BD%D0%B0_%D0%BA%D0%BE%D0%BF%D1%80%D0%B8%D0%B2%D0%BA%D0%B0_%E2%80%93_%D0%BA%D0%BE%D1%80%D0%B0_5.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/celtis_australis/fruit_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%B6%D0%BD%D0%B0_%D0%BA%D0%BE%D0%BF%D1%80%D0%B8%D0%B2%D0%BA%D0%B0_%E2%80%93_%D0%BF%D0%BB%D0%BE%D0%B4%D0%BE%D0%B2%D0%B5.jpg",
+      "width": 900,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "populus_canadensis",
+  "category": "tree",
+  "scientificName": "Populus × canadensis",
+  "family": "Salicaceae",
+  "wikidata": "Q149622",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Topol kanadský",
+    "en": "Canadian poplar"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Hybrid black poplar"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/populus_canadensis/tree_1.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120920Populus_x_canadensis2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_canadensis/tree_2.webp",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populier_Populus_canadensis.jpg",
+      "width": 657,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_canadensis/tree_3.webp",
+      "season": "autumn",
+      "author": "Roland zh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrichhorn_2010-10-08_16-59-02.JPG",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_canadensis/tree_4.webp",
+      "season": "winter",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120212Kriegbach12.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_canadensis/leaf_1.webp",
+      "author": "Pologodef",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feuille_de_peuplier_(Populus_x_Canadensis).jpg",
+      "width": 900,
+      "height": 803
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_canadensis/leaf_2.webp",
+      "author": "Rosendahl",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_green_leaves_in_forrest.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/populus_canadensis/bark_1.webp",
+      "author": "Adrian Tync",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siemianowice_topola_kanadyjska_pl._Skrzeka_i_W%C3%B3jcika_kora_(5).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "flower",
+      "asset": "images/populus_canadensis/flower_1.webp",
+      "author": "Ursula Jaeger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bastard-Schwarz-Pappel_knospender_Bl%C3%BCtenstand_3.jpg",
+      "width": 900,
+      "height": 593
+    }
+  ]
+}

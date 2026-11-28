@@ -1,0 +1,106 @@
+{
+  "id": "tilia_europaea",
+  "category": "tree",
+  "scientificName": "Tilia × europaea",
+  "family": "Malvaceae",
+  "wikidata": "Q163760",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Lípa obecná",
+    "en": "Common lime"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Common linden"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/tilia_europaea/tree_1.webp",
+      "author": "Jiří Sedláček - Frettie",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Okra%C5%A1ovice_lime_tree,_memorable_tree_near_Okra%C5%A1ovice,_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_europaea/tree_2.webp",
+      "season": "winter",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyon_-_Arbre_de_la_Libert%C3%A9_-_Tilia_x_europaea_L._(3).JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_europaea/tree_3.webp",
+      "season": "autumn",
+      "author": "Vilensija",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paluob%C4%97,_18_kamien%C5%B3_liepa.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_europaea/leaf_1.webp",
+      "author": "Rosser1954 Roger Griffith",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_x_cordata_leaf_underside.JPG",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_europaea/leaf_2.webp",
+      "author": "Pietro Voso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Lime_leaves,_Manara,_Milano,_Italy.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/tilia_europaea/bark_1.webp",
+      "author": "Rosser1954",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lime_tree_with_lenticels_on_the_bark._Anderson_Plantation,_Lainshaw_Woods,_Stewarton.jpg",
+      "width": 900,
+      "height": 841
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tilia_europaea/fruit_1.webp",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_x_europea_seeds,_Hollandse_linde_zaden_(1).jpg",
+      "width": 715,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tilia_europaea/flower_1.webp",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_x_europea_flowers,_Hollandse_linde_bloemen_(1).jpg",
+      "width": 900,
+      "height": 593
+    }
+  ]
+}

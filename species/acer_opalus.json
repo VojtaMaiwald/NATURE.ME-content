@@ -1,0 +1,105 @@
+{
+  "id": "acer_opalus",
+  "category": "tree",
+  "scientificName": "Acer opalus",
+  "family": "Sapindaceae",
+  "wikidata": "Q163822",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Javor kalinolistý",
+    "en": "Italian maple"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/acer_opalus/tree_1.webp",
+      "author": "Im Fokus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonn,_Botanischer_Garten_am_Poppelsdorfer_Schloss,_schief_gewachsener_Schneeballbl%C3%A4ttriger_Ahorn.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_opalus/tree_2.webp",
+      "author": "Fab5669",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2lons_-_petit_jard_(39).JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_opalus/tree_3.webp",
+      "season": "autumn",
+      "author": "Etrusko25",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_opalus1_Camosciara_26-10-09.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_opalus/leaf_1.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_opalus_leaf_01_by_Line1.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_opalus/leaf_2.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_opalus_leaves_01_by_Line1.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/acer_opalus/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_opalus_subsp._obtusatum_Klon_w%C5%82oski_podgat._t%C4%99polistny_2024-04-13_04.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/acer_opalus/fruit_1.webp",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_opalus_in_Parc_de_la_Tete_d%27Or_(6).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acer_opalus/flower_1.webp",
+      "season": "spring",
+      "author": "Juan de Vojníkov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowering_plants_BCP_017.JPG",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

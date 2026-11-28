@@ -1,0 +1,110 @@
+{
+  "id": "platanus_hispanica",
+  "category": "tree",
+  "scientificName": "Platanus × hispanica",
+  "family": "Platanaceae",
+  "wikidata": "Q161374",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Platan javorolistý",
+    "en": "London plane"
+  },
+  "altNames": {
+    "cs": [
+      "Platan"
+    ],
+    "en": [
+      "London planetree",
+      "Hybrid plane"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/platanus_hispanica/tree_1.webp",
+      "author": "Andreas Delp",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platane_am_Bahnhof_Langen.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_hispanica/tree_2.webp",
+      "author": "Buendia22",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platane_Hirsvogelstra%C3%9Fe_N%C3%BCrnberg_EDA_1593.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_hispanica/tree_3.webp",
+      "season": "winter",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bare_London_planetree_(Platanus_%C3%97_hispanica)_in_winter,_Campo_dos_M%C3%A1rtires_da_P%C3%A1tria,_Lisbon,_Portugal_julesvernex2.jpg",
+      "width": 900,
+      "height": 615
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platanus_hispanica/leaf_1.webp",
+      "author": "Lestat (Jan Mehlich)",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platan_klonolistny_-_li%C5%9B%C4%87.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platanus_hispanica/leaf_2.webp",
+      "author": "DeFacto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_Plane_leaf_July.jpg",
+      "width": 900,
+      "height": 788
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platanus_hispanica/leaf_3.webp",
+      "season": "autumn",
+      "author": "Warburg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platanus_leaves.JPG",
+      "width": 900,
+      "height": 708
+    },
+    {
+      "kind": "bark",
+      "asset": "images/platanus_hispanica/bark_1.webp",
+      "season": "spring",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Park_Sentmaring_--_2018_--_0005.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/platanus_hispanica/fruit_1.webp",
+      "author": "graph by Mike Peel ( www.mikepeel.net )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annecy_2011_03.jpg",
+      "width": 617,
+      "height": 900
+    }
+  ]
+}

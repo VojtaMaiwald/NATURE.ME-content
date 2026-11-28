@@ -1,0 +1,107 @@
+{
+  "id": "taxus_baccata",
+  "category": "tree",
+  "scientificName": "Taxus baccata",
+  "family": "Taxaceae",
+  "wikidata": "Q179729",
+  "leafType": "conifer",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Tis červený",
+    "en": "Common yew"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "European yew",
+      "English yew"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/taxus_baccata/tree_1.webp",
+      "author": "Sitomon",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxus_baccata_tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxus_baccata/tree_2.webp",
+      "author": "Z thomas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturdenkmal_Eibe_hohennauen_2021-10-09_4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/taxus_baccata/leaf_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxus_baccata_Cis_pospolity_2024-05-26_08.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/taxus_baccata/leaf_2.webp",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxus_baccata_in_botanical_garden_of_UKW_Bydgoszcz_(2).jpg",
+      "width": 900,
+      "height": 663
+    },
+    {
+      "kind": "bark",
+      "asset": "images/taxus_baccata/bark_1.webp",
+      "author": "Duke of W4",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eibe_in_Ardagger-Kollmitzberg_Stamm_2014-03_N%C3%96-Naturdenkmal_AM-014.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/taxus_baccata/fruit_1.webp",
+      "author": "Schnobby",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berry_of_Yew.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/taxus_baccata/fruit_2.webp",
+      "author": "Philipp Guttmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europaeische_Eibe_European_Yew_rot_red_arillus_fruit_frucht_Taxus_Baccata.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/taxus_baccata/flower_1.webp",
+      "author": "Sergei Kazantsev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B2%D0%B5%D1%82%D1%8B_%D1%82%D0%B8%D1%81%D0%B0_%D1%8F%D0%B3%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE.jpg",
+      "width": 900,
+      "height": 732
+    }
+  ]
+}

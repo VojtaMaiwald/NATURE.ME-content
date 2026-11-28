@@ -1,0 +1,105 @@
+{
+  "id": "platanus_orientalis",
+  "category": "tree",
+  "scientificName": "Platanus orientalis",
+  "family": "Platanaceae",
+  "wikidata": "Q161105",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Platan východní",
+    "en": "Oriental plane"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/platanus_orientalis/tree_1.webp",
+      "author": "Liridon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ohrid_plane_tree,_Kru%C5%A1evo_Republic_Square_06.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_orientalis/tree_2.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_plane_trees,_Saimbeyli_07.JPG",
+      "width": 634,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_orientalis/tree_3.webp",
+      "season": "winter",
+      "author": "Shuvaev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platanus_orientalis_in_winter,_Morris_Arboretum.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platanus_orientalis/leaf_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B7%D1%82%D0%BE%D1%87%D0%B5%D0%BD_%D1%87%D0%B8%D0%BD%D0%B0%D1%80_-_%D0%BB%D0%B8%D1%81%D1%82%D0%B0.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platanus_orientalis/leaf_2.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platanus_orientalis_leaf.JPG",
+      "width": 900,
+      "height": 873
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platanus_orientalis/leaf_3.webp",
+      "season": "autumn",
+      "author": "Gianni Careddu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flora_della_Sardegna_010_(10).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/platanus_orientalis/bark_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B7%D1%82%D0%BE%D1%87%D0%B5%D0%BD_%D1%87%D0%B8%D0%BD%D0%B0%D1%80_-_%D0%BA%D0%BE%D1%80%D0%B0.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/platanus_orientalis/fruit_1.webp",
+      "author": "Jebulon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platbuf.JPG",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

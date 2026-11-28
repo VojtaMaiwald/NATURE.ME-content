@@ -1,0 +1,112 @@
+{
+  "id": "populus_nigra",
+  "category": "tree",
+  "scientificName": "Populus nigra",
+  "family": "Salicaceae",
+  "wikidata": "Q147064",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Topol černý",
+    "en": "Black poplar"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/populus_nigra/tree_1.webp",
+      "season": "spring",
+      "author": "Asio otus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koblenz-H%C3%BCttchesbaum-2-Asio.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_nigra/tree_2.webp",
+      "season": "spring",
+      "author": "Ivan Ruggiero I'd appreciate if you could mail me (ivanrugg+credit@gmail.com) if you want to use this picture out of...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_nigra,_Parona.jpg",
+      "width": 678,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_nigra/tree_3.webp",
+      "season": "autumn",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%BD%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_nigra/tree_4.webp",
+      "season": "winter",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Locatie,_De_Famberhorst._Zwarte_populieren_(Populus_nigra)_04.jpg",
+      "width": 674,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_nigra/leaf_1.webp",
+      "season": "spring",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%BD%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82_2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_nigra/leaf_2.webp",
+      "season": "summer",
+      "author": "Christian Fischer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PopulusNigra4d.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bark",
+      "asset": "images/populus_nigra/bark_1.webp",
+      "season": "autumn",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_nigra_bark.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/populus_nigra/fruit_1.webp",
+      "season": "spring",
+      "author": "Dat doris",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pappelk%C3%A4tzchenfluffis.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

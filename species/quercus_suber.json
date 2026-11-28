@@ -1,0 +1,93 @@
+{
+  "id": "quercus_suber",
+  "category": "tree",
+  "scientificName": "Quercus suber",
+  "family": "Fagaceae",
+  "wikidata": "Q156137",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Dub korkový",
+    "en": "Cork oak"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/quercus_suber/tree_1.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_suber_JPG1.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_suber/tree_2.webp",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porto_Covo_Augustt_2013-7.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_suber/leaf_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_suber_kz3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_suber/leaf_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_suber_kz2.jpg",
+      "width": 597,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/quercus_suber/bark_1.webp",
+      "author": "Arielinson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cork_oak_in_Israel_-_Bark_-2.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/quercus_suber/fruit_1.webp",
+      "author": "Xemenendura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bellota_de_alcornoque.JPG",
+      "width": 838,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/quercus_suber/flower_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_suber_kz08.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "sorbus_torminalis",
+  "category": "tree",
+  "scientificName": "Sorbus torminalis",
+  "family": "Rosaceae",
+  "wikidata": "Q147459",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Jeřáb břek",
+    "en": "Wild service tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_torminalis/tree_1.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_sl49.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_torminalis/tree_2.webp",
+      "author": "Hannes wilms",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_Heverleebos.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_torminalis/tree_3.webp",
+      "season": "winter",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_sl46.jpg",
+      "width": 634,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_torminalis/leaf_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_kz02.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_torminalis/leaf_2.webp",
+      "author": "Kenraiz",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_leaves_kz.jpg",
+      "width": 800,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_torminalis/leaf_3.webp",
+      "season": "autumn",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_sl5.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sorbus_torminalis/bark_1.webp",
+      "author": "Rosenzweig",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_Weinsberg_20070929_2.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sorbus_torminalis/fruit_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_kz24.jpg",
+      "width": 900,
+      "height": 643
+    }
+  ]
+}

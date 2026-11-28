@@ -1,0 +1,110 @@
+{
+  "id": "castanea_sativa",
+  "category": "tree",
+  "scientificName": "Castanea sativa",
+  "family": "Fagaceae",
+  "wikidata": "Q22699",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Kaštanovník setý",
+    "en": "Sweet chestnut"
+  },
+  "altNames": {
+    "cs": [
+      "Kaštanovník jedlý",
+      "Jedlý kaštan"
+    ],
+    "en": [
+      "Spanish chestnut"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/castanea_sativa/tree_1.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castanea_sativa_-_Anatolian_sweet_chestnut_04.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/castanea_sativa/tree_2.webp",
+      "author": "Dontworry",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad-homburg-schlosshof-kastanie-002.jpg",
+      "width": 900,
+      "height": 728
+    },
+    {
+      "kind": "tree",
+      "asset": "images/castanea_sativa/tree_3.webp",
+      "season": "winter",
+      "author": "JLPC",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Romagne_86_Ch%C3%A2taigniers%26colza_2014.jpg",
+      "width": 900,
+      "height": 605
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/castanea_sativa/leaf_1.webp",
+      "author": "Vassil",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2taignier_120807_3.jpg",
+      "width": 900,
+      "height": 761
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/castanea_sativa/leaf_2.webp",
+      "author": "Griensteidl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castanea_sativa_single_leaf.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/castanea_sativa/leaf_3.webp",
+      "season": "autumn",
+      "author": "Johann Jaritz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Halbinselpromenade_Landschaftspark_Edelkastanie_Herbstlaub_2411202_9497.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bark",
+      "asset": "images/castanea_sativa/bark_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castanea_sativa_0008.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/castanea_sativa/fruit_1.webp",
+      "author": "Arnold Unterholzner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kastanie_im_kortscher_Kastanienhain_-_panoramio.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

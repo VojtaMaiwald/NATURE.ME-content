@@ -1,0 +1,108 @@
+{
+  "id": "ginkgo_biloba",
+  "category": "tree",
+  "scientificName": "Ginkgo biloba",
+  "family": "Ginkgoaceae",
+  "wikidata": "Q43284",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Jinan dvoulaločný",
+    "en": "Ginkgo"
+  },
+  "altNames": {
+    "cs": [
+      "Ginkgo"
+    ],
+    "en": [
+      "Maidenhair tree"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ginkgo_biloba/tree_1.webp",
+      "author": "Ginkgotree (derivative of work by Cayambe)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GINKGOBAUM-2.jpg",
+      "width": 655,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ginkgo_biloba/tree_2.webp",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginkgo_(51581431533).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ginkgo_biloba/tree_3.webp",
+      "season": "autumn",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_PAN_6.JPG",
+      "width": 709,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ginkgo_biloba/tree_4.webp",
+      "season": "winter",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-01-21_13_15_56_A_female_Ginkgo_in_winter_on_the_grounds_of_Mountain_View_Golf_Course_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ginkgo_biloba/leaf_1.webp",
+      "author": "Arn",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Formes_feuilles_ginkgo.jpg",
+      "width": 900,
+      "height": 521
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ginkgo_biloba/leaf_2.webp",
+      "author": "Teresa Grau Ros from Barcelona",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulles_de_Ginkgo_biloba_-_Royal_Botanic_Gardens,_Kew_(44224513451).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ginkgo_biloba/bark_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_002.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ginkgo_biloba/fruit_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_007.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

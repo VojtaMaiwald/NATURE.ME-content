@@ -1,0 +1,95 @@
+{
+  "id": "prunus_mahaleb",
+  "category": "tree",
+  "scientificName": "Prunus mahaleb",
+  "family": "Rosaceae",
+  "wikidata": "Q161920",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Višeň turecká",
+    "en": "Mahaleb cherry"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "St Lucie cherry"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mahaleb/tree_1.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mahaleb_sl25.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mahaleb/tree_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mahaleb_kz04.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_mahaleb/leaf_1.webp",
+      "author": "No machine-readable author provided. Victor M. Vicente Selvas assumed (based on copyright claims)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pmahaleb_fruit.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_mahaleb/leaf_2.webp",
+      "author": "Douglas Goldman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PrunusMahaleb12.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bark",
+      "asset": "images/prunus_mahaleb/bark_1.webp",
+      "author": "Adrian Tync",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mahaleb_bark_Zabrze.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/prunus_mahaleb/fruit_1.webp",
+      "author": "Kristof Zyskowski & Yulia Bereshpolova",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosaceae-_Prunus_mahaleb_(wild_cherry)_3.jpg",
+      "width": 900,
+      "height": 646
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_mahaleb/flower_1.webp",
+      "author": "Alex Hauner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mahaleb_ssp._simonkaii_-_more_blossoms.jpg",
+      "width": 776,
+      "height": 900
+    }
+  ]
+}

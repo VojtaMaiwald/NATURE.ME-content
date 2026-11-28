@@ -1,0 +1,107 @@
+{
+  "id": "crataegus_monogyna",
+  "category": "tree",
+  "scientificName": "Crataegus monogyna",
+  "family": "Rosaceae",
+  "wikidata": "Q161511",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Hloh jednosemenný",
+    "en": "Common hawthorn"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/crataegus_monogyna/tree_1.webp",
+      "author": "Wald1siedel",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fdorn_Niederhofberg_04.JPG",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "tree",
+      "asset": "images/crataegus_monogyna/tree_2.webp",
+      "season": "spring",
+      "author": "Nilfanion",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_in_flower_on_Smeardon_Down.jpg",
+      "width": 763,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/crataegus_monogyna/tree_3.webp",
+      "season": "winter",
+      "author": "CSHubank",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_hawthorn.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/crataegus_monogyna/leaf_1.webp",
+      "author": "Sdicke",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bl%C3%A4tter_und_Fr%C3%BCchte_des_Eingriffeligen_Wei%C3%9Fdorns_3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/crataegus_monogyna/leaf_2.webp",
+      "author": "Sdicke",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bl%C3%A4tter_und_Fr%C3%BCchte_des_Eingriffeligen_Wei%C3%9Fdorns.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/crataegus_monogyna/leaf_3.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-10-18_11_30_14_Hawthorne_fruit_and_autumn_foliage_in_Elko,_Nevada.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/crataegus_monogyna/bark_1.webp",
+      "author": "Haeferl",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wien-Penzing_-_Steinhofgr%C3%BCnde_-_Naturdenkmal_707_-_Stamm_des_Eingriffeligen_Wei%C3%9Fdorns.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/crataegus_monogyna/fruit_1.webp",
+      "author": "Andrey Butko",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_3.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "ilex_aquifolium",
+  "category": "tree",
+  "scientificName": "Ilex aquifolium",
+  "family": "Aquifoliaceae",
+  "wikidata": "Q192190",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Cesmína ostrolistá",
+    "en": "Common holly"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ilex_aquifolium/tree_1.webp",
+      "author": "Karelj",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilex_aquifolium_Prague_BG_2016_2.jpg",
+      "width": 736,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ilex_aquifolium/tree_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090609-0375-Ilex_aquifolium-habit-Haiku-Maui_(24595657179).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ilex_aquifolium/leaf_1.webp",
+      "author": "Luis Miguel Bugallo Sánchez ( Lmbuga Commons )( Lmbuga Galipedia ) Publicada por/ Publish by : Luis Miguel Bugallo Sá...",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acivro_Ilex_aquifolium.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ilex_aquifolium/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090317-5069-Ilex_aquifolium-leaves-Haleakala_Ranch_Olinda-Maui_(24830624592).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ilex_aquifolium/bark_1.webp",
+      "author": "Hubi47",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilex_aquifolium_bark_Hochr%C3%BCti.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ilex_aquifolium/fruit_1.webp",
+      "author": "jacinta lluch valero from madrid * barcelona...., (España-Spain)",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acebo_%22Botanico_de_Madrid%22.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ilex_aquifolium/fruit_2.webp",
+      "season": "winter",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Grenzstr._3,_Stechpalme,_Fr%C3%BCchte_am_Zweig,_Winter,_02.jpg",
+      "width": 700,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ilex_aquifolium/flower_1.webp",
+      "author": "Lamiot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleur_m%C3%A2le_houx_Ilex_aquifolium_Lamiot_6_mai_2016a3.jpg",
+      "width": 709,
+      "height": 900
+    }
+  ]
+}

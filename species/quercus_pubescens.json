@@ -1,0 +1,107 @@
+{
+  "id": "quercus_pubescens",
+  "category": "tree",
+  "scientificName": "Quercus pubescens",
+  "family": "Fagaceae",
+  "wikidata": "Q161415",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Dub pýřitý",
+    "en": "Downy oak"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Pubescent oak"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/quercus_pubescens/tree_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%81%D0%BC%D0%B0%D1%82_%D0%B4%D1%8A%D0%B1_22.jpg",
+      "width": 681,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_pubescens/tree_2.webp",
+      "season": "autumn",
+      "author": "ReddishClover",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roverella_Gialla_(Quercus_pubescens).jpg",
+      "width": 612,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_pubescens/tree_3.webp",
+      "season": "winter",
+      "author": "Stefanst at English Wikipedia",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Large_open-grown_downy_oak_tree.jpg",
+      "width": 900,
+      "height": 597
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_pubescens/leaf_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%81%D0%BC%D0%B0%D1%82_%D0%B4%D1%8A%D0%B1_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82%D0%B0.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_pubescens/leaf_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%81%D0%BC%D0%B0%D1%82_%D0%B4%D1%8A%D0%B1_%E2%80%93_%D0%BD%D0%BE%D0%B2%D0%B8_%D0%BB%D0%B8%D1%81%D1%82%D0%B0_4.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/quercus_pubescens/bark_1.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_pubescens_sl32.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/quercus_pubescens/fruit_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D1%81%D0%BC%D0%B0%D1%82_%D0%B4%D1%8A%D0%B1_%E2%80%93_%D0%B6%D1%8A%D0%BB%D1%8A%D0%B4%D0%B8_7.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/quercus_pubescens/flower_1.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_pubescens_sl15.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

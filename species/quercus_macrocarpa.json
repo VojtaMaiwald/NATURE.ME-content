@@ -1,0 +1,104 @@
+{
+  "id": "quercus_macrocarpa",
+  "category": "tree",
+  "scientificName": "Quercus macrocarpa",
+  "family": "Fagaceae",
+  "wikidata": "Q1082365",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Dub velkoplodý",
+    "en": "Bur oak"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/quercus_macrocarpa/tree_1.webp",
+      "author": "Heath Cajandig",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Tree_with_spring_picnic.jpg",
+      "width": 900,
+      "height": 636
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_macrocarpa/tree_2.webp",
+      "season": "winter",
+      "author": "Cemx86",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BurrOakWinter.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_macrocarpa/leaf_1.webp",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_macrocarpa_-_University_of_Kentucky_Arboretum_-_DSC09330.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_macrocarpa/leaf_2.webp",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_macrocarpa_USDA.jpg",
+      "width": 900,
+      "height": 615
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_macrocarpa/leaf_3.webp",
+      "season": "autumn",
+      "author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oak_Leaves_(5166687799).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/quercus_macrocarpa/bark_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-05-24_15_48_06_Bur_Oak_bark_on_the_grounds_of_College_Hall_on_the_Douglass_College_campus_of_Rutgers_University_in_New_Brunswick,_Middlesex_County,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/quercus_macrocarpa/fruit_1.webp",
+      "author": "Bruce Kirchoff from Greensboro, NC, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_macrocarpa-Acorn_R_51_g_edit_(24212435556).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "flower",
+      "asset": "images/quercus_macrocarpa/flower_1.webp",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_macrocarpa_15-p.bot-quercus.macro-052.jpg",
+      "width": 900,
+      "height": 645
+    }
+  ]
+}

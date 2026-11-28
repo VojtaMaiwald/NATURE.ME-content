@@ -1,0 +1,94 @@
+{
+  "id": "ceratonia_siliqua",
+  "category": "tree",
+  "scientificName": "Ceratonia siliqua",
+  "family": "Fabaceae",
+  "wikidata": "Q68763",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Rohovník obecný",
+    "en": "Carob"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ceratonia_siliqua/tree_1.webp",
+      "author": "Eduardo Milla",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Algarrobo_m%C3%BAltiple.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceratonia_siliqua/tree_2.webp",
+      "author": "Raimundo Pastor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alcal%C3%A1_de_Henares_(RPS_03-01-2021)_Algarrobo_(Ceratonia_siliqua).png",
+      "width": 900,
+      "height": 778
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceratonia_siliqua/leaf_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_Szara%C5%84czyn_str%C4%85kowy_2024-01-21_Malaga_04.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceratonia_siliqua/leaf_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_kz04.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ceratonia_siliqua/bark_1.webp",
+      "author": "Hanay",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carob_tree_trunk_Cave_in_Megadim_Cliff_Mount_Carmel.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ceratonia_siliqua/fruit_1.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_5Dsr_1623.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ceratonia_siliqua/flower_1.webp",
+      "author": "Javier martin",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_Inflorescencias_26-10-2010_ArboretoParqueElPilarCiudadReal.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

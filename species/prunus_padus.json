@@ -1,0 +1,104 @@
+{
+  "id": "prunus_padus",
+  "category": "tree",
+  "scientificName": "Prunus padus",
+  "family": "Rosaceae",
+  "wikidata": "Q165424",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Střemcha obecná",
+    "en": "Bird cherry"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/prunus_padus/tree_1.webp",
+      "author": "Игоревич",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bird_cherry_tree_1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_padus/tree_2.webp",
+      "author": "Juan de Vojníkov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowering_plants_BCP_025.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_padus/leaf_1.webp",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Ortrander_Str._11,_Gew%C3%B6hnliche_Traubenkirsche_am_Waldrand,_Bl%C3%A4tter_am_Zweig,_01.jpg",
+      "width": 900,
+      "height": 591
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_padus/leaf_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_padus_in_Aveyron_(2).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_padus/leaf_3.webp",
+      "season": "autumn",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_padus_in_Aveyron_(3).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/prunus_padus/bark_1.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_padus_subsp._padus_sl20.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/prunus_padus/fruit_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_padus_in_La_Jaysinia_(2).jpg",
+      "width": 900,
+      "height": 670
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_padus/flower_1.webp",
+      "author": "Ввласенко",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_padus_in_April.jpg",
+      "width": 900,
+      "height": 541
+    }
+  ]
+}
