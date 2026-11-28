@@ -1,0 +1,83 @@
+{
+  "id": "theobroma_cacao",
+  "category": "tree",
+  "scientificName": "Theobroma cacao",
+  "family": "Malvaceae",
+  "wikidata": "Q42385",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america",
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Kakaovník pravý",
+    "en": "Cacao tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/theobroma_cacao/tree_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-070321-6120-Theobroma_cacao-fruiting_habit-Hana_Hwy-Maui_(24590351910).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/theobroma_cacao/tree_2.webp",
+      "author": "Carlquist, Sherwin John, 1930-2021",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(Theobroma_cacao_plant_trunk,_leaves,_and_fruit_in_Espiritu_Santo,_Vanuatu)_-_DPLA_-_2d30aa458e80429463c4d9d5b9faa0f3.jpg",
+      "width": 606,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/theobroma_cacao/leaf_1.webp",
+      "author": "Don McCulley",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theobroma_cacao_leaves_IMG_0210.jpg",
+      "width": 900,
+      "height": 835
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/theobroma_cacao/leaf_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theobroma_cacao_39zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/theobroma_cacao/fruit_1.webp",
+      "author": "Aboubacarkhoraa",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacao_dans_la_r%C3%A9serve_des_Mont_Nimba_1.jpg",
+      "width": 770,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/theobroma_cacao/flower_1.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theobroma_cacao_flowers_at_Kunnathurpadi_(5).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

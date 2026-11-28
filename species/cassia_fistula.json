@@ -1,0 +1,92 @@
+{
+  "id": "cassia_fistula",
+  "category": "tree",
+  "scientificName": "Cassia fistula",
+  "family": "Fabaceae",
+  "wikidata": "Q161117",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Kasie obecná",
+    "en": "Golden shower tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/cassia_fistula/tree_1.webp",
+      "author": "Delonix",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassia_fistula_(1).JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cassia_fistula/tree_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090707-2320-Cassia_fistula-flowering_habit-Maui_Tropical_Plantation_Waikapu-Maui_(24850893562).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cassia_fistula/leaf_1.webp",
+      "author": "JMK",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassia_fistula,_blare,_b,_Manie_van_der_Schijff_BT.jpg",
+      "width": 900,
+      "height": 797
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cassia_fistula/leaf_2.webp",
+      "author": "JMK",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassia_fistula,_blare,_a,_Manie_van_der_Schijff_BT.jpg",
+      "width": 900,
+      "height": 785
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cassia_fistula/bark_1.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_060721-9596_Cassia_fistula.jpg",
+      "width": 673,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cassia_fistula/fruit_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090720-3041-Cassia_fistula-seedpods-Waiehu-Maui_(24943832546).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cassia_fistula/flower_1.webp",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassia_fistula_(Golden_rain_tree)_flowers.jpg",
+      "width": 900,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "cercidiphyllum_japonicum",
+  "category": "tree",
+  "scientificName": "Cercidiphyllum japonicum",
+  "family": "Cercidiphyllaceae",
+  "wikidata": "Q526549",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Zmarličník japonský",
+    "en": "Katsura tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/cercidiphyllum_japonicum/tree_1.webp",
+      "author": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hortus_Haren_(Groningen)_20-04-2025._(actm.)_31.jpg",
+      "width": 585,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercidiphyllum_japonicum/tree_2.webp",
+      "author": "Cossey25",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_013_katsura_tree_habit.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercidiphyllum_japonicum/tree_3.webp",
+      "season": "winter",
+      "author": "Schrouff",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KuchenbaumHW.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cercidiphyllum_japonicum/leaf_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercidiphyllum_japonicum_in_Eastwoodhill_Arboretum_(6).jpg",
+      "width": 900,
+      "height": 793
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cercidiphyllum_japonicum/leaf_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercidiphyllum_japonicum_in_Eastwoodhill_Arboretum_(4).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cercidiphyllum_japonicum/leaf_3.webp",
+      "season": "autumn",
+      "author": "Geolina163",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WLE_2017_Kurpark_Bad_Reichenhall_Judasblattbaum_3.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cercidiphyllum_japonicum/bark_1.webp",
+      "author": "KATHERINE WAGNER-REISS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercidiphyllum_japonicum_in_the_Morris_Arboretum_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cercidiphyllum_japonicum/fruit_1.webp",
+      "author": "William (Ned) Friedman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercidiphyllum_japonicum_immature_fruits.jpg",
+      "width": 900,
+      "height": 653
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "ceiba_pentandra",
+  "category": "tree",
+  "scientificName": "Ceiba pentandra",
+  "family": "Malvaceae",
+  "wikidata": "Q138617",
+  "leafType": "broadleaf",
+  "regions": [
+    "africa",
+    "north_america",
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Vlnovec pětimužný",
+    "en": "Kapok tree"
+  },
+  "altNames": {
+    "cs": [
+      "Kapok"
+    ],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ceiba_pentandra/tree_1.webp",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Botanical_Gardens,_Akwapim_South_(P1090823).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceiba_pentandra/tree_2.webp",
+      "author": "Burkhard Mücke",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_in_Cuba.jpg",
+      "width": 505,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceiba_pentandra/leaf_1.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_18zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceiba_pentandra/leaf_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_23zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ceiba_pentandra/bark_1.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_35zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ceiba_pentandra/fruit_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_-_Jardim_Bot%C3%A2nico_da_Madeira_01.jpg",
+      "width": 900,
+      "height": 721
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ceiba_pentandra/flower_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_kz03.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

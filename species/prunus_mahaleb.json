@@ -34,6 +34,7 @@
     {
       "kind": "tree",
       "asset": "images/prunus_mahaleb/tree_2.webp",
+      "season": "spring",
       "author": "Krzysztof Ziarnek, Kenraiz",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
@@ -54,12 +55,12 @@
     {
       "kind": "leaf",
       "asset": "images/prunus_mahaleb/leaf_2.webp",
-      "author": "Douglas Goldman",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PrunusMahaleb12.jpg",
+      "author": "Kristof Zyskowski & Yulia Bereshpolova",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosaceae-_Prunus_mahaleb_(wild_cherry)_5.jpg",
       "width": 900,
-      "height": 603
+      "height": 600
     },
     {
       "kind": "bark",

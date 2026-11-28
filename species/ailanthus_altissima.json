@@ -1,0 +1,103 @@
+{
+  "id": "ailanthus_altissima",
+  "category": "tree",
+  "scientificName": "Ailanthus altissima",
+  "family": "Simaroubaceae",
+  "wikidata": "Q159570",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Pajasan žláznatý",
+    "en": "Tree of heaven"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ailanthus_altissima/tree_1.webp",
+      "author": "Lowdown",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ailanthus_glandulosa_memorial_tree_to_Ioannes_Paulus_II_at_Jana_Paw%C5%82a_Street_in_Sanok.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ailanthus_altissima/tree_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-05-22_12_12_18_A_Tree-of-Heaven_(Ailanthus_altissima),_%22The_Tree_That_Grows_in_Brooklyn%22,_along_Hamilton_Avenue_in_Brooklyn,_New_York_City,_New_York.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ailanthus_altissima/tree_3.webp",
+      "season": "autumn",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130921Ailanthus_altissima.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ailanthus_altissima/leaf_1.webp",
+      "author": "Wayne National Forest",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ailanthus_altissima_foliage_(17678561472).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ailanthus_altissima/leaf_2.webp",
+      "author": "Mike Dickison",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_of_Heaven_MRD.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ailanthus_altissima/bark_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B9%D0%BB%D0%B0%D0%BD%D1%82_-_%D0%BA%D0%BE%D1%80%D0%B0.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ailanthus_altissima/fruit_1.webp",
+      "author": "Jebulon",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ailanthus_altissima_august_2012_Sierra_Nevada_Andalusia_Spain.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ailanthus_altissima/flower_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B9%D0%BB%D0%B0%D0%BD%D1%82_-_%D1%86%D1%8A%D1%84%D1%82%D0%B5%D0%B6.JPG",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

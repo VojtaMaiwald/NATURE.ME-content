@@ -1,0 +1,102 @@
+{
+  "id": "metrosideros_polymorpha",
+  "category": "tree",
+  "scientificName": "Metrosideros polymorpha",
+  "family": "Myrtaceae",
+  "wikidata": "Q2710783",
+  "leafType": "broadleaf",
+  "regions": [
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Železnec mnohotvarý",
+    "en": "ʻŌhiʻa lehua"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_polymorpha/tree_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-170727-0517-Metrosideros_polymorpha-habit-Makamakaole-Maui_-_Flickr_-_Starr_Environmental.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_polymorpha/tree_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110929-0065-Metrosideros_polymorpha-habit-Hanaula-Maui_(24997481592).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_polymorpha/tree_3.webp",
+      "author": "Brocken Inaglory",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalapana_May_2009.jpg",
+      "width": 879,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/metrosideros_polymorpha/leaf_1.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_061108-9675_Metrosideros_polymorpha.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/metrosideros_polymorpha/leaf_2.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_061108-9676_Metrosideros_polymorpha.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/metrosideros_polymorpha/bark_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-100908-4209-Metrosideros_polymorpha-trunk_and_bark-Bird_Loop_Waikamoi-Maui_(24425122463).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/metrosideros_polymorpha/fruit_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-161118-0157-Metrosideros_polymorpha-seedheads-Supply_Trail_Front_Country_Haleakala_National_Park-Maui_(31327458525).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/metrosideros_polymorpha/flower_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120312-3622-Metrosideros_polymorpha-orangish_red_flowers-Enchanting_Floral_Gardens_of_Kula-Maui_(25019262022).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "spathodea_campanulata",
+  "category": "tree",
+  "scientificName": "Spathodea campanulata",
+  "family": "Bignoniaceae",
+  "wikidata": "Q387442",
+  "leafType": "broadleaf",
+  "regions": [
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Spatodea zvonkovitá",
+    "en": "African tulip tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/spathodea_campanulata/tree_1.webp",
+      "author": "Ввласенко",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spathodea_campanulata_(African_tulip_tree)_in_Funchal,_january_2017.jpg",
+      "width": 900,
+      "height": 715
+    },
+    {
+      "kind": "tree",
+      "asset": "images/spathodea_campanulata/tree_2.webp",
+      "author": "Ввласенко",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Largo_de_Corpo_Santo,_Funchal._Madeira,_Portugal.jpg",
+      "width": 900,
+      "height": 629
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/spathodea_campanulata/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090618-1149-Spathodea_campanulata-flowers_and_leaves-Keanae-Maui_(24872460931).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/spathodea_campanulata/leaf_2.webp",
+      "author": "Chong Fat at Chinese Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_Spathodea_Leaf.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bark",
+      "asset": "images/spathodea_campanulata/bark_1.webp",
+      "author": "Geographer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_Spathodea_campanulata.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/spathodea_campanulata/fruit_1.webp",
+      "author": "Renjusplace",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spathodea_companulata,_African_tulip_tree,_Fountaintree,_-%E0%B4%AB%E0%B5%97%E0%B4%A3%E0%B5%8D%E0%B4%9F%E0%B4%A8%E0%B5%8D%E2%80%8D%E0%B4%AE%E0%B4%B0%E0%B4%82._Seed.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/spathodea_campanulata/flower_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spathodea_campanulata_001.JPG",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

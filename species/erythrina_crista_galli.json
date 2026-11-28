@@ -1,0 +1,92 @@
+{
+  "id": "erythrina_crista_galli",
+  "category": "tree",
+  "scientificName": "Erythrina crista-galli",
+  "family": "Fabaceae",
+  "wikidata": "Q162849",
+  "leafType": "broadleaf",
+  "regions": [
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Zarděnice hřebenitá",
+    "en": "Cockspur coral tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/erythrina_crista_galli/tree_1.webp",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cockspur_coral_tree_(Erythrina_crista-galli),_Jardim_da_Pra%C3%A7a_de_Londres,_Lisbon,_Portugal_julesvernex2.jpg",
+      "width": 900,
+      "height": 572
+    },
+    {
+      "kind": "tree",
+      "asset": "images/erythrina_crista_galli/tree_2.webp",
+      "author": "Pablo Bombín",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erythrina_crista-galli_104709049.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/erythrina_crista_galli/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110330-4181-Erythrina_crista_galli-flowers_and_leaves-Garden_of_Eden_Keanae-Maui_(24713691549).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/erythrina_crista_galli/leaf_2.webp",
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cockspur_Coral_Tree_(Erythrina_crista-galli)_leaves_and_new_flower_steam.jpg",
+      "width": 724,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/erythrina_crista_galli/bark_1.webp",
+      "author": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erythrina_crista-galli6.jpg",
+      "width": 900,
+      "height": 669
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/erythrina_crista_galli/fruit_1.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070221-4789_Erythrina_crista-galli.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/erythrina_crista_galli/flower_1.webp",
+      "author": "Prenn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erythrina_crista-galli_01.JPG",
+      "width": 900,
+      "height": 598
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "fagus_crenata",
+  "category": "tree",
+  "scientificName": "Fagus crenata",
+  "family": "Fagaceae",
+  "wikidata": "Q1078985",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Buk vroubkovaný",
+    "en": "Japanese beech"
+  },
+  "altNames": {
+    "cs": [
+      "Buk Sieboldův"
+    ],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/fagus_crenata/tree_1.webp",
+      "author": "Motokoka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beech_at_Mt.Watamuki_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_crenata/tree_2.webp",
+      "author": "Ocavis Leechroot",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:400_years_old_beech_(400%E5%B9%B4%E3%83%96%E3%83%8A)_-_panoramio.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_crenata/tree_3.webp",
+      "season": "autumn",
+      "author": "あおもりくま（aomorikuma）",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%B2%A9%E6%9C%A8%E5%B1%B1%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%A9%E3%82%A4%E3%83%B3_%E5%B7%A8%E6%9C%A8%E3%81%AE%E6%A3%AE%E9%81%8A%E6%AD%A9%E9%81%93.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_crenata/tree_4.webp",
+      "season": "winter",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_crenata_and_snow_in_Mount_Sanpokuzure_2011-04-10.jpg",
+      "width": 860,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fagus_crenata/leaf_1.webp",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_crenata_leaves_back.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fagus_crenata/leaf_2.webp",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_crenata_in_BG_Goettingen_(2).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/fagus_crenata/bark_1.webp",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_crenata_trunk.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/fagus_crenata/fruit_1.webp",
+      "author": "Furudanuki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gofukuji_fagus_nuts.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

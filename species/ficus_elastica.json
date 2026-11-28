@@ -1,0 +1,94 @@
+{
+  "id": "ficus_elastica",
+  "category": "tree",
+  "scientificName": "Ficus elastica",
+  "family": "Moraceae",
+  "wikidata": "Q160576",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Fíkovník pryžodárný",
+    "en": "Rubber fig"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Rubber plant"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ficus_elastica/tree_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090806-4026-Ficus_elastica-habit-Kahului-Maui_(24604154309).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_elastica/tree_2.webp",
+      "author": "Alhen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%81rbol_de_gomero.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_elastica/leaf_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_elastica_Figowiec_spr%C4%99%C5%BCysty_2023-10-31_05.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_elastica/leaf_2.webp",
+      "author": "Anastasiya Lvova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B2%D0%B5%D1%82%D1%8B_%D0%B2%D1%8B%D1%81%D1%82%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BB%D0%B0_%D0%A6%D0%B2%D0%B5%D1%82%D1%8B_12.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ficus_elastica/bark_1.webp",
+      "author": "Karim Haddad",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_elastica_58121100.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_elastica/fruit_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-010424-0012-Ficus_elastica-immature_fruit-Kihei-Maui_(24450120411).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_elastica/fruit_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-010424-0011-Ficus_elastica-leaves_%26_immature_fruit-Kihei-Maui_(24506273556).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

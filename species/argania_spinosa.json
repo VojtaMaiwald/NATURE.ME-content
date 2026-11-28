@@ -1,0 +1,92 @@
+{
+  "id": "argania_spinosa",
+  "category": "tree",
+  "scientificName": "Argania spinosa",
+  "family": "Sapotaceae",
+  "wikidata": "Q379746",
+  "leafType": "broadleaf",
+  "regions": [
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Argánie trnitá",
+    "en": "Argan tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/argania_spinosa/tree_1.webp",
+      "author": "Bjørn Christian Tørrissen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argan_Tree_near_Tafraoute.jpg",
+      "width": 900,
+      "height": 688
+    },
+    {
+      "kind": "tree",
+      "asset": "images/argania_spinosa/tree_2.webp",
+      "author": "Elena Tatiana Chis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goats_in_an_argan_tree_Morocco.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/argania_spinosa/leaf_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sideroxylon_spinosum_kz01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/argania_spinosa/leaf_2.webp",
+      "author": "No machine-readable author provided. MPF assumed (based on copyright claims)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argania_spinosa.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/argania_spinosa/fruit_1.webp",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argania_spinosa_(argan_tree),_fruits_(SaatPilot).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/argania_spinosa/fruit_2.webp",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argania_spinosa_(argan_tree),_fruiting_branches_(SaatPilot).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/argania_spinosa/flower_1.webp",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argania_spinosa_(argan_tree),_flowers_(SaatPilot).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

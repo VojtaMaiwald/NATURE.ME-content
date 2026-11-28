@@ -1,0 +1,92 @@
+{
+  "id": "ficus_macrophylla",
+  "category": "tree",
+  "scientificName": "Ficus macrophylla",
+  "family": "Moraceae",
+  "wikidata": "Q1439079",
+  "leafType": "broadleaf",
+  "regions": [
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Fíkovník velkolistý",
+    "en": "Moreton Bay fig"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ficus_macrophylla/tree_1.webp",
+      "author": "Jengod",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LAHCM_19_-_Moreton_Bay_Fig_Tree_(Los_Angeles,_California).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_macrophylla/tree_2.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moreton_Bay_Fig_Tree,_Santa_Barbara,_CA_-_June_2022.jpg",
+      "width": 900,
+      "height": 637
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_macrophylla/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-150401-0290-Ficus_macrophylla-leaves-West_Beach_Sand_Island-Midway_Atoll_(25179456801).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_macrophylla/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-150401-0292-Ficus_macrophylla-leaves-West_Beach_Sand_Island-Midway_Atoll_(25246352026).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ficus_macrophylla/bark_1.webp",
+      "author": "Øyvind Holmstad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jugend_tree_in_Cartagena_2.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_macrophylla/fruit_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080608-7682-Ficus_macrophylla-leaves_and_fruit-West_Beach_Sand_Island-Midway_Atoll_(24916877165).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_macrophylla/fruit_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080608-7678-Ficus_macrophylla-fruit_one_ripe_asynchronous-West_Beach_Sand_Island-Midway_Atoll_(24289989653).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

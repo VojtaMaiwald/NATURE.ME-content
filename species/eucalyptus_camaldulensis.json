@@ -1,0 +1,92 @@
+{
+  "id": "eucalyptus_camaldulensis",
+  "category": "tree",
+  "scientificName": "Eucalyptus camaldulensis",
+  "family": "Myrtaceae",
+  "wikidata": "Q162822",
+  "leafType": "broadleaf",
+  "regions": [
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Blahovičník pobřežní",
+    "en": "River red gum"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_camaldulensis/tree_1.webp",
+      "author": "John Tann from Sydney, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_Red_Gum_(15299414854).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_camaldulensis/tree_2.webp",
+      "author": "Nick carson at English Wikipedia",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_Red_Gum_Bolin_Bolin_Billabong.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/eucalyptus_camaldulensis/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-151019-2682-Eucalyptus_camaldulensis-leaves-Pukalani-Maui_(26189905362).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/eucalyptus_camaldulensis/leaf_2.webp",
+      "author": "JonRichfield",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_camaldulensis_isobilateral_leaves_IMG_1997c.jpg",
+      "width": 900,
+      "height": 496
+    },
+    {
+      "kind": "bark",
+      "asset": "images/eucalyptus_camaldulensis/bark_1.webp",
+      "author": "Juan Carlos Fonseca Mata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_camaldulensis_bark_1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/eucalyptus_camaldulensis/fruit_1.webp",
+      "author": "John Tann from Sydney, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_Red_Gum_capsules_(15734317560).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "flower",
+      "asset": "images/eucalyptus_camaldulensis/flower_1.webp",
+      "author": "Thomas N",
+      "license": "CC BY 2.5 AU",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/au/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_camaldulensis_flowers.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

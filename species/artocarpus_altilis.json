@@ -1,0 +1,93 @@
+{
+  "id": "artocarpus_altilis",
+  "category": "tree",
+  "scientificName": "Artocarpus altilis",
+  "family": "Moraceae",
+  "wikidata": "Q14677",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia",
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Chlebovník obecný",
+    "en": "Breadfruit"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/artocarpus_altilis/tree_1.webp",
+      "author": "Michermann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breadfruit_tree_in_Palmira_Valle_del_Cauca_Colombia.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/artocarpus_altilis/tree_2.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_031209-0043_Artocarpus_altilis.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/artocarpus_altilis/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-130316-2537-Artocarpus_altilis-leaves-Huelo-Maui_(25207536705).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/artocarpus_altilis/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120606-9587-Artocarpus_altilis-fruit_and_leaves-Kahanu_Gardens_Hana-Maui_(24777515809).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/artocarpus_altilis/bark_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-161009-0973-Artocarpus_altilis-trunk_bark-Ohialani_Haiku-Maui_(30421111014).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/artocarpus_altilis/fruit_1.webp",
+      "author": "കാക്കര",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breadfruit_-_%E0%B4%95%E0%B4%9F%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95_04.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/artocarpus_altilis/flower_1.webp",
+      "author": "阿橋 HQ",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%BA%B5%E5%8C%85%E6%A8%B9_Artocarpus_altilis_-%E9%A6%99%E6%B8%AF%E8%BF%AA%E6%AC%A3%E6%B9%96_Inspiration_Lake,_Hong_Kong-_(9222679304).jpg",
+      "width": 900,
+      "height": 674
+    }
+  ]
+}

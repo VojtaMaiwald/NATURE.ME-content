@@ -1,0 +1,94 @@
+{
+  "id": "schinus_molle",
+  "category": "tree",
+  "scientificName": "Schinus molle",
+  "family": "Anacardiaceae",
+  "wikidata": "Q855896",
+  "leafType": "broadleaf",
+  "regions": [
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Pepřovec peruánský",
+    "en": "Peruvian pepper tree"
+  },
+  "altNames": {
+    "cs": [
+      "Pepřovec obecný"
+    ],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/schinus_molle/tree_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120403-4065-Schinus_molle-habit_and_high_clouds-Kula-Maui_(24842687650).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/schinus_molle/tree_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090520-8167-Schinus_molle-large_tree_by_drive-Keokea-Maui_(24329070693).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/schinus_molle/leaf_1.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070313-5613_Schinus_molle.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/schinus_molle/leaf_2.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_071024-0290_Schinus_molle.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/schinus_molle/bark_1.webp",
+      "author": "Calbookaddict",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schinus_molle-tree_bark-San_Juan_Bautista.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/schinus_molle/fruit_1.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schinus_molle_20D_0019.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/schinus_molle/flower_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schinus_molle_Schinus_peruwia%C5%84ski_2024-01-18_Malaga_06.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "nothofagus_antarctica",
+  "category": "tree",
+  "scientificName": "Nothofagus antarctica",
+  "family": "Nothofagaceae",
+  "wikidata": "Q571422",
+  "leafType": "broadleaf",
+  "regions": [
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Pabuk jižní",
+    "en": "Antarctic beech"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Ñire"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/nothofagus_antarctica/tree_1.webp",
+      "author": "Leonardo Pallotta",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Windswept_tree_-_Ushuaia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/nothofagus_antarctica/tree_2.webp",
+      "author": "André Karwath aka Aka",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_antarctica_(aka).jpg",
+      "width": 672,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/nothofagus_antarctica/tree_3.webp",
+      "season": "autumn",
+      "author": "Sten Porse",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus-antarctica-autumn.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/nothofagus_antarctica/tree_4.webp",
+      "season": "winter",
+      "author": "Wouter Hagens",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_antarctica_A.jpg",
+      "width": 546,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/nothofagus_antarctica/leaf_1.webp",
+      "author": "Meneerke bloem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_antarctica_leaf.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/nothofagus_antarctica/leaf_2.webp",
+      "author": "Wouter Hagens",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_antarctica_E.jpg",
+      "width": 900,
+      "height": 644
+    },
+    {
+      "kind": "bark",
+      "asset": "images/nothofagus_antarctica/bark_1.webp",
+      "author": "NobbiP",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antarktische_Scheinbuche_Nothofagus_antarctica_4012.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/nothofagus_antarctica/flower_1.webp",
+      "author": "Wouter Hagens",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_antarctica_C.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

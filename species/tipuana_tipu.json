@@ -1,0 +1,94 @@
+{
+  "id": "tipuana_tipu",
+  "category": "tree",
+  "scientificName": "Tipuana tipu",
+  "family": "Fabaceae",
+  "wikidata": "Q2716902",
+  "leafType": "broadleaf",
+  "regions": [
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Tipuana bolivijská",
+    "en": "Tipu tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Rosewood"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/tipuana_tipu/tree_1.webp",
+      "author": "Felagund",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tipuana_tipu.jpg",
+      "width": 700,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tipuana_tipu/tree_2.webp",
+      "author": "Prahlad balaji",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tipuana_tipu_by_Prahlad_balaji_1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tipuana_tipu/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090623-1749-Tipuana_tipu-leaves-Hana-Maui_(24340437683).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tipuana_tipu/leaf_2.webp",
+      "author": "Felagund",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tipuana_tipu_fruit_and_foliage.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/tipuana_tipu/bark_1.webp",
+      "author": "Philmarin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T.tipu-bark-1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tipuana_tipu/fruit_1.webp",
+      "author": "Philmarin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T.tipu-fruit-3.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tipuana_tipu/flower_1.webp",
+      "author": "tree-species",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tipuana_tipu_Flowers_1.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

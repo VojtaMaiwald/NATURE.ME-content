@@ -1,0 +1,94 @@
+{
+  "id": "paubrasilia_echinata",
+  "category": "tree",
+  "scientificName": "Paubrasilia echinata",
+  "family": "Fabaceae",
+  "wikidata": "Q42675898",
+  "leafType": "broadleaf",
+  "regions": [
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Sapan ježatý",
+    "en": "Brazilwood"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Pau-brasil"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/paubrasilia_echinata/tree_1.webp",
+      "author": "Mauroguanandi",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paubrasildoceret.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/paubrasilia_echinata/tree_2.webp",
+      "author": "mauroguanandi",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caesalpinia_echinata_Tree_3.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/paubrasilia_echinata/leaf_1.webp",
+      "author": "Eurico Zimbres Zimbres",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caesalpinia_echinata_leaves.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/paubrasilia_echinata/leaf_2.webp",
+      "author": "User:Brandizzi",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaves_of_Brazilwood,_in_Bras%C3%ADlia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/paubrasilia_echinata/bark_1.webp",
+      "author": "Der Kolonist",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caesalpinia-echinata-Rinde.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/paubrasilia_echinata/fruit_1.webp",
+      "author": "mauroguanandi",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caesalpinia_echinata_Fruit_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/paubrasilia_echinata/flower_1.webp",
+      "author": "User:Brandizzi",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_of_Brazilwood,_in_Bras%C3%ADlia_2.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

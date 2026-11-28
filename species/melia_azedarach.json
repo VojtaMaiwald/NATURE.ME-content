@@ -1,0 +1,105 @@
+{
+  "id": "melia_azedarach",
+  "category": "tree",
+  "scientificName": "Melia azedarach",
+  "family": "Meliaceae",
+  "wikidata": "Q162171",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia",
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Zederach hladký",
+    "en": "Chinaberry"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/melia_azedarach/tree_1.webp",
+      "author": "Horacio Cambeiro",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Para%C3%ADso_(%C3%A1rbol).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/melia_azedarach/tree_2.webp",
+      "season": "autumn",
+      "author": "Michel Chauvet",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melia_azedarach_en_automne_Vend%C3%A9mian.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/melia_azedarach/tree_3.webp",
+      "season": "winter",
+      "author": "Kuldeepburjbhalaike",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melia_azedarach_during_winter_season,_Burj_Bhalaike.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/melia_azedarach/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-130708-5629-Melia_azedarach-leaves-Ulupalakua_Ranch-Maui_(24588957154).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/melia_azedarach/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090518-7891-Melia_azedarach-flowers_and_leaves-Omaopio-Maui_(24587757059).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/melia_azedarach/bark_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melia_azedarach_in_Jardin_botanique_de_la_Charme_03.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/melia_azedarach/fruit_1.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Melia_azedarach_-_Bead-tree,_Adana_2016-11-12_01-1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/melia_azedarach/flower_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090518-7888-Melia_azedarach-flowers-Omaopio-Maui_(24955358495).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}
