@@ -1,0 +1,110 @@
+{
+  "id": "acer_campestre",
+  "category": "tree",
+  "scientificName": "Acer campestre",
+  "family": "Sapindaceae",
+  "wikidata": "Q158785",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Javor babyka",
+    "en": "Field maple"
+  },
+  "altNames": {
+    "cs": [
+      "Babyka"
+    ],
+    "en": [
+      "Hedge maple"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/acer_campestre/tree_1.webp",
+      "author": "Willow",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_campestre_006.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_campestre/tree_2.webp",
+      "author": "Basotxerri",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entzia_-_Acer_Campestre_02.jpg",
+      "width": 900,
+      "height": 622
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_campestre/tree_3.webp",
+      "season": "autumn",
+      "author": "Uoaei1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mariazell_St._Sebastian_Nazbauer_Feld-Ahorn_01.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_campestre/tree_4.webp",
+      "season": "winter",
+      "author": "Basotxerri",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Entzia_-_Acer_Campestre_03.jpg",
+      "width": 900,
+      "height": 673
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_campestre/leaf_1.webp",
+      "author": "David Perez",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_campestre_03_by-dpc.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_campestre/leaf_2.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_campestre_leaves_01_by_Line1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/acer_campestre/bark_1.webp",
+      "author": "Spiritia",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_campestre_bark_2.jpg",
+      "width": 508,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/acer_campestre/fruit_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_campestre_01.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

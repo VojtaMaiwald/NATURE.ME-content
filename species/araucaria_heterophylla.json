@@ -1,0 +1,92 @@
+{
+  "id": "araucaria_heterophylla",
+  "category": "tree",
+  "scientificName": "Araucaria heterophylla",
+  "family": "Araucariaceae",
+  "wikidata": "Q161070",
+  "leafType": "conifer",
+  "regions": [
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Blahočet ztepilý",
+    "en": "Norfolk Island pine"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_heterophylla/tree_1.webp",
+      "author": "Flowizm",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_(39515516300).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_heterophylla/tree_2.webp",
+      "author": "bertknot from scarborough, australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_heterophylla_Norfolk_Island_0.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_heterophylla/leaf_1.webp",
+      "author": "John Rusk from Berkeley, CA, United States of America",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S20140521-0034%E2%80%94Araucaria_heterophylla%E2%80%94Berkeley_(14260935643).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_heterophylla/leaf_2.webp",
+      "author": "Kristina D.C. Hoeppner from Wellington, New Zealand",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norfolk_Pine_close-up_(5624262666).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/araucaria_heterophylla/bark_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090417-6094-Araucaria_heterophylla-trunk_and_bark-Hui_Noeau_Baldwin_Ave-Maui_(24952104705).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/araucaria_heterophylla/fruit_1.webp",
+      "author": "阿橋 HQ",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%95%B0%E8%91%89%E5%8D%97%E6%B4%8B%E6%9D%89_Araucaria_heterophylla_-%E7%B4%90%E8%A5%BF%E8%98%AD%E5%A8%81%E9%9D%88%E9%A0%93%E6%A4%8D%E7%89%A9%E5%9C%92_Wellington_Botanic_Garden,_New_Zealand-_(32654338018).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/araucaria_heterophylla/fruit_2.webp",
+      "author": "alexbarnard",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norfolk_Island_Araucaria_cone_on_Norfolk_Island.jpg",
+      "width": 823,
+      "height": 900
+    }
+  ]
+}

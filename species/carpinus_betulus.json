@@ -1,0 +1,107 @@
+{
+  "id": "carpinus_betulus",
+  "category": "tree",
+  "scientificName": "Carpinus betulus",
+  "family": "Betulaceae",
+  "wikidata": "Q158776",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Habr obecný",
+    "en": "European hornbeam"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Common hornbeam"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/carpinus_betulus/tree_1.webp",
+      "author": "Willow",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_-_Hunsr%C3%BCck_001.jpg",
+      "width": 900,
+      "height": 813
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carpinus_betulus/tree_2.webp",
+      "author": "YvoBentele",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012-10-31_ND_Hainbuche_Siddinghausen_NRW.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carpinus_betulus/tree_3.webp",
+      "season": "autumn",
+      "author": "Roland zh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_-_Seefeld_IMG_0061.JPG",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carpinus_betulus/tree_4.webp",
+      "season": "winter",
+      "author": "Lukas Beck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_%22Togo%22_allotment_site_lub_2026-01-03_snow.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/carpinus_betulus/leaf_1.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hainbuche_Carpinus_betulus_Fulda_Juni_2012.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/carpinus_betulus/leaf_2.webp",
+      "author": "The making of this document was supported by Wikimedia Polska",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_leaves_02.05.2011_p.jpg",
+      "width": 900,
+      "height": 490
+    },
+    {
+      "kind": "bark",
+      "asset": "images/carpinus_betulus/bark_1.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_trunk_01_by_Line1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/carpinus_betulus/fruit_1.webp",
+      "author": "DidierFy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_05.2025_(6).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

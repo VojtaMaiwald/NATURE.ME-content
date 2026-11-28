@@ -1,0 +1,112 @@
+{
+  "id": "prunus_avium",
+  "category": "tree",
+  "scientificName": "Prunus avium",
+  "family": "Rosaceae",
+  "wikidata": "Q165137",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Třešeň ptačí",
+    "en": "Wild cherry"
+  },
+  "altNames": {
+    "cs": [
+      "Třešeň"
+    ],
+    "en": [
+      "Sweet cherry",
+      "Gean"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/prunus_avium/tree_1.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%C3%B6ls_am_Schlern_Kirschbaum_St._Konstantin.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_avium/tree_2.webp",
+      "season": "spring",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherry_trees_-_Sasbach_05.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_avium/tree_3.webp",
+      "season": "winter",
+      "author": "Thayne Tuason",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Late_winter_cherry_orchard_in_East_Wenatchee_Washington.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_avium/leaf_1.webp",
+      "author": "Rosser1954",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_Cherry_leaf.JPG",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_avium/leaf_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_avium_in_Eastwoodhill_Arboretum_(2).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_avium/leaf_3.webp",
+      "season": "autumn",
+      "author": "Uoaei1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_avium_Herbstlaub_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/prunus_avium/bark_1.webp",
+      "author": "Sciencia58",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_avium_-_Kirschbaum_Rinde.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/prunus_avium/fruit_1.webp",
+      "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A3os_Walk_08_(18233517831).jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

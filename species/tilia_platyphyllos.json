@@ -1,0 +1,108 @@
+{
+  "id": "tilia_platyphyllos",
+  "category": "tree",
+  "scientificName": "Tilia platyphyllos",
+  "family": "Malvaceae",
+  "wikidata": "Q156831",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Lípa velkolistá",
+    "en": "Large-leaved lime"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Large-leaved linden",
+      "Broad-leaved lime"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/tilia_platyphyllos/tree_1.webp",
+      "author": "Isiwal",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NDO%C3%96_143_Gsanglinde_Viechtwang_Scharnstein_05_2015.jpg",
+      "width": 900,
+      "height": 622
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_platyphyllos/tree_2.webp",
+      "season": "autumn",
+      "author": "Johann Jaritz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magdalensberg_St._Thomas_G%C3%B6rtschitztal_Stra%C3%9Fe_Bildstock_unter_Linde_04102019_7253.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_platyphyllos/tree_3.webp",
+      "season": "winter",
+      "author": "ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fe_Linde_bei_Teuchatz_P1320563-PS.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_platyphyllos/leaf_1.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140508Tilia_platyphyllos3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_platyphyllos/leaf_2.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_platyphyllos_leaf.jpg",
+      "width": 900,
+      "height": 701
+    },
+    {
+      "kind": "bark",
+      "asset": "images/tilia_platyphyllos/bark_1.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_platyphyllos_bark.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tilia_platyphyllos/fruit_1.webp",
+      "author": "Zerocool.marko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_platyphyllos_-_Krpunolisna_lipa_(1).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tilia_platyphyllos/flower_1.webp",
+      "author": "Veterrr-W",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B2%D0%B5%D1%82%D1%8B_%D0%BB%D0%B8%D0%BF%D1%8B_%D0%BA%D1%80%D1%83%D0%BF%D0%BD%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%BE%D0%B9.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

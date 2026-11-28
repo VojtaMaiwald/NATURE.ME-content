@@ -1,0 +1,109 @@
+{
+  "id": "aesculus_hippocastanum",
+  "category": "tree",
+  "scientificName": "Aesculus hippocastanum",
+  "family": "Sapindaceae",
+  "wikidata": "Q26899",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Jírovec maďal",
+    "en": "Horse chestnut"
+  },
+  "altNames": {
+    "cs": [
+      "Kaštan",
+      "Koňský kaštan"
+    ],
+    "en": [
+      "Conker tree"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_hippocastanum/tree_1.webp",
+      "author": "Stephan van Helden",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ND_678.N.59_Hofers_Kastanien_in_Wettringen.jpg",
+      "width": 900,
+      "height": 829
+    },
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_hippocastanum/tree_2.webp",
+      "author": "David Howard",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horse_chestnut_tree_on_High_Street,_Longstowe_-_geograph.org.uk_-_8305792.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_hippocastanum/tree_3.webp",
+      "season": "autumn",
+      "author": "Kresten Hartvig Klit",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gammel_Holtegaard_tree.jpg",
+      "width": 900,
+      "height": 730
+    },
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_hippocastanum/tree_4.webp",
+      "season": "winter",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Berliner_Str._29,_Kastanie_auf_Zollhaus-Wiese,_Winter.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/aesculus_hippocastanum/leaf_1.webp",
+      "author": "McZusatz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KastanienBlatt.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/aesculus_hippocastanum/leaf_2.webp",
+      "author": "Utar Sigmal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D1%81%D0%BA%D0%B8_%D0%BA%D0%B5%D1%81%D1%82%D0%B5%D0%BD_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/aesculus_hippocastanum/bark_1.webp",
+      "author": "Adrian Tync",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_bark_Siemianowice.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/aesculus_hippocastanum/fruit_1.webp",
+      "author": "Jan Ainali",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_-_2_fruits.JPG",
+      "width": 900,
+      "height": 603
+    }
+  ]
+}

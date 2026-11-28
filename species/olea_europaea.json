@@ -1,0 +1,105 @@
+{
+  "id": "olea_europaea",
+  "category": "tree",
+  "scientificName": "Olea europaea",
+  "family": "Oleaceae",
+  "wikidata": "Q37083",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Olivovník evropský",
+    "en": "Olive"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/olea_europaea/tree_1.webp",
+      "author": "Michal Klajban",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olive_tree_in_a_herb_garden_in_Polis,_Cyprus.jpg",
+      "width": 900,
+      "height": 785
+    },
+    {
+      "kind": "tree",
+      "asset": "images/olea_europaea/tree_2.webp",
+      "author": "jacilluch",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_rebusco_(15001637513).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/olea_europaea/tree_3.webp",
+      "season": "winter",
+      "author": "Ramadan9044",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B4%D8%AC%D8%B1_%D8%B2%D9%8A%D8%AA%D9%88%D9%86_%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86_%D9%81%D9%8A_%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/olea_europaea/leaf_1.webp",
+      "author": "Rnbc at en.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olive-tree-leaf-0.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/olea_europaea/leaf_2.webp",
+      "author": "Ввласенко",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Olive_1.JPG",
+      "width": 900,
+      "height": 629
+    },
+    {
+      "kind": "bark",
+      "asset": "images/olea_europaea/bark_1.webp",
+      "author": "Joanbanjo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olivera_del_Diluvi,_tronc.jpg",
+      "width": 900,
+      "height": 626
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/olea_europaea/fruit_1.webp",
+      "author": "PROPOLI87",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oliva_di_pianta_di_olivo_frantoio.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/olea_europaea/flower_1.webp",
+      "author": "Nefronus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olea_europaea_flowers_Mattinata.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "cercis_siliquastrum",
+  "category": "tree",
+  "scientificName": "Cercis siliquastrum",
+  "family": "Fabaceae",
+  "wikidata": "Q29488",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Zmarlika Jidášova",
+    "en": "Judas tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/cercis_siliquastrum/tree_1.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_-_Judas_tree_-_Erguvan_01.jpg",
+      "width": 628,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercis_siliquastrum/tree_2.webp",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_in_Golden_Valley_Tree_Park,_May_2022_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercis_siliquastrum/tree_3.webp",
+      "season": "winter",
+      "author": "Zlerman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Har_Adar_Judas_Tree_under_snow.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cercis_siliquastrum/leaf_1.webp",
+      "author": "Claus Ableiter",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliqastrum_Bl%C3%A4tter.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cercis_siliquastrum/leaf_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_Judaszowiec_wschodni_2024-05-26_03.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cercis_siliquastrum/bark_1.webp",
+      "author": "Spiritia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_bark,_Varna_1.jpg",
+      "width": 508,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cercis_siliquastrum/fruit_1.webp",
+      "author": "Homoarborea",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_vruchten.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cercis_siliquastrum/flower_1.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140407Cercis_siliquastrum5.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

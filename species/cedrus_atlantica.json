@@ -1,0 +1,92 @@
+{
+  "id": "cedrus_atlantica",
+  "category": "tree",
+  "scientificName": "Cedrus atlantica",
+  "family": "Pinaceae",
+  "wikidata": "Q623489",
+  "leafType": "conifer",
+  "regions": [
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Cedr atlaský",
+    "en": "Atlas cedar"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_atlantica/tree_1.webp",
+      "author": "Nikos D. Karabelas",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moroccan_Atlantic_cedar.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_atlantica/tree_2.webp",
+      "author": "Original: Badmax54 ; this edit: MPF",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Cedar_(Cedrus_libani_subsp._atlantica),_Djebel_Chelia,_Algeria_1.jpg",
+      "width": 781,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cedrus_atlantica/leaf_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_libani_subsp._atlantica_Cedr_atlaski_2019-08-03_05.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cedrus_atlantica/leaf_2.webp",
+      "author": "Dr Mary Gillham Archive Project",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_cedar_(Cedrus_%3F)_Leaves_%26_cone._Middle_Atlas_(37497613140).jpg",
+      "width": 900,
+      "height": 569
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cedrus_atlantica/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_libani_subsp._atlantica_Cedr_atlaski_2019-08-03_03.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cedrus_atlantica/fruit_1.webp",
+      "author": "GoloNeumeyer",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_atlantica_dehiscing_seed_cone.jpg",
+      "width": 900,
+      "height": 866
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cedrus_atlantica/flower_1.webp",
+      "author": "Meneerke bloem",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_atlantica_male_cones.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

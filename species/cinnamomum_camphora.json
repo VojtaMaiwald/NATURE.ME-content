@@ -1,0 +1,92 @@
+{
+  "id": "cinnamomum_camphora",
+  "category": "tree",
+  "scientificName": "Cinnamomum camphora",
+  "family": "Lauraceae",
+  "wikidata": "Q158722",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Kafrovník lékařský",
+    "en": "Camphor tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/cinnamomum_camphora/tree_1.webp",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamomum_camphora_in_Golden_Valley_Tree_Park,_May_2022_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cinnamomum_camphora/tree_2.webp",
+      "author": "mari",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camphor_Laurel_of_Kamihokita,_Minamikata_Shrine,_Saito_-_Sep_24,_2010.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cinnamomum_camphora/leaf_1.webp",
+      "author": "John Tann from Sydney, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camphor_Laurel_leaf_(5057099352).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cinnamomum_camphora/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-060429-8044-Cinnamomum_camphora-leaves-Auwahi-Maui_(24567034310).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cinnamomum_camphora/bark_1.webp",
+      "author": "Biswarup Ganguly",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trunk_-_Cinnamomum_camphora_-_Santiniketan_2014-06-29_5398.JPG",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cinnamomum_camphora/fruit_1.webp",
+      "author": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamomum_camphora4.jpg",
+      "width": 900,
+      "height": 669
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cinnamomum_camphora/flower_1.webp",
+      "author": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamomum_camphora6.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

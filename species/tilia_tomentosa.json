@@ -1,0 +1,107 @@
+{
+  "id": "tilia_tomentosa",
+  "category": "tree",
+  "scientificName": "Tilia tomentosa",
+  "family": "Malvaceae",
+  "wikidata": "Q161382",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Lípa stříbrná",
+    "en": "Silver lime"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Silver linden"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/tilia_tomentosa/tree_1.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_tomentosa_1JPG.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_tomentosa/tree_2.webp",
+      "author": "Smets, Koen",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opgaande_zilverlinde_bij_het_Blindenhuis_-_391396_-_onroerenderfgoed.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_tomentosa/tree_3.webp",
+      "season": "autumn",
+      "author": "Daderot",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lasdon_Arboretum_-_Tilia_tomentosa_-_IMG_1525.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_tomentosa/tree_4.webp",
+      "season": "winter",
+      "author": "Janusz Krzyżek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_Park_Wad%C3%B3w_ul._Jaskrowa_pomnik_przyrody_Lipa_srebrzysta_Tilia_tomentosa.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_tomentosa/leaf_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%80%D0%B5%D0%B1%D1%80%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0_%D0%BB%D0%B8%D0%BF%D0%B0_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_tomentosa/leaf_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_tomentosa_Lipa_srebrzysta_2024-05-10_03.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/tilia_tomentosa/bark_1.webp",
+      "author": "Spiritia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_Argentea_bark_-_3.jpg",
+      "width": 508,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tilia_tomentosa/flower_1.webp",
+      "author": "Mr. Zabej",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%96%D0%BF%D0%B0_%D1%81%D0%B5%D1%80%D0%B0%D0%B1%D1%80%D1%8B%D1%81%D1%82%D0%B0%D1%8F_Tilia_tomentosa.jpg",
+      "width": 676,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "metrosideros_excelsa",
+  "category": "tree",
+  "scientificName": "Metrosideros excelsa",
+  "family": "Myrtaceae",
+  "wikidata": "Q311747",
+  "leafType": "broadleaf",
+  "regions": [
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Železnec ztepilý",
+    "en": "Pōhutukawa"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "New Zealand Christmas tree"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_excelsa/tree_1.webp",
+      "author": "Ed323 at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PohutukawaCornwallis.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_excelsa/tree_2.webp",
+      "author": "Sergey Ashmarin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metrosidero_tree_-_Ponta_Delgada,_Azores_-_panoramio.jpg",
+      "width": 900,
+      "height": 776
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/metrosideros_excelsa/leaf_1.webp",
+      "author": "Jason Leduc",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foliage_of_P%C5%8Dhutukawa.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/metrosideros_excelsa/leaf_2.webp",
+      "author": "Jason Leduc",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dense_foliage_of_P%C5%8Dhutukawa_(Metrosideros_excelsa).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/metrosideros_excelsa/bark_1.webp",
+      "author": "Kahuroa",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pohutu1213.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/metrosideros_excelsa/fruit_1.webp",
+      "author": "Avenue",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pohutukawa_seeds,_ready_for_release.jpg",
+      "width": 900,
+      "height": 701
+    },
+    {
+      "kind": "flower",
+      "asset": "images/metrosideros_excelsa/flower_1.webp",
+      "author": "Avenue",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pohutukawa_flower,_from_behind.jpg",
+      "width": 900,
+      "height": 689
+    },
+    {
+      "kind": "flower",
+      "asset": "images/metrosideros_excelsa/flower_2.webp",
+      "author": "Kahuroa",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PohutukawaFlowers01.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

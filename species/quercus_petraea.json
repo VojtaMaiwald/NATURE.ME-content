@@ -1,0 +1,109 @@
+{
+  "id": "quercus_petraea",
+  "category": "tree",
+  "scientificName": "Quercus petraea",
+  "family": "Fagaceae",
+  "wikidata": "Q158608",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Dub zimní",
+    "en": "Sessile oak"
+  },
+  "altNames": {
+    "cs": [
+      "Dub drnák"
+    ],
+    "en": [
+      "Durmast oak"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/quercus_petraea/tree_1.webp",
+      "author": "ArthurMcGill",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ND_Traubeneiche,_Baumgartsweg_40,_AC-Sief_(1).JPG",
+      "width": 712,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_petraea/tree_2.webp",
+      "author": "Braveheart",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traubeneiche_N%C3%B6stach_03.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_petraea/tree_3.webp",
+      "season": "winter",
+      "author": "Jim Barton",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Capon_Tree_(geograph_3785828).jpg",
+      "width": 900,
+      "height": 623
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_petraea/leaf_1.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140525Quercus_petraea3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_petraea/leaf_2.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eichenlaub_und_Fr%C3%BCchte_HD.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_petraea/leaf_3.webp",
+      "season": "autumn",
+      "author": "I would appreciate being notified if you use my work outside Wikimedia. More of my work can be found in my personal g...",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praha,_Sm%C3%ADchov,_Skalka,_dubov%C3%A1_ratolest.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/quercus_petraea/bark_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD_%D0%B4%D1%8A%D0%B1_%E2%80%93_%D1%81%D1%82%D1%8A%D0%B1%D0%BB%D0%BE_8.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/quercus_petraea/fruit_1.webp",
+      "author": "Nenko Lazarov",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_petraea_foliage_acorns_Bulgaria.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

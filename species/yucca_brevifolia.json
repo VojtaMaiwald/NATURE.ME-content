@@ -1,0 +1,103 @@
+{
+  "id": "yucca_brevifolia",
+  "category": "tree",
+  "scientificName": "Yucca brevifolia",
+  "family": "Asparagaceae",
+  "wikidata": "Q1378081",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Juka krátkolistá",
+    "en": "Joshua tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/yucca_brevifolia/tree_1.webp",
+      "author": "Jarek Tuszyński",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_NP_-_Joshua_Tree_2.jpg",
+      "width": 582,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/yucca_brevifolia/tree_2.webp",
+      "author": "BLMArizona",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_trees_at_Virgin_River_Canyon_Recreation_Area_(55531767832).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/yucca_brevifolia/tree_3.webp",
+      "season": "winter",
+      "author": "Joshua Tree National Park",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Joshua_tree_in_the_Snow_(51764704882).jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/yucca_brevifolia/leaf_1.webp",
+      "author": "Joshua Tree National Park",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_Joshua_tree_(Yucca_brevifolia)_(14252748393).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/yucca_brevifolia/leaf_2.webp",
+      "author": "Dorian Wallender from Lake Havasu City, Arizona, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NEVADA_(5672779146).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/yucca_brevifolia/bark_1.webp",
+      "author": "Joshua Tree National Park",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_tree_bark_(50714452368).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/yucca_brevifolia/fruit_1.webp",
+      "author": "Stan Shebs",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yucca_brevifolia_20.jpg",
+      "width": 775,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/yucca_brevifolia/flower_1.webp",
+      "author": "Tentaculata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yucca_brevifolia_flower_3.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

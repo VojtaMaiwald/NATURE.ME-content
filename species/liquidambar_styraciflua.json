@@ -1,0 +1,104 @@
+{
+  "id": "liquidambar_styraciflua",
+  "category": "tree",
+  "scientificName": "Liquidambar styraciflua",
+  "family": "Altingiaceae",
+  "wikidata": "Q469652",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Ambroň západní",
+    "en": "American sweetgum"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/liquidambar_styraciflua/tree_1.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_habitus,_VMA,_Belgrade.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/liquidambar_styraciflua/tree_2.webp",
+      "season": "autumn",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_in_Golden_Valley_Tree_Park,_May_2022_03.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/liquidambar_styraciflua/leaf_1.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_6zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/liquidambar_styraciflua/leaf_2.webp",
+      "author": "Salicyna",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_2020-06-23_9628.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/liquidambar_styraciflua/leaf_3.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-11-02_13_07_00_Sweet_Gum_foliage_during_autumn_along_Lower_Ferry_Road_in_Ewing,_New_Jersey.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/liquidambar_styraciflua/bark_1.webp",
+      "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Sweetgum_Liquidambar_styraciflua_Bark_Closeup.JPG",
+      "width": 596,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/liquidambar_styraciflua/fruit_1.webp",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amberboom_(Liquidambar_styraciflua)._Detail._31-03-2020_(d.j.b.).jpg_07.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/liquidambar_styraciflua/flower_1.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_male_and_female_inflorescence_(cropped).jpg",
+      "width": 724,
+      "height": 900
+    }
+  ]
+}

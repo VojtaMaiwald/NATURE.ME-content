@@ -1,0 +1,106 @@
+{
+  "id": "liriodendron_tulipifera",
+  "category": "tree",
+  "scientificName": "Liriodendron tulipifera",
+  "family": "Magnoliaceae",
+  "wikidata": "Q158783",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Liliovník tulipánokvětý",
+    "en": "Tulip tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Tulip poplar"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/liriodendron_tulipifera/tree_1.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liriodendron_tulipifera_(arbre)_-_Laeken.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/liriodendron_tulipifera/tree_2.webp",
+      "season": "autumn",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liriodendron_tulipifera_JPG5a.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/liriodendron_tulipifera/tree_3.webp",
+      "season": "winter",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liriodendron_tulipifera_Tulipanowiec_ameryka%C5%84ski_Grenoble_2023-03-01_03.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/liriodendron_tulipifera/leaf_1.webp",
+      "author": "PumpkinSky",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tulip_Tree_NBG_LR.jpg",
+      "width": 900,
+      "height": 757
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/liriodendron_tulipifera/leaf_2.webp",
+      "author": "EncycloPetey",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaves_Liriodendron.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/liriodendron_tulipifera/bark_1.webp",
+      "author": "Richard Mayer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rinde_Tulpenbaum_5.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/liriodendron_tulipifera/fruit_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tulip_tree_in_GWC_(03790).jpg",
+      "width": 677,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/liriodendron_tulipifera/flower_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-05-25_08_41_19_Tulip_Tree_flower_along_a_walking_path_within_Horsepen_Run_Stream_Valley_Park_in_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

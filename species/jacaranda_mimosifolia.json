@@ -1,0 +1,94 @@
+{
+  "id": "jacaranda_mimosifolia",
+  "category": "tree",
+  "scientificName": "Jacaranda mimosifolia",
+  "family": "Bignoniaceae",
+  "wikidata": "Q838818",
+  "leafType": "broadleaf",
+  "regions": [
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Žakaranda mimózolistá",
+    "en": "Blue jacaranda"
+  },
+  "altNames": {
+    "cs": [
+      "Žakaranda citlivkolistá"
+    ],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/jacaranda_mimosifolia/tree_1.webp",
+      "author": "Kahuroa",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda1212.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/jacaranda_mimosifolia/tree_2.webp",
+      "author": "UnpetitproleX",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tea_garden_at_Nagri_in_the_Kangra_Valley_of_Himachal_Pradesh,_India.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/jacaranda_mimosifolia/leaf_1.webp",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda_mimosifolia_PAN_leafs.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/jacaranda_mimosifolia/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110331-4400-Jacaranda_mimosifolia-leaves-Shibuya_Farm_Kula-Maui_(24962289972).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/jacaranda_mimosifolia/bark_1.webp",
+      "author": "Svnavare",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_jacaranda.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/jacaranda_mimosifolia/fruit_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080417-4122-Jacaranda_mimosifolia-seedpods_and_flower-Makawao-Maui_(24789082832).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/jacaranda_mimosifolia/flower_1.webp",
+      "author": "Anna Anichkova",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda_mimosifolia_5334.jpg",
+      "width": 900,
+      "height": 715
+    }
+  ]
+}

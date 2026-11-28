@@ -1,0 +1,107 @@
+{
+  "id": "fagus_sylvatica",
+  "category": "tree",
+  "scientificName": "Fagus sylvatica",
+  "family": "Fagaceae",
+  "wikidata": "Q146149",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Buk lesní",
+    "en": "European beech"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Common beech"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/fagus_sylvatica/tree_1.webp",
+      "author": "T. Kebert",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_TK_2023-05-06_1.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_sylvatica/tree_2.webp",
+      "author": "Steinbergjohann",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1214_Rotbuche_Ga.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_sylvatica/tree_3.webp",
+      "season": "autumn",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:0_La_Hulpe_-_%C3%89tang_de_la_Longue_Queue_(1).JPG",
+      "width": 653,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_sylvatica/tree_4.webp",
+      "season": "winter",
+      "author": "Cossey25",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_001_beech_tricolor_habit_winter.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fagus_sylvatica/leaf_1.webp",
+      "author": "Abraham",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250630_beech_hedge_Panewniki_Katowice_Fagus_sylvatica_leaves.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fagus_sylvatica/leaf_2.webp",
+      "season": "spring",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bl%C3%A4tter_einer_Buche_Erlenbach.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/fagus_sylvatica/bark_1.webp",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eye-shaped_marking_on_the_trunk_of_an_European_beech_(Fagus_sylvatica),_Calouste_Gulbenkian_Garden,_Lisbon,_Portugal_julesvernex2.jpg",
+      "width": 900,
+      "height": 607
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/fagus_sylvatica/fruit_1.webp",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_5171_Fagus_sylvatica_(fruit)_-_Rotbuche.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

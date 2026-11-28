@@ -1,0 +1,93 @@
+{
+  "id": "vachellia_tortilis",
+  "category": "tree",
+  "scientificName": "Vachellia tortilis",
+  "family": "Fabaceae",
+  "wikidata": "Q14933877",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Akácie zkroucená",
+    "en": "Umbrella thorn acacia"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/vachellia_tortilis/tree_1.webp",
+      "author": "Stolz Gary M, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umbrella_thorn_acacia_or_israeli_babool_tree_plant_acacia_tortillis.jpg",
+      "width": 900,
+      "height": 589
+    },
+    {
+      "kind": "tree",
+      "asset": "images/vachellia_tortilis/tree_2.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_(Vachellia_tortilis),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_98.jpg",
+      "width": 900,
+      "height": 415
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/vachellia_tortilis/leaf_1.webp",
+      "author": "JMK",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_tortilis_subsp_heteracantha,_loof_en_peule,_Wonderboom_NR,_b.jpg",
+      "width": 900,
+      "height": 704
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/vachellia_tortilis/leaf_2.webp",
+      "author": "JMK",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_tortilis_subsp_heteracantha,_loof_en_peule,_Wonderboom_NR,_c.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/vachellia_tortilis/fruit_1.webp",
+      "author": "JMK",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_tortilis_heteracantha,_peule,_Buffelsdrift,_b.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/vachellia_tortilis/fruit_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vachellia_tortilis_vel_Acacia_tortilis_kz01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/vachellia_tortilis/flower_1.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vachellia_tortilis_subsp._heteracantha_1DS-II_2-6083.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,2499 @@
+{
+  "version": 1,
+  "generated": "2026-11-28",
+  "species": [
+    {
+      "id": "quercus_cerris",
+      "category": "tree",
+      "scientificName": "Quercus cerris",
+      "family": "Fagaceae",
+      "wikidata": "Q157277",
+      "leafType": "broadleaf",
+      "regions": [
+        "europe",
+        "asia"
+      ],
+      "commonInCzechia": true,
+      "names": {
+        "cs": "Dub cer",
+        "en": "Turkey oak"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/quercus_cerris/tree_1.webp",
+          "author": "Димитър Найденов / Dimitar Naydenov",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80_2.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/quercus_cerris/tree_2.webp",
+          "season": "autumn",
+          "author": "Димитър Найденов / Dimìtar Nàydenov",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80_16.jpg",
+          "width": 782,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/quercus_cerris/tree_3.webp",
+          "season": "winter",
+          "author": "ITookSomePhotos",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkey_Oak,_Northwood_Park,_Cowes,_Isle_of_Wight.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/quercus_cerris/leaf_1.webp",
+          "author": "Димитър Найденов / Dimìtar Nàydenov",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82%D0%B0.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/quercus_cerris/leaf_2.webp",
+          "author": "Utar Sigmal",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82%D0%B0_9.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "bark",
+          "asset": "images/quercus_cerris/bark_1.webp",
+          "author": "Stefan.lefnaer",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_cerris_sl2.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/quercus_cerris/fruit_1.webp",
+          "author": "Димитър Найденов / Dimìtar Nàydenov",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_cerris_acorn_BG_2.jpg",
+          "width": 900,
+          "height": 667
+        },
+        {
+          "kind": "flower",
+          "asset": "images/quercus_cerris/flower_1.webp",
+          "season": "spring",
+          "author": "Димитър Найденов / Dimìtar Nàydenov",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80_%E2%80%93_%D1%81%D1%8A%D1%86%D0%B2%D0%B5%D1%82%D0%B8%D1%8F_(%D0%BC%D1%8A%D0%B6%D0%BA%D0%B8_%D1%80%D0%B5%D1%81%D0%B8).jpg",
+          "width": 675,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "tilia_tomentosa",
+      "category": "tree",
+      "scientificName": "Tilia tomentosa",
+      "family": "Malvaceae",
+      "wikidata": "Q161382",
+      "leafType": "broadleaf",
+      "regions": [
+        "europe",
+        "asia"
+      ],
+      "commonInCzechia": true,
+      "names": {
+        "cs": "Lípa stříbrná",
+        "en": "Silver lime"
+      },
+      "altNames": {
+        "cs": [],
+        "en": [
+          "Silver linden"
+        ]
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/tilia_tomentosa/tree_1.webp",
+          "author": "Jean-Pol GRANDMONT",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_tomentosa_1JPG.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/tilia_tomentosa/tree_2.webp",
+          "author": "Smets, Koen",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Opgaande_zilverlinde_bij_het_Blindenhuis_-_391396_-_onroerenderfgoed.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/tilia_tomentosa/tree_3.webp",
+          "season": "autumn",
+          "author": "Daderot",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lasdon_Arboretum_-_Tilia_tomentosa_-_IMG_1525.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/tilia_tomentosa/tree_4.webp",
+          "season": "winter",
+          "author": "Janusz Krzyżek",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_Park_Wad%C3%B3w_ul._Jaskrowa_pomnik_przyrody_Lipa_srebrzysta_Tilia_tomentosa.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/tilia_tomentosa/leaf_1.webp",
+          "author": "Димитър Найденов / Dimìtar Nàydenov",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%80%D0%B5%D0%B1%D1%80%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0_%D0%BB%D0%B8%D0%BF%D0%B0_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82_2.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/tilia_tomentosa/leaf_2.webp",
+          "author": "Agnieszka Kwiecień, Nova",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_tomentosa_Lipa_srebrzysta_2024-05-10_03.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "bark",
+          "asset": "images/tilia_tomentosa/bark_1.webp",
+          "author": "Spiritia",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_Argentea_bark_-_3.jpg",
+          "width": 508,
+          "height": 900
+        },
+        {
+          "kind": "flower",
+          "asset": "images/tilia_tomentosa/flower_1.webp",
+          "author": "Mr. Zabej",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%96%D0%BF%D0%B0_%D1%81%D0%B5%D1%80%D0%B0%D0%B1%D1%80%D1%8B%D1%81%D1%82%D0%B0%D1%8F_Tilia_tomentosa.jpg",
+          "width": 676,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "sorbus_aria",
+      "category": "tree",
+      "scientificName": "Sorbus aria",
+      "family": "Rosaceae",
+      "wikidata": "Q157960",
+      "leafType": "broadleaf",
+      "regions": [
+        "europe"
+      ],
+      "commonInCzechia": true,
+      "names": {
+        "cs": "Jeřáb muk",
+        "en": "Common whitebeam"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/sorbus_aria/tree_1.webp",
+          "author": "Oliver Abels ( SBT )",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weilburg_-_Tiergarten_-_Mehlbeere.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/sorbus_aria/tree_2.webp",
+          "author": "Dguendel",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorenzen,_Echter_Mehlbeerbaum.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/sorbus_aria/tree_3.webp",
+          "season": "winter",
+          "author": "Olybrius",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ossen_-_B%C3%A9out_-_20150216_(1).JPG",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/sorbus_aria/leaf_1.webp",
+          "author": "No machine-readable author provided. Kryp assumed (based on copyright claims)",
+          "license": "CC0 1.0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus-aria-goe03.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/sorbus_aria/leaf_2.webp",
+          "season": "autumn",
+          "author": "Hladac",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Sorbus_aria_6.jpg",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "kind": "bark",
+          "asset": "images/sorbus_aria/bark_1.webp",
+          "author": "Hladac",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Sorbus_aria_10.jpg",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/sorbus_aria/fruit_1.webp",
+          "author": "Robert Flogaus-Faust",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_aria_RF.jpg",
+          "width": 900,
+          "height": 721
+        },
+        {
+          "kind": "flower",
+          "asset": "images/sorbus_aria/flower_1.webp",
+          "season": "spring",
+          "author": "Florian Pépellin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleurs_Sorbier_des_Alpes_au_Pas-du-Roc_en_Maurienne_(avril_2026).JPG",
+          "width": 900,
+          "height": 686
+        }
+      ]
+    },
+    {
+      "id": "olea_europaea",
+      "category": "tree",
+      "scientificName": "Olea europaea",
+      "family": "Oleaceae",
+      "wikidata": "Q37083",
+      "leafType": "broadleaf",
+      "regions": [
+        "europe",
+        "asia",
+        "africa"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Olivovník evropský",
+        "en": "Olive"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/olea_europaea/tree_1.webp",
+          "author": "Michal Klajban",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olive_tree_in_a_herb_garden_in_Polis,_Cyprus.jpg",
+          "width": 900,
+          "height": 785
+        },
+        {
+          "kind": "tree",
+          "asset": "images/olea_europaea/tree_2.webp",
+          "author": "jacilluch",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_rebusco_(15001637513).jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "tree",
+          "asset": "images/olea_europaea/tree_3.webp",
+          "season": "winter",
+          "author": "Ramadan9044",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B4%D8%AC%D8%B1_%D8%B2%D9%8A%D8%AA%D9%88%D9%86_%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86_%D9%81%D9%8A_%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1.JPG",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/olea_europaea/leaf_1.webp",
+          "author": "Rnbc at en.wikipedia",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olive-tree-leaf-0.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/olea_europaea/leaf_2.webp",
+          "author": "Ввласенко",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Olive_1.JPG",
+          "width": 900,
+          "height": 629
+        },
+        {
+          "kind": "bark",
+          "asset": "images/olea_europaea/bark_1.webp",
+          "author": "Joanbanjo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olivera_del_Diluvi,_tronc.jpg",
+          "width": 900,
+          "height": 626
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/olea_europaea/fruit_1.webp",
+          "author": "PROPOLI87",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oliva_di_pianta_di_olivo_frantoio.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "flower",
+          "asset": "images/olea_europaea/flower_1.webp",
+          "author": "Nefronus",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olea_europaea_flowers_Mattinata.jpg",
+          "width": 900,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "cercis_siliquastrum",
+      "category": "tree",
+      "scientificName": "Cercis siliquastrum",
+      "family": "Fabaceae",
+      "wikidata": "Q29488",
+      "leafType": "broadleaf",
+      "regions": [
+        "europe",
+        "asia"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Zmarlika Jidášova",
+        "en": "Judas tree"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/cercis_siliquastrum/tree_1.webp",
+          "author": "Zeynel Cebeci",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_-_Judas_tree_-_Erguvan_01.jpg",
+          "width": 628,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/cercis_siliquastrum/tree_2.webp",
+          "author": "Calistemon",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_in_Golden_Valley_Tree_Park,_May_2022_01.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "tree",
+          "asset": "images/cercis_siliquastrum/tree_3.webp",
+          "season": "winter",
+          "author": "Zlerman",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Har_Adar_Judas_Tree_under_snow.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/cercis_siliquastrum/leaf_1.webp",
+          "author": "Claus Ableiter",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliqastrum_Bl%C3%A4tter.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/cercis_siliquastrum/leaf_2.webp",
+          "author": "Agnieszka Kwiecień, Nova",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_Judaszowiec_wschodni_2024-05-26_03.jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "bark",
+          "asset": "images/cercis_siliquastrum/bark_1.webp",
+          "author": "Spiritia",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_bark,_Varna_1.jpg",
+          "width": 508,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/cercis_siliquastrum/fruit_1.webp",
+          "author": "Homoarborea",
+          "license": "CC0 1.0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_vruchten.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "flower",
+          "asset": "images/cercis_siliquastrum/flower_1.webp",
+          "season": "spring",
+          "author": "AnRo0002",
+          "license": "CC0 1.0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140407Cercis_siliquastrum5.jpg",
+          "width": 900,
+          "height": 675
+        }
+      ]
+    },
+    {
+      "id": "acer_rubrum",
+      "category": "tree",
+      "scientificName": "Acer rubrum",
+      "family": "Sapindaceae",
+      "wikidata": "Q161364",
+      "leafType": "broadleaf",
+      "regions": [
+        "north_america"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Javor červený",
+        "en": "Red maple"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/acer_rubrum/tree_1.webp",
+          "season": "autumn",
+          "author": "Famartin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-10-24_16_57_46_Red_Maple_changing_color_in_autumn_at_the_Mountain_View_Golf_Course_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "tree",
+          "asset": "images/acer_rubrum/tree_2.webp",
+          "author": "Arlington National Cemetery",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medal_of_Honor_Trees_at_Arlington_National_Cemetery,_Arlington,_Virginia,_June_18,_2024_-_48.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/acer_rubrum/tree_3.webp",
+          "season": "spring",
+          "author": "Famartin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-03-02_13_43_46_Male_Red_Maple_in_bloom_along_Lees_Corner_Road_(Virginia_State_Secondary_Route_645)_in_Chantilly,_Virginia.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/acer_rubrum/leaf_1.webp",
+          "author": "Katja Schulz from Washington, D. C., USA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maple_(48192894716).jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/acer_rubrum/leaf_2.webp",
+          "author": "Cephas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_rubrum_Tourbi%C3%A8re_Mont_B%C3%A9lair_05.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "bark",
+          "asset": "images/acer_rubrum/bark_1.webp",
+          "author": "Cody Hough",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_rubrum(Bark).JPG",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/acer_rubrum/fruit_1.webp",
+          "author": "Dcrjsr",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_rubrum_seed_keys.jpg",
+          "width": 900,
+          "height": 655
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/acer_rubrum/fruit_2.webp",
+          "author": "Sam Droege from Beltsville, USA",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_maple,_seeds_2013-04-11-15.11.33_ZS_PMax_(8643615043).jpg",
+          "width": 900,
+          "height": 622
+        }
+      ]
+    },
+    {
+      "id": "liriodendron_tulipifera",
+      "category": "tree",
+      "scientificName": "Liriodendron tulipifera",
+      "family": "Magnoliaceae",
+      "wikidata": "Q158783",
+      "leafType": "broadleaf",
+      "regions": [
+        "north_america"
+      ],
+      "commonInCzechia": true,
+      "names": {
+        "cs": "Liliovník tulipánokvětý",
+        "en": "Tulip tree"
+      },
+      "altNames": {
+        "cs": [],
+        "en": [
+          "Tulip poplar"
+        ]
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/liriodendron_tulipifera/tree_1.webp",
+          "author": "Jean-Pol GRANDMONT",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liriodendron_tulipifera_(arbre)_-_Laeken.JPG",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/liriodendron_tulipifera/tree_2.webp",
+          "season": "autumn",
+          "author": "Jean-Pol GRANDMONT",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liriodendron_tulipifera_JPG5a.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/liriodendron_tulipifera/tree_3.webp",
+          "season": "winter",
+          "author": "Agnieszka Kwiecień, Nova",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liriodendron_tulipifera_Tulipanowiec_ameryka%C5%84ski_Grenoble_2023-03-01_03.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/liriodendron_tulipifera/leaf_1.webp",
+          "author": "PumpkinSky",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tulip_Tree_NBG_LR.jpg",
+          "width": 900,
+          "height": 757
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/liriodendron_tulipifera/leaf_2.webp",
+          "author": "EncycloPetey",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaves_Liriodendron.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "bark",
+          "asset": "images/liriodendron_tulipifera/bark_1.webp",
+          "author": "Richard Mayer",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rinde_Tulpenbaum_5.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/liriodendron_tulipifera/fruit_1.webp",
+          "author": "Rhododendrites",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tulip_tree_in_GWC_(03790).jpg",
+          "width": 677,
+          "height": 900
+        },
+        {
+          "kind": "flower",
+          "asset": "images/liriodendron_tulipifera/flower_1.webp",
+          "author": "Famartin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-05-25_08_41_19_Tulip_Tree_flower_along_a_walking_path_within_Horsepen_Run_Stream_Valley_Park_in_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+          "width": 900,
+          "height": 675
+        }
+      ]
+    },
+    {
+      "id": "liquidambar_styraciflua",
+      "category": "tree",
+      "scientificName": "Liquidambar styraciflua",
+      "family": "Altingiaceae",
+      "wikidata": "Q469652",
+      "leafType": "broadleaf",
+      "regions": [
+        "north_america"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Ambroň západní",
+        "en": "American sweetgum"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/liquidambar_styraciflua/tree_1.webp",
+          "author": "Gmihail at Serbian Wikipedia",
+          "license": "CC BY-SA 3.0 RS",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_habitus,_VMA,_Belgrade.jpg",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/liquidambar_styraciflua/tree_2.webp",
+          "season": "autumn",
+          "author": "Calistemon",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_in_Golden_Valley_Tree_Park,_May_2022_03.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/liquidambar_styraciflua/leaf_1.webp",
+          "author": "David J. Stang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_6zz.jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/liquidambar_styraciflua/leaf_2.webp",
+          "author": "Salicyna",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_2020-06-23_9628.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/liquidambar_styraciflua/leaf_3.webp",
+          "season": "autumn",
+          "author": "Famartin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-11-02_13_07_00_Sweet_Gum_foliage_during_autumn_along_Lower_Ferry_Road_in_Ewing,_New_Jersey.JPG",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "bark",
+          "asset": "images/liquidambar_styraciflua/bark_1.webp",
+          "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Sweetgum_Liquidambar_styraciflua_Bark_Closeup.JPG",
+          "width": 596,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/liquidambar_styraciflua/fruit_1.webp",
+          "author": "Dominicus Johannes Bergsma",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amberboom_(Liquidambar_styraciflua)._Detail._31-03-2020_(d.j.b.).jpg_07.jpg",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "kind": "flower",
+          "asset": "images/liquidambar_styraciflua/flower_1.webp",
+          "author": "Gmihail at Serbian Wikipedia",
+          "license": "CC BY-SA 3.0 RS",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_male_and_female_inflorescence_(cropped).jpg",
+          "width": 724,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "yucca_brevifolia",
+      "category": "tree",
+      "scientificName": "Yucca brevifolia",
+      "family": "Asparagaceae",
+      "wikidata": "Q1378081",
+      "leafType": "broadleaf",
+      "regions": [
+        "north_america"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Juka krátkolistá",
+        "en": "Joshua tree"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/yucca_brevifolia/tree_1.webp",
+          "author": "Jarek Tuszyński",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_NP_-_Joshua_Tree_2.jpg",
+          "width": 582,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/yucca_brevifolia/tree_2.webp",
+          "author": "BLMArizona",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_trees_at_Virgin_River_Canyon_Recreation_Area_(55531767832).jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "tree",
+          "asset": "images/yucca_brevifolia/tree_3.webp",
+          "season": "winter",
+          "author": "Joshua Tree National Park",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Joshua_tree_in_the_Snow_(51764704882).jpg",
+          "width": 900,
+          "height": 596
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/yucca_brevifolia/leaf_1.webp",
+          "author": "Joshua Tree National Park",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_Joshua_tree_(Yucca_brevifolia)_(14252748393).jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/yucca_brevifolia/leaf_2.webp",
+          "author": "Dorian Wallender from Lake Havasu City, Arizona, USA",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NEVADA_(5672779146).jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "bark",
+          "asset": "images/yucca_brevifolia/bark_1.webp",
+          "author": "Joshua Tree National Park",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_tree_bark_(50714452368).jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/yucca_brevifolia/fruit_1.webp",
+          "author": "Stan Shebs",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yucca_brevifolia_20.jpg",
+          "width": 775,
+          "height": 900
+        },
+        {
+          "kind": "flower",
+          "asset": "images/yucca_brevifolia/flower_1.webp",
+          "author": "Tentaculata",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yucca_brevifolia_flower_3.jpg",
+          "width": 675,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "washingtonia_filifera",
+      "category": "tree",
+      "scientificName": "Washingtonia filifera",
+      "family": "Arecaceae",
+      "wikidata": "Q158389",
+      "leafType": "broadleaf",
+      "regions": [
+        "north_america"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Washingtonie vláknitá",
+        "en": "California fan palm"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/washingtonia_filifera/tree_1.webp",
+          "author": "Bernard Gagnon",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_fan_palm_01.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/washingtonia_filifera/tree_2.webp",
+          "author": "Robb Hannawacker, while working for Joshua Tree National Park",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_National_Park_-_Cottonwood_Spring_Oasis_-_08.jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/washingtonia_filifera/leaf_1.webp",
+          "author": "Grez",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sun_playing_in_palmtree.JPG",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/washingtonia_filifera/leaf_2.webp",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washingtonia_filifera_kz01.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "bark",
+          "asset": "images/washingtonia_filifera/bark_1.webp",
+          "author": "Ανώνυμος Βικιπαιδιστής",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washingtonia_filifera_trunk_-_%CE%9A%CE%BF%CF%81%CE%BC%CF%8C%CF%82_%CE%9F%CF%85%CE%B1%CF%83%CE%B9%CE%BD%CE%B3%CE%BA%CF%84%CF%8C%CE%BD%CE%B9%CE%B1%CF%82.jpg",
+          "width": 703,
+          "height": 900
+        },
+        {
+          "kind": "flower",
+          "asset": "images/washingtonia_filifera/flower_1.webp",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090707-2379-Washingtonia_filifera-flowers-Camp_Pecusa_Olowalu-Maui_(24851018482).jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "flower",
+          "asset": "images/washingtonia_filifera/flower_2.webp",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090707-2376-Washingtonia_filifera-flowers-Camp_Pecusa_Olowalu-Maui_(24875683561).jpg",
+          "width": 675,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "acer_palmatum",
+      "category": "tree",
+      "scientificName": "Acer palmatum",
+      "family": "Sapindaceae",
+      "wikidata": "Q269224",
+      "leafType": "broadleaf",
+      "regions": [
+        "asia"
+      ],
+      "commonInCzechia": true,
+      "names": {
+        "cs": "Javor dlanitolistý",
+        "en": "Japanese maple"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/acer_palmatum/tree_1.webp",
+          "season": "spring",
+          "author": "Famartin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-04-19_12_11_22_Green-leaved_Japanese_Maple_flowering_in_spring_along_Pingree_Avenue_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "tree",
+          "asset": "images/acer_palmatum/tree_2.webp",
+          "season": "autumn",
+          "author": "Famartin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-10-30_10_01_57_Red-leafed_Japanese_Maple_during_autumn_leaf_coloration_along_Dunmore_Avenue_in_Ewing,_New_Jersey.JPG",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "tree",
+          "asset": "images/acer_palmatum/tree_3.webp",
+          "season": "winter",
+          "author": "EgorovaSvetlana",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_Palmatum_Japanese_Maple_Tree_Winter_Newton_Massachusetts.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/acer_palmatum/leaf_1.webp",
+          "author": "Krzysztof Golik",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_palmatum_subsp._amoenum_in_Hackfalls_Arboretum_(2).jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/acer_palmatum/leaf_2.webp",
+          "author": "Thetreeshopau",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Maple_plant.jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "bark",
+          "asset": "images/acer_palmatum/bark_1.webp",
+          "author": "Baummapper",
+          "license": "CC BY-SA 3.0 DE",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bergpark_Wilhelmsh%C3%B6he_-_Baum_70_2020-11-23_b.JPG",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/acer_palmatum/fruit_1.webp",
+          "author": "H. Zell",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_palmatum_003.JPG",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "flower",
+          "asset": "images/acer_palmatum/flower_1.webp",
+          "season": "spring",
+          "author": "Dominicus Johannes Bergsma",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanse_esdoorn_(Acer_palmatum)_03-04-2023_(d.j.b.).jpg",
+          "width": 900,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "ficus_religiosa",
+      "category": "tree",
+      "scientificName": "Ficus religiosa",
+      "family": "Moraceae",
+      "wikidata": "Q3071706",
+      "leafType": "broadleaf",
+      "regions": [
+        "asia"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Fíkovník posvátný",
+        "en": "Sacred fig"
+      },
+      "altNames": {
+        "cs": [],
+        "en": [
+          "Bodhi tree"
+        ]
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/ficus_religiosa/tree_1.webp",
+          "author": "Sntshkumar750",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pipal_Tree_near_Vidyapati_Dih,_Banauli.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "tree",
+          "asset": "images/ficus_religiosa/tree_2.webp",
+          "author": "Basile Morin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Four_dogs_running_at_golden_hour_in_the_countryside_of_Don_Det_Laos.jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/ficus_religiosa/leaf_1.webp",
+          "author": "Hari gurung77",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_leaf_of_pipal.jpg",
+          "width": 598,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/ficus_religiosa/leaf_2.webp",
+          "author": "Biswarup Ganguly",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_religiosa_Leaf_-_Kolkata_2011-10-20_5913.JPG",
+          "width": 900,
+          "height": 598
+        },
+        {
+          "kind": "bark",
+          "asset": "images/ficus_religiosa/bark_1.webp",
+          "author": "Kritzolina",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heritage_tree_near_lake_Sukhna_04.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/ficus_religiosa/fruit_1.webp",
+          "author": "Filo gèn'",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_religiosa_-_Fruits.jpg",
+          "width": 761,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/ficus_religiosa/fruit_2.webp",
+          "author": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A1_v%C3%A0_qu%E1%BA%A3_b%E1%BB%93_%C4%91%E1%BB%81.jpg",
+          "width": 900,
+          "height": 675
+        }
+      ]
+    },
+    {
+      "id": "cinnamomum_camphora",
+      "category": "tree",
+      "scientificName": "Cinnamomum camphora",
+      "family": "Lauraceae",
+      "wikidata": "Q158722",
+      "leafType": "broadleaf",
+      "regions": [
+        "asia"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Kafrovník lékařský",
+        "en": "Camphor tree"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/cinnamomum_camphora/tree_1.webp",
+          "author": "Calistemon",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamomum_camphora_in_Golden_Valley_Tree_Park,_May_2022_02.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "tree",
+          "asset": "images/cinnamomum_camphora/tree_2.webp",
+          "author": "mari",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camphor_Laurel_of_Kamihokita,_Minamikata_Shrine,_Saito_-_Sep_24,_2010.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/cinnamomum_camphora/leaf_1.webp",
+          "author": "John Tann from Sydney, Australia",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camphor_Laurel_leaf_(5057099352).jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/cinnamomum_camphora/leaf_2.webp",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-060429-8044-Cinnamomum_camphora-leaves-Auwahi-Maui_(24567034310).jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "bark",
+          "asset": "images/cinnamomum_camphora/bark_1.webp",
+          "author": "Biswarup Ganguly",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trunk_-_Cinnamomum_camphora_-_Santiniketan_2014-06-29_5398.JPG",
+          "width": 598,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/cinnamomum_camphora/fruit_1.webp",
+          "author": "KENPEI",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamomum_camphora4.jpg",
+          "width": 900,
+          "height": 669
+        },
+        {
+          "kind": "flower",
+          "asset": "images/cinnamomum_camphora/flower_1.webp",
+          "author": "KENPEI",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamomum_camphora6.jpg",
+          "width": 900,
+          "height": 675
+        }
+      ]
+    },
+    {
+      "id": "adansonia_digitata",
+      "category": "tree",
+      "scientificName": "Adansonia digitata",
+      "family": "Malvaceae",
+      "wikidata": "Q158742",
+      "leafType": "broadleaf",
+      "regions": [
+        "africa"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Baobab prstnatý",
+        "en": "African baobab"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/adansonia_digitata/tree_1.webp",
+          "author": "Ferdinand Reus from Arnhem, Holland",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baobab_and_elephant,_Tanzania.jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "tree",
+          "asset": "images/adansonia_digitata/tree_2.webp",
+          "author": "Hans Hillewaert",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adansonia_digitata.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/adansonia_digitata/leaf_1.webp",
+          "author": "SAplants",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adansonia_digitata_1DS-II_2574.jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/adansonia_digitata/leaf_2.webp",
+          "author": "SAplants",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adansonia_digitata_1DS-II_4295.jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "bark",
+          "asset": "images/adansonia_digitata/bark_1.webp",
+          "author": "Antony Trivet",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMAGES-612.jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/adansonia_digitata/fruit_1.webp",
+          "author": "Timothy A",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_Baobab_Fumba_Zanzibar_Nov26_A7CR_18036.jpg",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "kind": "flower",
+          "asset": "images/adansonia_digitata/flower_1.webp",
+          "author": "Bernard DUPONT from FRANCE",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baobab_(Adansonia_digitata)_flower_(32875100870).jpg",
+          "width": 900,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "vachellia_tortilis",
+      "category": "tree",
+      "scientificName": "Vachellia tortilis",
+      "family": "Fabaceae",
+      "wikidata": "Q14933877",
+      "leafType": "broadleaf",
+      "regions": [
+        "asia",
+        "africa"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Akácie zkroucená",
+        "en": "Umbrella thorn acacia"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/vachellia_tortilis/tree_1.webp",
+          "author": "Stolz Gary M, U.S. Fish and Wildlife Service",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umbrella_thorn_acacia_or_israeli_babool_tree_plant_acacia_tortillis.jpg",
+          "width": 900,
+          "height": 589
+        },
+        {
+          "kind": "tree",
+          "asset": "images/vachellia_tortilis/tree_2.webp",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_(Vachellia_tortilis),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_98.jpg",
+          "width": 900,
+          "height": 415
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/vachellia_tortilis/leaf_1.webp",
+          "author": "JMK",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_tortilis_subsp_heteracantha,_loof_en_peule,_Wonderboom_NR,_b.jpg",
+          "width": 900,
+          "height": 704
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/vachellia_tortilis/leaf_2.webp",
+          "author": "JMK",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_tortilis_subsp_heteracantha,_loof_en_peule,_Wonderboom_NR,_c.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/vachellia_tortilis/fruit_1.webp",
+          "author": "JMK",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_tortilis_heteracantha,_peule,_Buffelsdrift,_b.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/vachellia_tortilis/fruit_2.webp",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vachellia_tortilis_vel_Acacia_tortilis_kz01.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "flower",
+          "asset": "images/vachellia_tortilis/flower_1.webp",
+          "author": "SAplants",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vachellia_tortilis_subsp._heteracantha_1DS-II_2-6083.jpg",
+          "width": 900,
+          "height": 600
+        }
+      ]
+    },
+    {
+      "id": "dracaena_draco",
+      "category": "tree",
+      "scientificName": "Dracaena draco",
+      "family": "Asparagaceae",
+      "wikidata": "Q157952",
+      "leafType": "broadleaf",
+      "regions": [
+        "africa"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Dračinec dračí",
+        "en": "Canary Islands dragon tree"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/dracaena_draco/tree_1.webp",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Iglesia,_Puerto_de_la_Cruz,_Tenerife,_Espa%C3%B1a,_2012-12-13,_DD_02.jpg",
+          "width": 632,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/dracaena_draco/tree_2.webp",
+          "author": "Gerda Arendt",
+          "license": "CC0 1.0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:GR_130_Barlovento,_La_Palma,_dragon_tree_against_sea.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/dracaena_draco/leaf_1.webp",
+          "author": "Gerda Arendt",
+          "license": "CC0 1.0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_dragon_tree,_flowers_and_fruits,_Las_Tricias,_La_Palma.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/dracaena_draco/leaf_2.webp",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120403-4179-Dracaena_draco-fruit_and_leaves-Kula-Maui_(24770866819).jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "bark",
+          "asset": "images/dracaena_draco/bark_1.webp",
+          "author": "graph by Mike Peel ( www.mikepeel.net )",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:At_La_Orotava_2023_102.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/dracaena_draco/fruit_1.webp",
+          "author": "Falk2",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:S02_127_kanarischer_Drachenbaum,_Fruchtstand.jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "flower",
+          "asset": "images/dracaena_draco/flower_1.webp",
+          "author": "Philmarin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:D.draco-3.jpg",
+          "width": 675,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "jacaranda_mimosifolia",
+      "category": "tree",
+      "scientificName": "Jacaranda mimosifolia",
+      "family": "Bignoniaceae",
+      "wikidata": "Q838818",
+      "leafType": "broadleaf",
+      "regions": [
+        "south_america"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Žakaranda mimózolistá",
+        "en": "Blue jacaranda"
+      },
+      "altNames": {
+        "cs": [
+          "Žakaranda citlivkolistá"
+        ],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/jacaranda_mimosifolia/tree_1.webp",
+          "author": "Kahuroa",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda1212.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "tree",
+          "asset": "images/jacaranda_mimosifolia/tree_2.webp",
+          "author": "UnpetitproleX",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tea_garden_at_Nagri_in_the_Kangra_Valley_of_Himachal_Pradesh,_India.jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/jacaranda_mimosifolia/leaf_1.webp",
+          "author": "Crusier",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda_mimosifolia_PAN_leafs.JPG",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/jacaranda_mimosifolia/leaf_2.webp",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110331-4400-Jacaranda_mimosifolia-leaves-Shibuya_Farm_Kula-Maui_(24962289972).jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "bark",
+          "asset": "images/jacaranda_mimosifolia/bark_1.webp",
+          "author": "Svnavare",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_jacaranda.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/jacaranda_mimosifolia/fruit_1.webp",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080417-4122-Jacaranda_mimosifolia-seedpods_and_flower-Makawao-Maui_(24789082832).jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "flower",
+          "asset": "images/jacaranda_mimosifolia/flower_1.webp",
+          "author": "Anna Anichkova",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda_mimosifolia_5334.jpg",
+          "width": 900,
+          "height": 715
+        }
+      ]
+    },
+    {
+      "id": "ceiba_speciosa",
+      "category": "tree",
+      "scientificName": "Ceiba speciosa",
+      "family": "Malvaceae",
+      "wikidata": "Q1031120",
+      "leafType": "broadleaf",
+      "regions": [
+        "south_america"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Vlnovec nádherný",
+        "en": "Silk floss tree"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/ceiba_speciosa/tree_1.webp",
+          "author": "Akankshasharma584",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silk_Floss_Tree_in_Campus_of_University_of_Jammu.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/ceiba_speciosa/tree_2.webp",
+          "author": "Calella79",
+          "license": "CC0 1.0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palo_Borracho_tree_in_Argentina.jpg",
+          "width": 900,
+          "height": 678
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/ceiba_speciosa/leaf_1.webp",
+          "author": "Forest & Kim Starr",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_071024-9865_Chorisia_speciosa.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/ceiba_speciosa/leaf_2.webp",
+          "author": "Agnieszka Kwiecień, Nova",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_Puchowiec_wspania%C5%82y_2023-02-24_18.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "bark",
+          "asset": "images/ceiba_speciosa/bark_1.webp",
+          "author": "Krzysztof Golik",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_in_Jardin_botanique_de_la_Charme_02.jpg",
+          "width": 747,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/ceiba_speciosa/fruit_1.webp",
+          "author": "KATHERINE WAGNER-REISS",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chorisia_speciosa%E2%80%94fibrous_material_around_seeds_Photo_by_Katherine_Wagner-Reiss_MD.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/ceiba_speciosa/fruit_2.webp",
+          "author": "Colsu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_(fruit).jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "flower",
+          "asset": "images/ceiba_speciosa/flower_1.webp",
+          "author": "H. Zell",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria_-_02.jpg",
+          "width": 900,
+          "height": 814
+        }
+      ]
+    },
+    {
+      "id": "eucalyptus_globulus",
+      "category": "tree",
+      "scientificName": "Eucalyptus globulus",
+      "family": "Myrtaceae",
+      "wikidata": "Q159528",
+      "leafType": "broadleaf",
+      "regions": [
+        "oceania"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Blahovičník kulatoplodý",
+        "en": "Tasmanian blue gum"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/eucalyptus_globulus/tree_1.webp",
+          "author": "Jakob (TheLoyalOrder)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Gum_tree_in_Havelock_North_Village_Green.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/eucalyptus_globulus/tree_2.webp",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110103-6327-Eucalyptus_globulus-habit-Kula-Maui_(24775685190).jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/eucalyptus_globulus/leaf_1.webp",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-100401-4145-Eucalyptus_globulus-leaves-Polipoli-Maui_(24659234329).jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/eucalyptus_globulus/leaf_2.webp",
+          "author": "Stefan Karpiniec",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_Eucalyptus_globulus_juvenile.jpg",
+          "width": 900,
+          "height": 506
+        },
+        {
+          "kind": "bark",
+          "asset": "images/eucalyptus_globulus/bark_1.webp",
+          "author": "Niranjan Arminius",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:OAK_Shedding_Eucalyptus_Tree_20150924.jpg",
+          "width": 506,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/eucalyptus_globulus/fruit_1.webp",
+          "author": "Tangopaso",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_globulus_(Serres_de_la_Madone)_fruits.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "flower",
+          "asset": "images/eucalyptus_globulus/flower_1.webp",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090317-5078-Eucalyptus_globulus-flower-Haleakala_Ranch_Olinda-Maui_(24318011034).jpg",
+          "width": 900,
+          "height": 675
+        }
+      ]
+    },
+    {
+      "id": "metrosideros_excelsa",
+      "category": "tree",
+      "scientificName": "Metrosideros excelsa",
+      "family": "Myrtaceae",
+      "wikidata": "Q311747",
+      "leafType": "broadleaf",
+      "regions": [
+        "oceania"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Železnec ztepilý",
+        "en": "Pōhutukawa"
+      },
+      "altNames": {
+        "cs": [],
+        "en": [
+          "New Zealand Christmas tree"
+        ]
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/metrosideros_excelsa/tree_1.webp",
+          "author": "Ed323 at English Wikipedia",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:PohutukawaCornwallis.jpg",
+          "width": 900,
+          "height": 603
+        },
+        {
+          "kind": "tree",
+          "asset": "images/metrosideros_excelsa/tree_2.webp",
+          "author": "Sergey Ashmarin",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metrosidero_tree_-_Ponta_Delgada,_Azores_-_panoramio.jpg",
+          "width": 900,
+          "height": 776
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/metrosideros_excelsa/leaf_1.webp",
+          "author": "Jason Leduc",
+          "license": "CC0 1.0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foliage_of_P%C5%8Dhutukawa.jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/metrosideros_excelsa/leaf_2.webp",
+          "author": "Jason Leduc",
+          "license": "CC0 1.0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dense_foliage_of_P%C5%8Dhutukawa_(Metrosideros_excelsa).jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "bark",
+          "asset": "images/metrosideros_excelsa/bark_1.webp",
+          "author": "Kahuroa",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pohutu1213.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/metrosideros_excelsa/fruit_1.webp",
+          "author": "Avenue",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pohutukawa_seeds,_ready_for_release.jpg",
+          "width": 900,
+          "height": 701
+        },
+        {
+          "kind": "flower",
+          "asset": "images/metrosideros_excelsa/flower_1.webp",
+          "author": "Avenue",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pohutukawa_flower,_from_behind.jpg",
+          "width": 900,
+          "height": 689
+        },
+        {
+          "kind": "flower",
+          "asset": "images/metrosideros_excelsa/flower_2.webp",
+          "author": "Kahuroa",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:PohutukawaFlowers01.jpg",
+          "width": 675,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "cedrus_deodara",
+      "category": "tree",
+      "scientificName": "Cedrus deodara",
+      "family": "Pinaceae",
+      "wikidata": "Q146935",
+      "leafType": "conifer",
+      "regions": [
+        "asia"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Cedr himálajský",
+        "en": "Deodar cedar"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/cedrus_deodara/tree_1.webp",
+          "author": "Jorge Cortell",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnificent_solitary_Cedrus_deodara_in_London_(200321111).jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/cedrus_deodara/tree_2.webp",
+          "author": "נור שחף מאיר",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D7%A2%D7%A5_%D7%91%D7%A8%D7%95%D7%A9.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/cedrus_deodara/leaf_1.webp",
+          "author": "Liné1",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_deodara_needles_01_by_Line1.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/cedrus_deodara/leaf_2.webp",
+          "author": "Sanu N",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_deodara_leaves.jpg",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "bark",
+          "asset": "images/cedrus_deodara/bark_1.webp",
+          "author": "David J. Stang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_deodara_7zz.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/cedrus_deodara/fruit_1.webp",
+          "author": "Ebustad",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedar_cones.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/cedrus_deodara/fruit_2.webp",
+          "author": "Roman Köhler",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalaya-Zeder-Zapfen.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "flower",
+          "asset": "images/cedrus_deodara/flower_1.webp",
+          "author": "Tangopaso",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_pollen_cones_(Vaires)_2.jpg",
+          "width": 900,
+          "height": 675
+        }
+      ]
+    },
+    {
+      "id": "metasequoia_glyptostroboides",
+      "category": "tree",
+      "scientificName": "Metasequoia glyptostroboides",
+      "family": "Cupressaceae",
+      "wikidata": "Q156800",
+      "leafType": "conifer",
+      "regions": [
+        "asia"
+      ],
+      "commonInCzechia": true,
+      "names": {
+        "cs": "Metasekvoje čínská",
+        "en": "Dawn redwood"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/metasequoia_glyptostroboides/tree_1.webp",
+          "author": "Beyond My Ken",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawn_redwood,_Isham_Park.jpg",
+          "width": 900,
+          "height": 755
+        },
+        {
+          "kind": "tree",
+          "asset": "images/metasequoia_glyptostroboides/tree_2.webp",
+          "author": "Pekachu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Don-don-don_no_mori_Metasequoia_trees.JPG",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "tree",
+          "asset": "images/metasequoia_glyptostroboides/tree_3.webp",
+          "season": "autumn",
+          "author": "Alpsdake",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metasequoia_glyptostroboides_Autumn_leaf_color.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/metasequoia_glyptostroboides/tree_4.webp",
+          "season": "winter",
+          "author": "Rainer Lippert",
+          "license": "CC0 1.0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Urweltmammutbaum_Gem%C3%BCnden,_2.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/metasequoia_glyptostroboides/leaf_1.webp",
+          "author": "(c)2006 Derek Ramsey ( Ram-Man )",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawn_Redwood_Metasequoia_glyptostroboides_Needles_3264px.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/metasequoia_glyptostroboides/leaf_2.webp",
+          "author": "Lokal_Profil",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metasequoia_glyptostroboides,_RBGE_2010,_2.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "bark",
+          "asset": "images/metasequoia_glyptostroboides/bark_1.webp",
+          "author": "(c)2006 Derek Ramsey ( Ram-Man )",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawn_Redwood_Metasequoia_glyptostroboides_Trunk_2448px.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/metasequoia_glyptostroboides/fruit_1.webp",
+          "author": "Meneerke bloem",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metasequoia_young_female_cones04.jpg",
+          "width": 675,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "cedrus_atlantica",
+      "category": "tree",
+      "scientificName": "Cedrus atlantica",
+      "family": "Pinaceae",
+      "wikidata": "Q623489",
+      "leafType": "conifer",
+      "regions": [
+        "africa"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Cedr atlaský",
+        "en": "Atlas cedar"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/cedrus_atlantica/tree_1.webp",
+          "author": "Nikos D. Karabelas",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moroccan_Atlantic_cedar.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/cedrus_atlantica/tree_2.webp",
+          "author": "Original: Badmax54 ; this edit: MPF",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Cedar_(Cedrus_libani_subsp._atlantica),_Djebel_Chelia,_Algeria_1.jpg",
+          "width": 781,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/cedrus_atlantica/leaf_1.webp",
+          "author": "Agnieszka Kwiecień, Nova",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_libani_subsp._atlantica_Cedr_atlaski_2019-08-03_05.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/cedrus_atlantica/leaf_2.webp",
+          "author": "Dr Mary Gillham Archive Project",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_cedar_(Cedrus_%3F)_Leaves_%26_cone._Middle_Atlas_(37497613140).jpg",
+          "width": 900,
+          "height": 569
+        },
+        {
+          "kind": "bark",
+          "asset": "images/cedrus_atlantica/bark_1.webp",
+          "author": "Agnieszka Kwiecień, Nova",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_libani_subsp._atlantica_Cedr_atlaski_2019-08-03_03.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/cedrus_atlantica/fruit_1.webp",
+          "author": "GoloNeumeyer",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_atlantica_dehiscing_seed_cone.jpg",
+          "width": 900,
+          "height": 866
+        },
+        {
+          "kind": "flower",
+          "asset": "images/cedrus_atlantica/flower_1.webp",
+          "author": "Meneerke bloem",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_atlantica_male_cones.jpg",
+          "width": 675,
+          "height": 900
+        }
+      ]
+    },
+    {
+      "id": "araucaria_araucana",
+      "category": "tree",
+      "scientificName": "Araucaria araucana",
+      "family": "Araucariaceae",
+      "wikidata": "Q158780",
+      "leafType": "conifer",
+      "regions": [
+        "south_america"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Blahočet chilský",
+        "en": "Monkey puzzle"
+      },
+      "altNames": {
+        "cs": [],
+        "en": [
+          "Chilean pine"
+        ]
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/araucaria_araucana/tree_1.webp",
+          "author": "Martyn Gorman",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dingwall,_monkey_puzzle_tree_-_geograph.org.uk_-_1941393.jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/araucaria_araucana/tree_2.webp",
+          "author": "Dangelin5",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana,_Zainuco,_Neuquen,_Argentina.jpg",
+          "width": 900,
+          "height": 603
+        },
+        {
+          "kind": "tree",
+          "asset": "images/araucaria_araucana/tree_3.webp",
+          "season": "winter",
+          "author": "Pointillist at English Wikipedia",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monkey_Puzzle_Tree_in_snow_at_Kew.jpg",
+          "width": 726,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/araucaria_araucana/leaf_1.webp",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_kz16.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/araucaria_araucana/leaf_2.webp",
+          "author": "Crusier",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_foliage.JPG",
+          "width": 900,
+          "height": 600
+        },
+        {
+          "kind": "bark",
+          "asset": "images/araucaria_araucana/bark_1.webp",
+          "author": "Krzysztof Ziarnek, Kenraiz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_kz02.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/araucaria_araucana/fruit_1.webp",
+          "author": "Tangopaso",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_(La_Mer_de_sable)_cone.jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "flower",
+          "asset": "images/araucaria_araucana/flower_1.webp",
+          "author": "Dcoetzee",
+          "license": "CC0 1.0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Araucaria_araucana_cones_at_Hulda_Klager_Lilac_Gardens.jpg",
+          "width": 900,
+          "height": 770
+        }
+      ]
+    },
+    {
+      "id": "araucaria_heterophylla",
+      "category": "tree",
+      "scientificName": "Araucaria heterophylla",
+      "family": "Araucariaceae",
+      "wikidata": "Q161070",
+      "leafType": "conifer",
+      "regions": [
+        "oceania"
+      ],
+      "commonInCzechia": false,
+      "names": {
+        "cs": "Blahočet ztepilý",
+        "en": "Norfolk Island pine"
+      },
+      "altNames": {
+        "cs": [],
+        "en": []
+      },
+      "images": [
+        {
+          "kind": "tree",
+          "asset": "images/araucaria_heterophylla/tree_1.webp",
+          "author": "Flowizm",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_(39515516300).jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "tree",
+          "asset": "images/araucaria_heterophylla/tree_2.webp",
+          "author": "bertknot from scarborough, australia",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_heterophylla_Norfolk_Island_0.jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/araucaria_heterophylla/leaf_1.webp",
+          "author": "John Rusk from Berkeley, CA, United States of America",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:S20140521-0034%E2%80%94Araucaria_heterophylla%E2%80%94Berkeley_(14260935643).jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "leaf",
+          "asset": "images/araucaria_heterophylla/leaf_2.webp",
+          "author": "Kristina D.C. Hoeppner from Wellington, New Zealand",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norfolk_Pine_close-up_(5624262666).jpg",
+          "width": 600,
+          "height": 900
+        },
+        {
+          "kind": "bark",
+          "asset": "images/araucaria_heterophylla/bark_1.webp",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090417-6094-Araucaria_heterophylla-trunk_and_bark-Hui_Noeau_Baldwin_Ave-Maui_(24952104705).jpg",
+          "width": 675,
+          "height": 900
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/araucaria_heterophylla/fruit_1.webp",
+          "author": "阿橋 HQ",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%95%B0%E8%91%89%E5%8D%97%E6%B4%8B%E6%9D%89_Araucaria_heterophylla_-%E7%B4%90%E8%A5%BF%E8%98%AD%E5%A8%81%E9%9D%88%E9%A0%93%E6%A4%8D%E7%89%A9%E5%9C%92_Wellington_Botanic_Garden,_New_Zealand-_(32654338018).jpg",
+          "width": 900,
+          "height": 675
+        },
+        {
+          "kind": "fruit",
+          "asset": "images/araucaria_heterophylla/fruit_2.webp",
+          "author": "alexbarnard",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norfolk_Island_Araucaria_cone_on_Norfolk_Island.jpg",
+          "width": 823,
+          "height": 900
+        }
+      ]
+    }
+  ]
+}

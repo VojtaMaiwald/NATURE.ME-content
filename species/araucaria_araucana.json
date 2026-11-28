@@ -1,0 +1,105 @@
+{
+  "id": "araucaria_araucana",
+  "category": "tree",
+  "scientificName": "Araucaria araucana",
+  "family": "Araucariaceae",
+  "wikidata": "Q158780",
+  "leafType": "conifer",
+  "regions": [
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Blahočet chilský",
+    "en": "Monkey puzzle"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Chilean pine"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_araucana/tree_1.webp",
+      "author": "Martyn Gorman",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dingwall,_monkey_puzzle_tree_-_geograph.org.uk_-_1941393.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_araucana/tree_2.webp",
+      "author": "Dangelin5",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana,_Zainuco,_Neuquen,_Argentina.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_araucana/tree_3.webp",
+      "season": "winter",
+      "author": "Pointillist at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monkey_Puzzle_Tree_in_snow_at_Kew.jpg",
+      "width": 726,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_araucana/leaf_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_kz16.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_araucana/leaf_2.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_foliage.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/araucaria_araucana/bark_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_kz02.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/araucaria_araucana/fruit_1.webp",
+      "author": "Tangopaso",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_(La_Mer_de_sable)_cone.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/araucaria_araucana/flower_1.webp",
+      "author": "Dcoetzee",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Araucaria_araucana_cones_at_Hulda_Klager_Lilac_Gardens.jpg",
+      "width": 900,
+      "height": 770
+    }
+  ]
+}

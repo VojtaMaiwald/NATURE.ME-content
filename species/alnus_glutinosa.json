@@ -1,0 +1,115 @@
+{
+  "id": "alnus_glutinosa",
+  "category": "tree",
+  "scientificName": "Alnus glutinosa",
+  "family": "Betulaceae",
+  "wikidata": "Q156904",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Olše lepkavá",
+    "en": "Black alder"
+  },
+  "altNames": {
+    "cs": [
+      "Olše černá"
+    ],
+    "en": [
+      "Common alder",
+      "European alder"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/alnus_glutinosa/tree_1.webp",
+      "season": "spring",
+      "author": "Willow",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_011.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/alnus_glutinosa/tree_2.webp",
+      "season": "summer",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120904Alnus_glutinosa01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/alnus_glutinosa/tree_3.webp",
+      "season": "winter",
+      "author": "Friedrich Haag",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruppertsberg_Marlachwiesen_001_2021_04_24.jpg",
+      "width": 536,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/alnus_glutinosa/leaf_1.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_211206990.jpg",
+      "width": 678,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/alnus_glutinosa/leaf_2.webp",
+      "author": "Aporia.j",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_2_-_crna_jova.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/alnus_glutinosa/bark_1.webp",
+      "season": "spring",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Neulandweg_bei_Theodor-Schmidt-Str._62,_Schwarz-Erle,_Rinde,_Vorfr%C3%BChling,_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/alnus_glutinosa/fruit_1.webp",
+      "season": "summer",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120904Alnus_glutinosa10.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/alnus_glutinosa/flower_1.webp",
+      "season": "spring",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_kz19.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

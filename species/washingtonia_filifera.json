@@ -1,0 +1,92 @@
+{
+  "id": "washingtonia_filifera",
+  "category": "tree",
+  "scientificName": "Washingtonia filifera",
+  "family": "Arecaceae",
+  "wikidata": "Q158389",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Washingtonie vláknitá",
+    "en": "California fan palm"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/washingtonia_filifera/tree_1.webp",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_fan_palm_01.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/washingtonia_filifera/tree_2.webp",
+      "author": "Robb Hannawacker, while working for Joshua Tree National Park",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_National_Park_-_Cottonwood_Spring_Oasis_-_08.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/washingtonia_filifera/leaf_1.webp",
+      "author": "Grez",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sun_playing_in_palmtree.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/washingtonia_filifera/leaf_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washingtonia_filifera_kz01.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/washingtonia_filifera/bark_1.webp",
+      "author": "Ανώνυμος Βικιπαιδιστής",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washingtonia_filifera_trunk_-_%CE%9A%CE%BF%CF%81%CE%BC%CF%8C%CF%82_%CE%9F%CF%85%CE%B1%CF%83%CE%B9%CE%BD%CE%B3%CE%BA%CF%84%CF%8C%CE%BD%CE%B9%CE%B1%CF%82.jpg",
+      "width": 703,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/washingtonia_filifera/flower_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090707-2379-Washingtonia_filifera-flowers-Camp_Pecusa_Olowalu-Maui_(24851018482).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/washingtonia_filifera/flower_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090707-2376-Washingtonia_filifera-flowers-Camp_Pecusa_Olowalu-Maui_(24875683561).jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

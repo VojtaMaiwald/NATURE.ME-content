@@ -1,0 +1,92 @@
+{
+  "id": "eucalyptus_globulus",
+  "category": "tree",
+  "scientificName": "Eucalyptus globulus",
+  "family": "Myrtaceae",
+  "wikidata": "Q159528",
+  "leafType": "broadleaf",
+  "regions": [
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Blahovičník kulatoplodý",
+    "en": "Tasmanian blue gum"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_globulus/tree_1.webp",
+      "author": "Jakob (TheLoyalOrder)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Gum_tree_in_Havelock_North_Village_Green.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_globulus/tree_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110103-6327-Eucalyptus_globulus-habit-Kula-Maui_(24775685190).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/eucalyptus_globulus/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-100401-4145-Eucalyptus_globulus-leaves-Polipoli-Maui_(24659234329).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/eucalyptus_globulus/leaf_2.webp",
+      "author": "Stefan Karpiniec",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_Eucalyptus_globulus_juvenile.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bark",
+      "asset": "images/eucalyptus_globulus/bark_1.webp",
+      "author": "Niranjan Arminius",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:OAK_Shedding_Eucalyptus_Tree_20150924.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/eucalyptus_globulus/fruit_1.webp",
+      "author": "Tangopaso",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_globulus_(Serres_de_la_Madone)_fruits.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/eucalyptus_globulus/flower_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090317-5078-Eucalyptus_globulus-flower-Haleakala_Ranch_Olinda-Maui_(24318011034).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

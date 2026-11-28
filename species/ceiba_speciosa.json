@@ -1,0 +1,102 @@
+{
+  "id": "ceiba_speciosa",
+  "category": "tree",
+  "scientificName": "Ceiba speciosa",
+  "family": "Malvaceae",
+  "wikidata": "Q1031120",
+  "leafType": "broadleaf",
+  "regions": [
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Vlnovec nádherný",
+    "en": "Silk floss tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ceiba_speciosa/tree_1.webp",
+      "author": "Akankshasharma584",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silk_Floss_Tree_in_Campus_of_University_of_Jammu.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceiba_speciosa/tree_2.webp",
+      "author": "Calella79",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palo_Borracho_tree_in_Argentina.jpg",
+      "width": 900,
+      "height": 678
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceiba_speciosa/leaf_1.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_071024-9865_Chorisia_speciosa.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceiba_speciosa/leaf_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_Puchowiec_wspania%C5%82y_2023-02-24_18.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ceiba_speciosa/bark_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_in_Jardin_botanique_de_la_Charme_02.jpg",
+      "width": 747,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ceiba_speciosa/fruit_1.webp",
+      "author": "KATHERINE WAGNER-REISS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chorisia_speciosa%E2%80%94fibrous_material_around_seeds_Photo_by_Katherine_Wagner-Reiss_MD.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ceiba_speciosa/fruit_2.webp",
+      "author": "Colsu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_(fruit).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ceiba_speciosa/flower_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria_-_02.jpg",
+      "width": 900,
+      "height": 814
+    }
+  ]
+}

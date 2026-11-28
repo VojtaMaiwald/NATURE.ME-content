@@ -1,0 +1,105 @@
+{
+  "id": "sorbus_aria",
+  "category": "tree",
+  "scientificName": "Sorbus aria",
+  "family": "Rosaceae",
+  "wikidata": "Q157960",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Jeřáb muk",
+    "en": "Common whitebeam"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_aria/tree_1.webp",
+      "author": "Oliver Abels ( SBT )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weilburg_-_Tiergarten_-_Mehlbeere.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_aria/tree_2.webp",
+      "author": "Dguendel",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorenzen,_Echter_Mehlbeerbaum.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_aria/tree_3.webp",
+      "season": "winter",
+      "author": "Olybrius",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ossen_-_B%C3%A9out_-_20150216_(1).JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_aria/leaf_1.webp",
+      "author": "No machine-readable author provided. Kryp assumed (based on copyright claims)",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus-aria-goe03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_aria/leaf_2.webp",
+      "season": "autumn",
+      "author": "Hladac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Sorbus_aria_6.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sorbus_aria/bark_1.webp",
+      "author": "Hladac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Sorbus_aria_10.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sorbus_aria/fruit_1.webp",
+      "author": "Robert Flogaus-Faust",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_aria_RF.jpg",
+      "width": 900,
+      "height": 721
+    },
+    {
+      "kind": "flower",
+      "asset": "images/sorbus_aria/flower_1.webp",
+      "season": "spring",
+      "author": "Florian Pépellin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleurs_Sorbier_des_Alpes_au_Pas-du-Roc_en_Maurienne_(avril_2026).JPG",
+      "width": 900,
+      "height": 686
+    }
+  ]
+}

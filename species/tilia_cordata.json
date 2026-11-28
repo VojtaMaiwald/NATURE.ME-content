@@ -1,0 +1,110 @@
+{
+  "id": "tilia_cordata",
+  "category": "tree",
+  "scientificName": "Tilia cordata",
+  "family": "Malvaceae",
+  "wikidata": "Q158746",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Lípa srdčitá",
+    "en": "Small-leaved lime"
+  },
+  "altNames": {
+    "cs": [
+      "Lípa malolistá"
+    ],
+    "en": [
+      "Small-leaved linden",
+      "Littleleaf linden"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/tilia_cordata/tree_1.webp",
+      "author": "Bycro",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucheux,_arbre_des_%C3%A9pousailles_04.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_cordata/tree_2.webp",
+      "author": "ImreKiss",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_cordata,_Lipa2009.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_cordata/tree_3.webp",
+      "season": "autumn",
+      "author": "Yann Forget",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:15_year_old_lime-tree,_Haute-Savoie,_France.jpg",
+      "width": 900,
+      "height": 655
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_cordata/tree_4.webp",
+      "season": "winter",
+      "author": "Zeitblick",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterlinde_grosswilfersdorf.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_cordata/leaf_1.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140418Tilia_cordata.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_cordata/leaf_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130617Tilia_cordata3.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/tilia_cordata/bark_1.webp",
+      "author": "Duke of W4",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterlindengruppe_Friedhof_Trabenreith_Stamm_NDM_HO-074_2015-09.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tilia_cordata/flower_1.webp",
+      "author": "Meneerke bloem",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_cordata_flowers_002.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

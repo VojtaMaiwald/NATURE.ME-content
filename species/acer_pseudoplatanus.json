@@ -1,0 +1,109 @@
+{
+  "id": "acer_pseudoplatanus",
+  "category": "tree",
+  "scientificName": "Acer pseudoplatanus",
+  "family": "Sapindaceae",
+  "wikidata": "Q156944",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Javor klen",
+    "en": "Sycamore maple"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Sycamore"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/acer_pseudoplatanus/tree_1.webp",
+      "season": "summer",
+      "author": "Julian Herzog ( Website )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wasdale_Tree_under_Kirk_Fell_Lake_District_2025_01.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_pseudoplatanus/tree_2.webp",
+      "season": "summer",
+      "author": "Julian Herzog ( Website )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_on_Burnthwaite_Farm_Lake_District_2025_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_pseudoplatanus/tree_3.webp",
+      "season": "winter",
+      "author": "Pmau",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dent_de_Vaulion_et_ferme_de_la_Languetine_-_img_32838.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_pseudoplatanus/leaf_1.webp",
+      "author": "Jutta234",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_-_leaves_-_Palmengarten_Frankfurt.jpg",
+      "width": 900,
+      "height": 891
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_pseudoplatanus/leaf_2.webp",
+      "season": "autumn",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%B2%D0%BE%D1%80_-_%D0%BB%D0%B8%D1%81%D1%82_2.JPG",
+      "width": 900,
+      "height": 766
+    },
+    {
+      "kind": "bark",
+      "asset": "images/acer_pseudoplatanus/bark_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_Acer_pseudoplatanus.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/acer_pseudoplatanus/fruit_1.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juni_2014_Acer_pseudoplatanus_Richen.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acer_pseudoplatanus/flower_1.webp",
+      "author": "Krzysztof Ziarnek",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_infloresc_kz.JPG",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}
