@@ -1,0 +1,107 @@
+{
+  "id": "elaeagnus_angustifolia",
+  "category": "tree",
+  "scientificName": "Elaeagnus angustifolia",
+  "family": "Elaeagnaceae",
+  "wikidata": "Q157969",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Hlošina úzkolistá",
+    "en": "Russian olive"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Oleaster"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/elaeagnus_angustifolia/tree_1.webp",
+      "author": "Le.Loup.Gris",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elaeagnus_angustifolia_(habitus).jpg",
+      "width": 673,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/elaeagnus_angustifolia/tree_2.webp",
+      "author": "Threecharlie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albero_nei_suoi_colori_primaverili_nei_pressi_della_ciclabile_Chiara_Lubich,_Rovigo.jpg",
+      "width": 674,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/elaeagnus_angustifolia/tree_3.webp",
+      "season": "winter",
+      "author": "Iohann",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B6%D0%B8%D0%B4%D0%B0_%D0%B8_%D1%81%D1%85%D0%BE%D0%B4%D1%8F%D1%89%D0%B8%D0%B9_%D1%81%D0%BD%D0%B5%D0%B3_-_panoramio.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/elaeagnus_angustifolia/leaf_1.webp",
+      "author": "Joanna Boisse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Oliwnik_w%C4%85skolistny_7808_8414.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/elaeagnus_angustifolia/leaf_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140706Elaeagnus_angustifolia3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/elaeagnus_angustifolia/bark_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%80%D0%B8%D0%B7%D0%BB%D0%B8%D0%B2%D0%B0_%D0%B2%D1%8A%D1%80%D0%B1%D0%B0_-_%D1%81%D1%82%D0%B2%D0%BE%D0%BB.JPG",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/elaeagnus_angustifolia/fruit_1.webp",
+      "author": "Yuriy Kvach",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oleaster_fruits.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/elaeagnus_angustifolia/flower_1.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140518Elaeagnus_angustifolia4.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

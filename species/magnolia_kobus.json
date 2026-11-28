@@ -1,0 +1,104 @@
+{
+  "id": "magnolia_kobus",
+  "category": "tree",
+  "scientificName": "Magnolia kobus",
+  "family": "Magnoliaceae",
+  "wikidata": "Q942409",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Šácholan japonský",
+    "en": "Kobus magnolia"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_kobus/tree_1.webp",
+      "author": "Bruce Marlin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_kobus_borealis.jpg",
+      "width": 900,
+      "height": 766
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_kobus/tree_2.webp",
+      "author": "Lowdown",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_kobus_named_Zofia_at_Sobieskiego_Street_in_Sanok_(2024).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_kobus/leaf_1.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_kobus_0zz.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_kobus/leaf_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_kobus_1zz.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_kobus/leaf_3.webp",
+      "season": "autumn",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_kobus_kz02.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "bark",
+      "asset": "images/magnolia_kobus/bark_1.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_kobus_7zz.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/magnolia_kobus/fruit_1.webp",
+      "author": "Vojtěch Zavadil",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:3609-Magnolia_kobus-Arb.Brno-9.12.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/magnolia_kobus/flower_1.webp",
+      "season": "spring",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_kobus_var._borealis_kz02.jpg",
+      "width": 900,
+      "height": 643
+    }
+  ]
+}

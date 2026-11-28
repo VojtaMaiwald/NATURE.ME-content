@@ -1,0 +1,104 @@
+{
+  "id": "pterocarya_fraxinifolia",
+  "category": "tree",
+  "scientificName": "Pterocarya fraxinifolia",
+  "family": "Juglandaceae",
+  "wikidata": "Q121749",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Lapina jasanolistá",
+    "en": "Caucasian wingnut"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pterocarya_fraxinifolia/tree_1.webp",
+      "author": "Bärwinkel,Klaus",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hagen_Volmepark_Fl%C3%BCgelnuss_1.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pterocarya_fraxinifolia/tree_2.webp",
+      "author": "Doppelklecks",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flora_Koeln_Pterocarya_fraxinifolia_8733.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pterocarya_fraxinifolia/tree_3.webp",
+      "season": "autumn",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:0_Pterocarya_fraxinifolia_-_La_Hulpe_(1).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pterocarya_fraxinifolia/tree_4.webp",
+      "season": "winter",
+      "author": "Florian Pépellin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noyer_du_Caucase_au_parc_du_Verney_%C3%A0_Chamb%C3%A9ry_(hiver_2025).JPG",
+      "width": 900,
+      "height": 673
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pterocarya_fraxinifolia/leaf_1.webp",
+      "author": "Joanna Boisse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Skrzyd%C5%82orzech_kaukaski_11323_7698.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pterocarya_fraxinifolia/leaf_2.webp",
+      "author": "Dandarmkd",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pterocarya_fraxinifolia_-_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B3%D1%80%D0%B0%D0%B4%D0%B8%D0%BD%D0%B0_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_03.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pterocarya_fraxinifolia/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pterocarya_fraxinifolia_Skrzyd%C5%82orzech_kaukaski_2019-04-06_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pterocarya_fraxinifolia/fruit_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pterocarya_fraxinifolia_Skrzyd%C5%82orzech_kaukaski_2019-07-18_06.jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

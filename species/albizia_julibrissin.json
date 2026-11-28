@@ -1,0 +1,106 @@
+{
+  "id": "albizia_julibrissin",
+  "category": "tree",
+  "scientificName": "Albizia julibrissin",
+  "family": "Fabaceae",
+  "wikidata": "Q750307",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Albízie růžová",
+    "en": "Persian silk tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Mimosa"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/albizia_julibrissin/tree_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-07-20_11_28_52_Mimosa_tree_(Silk_Tree)_along_Lighthouse_Boulevard_near_Elm_Drive_in_Cove_Point,_Maryland.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/albizia_julibrissin/tree_2.webp",
+      "author": "Artemiss.B",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_tree_near_Shiroka_Lake_in_Shkodra_Albania.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/albizia_julibrissin/leaf_1.webp",
+      "author": "Wasp32",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albiz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/albizia_julibrissin/leaf_2.webp",
+      "author": "Wouter Hagens",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zijdebloemboom_A.jpg",
+      "width": 900,
+      "height": 684
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/albizia_julibrissin/leaf_3.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-10-27_16_43_32_Mimosa_leaves_turning_yellow_in_autumn_along_Gloucester_County_Route_555_(Tuckahoe_Road)_near_U.S._Route_322_(Glassboro_Road)_in_Monroe_Township,_Gloucester_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/albizia_julibrissin/bark_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B1%D0%B8%D1%86%D0%B8%D1%8F_-_%D0%BA%D0%BE%D1%80%D0%B0.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/albizia_julibrissin/fruit_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-30_11_54_56_Mimosa_seed_pods_along_Conway_Avenue_in_Ewing,_New_Jersey.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/albizia_julibrissin/flower_1.webp",
+      "season": "summer",
+      "author": "Kjoonlee",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albizia_julibrissin_flower_closeup.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

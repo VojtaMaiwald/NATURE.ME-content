@@ -1,0 +1,92 @@
+{
+  "id": "azadirachta_indica",
+  "category": "tree",
+  "scientificName": "Azadirachta indica",
+  "family": "Meliaceae",
+  "wikidata": "Q170461",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Azadirachta indická",
+    "en": "Neem"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/azadirachta_indica/tree_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120702-7878-Azadirachta_indica-habit-USDA_Plant_Materials_Center-Molokai_(25159843896).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/azadirachta_indica/tree_2.webp",
+      "author": "Sir Amugi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neem_tree_in_Northern_Ghana.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/azadirachta_indica/leaf_1.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azadirachta_indica_-_Neem_at_Tenkasi_2014_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/azadirachta_indica/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120702-7877-Azadirachta_indica-leaves-USDA_Plant_Materials_Center-Molokai_(25159841406).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/azadirachta_indica/bark_1.webp",
+      "author": "Biswarup Ganguly",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azadirachta_indica_-_Trunk_-_Sargachi_-_Murshidabad_2013-03-23_7271.JPG",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/azadirachta_indica/fruit_1.webp",
+      "author": "Jimmy tikhak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neem_seed.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/azadirachta_indica/flower_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090720-3110-Azadirachta_indica-flowers_and_leaves-Waiehu-Maui_(24343409923).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "washingtonia_robusta",
+  "category": "tree",
+  "scientificName": "Washingtonia robusta",
+  "family": "Arecaceae",
+  "wikidata": "Q1096456",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Washingtonie statná",
+    "en": "Mexican fan palm"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/washingtonia_robusta/tree_1.webp",
+      "author": "Javier martin",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washingtonia_robusta_Habitus_2010-10-26_ArboretoParqueElPilarCiudadReal.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/washingtonia_robusta/tree_2.webp",
+      "author": "No machine-readable author provided. Infratec~commonswiki assumed (based on copyright claims)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Monica_Palm_Trees.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/washingtonia_robusta/leaf_1.webp",
+      "author": "Filo gèn'",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washingtonia_robusta_(Arecaceae)_04.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/washingtonia_robusta/leaf_2.webp",
+      "author": "Mmcknight4",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abaxialmidribs.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "bark",
+      "asset": "images/washingtonia_robusta/bark_1.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_010914-0079_Washingtonia_robusta.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/washingtonia_robusta/fruit_1.webp",
+      "author": "John Tann from Sydney, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mexican_fan_palm_fruit_(3374596037).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/washingtonia_robusta/flower_1.webp",
+      "author": "John Tann from Sydney, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mexican_fan_palm_flower_(3140009982).jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

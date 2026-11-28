@@ -1,0 +1,104 @@
+{
+  "id": "magnolia_denudata",
+  "category": "tree",
+  "scientificName": "Magnolia denudata",
+  "family": "Magnoliaceae",
+  "wikidata": "Q794061",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Šácholan obnažený",
+    "en": "Yulan magnolia"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_denudata/tree_1.webp",
+      "author": "Peka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_denudata_trees_row_along_the_creek_in_Higashiyoka_2019_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_denudata/tree_2.webp",
+      "season": "winter",
+      "author": "Magnus Manske",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P1130521_Magnolia_denudata_Lily_Tree_(Magnoliaceae).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_denudata/leaf_1.webp",
+      "author": "Harlock81",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_denudata_-_leaves_-_Orto_e_Museo_Botanico_di_Pisa_-_2024-09-30_17-00-34_005.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_denudata/leaf_2.webp",
+      "author": "Harlock81",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_denudata_-_leaves_-_Orto_e_Museo_Botanico_di_Pisa_-_2024-09-30_17-00-34_003.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_denudata/leaf_3.webp",
+      "season": "autumn",
+      "author": "(c)2007 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yulan_Magnolia_Magnolia_denudata_Fall_Leaves_3008px.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bark",
+      "asset": "images/magnolia_denudata/bark_1.webp",
+      "author": "Harlock81",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_denudata_-_trunk_-_Orto_e_Museo_Botanico_di_Pisa_-_2024-09-30_17-00-34_004.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/magnolia_denudata/fruit_1.webp",
+      "author": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_denudata3.jpg",
+      "width": 669,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/magnolia_denudata/flower_1.webp",
+      "author": "Kritzolina",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolie_im_botanische_Garten_M%C3%BCnchen-Nymphenburg_01.jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

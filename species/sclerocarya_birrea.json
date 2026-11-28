@@ -1,0 +1,103 @@
+{
+  "id": "sclerocarya_birrea",
+  "category": "tree",
+  "scientificName": "Sclerocarya birrea",
+  "family": "Anacardiaceae",
+  "wikidata": "Q675778",
+  "leafType": "broadleaf",
+  "regions": [
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Marola",
+    "en": "Marula"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/sclerocarya_birrea/tree_1.webp",
+      "author": "Rotational",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marula02.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sclerocarya_birrea/tree_2.webp",
+      "author": "JMK",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sclerocarya_birrea,_habitus,_Steenbokpan,_c.jpg",
+      "width": 900,
+      "height": 681
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sclerocarya_birrea/tree_3.webp",
+      "season": "winter",
+      "author": "flowcomm",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kruger_National_Park,_South_Africa_(14800874248).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sclerocarya_birrea/leaf_1.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sclerocarya_birrea_subsp._afra_1DS-II_2682.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sclerocarya_birrea/leaf_2.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marula_(Sclerocarya_birrea)_fruits_and_leaves_(12907256475).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sclerocarya_birrea/bark_1.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sclerocarya_birrea_subsp._afra_1DS-II_1-6855.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sclerocarya_birrea/fruit_1.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sclerocarya_birrea_subsp._afra_50D_5869.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/sclerocarya_birrea/flower_1.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sclerocarya_birrea_subsp._afra_1DS-II_2-4964.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "artocarpus_heterophyllus",
+  "category": "tree",
+  "scientificName": "Artocarpus heterophyllus",
+  "family": "Moraceae",
+  "wikidata": "Q45757",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Chlebovník různolistý",
+    "en": "Jackfruit"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/artocarpus_heterophyllus/tree_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120606-9528-Artocarpus_heterophyllus-fruiting_habit-Kahanu_Gardens_Hana-Maui_(25026782482).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/artocarpus_heterophyllus/tree_2.webp",
+      "author": "維基小霸王",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%8F%8C%E7%89%88%E7%BA%B3%E7%83%AD%E5%B8%A6%E8%8A%B1%E5%8D%89%E5%9B%AD_11.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/artocarpus_heterophyllus/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-121108-0834-Artocarpus_heterophyllus-leaves-Pali_o_Waipio-Maui_(24900799450).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/artocarpus_heterophyllus/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110330-3931-Artocarpus_heterophyllus-leaves-Garden_of_Eden_Keanae-Maui_(24785351140).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/artocarpus_heterophyllus/bark_1.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artocarpus_heterophyllus_14zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/artocarpus_heterophyllus/fruit_1.webp",
+      "author": "This work was made by Tushar Hossain and released under the license(s) stated below. Please feel free to use it for a...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_jackfruit_is_holding_on_to_the_tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/artocarpus_heterophyllus/fruit_2.webp",
+      "author": "Ji-Elle",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jak_fruit-Sri_Lanka_(6).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

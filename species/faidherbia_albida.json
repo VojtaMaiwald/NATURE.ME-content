@@ -1,0 +1,95 @@
+{
+  "id": "faidherbia_albida",
+  "category": "tree",
+  "scientificName": "Faidherbia albida",
+  "family": "Fabaceae",
+  "wikidata": "Q483240",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia",
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Akácie bělavá",
+    "en": "Apple-ring acacia"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Winter thorn"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/faidherbia_albida/tree_1.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faidherbia_albida_2406.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/faidherbia_albida/tree_2.webp",
+      "author": "StoffelLombard",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faidhebia_albida_tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/faidherbia_albida/leaf_1.webp",
+      "author": "Davidbena",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Acacia_foliage.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/faidherbia_albida/leaf_2.webp",
+      "author": "Davidbena",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foliage_of_White_Acacia_(Faidherbia_albida).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/faidherbia_albida/bark_1.webp",
+      "author": "Uncle Bash007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_Gawo_Tree_(Faidherbia_Albida).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/faidherbia_albida/fruit_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_Thorn_(Faidherbia_albida)_pods_(11887672376).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/faidherbia_albida/flower_1.webp",
+      "author": "Roger Culos",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faidherbia_albida_fleur_MHNT.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

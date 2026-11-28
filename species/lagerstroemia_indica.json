@@ -1,0 +1,104 @@
+{
+  "id": "lagerstroemia_indica",
+  "category": "tree",
+  "scientificName": "Lagerstroemia indica",
+  "family": "Lythraceae",
+  "wikidata": "Q1148692",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Pukol okrouhlolistý",
+    "en": "Crape myrtle"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/lagerstroemia_indica/tree_1.webp",
+      "author": "Ildar Sagdejev ( Specious )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008-07-24_Blooming_tree_at_Duke_Gardens.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/lagerstroemia_indica/tree_2.webp",
+      "author": "Arlington National Cemetery",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medal_of_Honor_Trees_at_Arlington_National_Cemetery,_Arlington,_Virginia,_June_18,_2024_-_4.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/lagerstroemia_indica/tree_3.webp",
+      "season": "winter",
+      "author": "Salix",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lagerstroemia_indica-winter.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/lagerstroemia_indica/leaf_1.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_080716-9502_Lagerstroemia_indica.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/lagerstroemia_indica/leaf_2.webp",
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renkyo-ji_Nagoya_Crape_myrtle_ac_(3).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/lagerstroemia_indica/bark_1.webp",
+      "author": "John Robert McPherson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lagerstroemia_indica_bark_Pfingst_Rd_Chermside_P1070982.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/lagerstroemia_indica/fruit_1.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lagerstroemia_indica_capsules.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/lagerstroemia_indica/flower_1.webp",
+      "season": "summer",
+      "author": "Antony-22",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_of_Shirlington_2020e.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

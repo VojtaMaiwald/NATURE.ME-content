@@ -1,0 +1,103 @@
+{
+  "id": "cercis_canadensis",
+  "category": "tree",
+  "scientificName": "Cercis canadensis",
+  "family": "Fabaceae",
+  "wikidata": "Q2452407",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Zmarlika kanadská",
+    "en": "Eastern redbud"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/cercis_canadensis/tree_1.webp",
+      "author": "Taty Sena",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magenta_flowering_tree.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercis_canadensis/tree_2.webp",
+      "author": "Greg Hume",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RedbudOhio02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercis_canadensis/tree_3.webp",
+      "season": "autumn",
+      "author": "Aagnverglaser",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanadischer_Judasbaum_im_Nordamerika-Quartier_des_Forstbotanischen_Gartens_Tharandt.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cercis_canadensis/leaf_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_canadensis_Judaszowiec_kanadyjski_2020-08-05_03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cercis_canadensis/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110609-6192-Cercis_canadensis-leaves-Shibuya_Farm_Kula-Maui_(24978269202).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cercis_canadensis/bark_1.webp",
+      "author": "David Ratledge",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eastern_Redbud_(Cercis_canadensis)_Bark_and_Blooms_-_Knoxville,_Tennessee_-_April_10,_2020.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cercis_canadensis/fruit_1.webp",
+      "author": "JDMcGreg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Redbud_Fruit.jpg",
+      "width": 889,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cercis_canadensis/flower_1.webp",
+      "author": "Ryan Hagerty",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pink_flowers_on_an_eastern_redbud_tree_ceris_canadensis.jpg",
+      "width": 900,
+      "height": 598
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "morus_nigra",
+  "category": "tree",
+  "scientificName": "Morus nigra",
+  "family": "Moraceae",
+  "wikidata": "Q161040",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Morušovník černý",
+    "en": "Black mulberry"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/morus_nigra/tree_1.webp",
+      "author": "malenki",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mulberry_tree_near_Gostivisht_4.jpg",
+      "width": 602,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/morus_nigra/tree_2.webp",
+      "author": "malenki",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mulberry_tree_near_Gostivisht_3.jpg",
+      "width": 900,
+      "height": 602
+    },
+    {
+      "kind": "tree",
+      "asset": "images/morus_nigra/tree_3.webp",
+      "season": "autumn",
+      "author": "Wouter Hagens",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morus_nigra_C.jpg",
+      "width": 900,
+      "height": 706
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/morus_nigra/leaf_1.webp",
+      "author": "Ayda D",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morus_nigra_leaf.jpg",
+      "width": 900,
+      "height": 628
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/morus_nigra/leaf_2.webp",
+      "author": "Ranko at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crni_dud_list.jpg",
+      "width": 721,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/morus_nigra/bark_1.webp",
+      "author": "Marija Gajić",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morus_nigra_(13).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/morus_nigra/fruit_1.webp",
+      "author": "Wouter Hagens",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morus_nigra_fruit.jpg",
+      "width": 900,
+      "height": 745
+    },
+    {
+      "kind": "flower",
+      "asset": "images/morus_nigra/flower_1.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Mulberry_Female_Flowers.jpg",
+      "width": 900,
+      "height": 653
+    }
+  ]
+}

@@ -42,23 +42,12 @@
       "kind": "tree",
       "asset": "images/betula_utilis/tree_3.webp",
       "season": "autumn",
-      "author": "böhringer friedrich",
-      "license": "CC BY-SA 2.5",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bierb%C3%A4nke_Birkenwiese.JPG",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_utilis_-_Quarryhill_Botanical_Garden_-_DSC03366.JPG",
       "width": 600,
       "height": 900
-    },
-    {
-      "kind": "tree",
-      "asset": "images/betula_utilis/tree_4.webp",
-      "season": "winter",
-      "author": "Joe Mabel",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J.A._Witt_Winter_Garden_03_-_northern_Chinese_red_birch_(Betula_albosinensis_var._septentrionalis).jpg",
-      "width": 900,
-      "height": 600
     },
     {
       "kind": "leaf",
@@ -73,10 +62,10 @@
     {
       "kind": "leaf",
       "asset": "images/betula_utilis/leaf_2.webp",
-      "author": "Radomil",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_albosinensis_var_septentrionalis_RB4.JPG",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_jacquemontii_3zz.jpg",
       "width": 900,
       "height": 675
     },
@@ -93,12 +82,12 @@
     {
       "kind": "fruit",
       "asset": "images/betula_utilis/fruit_1.webp",
-      "author": "Sten Porse",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula-albosinensis-fruits.jpg",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_utilis_in_Hackfalls_Arboretum_(3).jpg",
       "width": 900,
-      "height": 601
+      "height": 790
     }
   ]
 }

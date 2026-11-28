@@ -1,0 +1,93 @@
+{
+  "id": "pyrus_calleryana",
+  "category": "tree",
+  "scientificName": "Pyrus calleryana",
+  "family": "Rosaceae",
+  "wikidata": "Q3079266",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Hrušeň Calleryova",
+    "en": "Callery pear"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pyrus_calleryana/tree_1.webp",
+      "author": "Bruce Marlin",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyrus_calleryana.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pyrus_calleryana/tree_2.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-11-02_14_10_25_Bradford_Pear_during_autumn_along_Hunters_Ridge_Drive_in_Hopewell_Township,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pyrus_calleryana/leaf_1.webp",
+      "author": "Alpsdake",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyrus_calleryana_leaf_s3.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pyrus_calleryana/leaf_2.webp",
+      "author": "Alpsdake",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyrus_calleryana_leaf_s5.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pyrus_calleryana/bark_1.webp",
+      "author": "Philmarin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(MAD)_P._calleryana_-bark-3.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pyrus_calleryana/fruit_1.webp",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyrus_calleryana_fruits_s2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pyrus_calleryana/flower_1.webp",
+      "author": "Lothar Spurzem",
+      "license": "CC BY-SA 2.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zierbirne_%3D_Pyrus_calleryana_Chanticleer_(2020-03-22_Sp).JPG",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "paulownia_tomentosa",
+  "category": "tree",
+  "scientificName": "Paulownia tomentosa",
+  "family": "Paulowniaceae",
+  "wikidata": "Q157393",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Pavlovnie plstnatá",
+    "en": "Empress tree"
+  },
+  "altNames": {
+    "cs": [
+      "Paulovnie plstnatá"
+    ],
+    "en": [
+      "Foxglove tree"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/paulownia_tomentosa/tree_1.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulownia_tomentosa_JPG2a.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/paulownia_tomentosa/tree_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-05-04_11_13_28_Royal_Empress_Tree_blooming_along_Town_Center_Drive_in_Middletown_Township,_Bucks_County,_Pennsylvania.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/paulownia_tomentosa/tree_3.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-11-11_11_33_49_Royal_Empress_Tree_in_autumn_along_Town_Center_Drive_in_Middletown_Township,_Bucks_County,_Pennsylvania.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/paulownia_tomentosa/leaf_1.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulownia_tomentosa_JPG2b.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/paulownia_tomentosa/leaf_2.webp",
+      "author": "Chhe",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PaulowniaTomentosaLeaf.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/paulownia_tomentosa/bark_1.webp",
+      "author": "Spiritia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulownia_tomentosa_bark_4.jpg",
+      "width": 508,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/paulownia_tomentosa/fruit_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulownia_tomentosa_Paulownia_puszysta_2018-09-02_04.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/paulownia_tomentosa/flower_1.webp",
+      "author": "Екатерина Борисова",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82._%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%BD%D0%B8%D1%8F_%D0%B2%D0%BE%D0%B9%D0%BB%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_10.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

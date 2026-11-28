@@ -1,0 +1,93 @@
+{
+  "id": "magnolia_soulangeana",
+  "category": "tree",
+  "scientificName": "Magnolia × soulangeana",
+  "family": "Magnoliaceae",
+  "wikidata": "Q731443",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Šácholan Soulangeův",
+    "en": "Saucer magnolia"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_soulangeana/tree_1.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-04-12_13_06_36_A_Saucer_Magnolia_blooming_along_Glen_Stewart_Drive_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_soulangeana/tree_2.webp",
+      "author": "Ben P L",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_at_University_of_Utah_(36686742641).jpg",
+      "width": 900,
+      "height": 656
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_soulangeana/leaf_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_%C3%97_soulangeana_08.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_soulangeana/leaf_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_%C3%97_soulangeana_02.jpg",
+      "width": 900,
+      "height": 566
+    },
+    {
+      "kind": "bark",
+      "asset": "images/magnolia_soulangeana/bark_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_%C3%97_soulangeana_06.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/magnolia_soulangeana/fruit_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_%C3%97_soulangeana_2014-10-12_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/magnolia_soulangeana/flower_1.webp",
+      "author": "Sergei Kazantsev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150330_Magnolie_Sochi.jpg",
+      "width": 900,
+      "height": 735
+    }
+  ]
+}

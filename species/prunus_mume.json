@@ -1,0 +1,82 @@
+{
+  "id": "prunus_mume",
+  "category": "tree",
+  "scientificName": "Prunus mume",
+  "family": "Rosaceae",
+  "wikidata": "Q157763",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Meruňka japonská",
+    "en": "Japanese apricot"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mume/tree_1.webp",
+      "author": "Suicasmo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plum_trees,_Dazaifu_Tenman-g%C5%AB_20170225.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mume/tree_2.webp",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plum_trees_in_Dazaifu_Temman_Shrine.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_mume/leaf_1.webp",
+      "author": "Eric Polk",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mume_single_leaf_-_HLABG.png",
+      "width": 529,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_mume/leaf_2.webp",
+      "author": "SEKIUCHI",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruits_of_Japanese_plum.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/prunus_mume/fruit_1.webp",
+      "author": "Manseok Kim",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mume_fruits_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_mume/flower_1.webp",
+      "author": "Kakidai",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mume.JPG",
+      "width": 674,
+      "height": 900
+    }
+  ]
+}

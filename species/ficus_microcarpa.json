@@ -1,0 +1,85 @@
+{
+  "id": "ficus_microcarpa",
+  "category": "tree",
+  "scientificName": "Ficus microcarpa",
+  "family": "Moraceae",
+  "wikidata": "Q714180",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia",
+    "oceania"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Fíkovník maloplodý",
+    "en": "Chinese banyan"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Indian laurel"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ficus_microcarpa/tree_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_microcarpa_-_La_Gomera_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_microcarpa/tree_2.webp",
+      "author": "Jidanni",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_covering_house.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_microcarpa/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120522-6100-Ficus_microcarpa-leaves-Iao_Tropical_Gardens_of_Maui-Maui_(24775464249).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_microcarpa/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080608-7463-Ficus_microcarpa-leaves_and_fruit-Citrus_grove_Sand_Island-Midway_Atoll_(24889986896).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ficus_microcarpa/bark_1.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_080607-7331_Ficus_microcarpa.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_microcarpa/fruit_1.webp",
+      "author": "MargaretRDonald",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficusmicrocarpa40091720271_94c6305c2c_o.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

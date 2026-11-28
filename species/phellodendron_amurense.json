@@ -1,0 +1,105 @@
+{
+  "id": "phellodendron_amurense",
+  "category": "tree",
+  "scientificName": "Phellodendron amurense",
+  "family": "Rutaceae",
+  "wikidata": "Q481711",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Korkovník amurský",
+    "en": "Amur cork tree"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/phellodendron_amurense/tree_1.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phellodendron_amurense_JPG1a.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/phellodendron_amurense/tree_2.webp",
+      "season": "autumn",
+      "author": "Hladac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Phellodendron_amurense_12.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "tree",
+      "asset": "images/phellodendron_amurense/tree_3.webp",
+      "season": "winter",
+      "author": "禁樹なずな",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amur_Cork_Tree_at_Numanohata_Memorial_Park.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/phellodendron_amurense/leaf_1.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phellodendron_amurense_JRVdH_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/phellodendron_amurense/leaf_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phellodendron_amurense_kz05.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/phellodendron_amurense/bark_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phellodendron_amurense_kz01.jpg",
+      "width": 643,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/phellodendron_amurense/fruit_1.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phellodendron_amurense_JRVdH_07.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/phellodendron_amurense/flower_1.webp",
+      "season": "summer",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phellodendron_amurense_Korkowiec_amurski_2019-05-24_02.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "pistacia_vera",
+  "category": "tree",
+  "scientificName": "Pistacia vera",
+  "family": "Anacardiaceae",
+  "wikidata": "Q36071",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Řečík pistáciový",
+    "en": "Pistachio"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/pistacia_vera/tree_1.webp",
+      "author": "Macro",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antep_Pistachio_Tree.jpg",
+      "width": 753,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pistacia_vera/tree_2.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaleghouchi_pistachio_trees_at_Roney_Farms_(2024)-104A6838.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pistacia_vera/tree_3.webp",
+      "season": "winter",
+      "author": "PAC55",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dormant_Pistachios_in_California.jpg",
+      "width": 900,
+      "height": 523
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pistacia_vera/leaf_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pistacia_vera_in_Jardin_des_Plantes_de_Toulouse_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pistacia_vera/leaf_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pistacia_vera_in_Jardin_des_Plantes_de_Toulouse_03.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pistacia_vera/fruit_1.webp",
+      "author": "Missvain",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pistachios_in_Coalinga_-_September_2023_-_Sarah_Stierch_03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pistacia_vera/flower_1.webp",
+      "season": "spring",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pistacia_vera.jpg",
+      "width": 900,
+      "height": 739
+    }
+  ]
+}

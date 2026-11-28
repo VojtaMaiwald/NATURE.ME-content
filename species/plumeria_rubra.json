@@ -1,0 +1,104 @@
+{
+  "id": "plumeria_rubra",
+  "category": "tree",
+  "scientificName": "Plumeria rubra",
+  "family": "Apocynaceae",
+  "wikidata": "Q1097328",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america",
+    "south_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Plumérie červená",
+    "en": "Frangipani"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/plumeria_rubra/tree_1.webp",
+      "author": "Adityamadhav83",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plumeria_rubra_tree_spotted_at_Tellapur.jpg",
+      "width": 900,
+      "height": 807
+    },
+    {
+      "kind": "tree",
+      "asset": "images/plumeria_rubra/tree_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090618-1192-Plumeria_rubra-pink_flowering_habit-Keanae-Maui_(24939577586).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/plumeria_rubra/tree_3.webp",
+      "season": "winter",
+      "author": "Hoàng Đức Xuyên T59",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evening_of_Rosy_Quarter_YHPV_15-02-2026_E1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/plumeria_rubra/leaf_1.webp",
+      "author": "Aathavan jaffna",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plumeria_rubra_leaves.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/plumeria_rubra/leaf_2.webp",
+      "author": "Petrolchk2012",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_Central_%E9%9B%9E%E8%9B%8B%E8%8A%B1_Plumeria_rubra_green_leaves_June-2012.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/plumeria_rubra/bark_1.webp",
+      "author": "Moonriri",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frangipani_tree_trunk.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/plumeria_rubra/fruit_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-111012-1066-Plumeria_rubra-seedpod-Kahana-Maui_(24488655714).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/plumeria_rubra/flower_1.webp",
+      "author": "Aathavan jaffna",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alari_flower.JPG",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

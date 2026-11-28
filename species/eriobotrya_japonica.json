@@ -1,0 +1,92 @@
+{
+  "id": "eriobotrya_japonica",
+  "category": "tree",
+  "scientificName": "Eriobotrya japonica",
+  "family": "Rosaceae",
+  "wikidata": "Q41505",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Lokvát japonský",
+    "en": "Loquat"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/eriobotrya_japonica/tree_1.webp",
+      "author": "JMK",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eriobotrya_japonica,_habitus,_Wingatepark-buiteklub,_a.jpg",
+      "width": 900,
+      "height": 772
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eriobotrya_japonica/tree_2.webp",
+      "author": "Sdkb",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loquat_tree_at_the_Pomona_College_Organic_Farm.jpg",
+      "width": 900,
+      "height": 678
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/eriobotrya_japonica/leaf_1.webp",
+      "author": "Joanbanjo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulles_de_nesprer_al_parc_municipal,_Soneja.jpg",
+      "width": 900,
+      "height": 704
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/eriobotrya_japonica/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080326-3719-Eriobotrya_japonica-leaf_showing_veins-Olinda_Rd-Maui_(24788379212).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/eriobotrya_japonica/bark_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-230107-0813-Eriobotrya_japonica-bark-Hawea_Pl_Olinda-Maui_(52665078492).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/eriobotrya_japonica/fruit_1.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eriobotrya_japonica_JPG1b.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "flower",
+      "asset": "images/eriobotrya_japonica/flower_1.webp",
+      "author": "SKas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B2%D0%B5%D1%82%D1%83%D1%89%D0%B0%D1%8F_%D0%BC%D1%83%D1%88%D0%BC%D1%83%D0%BB%D0%B0.jpg",
+      "width": 900,
+      "height": 740
+    }
+  ]
+}

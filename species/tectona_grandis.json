@@ -1,0 +1,92 @@
+{
+  "id": "tectona_grandis",
+  "category": "tree",
+  "scientificName": "Tectona grandis",
+  "family": "Lamiaceae",
+  "wikidata": "Q156938",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Teka obrovská",
+    "en": "Teak"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/tectona_grandis/tree_1.webp",
+      "author": "Mhope2010",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Floraison_de_l%27arbre_de_Teck_ou_Tectona_grandis_dans_la_commune_de_Grand_popo_au_sud_du_B%C3%A9nin_01.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tectona_grandis/tree_2.webp",
+      "author": "Nizil Shah",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tectona_grandis_(Teak_tree)_Flowering.jpg",
+      "width": 678,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tectona_grandis/leaf_1.webp",
+      "author": "Artsajith",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teak_leafs.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tectona_grandis/leaf_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110330-3969-Tectona_grandis-leaves-Garden_of_Eden_Keanae-Maui_(25081019215).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/tectona_grandis/bark_1.webp",
+      "author": "PJeganathan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannimara_Teak_in_Parambikulam_Tiger_Reserve_on_13-01-2011_P1120625.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tectona_grandis/fruit_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-010304-0484-Tectona_grandis-cu_fruits-Kihei-Maui_(24531993475).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tectona_grandis/flower_1.webp",
+      "author": "Ajai A",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teak_Tree_Flower.JPG",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

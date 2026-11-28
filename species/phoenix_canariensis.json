@@ -1,0 +1,92 @@
+{
+  "id": "phoenix_canariensis",
+  "category": "tree",
+  "scientificName": "Phoenix canariensis",
+  "family": "Arecaceae",
+  "wikidata": "Q27657",
+  "leafType": "broadleaf",
+  "regions": [
+    "africa"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Datlovník kanárský",
+    "en": "Canary Island date palm"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/phoenix_canariensis/tree_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_canariensis_003.jpg",
+      "width": 900,
+      "height": 604
+    },
+    {
+      "kind": "tree",
+      "asset": "images/phoenix_canariensis/tree_2.webp",
+      "author": "Wilfredor",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_canariensis_-_Rome,_Italy.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/phoenix_canariensis/leaf_1.webp",
+      "author": "Emőke Dénes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arecales_-_Phoenix_canariensis_-_4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/phoenix_canariensis/leaf_2.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruits_of_date_tree.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bark",
+      "asset": "images/phoenix_canariensis/bark_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_canariensis_Daktylowiec_kanaryjski_2024-01-20_Malaga_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/phoenix_canariensis/fruit_1.webp",
+      "author": "Quartl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_canariensis_qtl1.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "flower",
+      "asset": "images/phoenix_canariensis/flower_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_canariensis_002.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

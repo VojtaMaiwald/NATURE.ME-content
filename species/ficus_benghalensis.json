@@ -1,0 +1,94 @@
+{
+  "id": "ficus_benghalensis",
+  "category": "tree",
+  "scientificName": "Ficus benghalensis",
+  "family": "Moraceae",
+  "wikidata": "Q1405636",
+  "leafType": "broadleaf",
+  "regions": [
+    "asia"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Fíkovník banyán",
+    "en": "Banyan"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Indian banyan"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/ficus_benghalensis/tree_1.webp",
+      "author": "Dinesh Valke from Thane, India",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vad_(Gujarati-_%E0%AA%B5%E0%AA%A1)_(4663668420).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_benghalensis/tree_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-200722-7939-Ficus_benghalensis-fruiting_habit_near_empty_during_Covid-Front_St_Lahaina-Maui_(50336409797).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_benghalensis/tree_3.webp",
+      "author": "Kiran Gopi",
+      "license": "CC BY-SA 2.5 IN",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/in/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Banyan_Tree_at_Bangalore.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_benghalensis/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-010420-0099-Ficus_benghalensis-leaves-Kahului-Maui_(23905507883).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_benghalensis/leaf_2.webp",
+      "author": "T. R. Shankar Raman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banyan_leaf_ventral.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ficus_benghalensis/bark_1.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banyan_03_in_Tirtagangga_by_Line1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_benghalensis/fruit_1.webp",
+      "author": "PJeganathan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_benghalensis_Indian_banyan_with_fruits_JEG2976.jpg",
+      "width": 900,
+      "height": 596
+    }
+  ]
+}
