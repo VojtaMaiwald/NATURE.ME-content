@@ -1,0 +1,104 @@
+{
+  "id": "acer_saccharinum",
+  "category": "tree",
+  "scientificName": "Acer saccharinum",
+  "family": "Sapindaceae",
+  "wikidata": "Q158301",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Javor stříbrný",
+    "en": "Silver maple"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/acer_saccharinum/tree_1.webp",
+      "author": "Herman, D.E. et al. 1996. North Dakota tree handbook. USDA NRCS ND State Soil Conservation Committee; NDSU Extension...",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_saccharinum_tree.jpg",
+      "width": 581,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_saccharinum/tree_2.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_saccharinum_habitus_F_of_F_Belgrade.jpg",
+      "width": 772,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_saccharinum/tree_3.webp",
+      "season": "autumn",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Witte_esdoorn_(Acer_saccharinum)._Locatie,_Hortus_(Haren,_Groningen)_01.JPG",
+      "width": 763,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_saccharinum/tree_4.webp",
+      "season": "winter",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150223Acer_saccharinum.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_saccharinum/leaf_1.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_saccharinum_in_Eastwoodhill_Arboretum_(5).jpg",
+      "width": 878,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_saccharinum/leaf_2.webp",
+      "author": "Sten Porse",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer-saccharinum-leaves.JPG",
+      "width": 900,
+      "height": 579
+    },
+    {
+      "kind": "bark",
+      "asset": "images/acer_saccharinum/bark_1.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_saccharinum_bark1.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/acer_saccharinum/fruit_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%80%D0%B5%D0%B1%D1%80%D0%B8%D1%81%D1%82_%D0%BA%D0%BB%D0%B5%D0%BD_-_%D0%BA%D1%80%D0%B8%D0%BB%D0%B0%D1%82%D0%BA%D0%B8.JPG",
+      "width": 900,
+      "height": 900
+    }
+  ]
+}

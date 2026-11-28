@@ -1,0 +1,96 @@
+{
+  "id": "acer_negundo",
+  "category": "tree",
+  "scientificName": "Acer negundo",
+  "family": "Sapindaceae",
+  "wikidata": "Q161166",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Javor jasanolistý",
+    "en": "Box elder"
+  },
+  "altNames": {
+    "cs": [],
+    "en": [
+      "Ash-leaved maple"
+    ]
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/acer_negundo/tree_1.webp",
+      "author": "Nikride",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BB%D0%B5%D0%BD_%D1%8F%D1%81%D0%B5%D0%BD%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D0%B9.jpg",
+      "width": 900,
+      "height": 719
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_negundo/tree_2.webp",
+      "season": "winter",
+      "author": "Юрий Д.К",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Efremov_-_2026-2_-_Winter_day_at_Komsomolskaya_Street22.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_negundo/leaf_1.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20161002Acer_negundo3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_negundo/leaf_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-04-04_15_20_57_New_leaves_in_early_spring_on_a_Box_Elder_along_Horsepen_Run_within_Horsepen_Run_Stream_Valley_Park_in_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_negundo/leaf_3.webp",
+      "season": "autumn",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%AF%D1%81%D0%B5%D0%BD%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%B5%D0%BD_%D1%8F%D0%B2%D0%BE%D1%80_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82%D0%B0_(%D0%B5%D1%81%D0%B5%D0%BD).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bark",
+      "asset": "images/acer_negundo/bark_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%AF%D1%81%D0%B5%D0%BD%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%B5%D0%BD_%D1%8F%D0%B2%D0%BE%D1%80_%E2%80%93_%D0%BA%D0%BE%D1%80%D0%B0.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/acer_negundo/fruit_1.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Negundo_samaras.jpg",
+      "width": 693,
+      "height": 900
+    }
+  ]
+}

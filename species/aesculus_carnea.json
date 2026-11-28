@@ -1,0 +1,92 @@
+{
+  "id": "aesculus_carnea",
+  "category": "tree",
+  "scientificName": "Aesculus × carnea",
+  "family": "Sapindaceae",
+  "wikidata": "Q163779",
+  "leafType": "broadleaf",
+  "regions": [
+    "europe"
+  ],
+  "commonInCzechia": true,
+  "names": {
+    "cs": "Jírovec pleťový",
+    "en": "Red horse chestnut"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_carnea/tree_1.webp",
+      "author": "ITookSomePhotos",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_horse-chestnut,_Cowes,_Isle_of_Wight,_England.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_carnea/tree_2.webp",
+      "author": "Tatiana Markina",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025.05.22_%D0%A0%D0%BE%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BA%D0%B0%D1%88%D1%82%D0%B0%D0%BD_%D0%B2_%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B5_%D0%A6%D0%BD%D0%B0,_%D0%9C%D0%B8%D0%BD%D1%81%D0%BA.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/aesculus_carnea/leaf_1.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_carnea_leaf.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/aesculus_carnea/leaf_2.webp",
+      "author": "Alexander Rahm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleischrote_Rosskastanie_(Sonnenstra%C3%9Fe,_Neuendettelsau)_20250502_131440.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/aesculus_carnea/bark_1.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_carnea_bark.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/aesculus_carnea/fruit_1.webp",
+      "author": "I.Sáček, senior",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_%C3%97_carnea_86.JPG",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "flower",
+      "asset": "images/aesculus_carnea/flower_1.webp",
+      "author": "Rüdiger Wölk This photo was taken by Rüdiger Wölk . Please credit this photo Rüdiger Wölk, Münster . View all photos...",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_carnea_BotGartenMuenster_PurpurKastanie_6685.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

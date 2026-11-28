@@ -1,0 +1,104 @@
+{
+  "id": "platanus_occidentalis",
+  "category": "tree",
+  "scientificName": "Platanus occidentalis",
+  "family": "Platanaceae",
+  "wikidata": "Q157739",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Platan západní",
+    "en": "American sycamore"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/platanus_occidentalis/tree_1.webp",
+      "author": "Bruce Marlin",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sycamore_Platanus_occidentalis.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_occidentalis/tree_2.webp",
+      "author": "USDA Forest Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moon_Tree_at_the_Cradle_of_Forestry_in_Pisgah_National_Forest_(2022).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_occidentalis/tree_3.webp",
+      "season": "autumn",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platanus_occidentalis_in_Golden_Valley_Tree_Park,_May_2022.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_occidentalis/tree_4.webp",
+      "season": "winter",
+      "author": "Cbaile19",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sycamore_tree,_Allegheny_Observatory,_2021-12-23,_04.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platanus_occidentalis/leaf_1.webp",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platanus_occidentalis_(30133998044).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platanus_occidentalis/leaf_2.webp",
+      "author": "Patrick Alexander from Las Cruces, NM",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platanus_occidentalis_-_Flickr_-_aspidoscelis_(1).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/platanus_occidentalis/bark_1.webp",
+      "author": "Cbaile19",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sycamore_Bark,_2015-05-24,_Smithfield_East_End_Cemetery,_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/platanus_occidentalis/fruit_1.webp",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platanus9155_(30896506630).jpg",
+      "width": 900,
+      "height": 900
+    }
+  ]
+}

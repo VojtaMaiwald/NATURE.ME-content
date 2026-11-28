@@ -1,0 +1,93 @@
+{
+  "id": "quercus_virginiana",
+  "category": "tree",
+  "scientificName": "Quercus virginiana",
+  "family": "Fagaceae",
+  "wikidata": "Q1758722",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Dub virginský",
+    "en": "Southern live oak"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/quercus_virginiana/tree_1.webp",
+      "author": "Ebyabe",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FL_Volusia_Oak03.jpg",
+      "width": 900,
+      "height": 541
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_virginiana/tree_2.webp",
+      "author": "Larry D. Moore",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Evergreen_Tree_Lee_County_Texas_2018.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_virginiana/leaf_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_virginiana_kz06.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_virginiana/leaf_2.webp",
+      "author": "Nadiatalent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_virginiana,_the_form_with_toothed_leaves.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/quercus_virginiana/bark_1.webp",
+      "author": "PumpkinSky",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_virginiana_bark_2_LR.jpg",
+      "width": 841,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/quercus_virginiana/fruit_1.webp",
+      "author": "KATHERINE WAGNER-REISS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_virginiana%E2%80%94acorns.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/quercus_virginiana/flower_1.webp",
+      "season": "spring",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_virginiana_kz09.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "carya_illinoinensis",
+  "category": "tree",
+  "scientificName": "Carya illinoinensis",
+  "family": "Juglandaceae",
+  "wikidata": "Q333877",
+  "leafType": "broadleaf",
+  "regions": [
+    "north_america"
+  ],
+  "commonInCzechia": false,
+  "names": {
+    "cs": "Ořechovec pekanový",
+    "en": "Pecan"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "images": [
+    {
+      "kind": "tree",
+      "asset": "images/carya_illinoinensis/tree_1.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carya_illinoinensis_(pecan_tree)_1_(24790682337).jpg",
+      "width": 697,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_illinoinensis/tree_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110601-6042-Carya_illinoinensis-habit-Keokea-Maui_(24469732973).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_illinoinensis/tree_3.webp",
+      "season": "autumn",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110209-0959-Carya_illinoinensis-habit_fall_colors-MISC_Piiholo-Maui_(24444390864).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_illinoinensis/tree_4.webp",
+      "season": "winter",
+      "author": "Lalof3",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huerta_nogalera.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/carya_illinoinensis/leaf_1.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110601-6044-Carya_illinoinensis-leaves-Keokea-Maui_(24465908414).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/carya_illinoinensis/leaf_2.webp",
+      "author": "JonRichfield",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carya_illinoinensis_Pecan_leaflet_with_pinnate_venation_IMG_9485.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/carya_illinoinensis/bark_1.webp",
+      "author": "MONGO",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pecan_(Carya_illinoinensis)_bark_detail.jpg",
+      "width": 900,
+      "height": 789
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/carya_illinoinensis/fruit_1.webp",
+      "author": "Loadmaster (David R. Tribble) This image was made by Loadmaster (David R. Tribble) . Email the author: David R. Tribb...",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pecans-4352.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}
