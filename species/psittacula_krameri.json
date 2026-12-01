@@ -1,0 +1,93 @@
+{
+  "id": "psittacula_krameri",
+  "category": "bird",
+  "scientificName": "Psittacula krameri",
+  "family": "Psittaculidae",
+  "wikidata": "Q208060",
+  "group": "parrot",
+  "difficulty": 2,
+  "regions": [
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Alexandr malý",
+    "en": "Rose-ringed parakeet"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Jasně zelený s červeným zobákem a dlouhým modravým ocasem; samec má černorůžový obojek",
+      "size": "Délka 37–43 cm, velkou část tvoří dlouhý špičatý ocas",
+      "voice": "Hlasité pronikavé skřeky „kí-ak“, hejna jsou velmi hlučná",
+      "habitat": "Parky, zahrady a pole v Indii a Africe; zdivočelá hejna žijí i v evropských městech",
+      "lookalike": "Alexandr velký: je větší, s mohutnějším zobákem a červenou skvrnou na rameni"
+    },
+    "en": {
+      "plumage": "Bright green with a red bill and a long bluish tail; the male has a black-and-rose neck ring",
+      "size": "37–43 cm long, much of it the long pointed tail",
+      "voice": "Loud, piercing squawks “kee-ak”; flocks are very noisy",
+      "habitat": "Parks, gardens and farmland in India and Africa; feral flocks live in European cities too",
+      "lookalike": "Alexandrine parakeet is larger, with a heavier bill and a red shoulder patch"
+    }
+  },
+  "fact": {
+    "cs": "Uprchlí ptáci z chovů osídlili řadu měst v Evropě. Dnes hnízdí severněji než kterýkoli jiný papoušek a snesou i mrazivé zimy.",
+    "en": "Escaped birds have colonised many European cities. It now breeds further north than any other parrot and survives cold winters."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/psittacula_krameri/bird_1.webp",
+      "author": "Andreas Eichler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018.03.03.-10-Mannheim-Vogelstang--Halsbandsittich-Weibchen.jpg",
+      "width": 738,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/psittacula_krameri/bird_2.webp",
+      "author": "MD sajjad hossain photography",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A6%AC%E0%A7%81%E0%A6%9C_%E0%A6%9F%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/psittacula_krameri/bird_3.webp",
+      "author": "Vinoth Chandar from Chennai, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Parakeet_Portrait_-_Flickr_-_VinothChandar.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/psittacula_krameri/female_1.webp",
+      "author": "Charles Lam",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacula_krameri_-Hong_Kong_-side_-female-8.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/psittacula_krameri/flight_1.webp",
+      "author": "Gowthaman k.a",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roseringed_parakeet_01.jpg",
+      "width": 900,
+      "height": 506
+    }
+  ]
+}

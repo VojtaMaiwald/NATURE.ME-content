@@ -1,0 +1,90 @@
+{
+  "id": "malurus_cyaneus",
+  "category": "bird",
+  "scientificName": "Malurus cyaneus",
+  "family": "Maluridae",
+  "wikidata": "Q420813",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Modropláštník nádherný",
+    "en": "Superb fairywren"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec ve svatebním šatu zářivě modrý s černou maskou a hrdlem; samice a mladí šedohnědí",
+      "size": "Délka 14 cm, velikost vrabce; ocas drží vztyčený",
+      "voice": "Vysoký rychlý trylek, zpívají samci i samice; varování ostrým „čit“",
+      "habitat": "Křoviny, okraje lesů, parky i zahrady jihovýchodní Austrálie; poskakuje v rodinných skupinkách"
+    },
+    "en": {
+      "plumage": "Breeding male brilliant blue with a black mask and throat; females and young plain grey-brown",
+      "size": "14 cm long, sparrow-sized; tail held cocked",
+      "voice": "A high, rapid reel sung by both sexes; alarm is a sharp “chit”",
+      "habitat": "Scrub, woodland edges, parks and gardens of south-east Australia; hops about in family groups"
+    }
+  },
+  "fact": {
+    "cs": "Samci při námluvách trhají žluté okvětní lístky a ukazují je samicím, někdy i samicím ze sousedních teritorií",
+    "en": "During courtship males pluck yellow petals and show them to females, sometimes even to females in other territories"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/malurus_cyaneus/bird_1.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malurus_cyaneus_PM.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/malurus_cyaneus/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_fairywren_(Malurus_cyaneus_cyaneus)_male_South_Bruny.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/malurus_cyaneus/bird_3.webp",
+      "author": "user:benjamint444",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_fairy_wrens_mark_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/malurus_cyaneus/female_1.webp",
+      "author": "dr.scott.mills",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_fairy_wren_female_(23798180810).jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/malurus_cyaneus/juvenile_1.webp",
+      "author": "LiquidGhoul",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_fairy_wren2_LiquidGhoul.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

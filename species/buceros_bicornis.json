@@ -1,0 +1,82 @@
+{
+  "id": "buceros_bicornis",
+  "category": "bird",
+  "scientificName": "Buceros bicornis",
+  "family": "Bucerotidae",
+  "wikidata": "Q232768",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Dvojzoborožec žlutozobý",
+    "en": "Great hornbill"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černobílý, s obrovským žlutým zobákem a žlutočernou přilbou; krk nažloutlý, bílý ocas s černým pruhem",
+      "size": "Délka 95–130 cm, rozpětí asi 150 cm; nejtěžší z asijských zoborožců",
+      "voice": "Páry se ozývají štěkavým „kok“ a řevem v duetu; let hučí jako rozjíždějící se parní lokomotiva",
+      "habitat": "Vysoké staré deštné lesy Indie a jihovýchodní Asie; hloučky ptáků se slétají na plodící fíkovníky",
+      "lookalike": "Dvojzoborožec nosorožčí: má černou hruď a oranžovočervenou přilbu zahnutou nahoru"
+    },
+    "en": {
+      "plumage": "Black and white, with a huge yellow bill and yellow-and-black casque; yellowish neck, white tail with a black band",
+      "size": "95–130 cm long, wingspan about 150 cm; the heaviest Asian hornbill",
+      "voice": "Pairs give barking “kok” calls and roars in duet; its wingbeats sound like a steam train starting",
+      "habitat": "Tall old rainforest in India and Southeast Asia; small parties gather at fruiting fig trees",
+      "lookalike": "Rhinoceros hornbill has a black breast and an orange-red casque curving upwards"
+    }
+  },
+  "fact": {
+    "cs": "Samice se při hnízdění zazdí v dutině stromu a samec ji živí úzkou škvírou. Uvnitř přepeří a zůstává tam, dokud mláďata nepovyrostou.",
+    "en": "The nesting female seals herself into a tree hollow and is fed by the male through a slit. She moults inside and stays until the chicks are half grown."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/buceros_bicornis/bird_1.webp",
+      "author": "Rajan Hatiskar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Hornbill_Goa.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buceros_bicornis/bird_2.webp",
+      "author": "Drsssuresh1961",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:5_Great_hornbill_Male_Nelliampathy.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buceros_bicornis/bird_3.webp",
+      "author": "Shiv's fotografia",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Hornbill_Facts_03.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/buceros_bicornis/flight_1.webp",
+      "author": "N.A.Nazeer",
+      "license": "CC BY-SA 2.5 IN",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/in/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Hornbill_in_flight_by_N.A._Nazeer.jpg",
+      "width": 900,
+      "height": 571
+    }
+  ]
+}

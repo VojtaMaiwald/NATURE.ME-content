@@ -1,0 +1,80 @@
+{
+  "id": "ensifera_ensifera",
+  "category": "bird",
+  "scientificName": "Ensifera ensifera",
+  "family": "Trochilidae",
+  "wikidata": "Q385548",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Kolibřík mečozobec",
+    "en": "Sword-billed hummingbird"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Bronzově zelený kolibřík s měděnou hlavou; nepřehlédnutelný rovný zobák delší než tělo",
+      "size": "Tělo 13–14 cm, k tomu zobák 8–12 cm; jeden z největších kolibříků",
+      "voice": "Nízké hrdelní, lehce vrčivé „trrr“",
+      "habitat": "Horské lesy And; saje nektar z mučenek s dlouhou korunní trubkou, sedí se zobákem zdviženým vzhůru"
+    },
+    "en": {
+      "plumage": "Bronze-green hummingbird with a coppery head; unmistakable straight bill longer than its body",
+      "size": "Body 13–14 cm plus an 8–12 cm bill; one of the largest hummingbirds",
+      "voice": "A low, guttural, slightly trilled “trrr”",
+      "habitat": "Andean montane forest; feeds at long-tubed passionflowers and perches with its bill pointing up"
+    }
+  },
+  "fact": {
+    "cs": "Je to jediný pták, jehož zobák je delší než zbytek těla bez ocasu. Peří si proto nemůže čistit zobákem a češe se nohama",
+    "en": "It is the only bird whose bill is longer than the rest of its body, excluding the tail. Unable to preen with it, it grooms with its feet"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/ensifera_ensifera/bird_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sword-billed_hummingbird_(Ensifera_ensifera)_Caldas.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ensifera_ensifera/bird_2.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lazy!!!_(21408133044).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ensifera_ensifera/bird_3.webp",
+      "author": "Alejandro Bayer Tamayo from Armenia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ensifera_ensifera_(Pico_de_sable)_(14345967256).jpg",
+      "width": 900,
+      "height": 714
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ensifera_ensifera/flight_1.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sword-billed_hummingbird_(male)_at_Guango_Lodge,_Ecuador_(21310837273).jpg",
+      "width": 900,
+      "height": 720
+    }
+  ]
+}

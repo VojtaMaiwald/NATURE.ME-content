@@ -1,0 +1,92 @@
+{
+  "id": "lophophorus_impejanus",
+  "category": "bird",
+  "scientificName": "Lophophorus impejanus",
+  "family": "Phasianidae",
+  "wikidata": "Q742818",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Bažant lesklý",
+    "en": "Himalayan monal"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec duhově zelený, měděný a modrofialový, s chocholkou a bílým kostřecem; samice hnědá s bílým hrdlem",
+      "size": "Délka 61–76 cm, váží 1,4–2,3 kg; zhruba jako slepice",
+      "voice": "Hlasité naříkavé hvízdání „kur-líí“, hlavně ráno a večer",
+      "habitat": "Horské lesy a alpínské louky Himálaje ve výšce 2 100–4 500 m; hrabe zobákem i ve sněhu",
+      "lookalike": "Samice připomíná samici bažanta obecného, ale je zavalitější, s bílým hrdlem a kratším ocasem"
+    },
+    "en": {
+      "plumage": "Male iridescent green, copper and purple-blue, with a crest and white rump; female brown with a white throat",
+      "size": "61–76 cm long, weighing 1.4–2.3 kg; about the size of a chicken",
+      "voice": "Loud, plaintive whistle “kur-leeu”, mostly at dawn and dusk",
+      "habitat": "Mountain forest and alpine meadows of the Himalaya at 2,100–4,500 m; digs with its bill, even in snow",
+      "lookalike": "The female resembles a female common pheasant but is stockier, with a white throat and shorter tail"
+    }
+  },
+  "fact": {
+    "cs": "Je národním ptákem Nepálu, kde mu říkají danphe. Vědecké jméno připomíná lady Mary Impeyovou, manželku britského soudce v Bengálsku.",
+    "en": "It is the national bird of Nepal, where it is called danphe. Its scientific name honours Lady Mary Impey, wife of a British judge in Bengal."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/lophophorus_impejanus/bird_1.webp",
+      "author": "Pratap Gurung",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_Monal_at_Sagarmatha_National_Park,_Nepal.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lophophorus_impejanus/bird_2.webp",
+      "author": "AJIT HOTA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_Monal_on_Snow.jpg",
+      "width": 900,
+      "height": 641
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lophophorus_impejanus/bird_3.webp",
+      "author": "Shiv's fotografia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_Monal_the_Crowned_Prince_of_the_Himalayas_11.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/lophophorus_impejanus/female_1.webp",
+      "author": "Koshy Koshy from Faridabad, Haryana, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_Monal_Female_(16880438716).jpg",
+      "width": 900,
+      "height": 694
+    },
+    {
+      "kind": "flight",
+      "asset": "images/lophophorus_impejanus/flight_1.webp",
+      "author": "Mildeep",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMonal.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

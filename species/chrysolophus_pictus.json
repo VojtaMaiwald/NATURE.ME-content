@@ -1,0 +1,82 @@
+{
+  "id": "chrysolophus_pictus",
+  "category": "bird",
+  "scientificName": "Chrysolophus pictus",
+  "family": "Phasianidae",
+  "wikidata": "Q335113",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Bažant zlatý",
+    "en": "Golden pheasant"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec má zlatou chocholku a kostřec, šarlatovou spodinu a oranžovočerně pruhovaný límec; samice je hnědě skvrnitá",
+      "size": "Samec asi 100 cm, z toho dvě třetiny tvoří ocas; samice 60–80 cm",
+      "voice": "Samec na jaře ostré kovové „ča-čak“, jinak je skrytý a tichý",
+      "habitat": "Husté horské lesy a bambusové houštiny západní Číny; raději utíká po zemi, než by vzlétl",
+      "lookalike": "Bažant Amherstové: samec má bílo-černý límec a bílou spodinu místo šarlatové"
+    },
+    "en": {
+      "plumage": "Male with a golden crest and rump, scarlet underparts and an orange, black-barred cape; female mottled brown",
+      "size": "Male about 100 cm, two-thirds of it tail; female 60–80 cm",
+      "voice": "Male gives a sharp metallic “cha-chak” in spring; otherwise shy and quiet",
+      "habitat": "Dense mountain forest and bamboo thickets of western China; prefers running to flying",
+      "lookalike": "Lady Amherst's pheasant male has a black-and-white cape and white underparts instead of scarlet"
+    }
+  },
+  "fact": {
+    "cs": "Rodové jméno Chrysolophus znamená řecky „se zlatou chocholkou“ a druhové jméno pictus latinsky „malovaný“.",
+    "en": "The genus name Chrysolophus is Greek for “with a golden crest”, and the species name pictus is Latin for “painted”."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/chrysolophus_pictus/bird_1.webp",
+      "author": "DickDaniels ( http://theworldbirds.org/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Pheasant_male_RWD4.jpg",
+      "width": 900,
+      "height": 677
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chrysolophus_pictus/bird_2.webp",
+      "author": "en:User:Sselbor at en.wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Golden_Pheasant_DC.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chrysolophus_pictus/bird_3.webp",
+      "author": "Jmhullot",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Pheasant,_Tangjiahe_Nature_Reserve,_Sichuan.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/chrysolophus_pictus/female_1.webp",
+      "author": "DickDaniels ( http://theworldbirds.org/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Pheasant_female_RWD2.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

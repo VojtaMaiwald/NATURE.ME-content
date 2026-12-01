@@ -1,0 +1,94 @@
+{
+  "id": "gypaetus_barbatus",
+  "category": "bird",
+  "scientificName": "Gypaetus barbatus",
+  "family": "Accipitridae",
+  "wikidata": "Q126167",
+  "group": "raptor",
+  "difficulty": 3,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Orlosup bradatý",
+    "en": "Bearded vulture"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tmavě šedá křídla a dlouhý klínovitý ocas, rezavě oranžová hlava a spodina, černé vousy pod zobákem",
+      "size": "Délka 94–125 cm, rozpětí 231–283 cm; dlouhá úzká křídla",
+      "voice": "Většinou mlčí, jen při toku se ozývá pronikavým pískáním",
+      "habitat": "Vysoké hory, například Alpy a Pyreneje; plachtí podél horských svahů",
+      "lookalike": "Sup bělohlavý: má krátký ocas, světlou neopeřenou hlavu a velmi široká křídla"
+    },
+    "en": {
+      "plumage": "Dark grey wings and a long wedge-shaped tail, rusty-orange head and underparts, black beard",
+      "size": "94–125 cm long with a 231–283 cm wingspan; long, narrow wings",
+      "voice": "Mostly silent; shrill whistles during display",
+      "habitat": "High mountains such as the Alps and Pyrenees; glides along mountain slopes",
+      "lookalike": "Griffon vulture has a short tail, a pale bare head and very broad wings"
+    }
+  },
+  "fact": {
+    "cs": "Orlosup je jediný známý obratlovec, jehož potrava se ze 70–90 % skládá z kostí. Velké kosti pouští z výšky 50–150 m na skály, aby se rozbily.",
+    "en": "The bearded vulture is the only known vertebrate whose diet is 70–90% bone. It drops large bones from 50–150 m onto rocks to break them."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/gypaetus_barbatus/bird_1.webp",
+      "author": "Francesco Veronesi from Italy",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bearded_Vulture_-_Giant_Castle_010001_(15280863060).jpg",
+      "width": 900,
+      "height": 614
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gypaetus_barbatus/bird_2.webp",
+      "author": "Francesco Veronesi from Italy",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bearded_Vulture_-_Catalan_Pyrenees_-_Spain_(25098398432).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gypaetus_barbatus/bird_3.webp",
+      "author": "Massy Stéphanie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gypa%C3%A8te_barbu_77_(detail).jpg",
+      "width": 900,
+      "height": 680
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gypaetus_barbatus/flight_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:010a_Wild_Bearded_Vulture_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/gypaetus_barbatus/juvenile_1.webp",
+      "author": "Munib Khanyari",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bearded_Vulture.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

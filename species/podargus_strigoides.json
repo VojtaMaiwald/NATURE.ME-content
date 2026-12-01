@@ -1,0 +1,72 @@
+{
+  "id": "podargus_strigoides",
+  "category": "bird",
+  "scientificName": "Podargus strigoides",
+  "family": "Podargidae",
+  "wikidata": "Q788512",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Lelkoun soví",
+    "en": "Tawny frogmouth"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Stříbrošedý s tmavým čárkováním, velké žluté oči; široký zobák se štětinami nahoře",
+      "size": "Délka 34–53 cm, velikost puštíka; velká hlava a zavalité tělo",
+      "voice": "V noci hluboké opakované „úm-úm-úm“, asi osm tónů za 5 sekund",
+      "habitat": "Lesy i městské stromy celé Austrálie; ve dne strnule sedí na větvi, v noci loví hmyz",
+      "lookalike": "Puštík obecný a jiné sovy: mají úzký hákovitý zobák a kořist chytají pařáty"
+    },
+    "en": {
+      "plumage": "Silver-grey with dark streaks, large yellow eyes; wide bill topped with bristles",
+      "size": "34–53 cm long, about tawny owl size; big head and stocky body",
+      "voice": "At night a deep, repeated “oom-oom-oom”, about eight notes in 5 seconds",
+      "habitat": "Woodland and town trees across Australia; sits motionless on a branch by day, hunts insects at night",
+      "lookalike": "Tawny owl and other owls have a narrow hooked bill and catch prey with their talons"
+    }
+  },
+  "fact": {
+    "cs": "Ve dne sedí na zlomené větvi se zobákem vztyčeným vzhůru a tak dokonale splývá se dřevem, že je téměř neviditelný. Často bývá mylně považován za sovu",
+    "en": "By day it perches on a broken branch with its bill tilted up, blending in so well that it is almost invisible. It is often mistaken for an owl"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/podargus_strigoides/bird_1.webp",
+      "author": "Michael Howard",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podargus_strigoides_-Tawny_Frog_Mouth_perching_in_tree.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/podargus_strigoides/bird_2.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podargus_strigoides_Bonorong.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/podargus_strigoides/bird_3.webp",
+      "author": "User:benjamint444",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tawny_Frogmouth_2.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

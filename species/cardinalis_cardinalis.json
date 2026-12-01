@@ -1,0 +1,102 @@
+{
+  "id": "cardinalis_cardinalis",
+  "category": "bird",
+  "scientificName": "Cardinalis cardinalis",
+  "family": "Cardinalidae",
+  "wikidata": "Q726389",
+  "group": "songbird",
+  "difficulty": 1,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Kardinál červený",
+    "en": "Northern cardinal"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec celý jasně červený s chocholkou a černou maskou; samice hnědavá s červenými odstíny, zobák oranžový",
+      "size": "Délka 21–23,5 cm, o něco menší než kos; silný kuželovitý zobák",
+      "voice": "Čisté hvízdavé fráze opakované několikrát za sebou; varuje kovovým „čip“",
+      "habitat": "Okraje lesů, křoviny, zahrady a parky; častý host na krmítku",
+      "lookalike": "Kardinál úzkozobý: šedý, červený jen v obličeji, na chocholce a břiše, se žlutým zobákem"
+    },
+    "en": {
+      "plumage": "Male bright red all over with a crest and black mask; female brownish with red tinges, bill orange",
+      "size": "21–23.5 cm long, a little smaller than a blackbird, with a thick conical bill",
+      "voice": "Clear whistled phrases repeated several times, “cheer cheer cheer”; a metallic “chip” alarm",
+      "habitat": "Woodland edges, thickets, gardens and parks; a regular at feeders",
+      "lookalike": "Pyrrhuloxia is grey, red only on the face, crest and belly, and has a yellow bill"
+    }
+  },
+  "fact": {
+    "cs": "Zpívají samci i samice a jejich písně se liší, i když lidské ucho to těžko pozná. Je ptákem sedmi států USA.",
+    "en": "Both males and females sing, and their songs differ, though the difference is hard for human ears to hear. It is the state bird of seven US states."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/cardinalis_cardinalis/bird_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_northern_cardinal_in_Central_Park_(52612).jpg",
+      "width": 685,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cardinalis_cardinalis/bird_2.webp",
+      "author": "lwolfartist",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bentsen_rio_sp_4.7.23_DSC_6445-topaz-denoiseraw.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cardinalis_cardinalis/bird_3.webp",
+      "author": "Rwgp65",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_male_northern_cardinal_starting_it%27s_molt.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "female",
+      "asset": "images/cardinalis_cardinalis/female_1.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240327_female_northern_cardinal_casa_PD206244.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cardinalis_cardinalis/flight_1.webp",
+      "author": "Andy Morffew",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cardinal_landing_-_Texas_(55088178980).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/cardinalis_cardinalis/juvenile_1.webp",
+      "author": "ShenandoahNPS",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_Northern_Cardinal_(45448801532).jpg",
+      "width": 615,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "coracias_caudatus",
+  "category": "bird",
+  "scientificName": "Coracias caudatus",
+  "family": "Coraciidae",
+  "wikidata": "Q44023",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Mandelík fialovoprsý",
+    "en": "Lilac-breasted roller"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šeříkové hrdlo a hruď, tyrkysové břicho, zářivě azurová křídla a dlouhá černá ocasní prodloužení",
+      "size": "Délka 36–38 cm i s ocasními prodlouženími, váží kolem 100 g",
+      "voice": "Drsné pilovité „rak rak rak“, hlavně za letu",
+      "habitat": "Řídké lesy a savany východní a jižní Afriky; vysedává na vrcholcích stromů a sloupech",
+      "lookalike": "Mandelík hajní: hlavu i hruď má tyrkysovou, hřbet kaštanový a ocas bez prodloužení"
+    },
+    "en": {
+      "plumage": "Lilac throat and breast, turquoise belly, brilliant azure wings and long black tail streamers",
+      "size": "36–38 cm long including the tail streamers, weighing about 100 g",
+      "voice": "Harsh, sawing “rak rak rak”, mostly in flight",
+      "habitat": "Open woodland and savanna of East and Southern Africa; perches on treetops and poles",
+      "lookalike": "European roller has a turquoise head and breast, a chestnut back and no tail streamers"
+    }
+  },
+  "fact": {
+    "cs": "Při toku samec vystoupá do výšky 69–144 m a pak se s drsným křikem střemhlav vrhá a převaluje dolů. V Keni je neoficiálním národním ptákem.",
+    "en": "In display the male climbs to 69–144 m, then swoops and dives down with harsh cries. It is unofficially Kenya's national bird."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/coracias_caudatus/bird_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lilac-breasted_roller_(Coracias_caudatus)_Kruger.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_caudatus/bird_2.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carraca_lila_(Coracias_caudata),_parque_nacional_Kruger,_Sud%C3%A1frica,_2018-07-26,_DD_17.jpg",
+      "width": 738,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_caudatus/bird_3.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:143_Lilac-breasted_roller_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/coracias_caudatus/flight_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:005_Lilac-breasted_roller_in_flight_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

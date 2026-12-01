@@ -1,0 +1,83 @@
+{
+  "id": "tichodroma_muraria",
+  "category": "bird",
+  "scientificName": "Tichodroma muraria",
+  "family": "Tichodromidae",
+  "wikidata": "Q167230",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Zedníček skalní",
+    "en": "Wallcreeper"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Modrošedý s karmínovými křídly s bílými skvrnami a tenkým zahnutým zobákem; samec v létě s černým hrdlem",
+      "size": "Délka 15,5–17 cm, o něco větší než vrabec, s krátkým černým ocasem",
+      "voice": "Většinou mlčí; píseň je vysoké protáhlé hvízdání, které stoupá a klesá",
+      "habitat": "Skalní stěny ve velehorách; poletuje po skále s pootevřenými křídly jako motýl, v zimě i na stavbách",
+      "lookalike": "Brhlík lesní: také modrošedý a šplhá, ale po stromech, a nemá červená křídla"
+    },
+    "en": {
+      "plumage": "Blue-grey with crimson white-spotted wings and a thin curved bill; summer male has a black throat",
+      "size": "15.5–17 cm long, a little bigger than a sparrow, with a short black tail",
+      "voice": "Mostly silent; the song is a high, drawn-out whistle that rises and falls",
+      "habitat": "Cliffs in high mountains; flits over rock with half-open wings like a butterfly, in winter on buildings",
+      "lookalike": "Eurasian nuthatch is also blue-grey and climbs, but on trees, and has no red in the wings"
+    }
+  },
+  "fact": {
+    "cs": "Zimuje i v nížinách na stavbách: jeden zedníček strávil v letech 1989–1991 dvě zimy po sobě na budově univerzity v Amsterdamu.",
+    "en": "It also winters on buildings in the lowlands: one spent two winters in a row, 1989–1991, at a university in Amsterdam."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/tichodroma_muraria/bird_1.webp",
+      "author": "Kookaburra 81",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tichodroma_muraria_-_Tarn.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tichodroma_muraria/bird_2.webp",
+      "author": "Alpenzoo1000",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mauerl%C3%A4ufer_im_Alpenzoo.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tichodroma_muraria/bird_3.webp",
+      "author": "Shatruhanray",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1J6A3935-Wall_Creeper.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/tichodroma_muraria/flight_1.webp",
+      "author": "Lucianocasa",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picchio_Muraiolo_in_volo.jpg",
+      "width": 900,
+      "height": 676
+    }
+  ]
+}

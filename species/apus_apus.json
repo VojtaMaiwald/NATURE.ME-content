@@ -1,0 +1,84 @@
+{
+  "id": "apus_apus",
+  "category": "bird",
+  "scientificName": "Apus apus",
+  "family": "Apodidae",
+  "wikidata": "Q25377",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Rorýs obecný",
+    "en": "Common swift"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celý černohnědý, jen se světlou skvrnou na bradě; dlouhá srpovitá křídla a krátký vidlicovitý ocas",
+      "size": "Délka 16–17 cm, rozpětí křídel 38–40 cm, větší než u vlaštovky",
+      "voice": "Pronikavé ječivé „srííí“, hejna se s křikem honí kolem střech",
+      "habitat": "Města a vesnice, hnízdí ve škvírách vysokých budov; dobrovolně nikdy nesedá na zem",
+      "lookalike": "Vlaštovka obecná: s bílým břichem, rezavým hrdlem a dlouhými pery na ocase"
+    },
+    "en": {
+      "plumage": "All blackish-brown with a small pale chin patch; long sickle-shaped wings and a short forked tail",
+      "size": "16–17 cm long with a 38–40 cm wingspan, wider than a swallow's",
+      "voice": "Piercing screaming “sreee” from parties chasing round the rooftops",
+      "habitat": "Towns and villages, nesting in crevices in tall buildings; never lands on the ground by choice",
+      "lookalike": "Barn swallow has a white belly, a red throat and long tail streamers"
+    }
+  },
+  "fact": {
+    "cs": "Mimo hnízdění tráví rorýs celý život ve vzduchu: loví, pije, často se páří i spí v letu a někteří jedinci nepřistanou 10 měsíců.",
+    "en": "Apart from nesting, swifts spend their lives in the air, feeding, drinking and often mating and sleeping on the wing; some go 10 months without landing."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/apus_apus/bird_1.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Swift_2025_07_18_02_(cropped).jpg",
+      "width": 896,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/apus_apus/bird_2.webp",
+      "author": "XJochemx.nl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Swift_(Apus_apus)_clinging_to_wall.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/apus_apus/bird_3.webp",
+      "author": "AlexeySokolov1971",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Swift_Apus_apus.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/apus_apus/flight_1.webp",
+      "author": "Paweł Kuźniar ( Jojo_1 , Jojo )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apus_apus_01.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

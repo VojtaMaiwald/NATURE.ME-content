@@ -1,0 +1,82 @@
+{
+  "id": "anodorhynchus_hyacinthinus",
+  "category": "bird",
+  "scientificName": "Anodorhynchus hyacinthinus",
+  "family": "Psittacidae",
+  "wikidata": "Q463154",
+  "group": "parrot",
+  "difficulty": 2,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Ara hyacintový",
+    "en": "Hyacinth macaw"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celý kobaltově modrý, žlutý kroužek kolem oka a žlutý proužek pod zobákem, mohutný černý zobák",
+      "size": "Délka až 1 m, váha 1,2–1,7 kg; nejdelší papoušek světa",
+      "voice": "Hlasité chraplavé skřeky a vrčení, slyšitelné daleko",
+      "habitat": "Savany s palmami a okraje lesů ve vnitrozemí Brazílie a sousedních zemí",
+      "lookalike": "Ara kobaltový: menší, s nazelenalým nádechem a větší světle žlutou skvrnou u zobáku"
+    },
+    "en": {
+      "plumage": "Cobalt blue all over, yellow eye-ring and a yellow strip under the bill, massive black bill",
+      "size": "Up to 1 m long and 1.2–1.7 kg; the longest parrot in the world",
+      "voice": "Loud, harsh screeches and growls that carry far",
+      "habitat": "Palm savanna and forest edges in inland Brazil and neighbouring countries",
+      "lookalike": "Lear's macaw is smaller, with a greenish tinge and a larger pale yellow patch by the bill"
+    }
+  },
+  "fact": {
+    "cs": "Je největším létavým papouškem. Silným zobákem rozlouskne i kokosové ořechy, tobolky para ořechů nebo makadamové ořechy.",
+    "en": "It is the largest flying parrot. Its powerful bill can crack coconuts, Brazil nut pods and even macadamia nuts."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/anodorhynchus_hyacinthinus/bird_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:104_Hyacinth_macaw_with_Pink_Ip%C3%AA_tree_in_background_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anodorhynchus_hyacinthinus/bird_2.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:108_Hyacinth_macaw_eating_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anodorhynchus_hyacinthinus/bird_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyacinth_macaws_(Anodorhynchus_hyacinthinus).JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/anodorhynchus_hyacinthinus/flight_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:017_Hyacinth_macaw_flying_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 660
+    }
+  ]
+}

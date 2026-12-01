@@ -1,0 +1,94 @@
+{
+  "id": "ciconia_ciconia",
+  "category": "bird",
+  "scientificName": "Ciconia ciconia",
+  "family": "Ciconiidae",
+  "wikidata": "Q25352",
+  "group": "wader",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Čáp bílý",
+    "en": "White stork"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Bílé tělo s černými letkami, dlouhý červený zobák a červené nohy",
+      "size": "Délka 100–115 cm, rozpětí křídel 155–215 cm; v letu má natažený krk",
+      "voice": "Skoro němý; na hnízdě se pár zdraví hlasitým klapáním zobáku",
+      "habitat": "Vesnice poblíž luk a mokřadů, hnízdí na komínech a sloupech; potravu hledá na loukách",
+      "lookalike": "Čáp černý: černý s kovovým leskem, jen břicho má bílé; žije skrytě v lesích"
+    },
+    "en": {
+      "plumage": "White with black flight feathers, a long red bill and red legs",
+      "size": "100–115 cm long with a 155–215 cm wingspan; flies with its neck outstretched",
+      "voice": "Almost silent; pairs greet each other at the nest with loud bill-clattering",
+      "habitat": "Villages near meadows and wetlands; nests on chimneys and poles, feeds in grassland",
+      "lookalike": "Black stork is glossy black with only a white belly, and lives hidden in forests"
+    }
+  },
+  "fact": {
+    "cs": "Na tahu do Afriky obletuje Středozemní moře přes Bospor nebo Gibraltar, protože nad vodou nevznikají teplé stoupavé proudy, na kterých plachtí.",
+    "en": "On migration it avoids crossing the Mediterranean, detouring via the Bosphorus or Gibraltar, because the thermals it soars on do not form over water."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/ciconia_ciconia/bird_1.webp",
+      "author": "This image is created by user B. Schoenmakers at Waarneming.nl , a source of nature observations in the Netherlands",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciconia_ciconia_(Ciconiidae)_-_(adult),_Elst_(Gld),_the_Netherlands.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ciconia_ciconia/bird_2.webp",
+      "author": "I've Got It On Film!",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_stork,_South_Luangwa_National_Park_(51871676029).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ciconia_ciconia/bird_3.webp",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_4439_Storchennest_mit_K%C3%BCken.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ciconia_ciconia/flight_1.webp",
+      "author": "Skander zarrad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cigogne_en_plein_vol_-_tunisie.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/ciconia_ciconia/juvenile_1.webp",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_white_stork_(Ciconia_ciconia)_with_parent,_Arco_da_Vila,_Faro,_Portugal_julesvernex2.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

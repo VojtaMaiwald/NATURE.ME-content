@@ -1,0 +1,82 @@
+{
+  "id": "scopus_umbretta",
+  "category": "bird",
+  "scientificName": "Scopus umbretta",
+  "family": "Scopidae",
+  "wikidata": "Q652151",
+  "group": "wader",
+  "difficulty": 3,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Kladivouš africký",
+    "en": "Hamerkop"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celý matně hnědý; tlustá chocholka vzadu a dlouhý černý zobák dávají hlavě tvar kladiva",
+      "size": "Výška asi 56 cm, váží kolem 470 g; o něco větší než vrána, na delších nohou",
+      "voice": "Za letu ostré „ňip“, ve skupině chechtání a vrkavé „jip-prrr“",
+      "habitat": "Mokřady, řeky, rybníky a pobřeží Afriky a Madagaskaru; brodí se na mělčině, chodí trhaně",
+      "lookalike": "Volavka popelavá je mnohem větší a šedá, s dlouhým krkem a bez kladívkové chocholky"
+    },
+    "en": {
+      "plumage": "Dull brown all over; a thick backward crest and long black bill give the head a hammer shape",
+      "size": "About 56 cm tall and 470 g; a little bigger than a crow, on longer legs",
+      "voice": "Shrill “nyip” in flight; cackles and a purring “yip-purr” in groups",
+      "habitat": "Wetlands, rivers, ponds and coasts of Africa and Madagascar; wades in shallows with a jerky walk",
+      "lookalike": "Grey heron is much bigger and grey, with a long neck and no hammer-shaped crest"
+    }
+  },
+  "fact": {
+    "cs": "Staví obří hnízda přes 1,5 m široká, která unesou i dospělého člověka. Pár jich postaví tři až pět za rok, i když zrovna nehnízdí.",
+    "en": "It builds huge nests over 1.5 m across, strong enough to hold a man's weight. A pair builds three to five a year, breeding or not."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/scopus_umbretta/bird_1.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avemartillo_(Scopus_umbretta),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_39.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/scopus_umbretta/bird_2.webp",
+      "author": "Voidoffrogs",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamerkop_standing_in_a_stream_in_Zambia.JPG",
+      "width": 900,
+      "height": 646
+    },
+    {
+      "kind": "bird",
+      "asset": "images/scopus_umbretta/bird_3.webp",
+      "author": "KOUAGOU Damien",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oiseau.13.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/scopus_umbretta/flight_1.webp",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scopus_umbretta_(flying).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

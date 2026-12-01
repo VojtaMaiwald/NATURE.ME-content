@@ -1,0 +1,82 @@
+{
+  "id": "dromaius_novaehollandiae",
+  "category": "bird",
+  "scientificName": "Dromaius novaehollandiae",
+  "family": "Casuariidae",
+  "wikidata": "Q93208",
+  "group": "other",
+  "difficulty": 1,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Emu hnědý",
+    "en": "Emu"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Huňaté šedohnědé peří s tmavými špičkami, modravá kůže na krku prosvítá řídkým peřím",
+      "size": "Výška 1,5–1,9 m, po pštrosech nejvyšší pták světa; nelétá",
+      "voice": "Hluboké dunění a chrochtání z nafukovacího hrdelního vaku, slyšitelné až na 2 km",
+      "habitat": "Otevřená krajina celé Austrálie; běhá až 48 km/h a urazí velké vzdálenosti",
+      "lookalike": "Pštros dvouprstý (Afrika): vyšší, samec černobílý, holý krk a jen dva prsty na noze"
+    },
+    "en": {
+      "plumage": "Shaggy grey-brown feathers with dark tips; bluish neck skin shows through sparse feathers",
+      "size": "1.5–1.9 m tall, the tallest bird after the ostriches; flightless",
+      "voice": "Deep booming and grunting from an inflatable throat pouch, audible up to 2 km away",
+      "habitat": "Open country across Australia; runs at up to 48 km/h and travels long distances",
+      "lookalike": "Common ostrich (Africa) is taller, the male black and white, with a bare neck and only two toes"
+    }
+  },
+  "fact": {
+    "cs": "Vejce zahřívá jen samec, a to asi osm týdnů. Během té doby skoro nejí ani nepije, takže výrazně zhubne",
+    "en": "The male incubates the eggs, for about eight weeks. During that time he hardly eats or drinks and loses a lot of weight"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_1.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_2.webp",
+      "author": "Antony Grossy",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emu_Searching_for_a_Shiny_Bit_of_Stone.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_3.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_-_R%C3%A9serve_africaine_de_Sigean_01.jpg",
+      "width": 772,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/dromaius_novaehollandiae/juvenile_1.webp",
+      "author": "Roger K Jolley",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunyeroo_Gorge_Emu_and_Chicks.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

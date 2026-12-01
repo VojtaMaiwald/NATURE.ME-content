@@ -1,0 +1,82 @@
+{
+  "id": "gymnogyps_californianus",
+  "category": "bird",
+  "scientificName": "Gymnogyps californianus",
+  "family": "Cathartidae",
+  "wikidata": "Q194314",
+  "group": "raptor",
+  "difficulty": 2,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Kondor kalifornský",
+    "en": "California condor"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černý sup s lysou oranžovorůžovou hlavou a bílými trojúhelníky na spodní straně křídel",
+      "size": "Délka 109–140 cm; rozpětí až 3 m je největší ze všech ptáků Severní Ameriky",
+      "voice": "Nemá hlasové ústrojí, jen syčí a chrochtá, slyšet je to jen zblízka",
+      "habitat": "Skalnaté kaňony a horské pastviny; hodiny plachtí v termice téměř bez mávnutí",
+      "lookalike": "Kondor krocanovitý: mnohem menší, s červenou hlavou a světlými letkami"
+    },
+    "en": {
+      "plumage": "Black vulture with a bare orange-pink head and white triangles under the wings",
+      "size": "109–140 cm long, wingspan up to 3 m, the widest of any North American bird",
+      "voice": "Lacks a voice box; only hisses and grunts that are heard close up",
+      "habitat": "Rocky canyons and mountain grassland; soars on thermals for hours with hardly a wingbeat",
+      "lookalike": "Turkey vulture is much smaller, with a red head and pale flight feathers"
+    }
+  },
+  "fact": {
+    "cs": "Do roku 1987 byli odchyceni všichni zbývající kondoři z přírody, celý druh tehdy čítal 27 jedinců. Od roku 1991 se ptáci z odchovu vracejí do volné přírody.",
+    "en": "By 1987 every remaining wild condor had been captured, leaving a total population of 27. Since 1991, captive-bred birds have been released back into the wild."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/gymnogyps_californianus/bird_1.webp",
+      "author": "Stacy from San Diego",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gymnogyps_californianus_-San_Diego_Zoo-8a.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnogyps_californianus/bird_2.webp",
+      "author": "Christian Mehlführer, User:Chmehl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Californian_Condor_50_MC.jpg",
+      "width": 900,
+      "height": 423
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnogyps_californianus/bird_3.webp",
+      "author": "Chuck Szmurlo",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:California-Condor3-Szmurlo_edit.jpg",
+      "width": 710,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gymnogyps_californianus/flight_1.webp",
+      "author": "Bureau of Land Management",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Condors_on_the_Rise_(15357990491).jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

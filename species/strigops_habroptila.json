@@ -1,0 +1,82 @@
+{
+  "id": "strigops_habroptila",
+  "category": "bird",
+  "scientificName": "Strigops habroptila",
+  "family": "Strigopidae",
+  "wikidata": "Q179959",
+  "group": "parrot",
+  "difficulty": 2,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Kakapo soví",
+    "en": "Kakapo"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Mechově žlutozelený s černým mramorováním, světlý obličejový závoj jako u sovy; velký šedý zobák",
+      "size": "Délka 58–64 cm; nejtěžší papoušek na světě, nelétá",
+      "voice": "Samci v noci na tokaništi vydávají hluboké dunivé „búm“ a ostré „skráák“",
+      "habitat": "Jen několik ostrovů Nového Zélandu bez predátorů; v noci chodí po zemi a šplhá po stromech",
+      "lookalike": "Nestor kea: létá, je aktivní ve dne a pod křídly má oranžové peří"
+    },
+    "en": {
+      "plumage": "Moss yellow-green mottled with black, pale owl-like facial disc; large grey bill",
+      "size": "58–64 cm long; the heaviest parrot in the world, and flightless",
+      "voice": "At night males give deep booming calls at their display grounds and a harsh “skraark”",
+      "habitat": "A few predator-free New Zealand islands; walks the ground and climbs trees at night",
+      "lookalike": "Kea can fly, is active by day and has orange feathers under the wings"
+    }
+  },
+  "fact": {
+    "cs": "Je to jediný nelétavý papoušek a zároveň nejtěžší papoušek světa. Každý žijící jedinec má jméno; v roce 2026 jich bylo 325",
+    "en": "It is the world's only flightless parrot and also the heaviest. Every known bird has a name; in 2026 there were 325 of them"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/strigops_habroptila/bird_1.webp",
+      "author": "Department of Conservation",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kakapo_Sirocco_1.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/strigops_habroptila/bird_2.webp",
+      "author": "Mark Whatmough",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strigops_habroptila_-Sirocco-6a.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/strigops_habroptila/bird_3.webp",
+      "author": "Kimberley Collins",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C4%81k%C4%81p%C5%8D_at_Dunedin_Wildlife_Hospital.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/strigops_habroptila/juvenile_1.webp",
+      "author": "Kimberley Collins",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C4%81k%C4%81p%C5%8D_(42241578612).jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

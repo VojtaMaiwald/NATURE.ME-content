@@ -1,0 +1,82 @@
+{
+  "id": "zosterops_japonicus",
+  "category": "bird",
+  "scientificName": "Zosterops japonicus",
+  "family": "Zosteropidae",
+  "wikidata": "Q700028",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Kruhoočko japonské",
+    "en": "Warbling white-eye"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Olivově zelené tělo, žluté hrdlo, světlé břicho a výrazný bílý kroužek kolem oka",
+      "size": "Délka 10–11 cm, menší než sýkora modřinka; tenký špičatý zobák",
+      "voice": "Tenké vysoké pípání; samci na jaře hlasitě zpívají",
+      "habitat": "Lesy, parky a zahrady východní Asie; v hejnech obírá květy a plody, na zem téměř neslétá",
+      "lookalike": "Budníček menší: podobně zelenavý, ale nemá bílý kroužek kolem oka"
+    },
+    "en": {
+      "plumage": "Olive-green body, yellow throat, pale belly and a bold white ring around the eye",
+      "size": "10–11 cm long, smaller than a blue tit; thin pointed bill",
+      "voice": "Thin, high-pitched calls; males sing loudly in spring",
+      "habitat": "Forest, parks and gardens in East Asia; flocks visit flowers and fruit, rarely on the ground",
+      "lookalike": "Common chiffchaff is similarly greenish but has no white eye-ring"
+    }
+  },
+  "fact": {
+    "cs": "Na Havaj ho vysadili roku 1929 na ostrově Oahu. Rychle se rozšířilo na všechny ostrovy a už v roce 1987 bylo nejpočetnějším tamním suchozemským ptákem.",
+    "en": "It was introduced to Oahu in 1929, spread to every Hawaiian island and by 1987 was already the most abundant land bird there."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/zosterops_japonicus/bird_1.webp",
+      "author": "Laitche",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_white-eye_at_Tenn%C5%8Dji_Park_in_Osaka,_January_2016_II.jpg",
+      "width": 900,
+      "height": 664
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zosterops_japonicus/bird_2.webp",
+      "author": "Laitche",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_white-eye_at_Tenn%C5%8Dji_Park_in_Osaka,_January_2016_III.jpg",
+      "width": 900,
+      "height": 645
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zosterops_japonicus/bird_3.webp",
+      "author": "Takashi Hososhima from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mejiro_and_Japanese_apricot_(5441618421).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/zosterops_japonicus/flight_1.webp",
+      "author": "Yasuo Hamashima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zosterops_japonicus_Gumma-ken_Japan_20240310-_YAS5224.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

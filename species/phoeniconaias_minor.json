@@ -1,0 +1,93 @@
+{
+  "id": "phoeniconaias_minor",
+  "category": "bird",
+  "scientificName": "Phoeniconaias minor",
+  "family": "Phoenicopteridae",
+  "wikidata": "Q242369",
+  "group": "wader",
+  "difficulty": 3,
+  "regions": [
+    "africa",
+    "asia"
+  ],
+  "names": {
+    "cs": "Plameňák malý",
+    "en": "Lesser flamingo"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Růžovobílý, s tmavým, převážně černým zobákem a karmínovými krovkami křídel",
+      "size": "Výška 80–90 cm, rozpětí 90–105 cm; nejmenší plameňák",
+      "voice": "Hejna se ozývají husím kejháním a neustálým mumláním",
+      "habitat": "Silně zásaditá sodná jezera východní Afriky a Indie; v obrovských hejnech cedí z vody řasy",
+      "lookalike": "Plameňák růžový je větší a světlejší, se světle růžovým zobákem s černou špičkou"
+    },
+    "en": {
+      "plumage": "Pinkish white, with a dark, mostly black bill and crimson wing coverts",
+      "size": "80–90 cm tall, wingspan 90–105 cm; the smallest flamingo",
+      "voice": "Flocks keep up goose-like honking and constant murmuring",
+      "habitat": "Very alkaline soda lakes of East Africa and India; huge flocks filter algae from the water",
+      "lookalike": "Greater flamingo is bigger and paler, with a pale pink bill tipped black"
+    }
+  },
+  "fact": {
+    "cs": "Možná je nejpočetnějším plameňákem, jeho počty na vrcholu dosahovaly nejspíš až dvou milionů ptáků. Hnízdí hlavně na silně zásaditém jezeře Natron v Tanzanii.",
+    "en": "It may be the most numerous flamingo, at its peak probably up to two million birds. It breeds mainly on the highly caustic Lake Natron in Tanzania."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/phoeniconaias_minor/bird_1.webp",
+      "author": "Charles J Sharp",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lesser-flamingos.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoeniconaias_minor/bird_2.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoeniconaias_minor_01.jpg",
+      "width": 656,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoeniconaias_minor/bird_3.webp",
+      "author": "Antoine Taveneaux",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoeniconaias_minor_9.jpg",
+      "width": 900,
+      "height": 639
+    },
+    {
+      "kind": "flight",
+      "asset": "images/phoeniconaias_minor/flight_1.webp",
+      "author": "Aalokmjoshi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamingoes_flying_08.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/phoeniconaias_minor/juvenile_1.webp",
+      "author": "Savithri Singh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lesser_Flamingo_Juvenile_AMSM3071.jpg",
+      "width": 900,
+      "height": 770
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "casuarius_casuarius",
+  "category": "bird",
+  "scientificName": "Casuarius casuarius",
+  "family": "Casuariidae",
+  "wikidata": "Q375790",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Kasuár přílbový",
+    "en": "Southern cassowary"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tuhé černé peří, modrá holá hlava a krk, červená šíje a dva červené laloky; na hlavě hnědá přilba",
+      "size": "Výška 1,5–1,8 m, váha až 85 kg; na vnitřním prstu dýkovitý dráp až 12 cm",
+      "voice": "V době páření hromové dunění, jinak syčení a hluboké bručení",
+      "habitat": "Tropické deštné lesy Nové Guineje a severovýchodní Austrálie; sbírá spadané plody",
+      "lookalike": "Emu hnědý: šedohnědý, bez přilby a bez barevné hlavy, žije v otevřené krajině"
+    },
+    "en": {
+      "plumage": "Stiff black plumage, bare blue head and neck, red nape and two red wattles; brown casque on top",
+      "size": "1.5–1.8 m tall and up to 85 kg; a dagger-like claw up to 12 cm on the inner toe",
+      "voice": "A thunderous call in the mating season, otherwise hissing and rumbling",
+      "habitat": "Tropical rainforest of New Guinea and north-east Australia; forages for fallen fruit",
+      "lookalike": "Emu is grey-brown, with no casque or coloured head, and lives in open country"
+    }
+  },
+  "fact": {
+    "cs": "Přestože nelétá, dokáže běžet rychlostí až 50 km/h a vyskočit téměř 2 m vysoko",
+    "en": "Though flightless, it can run at up to 50 km/h and jump nearly 2 m straight up"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/casuarius_casuarius/bird_1.webp",
+      "author": "Summerdrought",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Cassowary_7071.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/casuarius_casuarius/bird_2.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casuarius_casuarius_01.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/casuarius_casuarius/bird_3.webp",
+      "author": "Diego Delso",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fauna_de_Australia33.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/casuarius_casuarius/juvenile_1.webp",
+      "author": "Dan Gordon",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casuarius_casuarius_-Emmagen_Creek,_Queensland,_Australia_-chick-8.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

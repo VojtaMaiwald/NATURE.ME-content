@@ -1,0 +1,91 @@
+{
+  "id": "harpia_harpyja",
+  "category": "bird",
+  "scientificName": "Harpia harpyja",
+  "family": "Accipitridae",
+  "wikidata": "Q53745",
+  "group": "raptor",
+  "difficulty": 2,
+  "regions": [
+    "south_america",
+    "north_america"
+  ],
+  "names": {
+    "cs": "Harpyje pralesní",
+    "en": "Harpy eagle"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedá hlava s dvojitou chocholkou, černý pás přes hruď, bílé břicho, břidlicově černý hřbet",
+      "size": "Délka 86–107 cm, rozpětí 176–224 cm; samice je výrazně těžší než samec",
+      "voice": "Pronikavé táhlé kvílení, hlavně u hnízda",
+      "habitat": "Nížinné tropické deštné lesy; v korunách loví hlavně lenochody"
+    },
+    "en": {
+      "plumage": "Grey head with a double crest, black breast band, white belly, slate-black back",
+      "size": "86–107 cm long, wingspan 176–224 cm; females much heavier than males",
+      "voice": "Piercing, drawn-out wails, mainly near the nest",
+      "habitat": "Lowland tropical rainforest; hunts mainly sloths in the canopy"
+    }
+  },
+  "fact": {
+    "cs": "Drápy samice měří v průměru 12,3 cm. Jméno jí dal Linné podle harpyjí, okřídlených bytostí z řecké mytologie.",
+    "en": "The female's talons average 12.3 cm. Linnaeus named it after the harpies, winged creatures of Greek mythology."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/harpia_harpyja/bird_1.webp",
+      "author": "Luiz Fernando Matos",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gavi%C3%A3o-real_-_FLONA_de_Caraj%C3%A1s_-_Luiz_Fernando_Matos(001).jpg",
+      "width": 825,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/harpia_harpyja/bird_2.webp",
+      "author": "Jonathan Wilkins",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harpy_Eagle_clutching_captured_bird_-_Itirapina_Reserve.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/harpia_harpyja/bird_3.webp",
+      "author": "Bjørn Christian Tørrissen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait-of-a-Harpy-Eagle.jpg",
+      "width": 900,
+      "height": 760
+    },
+    {
+      "kind": "flight",
+      "asset": "images/harpia_harpyja/flight_1.webp",
+      "author": "Jitze Couperus",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harpia_harpyja_-falconry_-flying-8a.jpg",
+      "width": 900,
+      "height": 618
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/harpia_harpyja/juvenile_1.webp",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harpia_harpyja_-_Harpy_Eagle._-_Flickr_-_gailhampshire.jpg",
+      "width": 900,
+      "height": 718
+    }
+  ]
+}

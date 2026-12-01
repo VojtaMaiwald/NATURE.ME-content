@@ -1,0 +1,92 @@
+{
+  "id": "zenaida_macroura",
+  "category": "bird",
+  "scientificName": "Zenaida macroura",
+  "family": "Columbidae",
+  "wikidata": "Q750027",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Hrdlička karolinská",
+    "en": "Mourning dove"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedohnědé tělo s béžovým nádechem, černé skvrny na křídlech, dlouhý špičatý ocas s bílými kraji",
+      "size": "Délka asi 31 cm, jako hrdlička zahradní, ale štíhlejší a s delším ocasem",
+      "voice": "Tklivé vrkání „kú-ú-ú, kú, kú“; křídla při vzletu a přistání hvízdají",
+      "habitat": "Otevřená krajina, pole, zahrady i města; sbírá semena na zemi",
+      "lookalike": "Hrdlička zahradní: má černý půlobojek na krku a kratší ocas s rovným koncem"
+    },
+    "en": {
+      "plumage": "Grey-brown body with a buff tinge, black spots on the wings, long pointed tail edged in white",
+      "size": "About 31 cm long, like a collared dove but slimmer and longer-tailed",
+      "voice": "Mournful cooing “coo-OO-oo, oo, oo”; the wings whistle on take-off and landing",
+      "habitat": "Open country, fields, gardens and towns; picks seeds off the ground",
+      "lookalike": "Eurasian collared dove has a black half-collar and a shorter, square-ended tail"
+    }
+  },
+  "fact": {
+    "cs": "Rod Zenaida pojmenoval francouzský přírodovědec Charles Lucien Bonaparte po své manželce Zénaïde. Anglické jméno „smuteční“ dostala podle tklivého hlasu.",
+    "en": "The genus Zenaida was named by the French naturalist Charles Lucien Bonaparte after his wife, Zénaïde. Its common name comes from its doleful call."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mourning_dove_perched_(61179).jpg",
+      "width": 900,
+      "height": 682
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_2.webp",
+      "author": "Snowmanradio Zenaida_macroura_-California-8.jpg : Don DeBold",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zenaida_macroura_-California-8-2c.jpg",
+      "width": 900,
+      "height": 525
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_3.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mourning_dove_camouflage_(76255).jpg",
+      "width": 900,
+      "height": 654
+    },
+    {
+      "kind": "flight",
+      "asset": "images/zenaida_macroura/flight_1.webp",
+      "author": "Robert Taylor from Stirling, ON, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mourning_Dove_in_Flight_9470_(14438313152).jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/zenaida_macroura/juvenile_1.webp",
+      "author": "Andrew Atzert from Mesa, AZ, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zenaida_macroura_-Mesa,_Arizona,_USA_-parent_and_chicks-8a.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

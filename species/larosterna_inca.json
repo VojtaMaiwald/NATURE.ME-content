@@ -1,0 +1,80 @@
+{
+  "id": "larosterna_inca",
+  "category": "bird",
+  "scientificName": "Larosterna inca",
+  "family": "Laridae",
+  "wikidata": "Q839862",
+  "group": "seabird",
+  "difficulty": 3,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Rybák inka",
+    "en": "Inca tern"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tmavě břidlicově šedý, s bílým „knírem“ z dlouhých per na tvářích; červený zobák a nohy",
+      "size": "Délka 39–42 cm, o něco větší než holub; ocas černý a mírně vykrojený",
+      "voice": "V koloniích hlučné chechtání a mňoukání připomínající kotě",
+      "habitat": "Skalnaté pobřeží Peru a Chile; hejna sledují rybářské lodě, kormorány, lachtany i velryby"
+    },
+    "en": {
+      "plumage": "Dark slate-grey with a white “moustache” of long feathers on the face; red bill and legs",
+      "size": "39–42 cm long, a little bigger than a pigeon; black, moderately forked tail",
+      "voice": "Noisy cackling at colonies and a mewing call likened to a kitten",
+      "habitat": "Rocky coasts of Peru and Chile; flocks follow fishing boats, cormorants, sea lions and whales"
+    }
+  },
+  "fact": {
+    "cs": "Jeho bílý knír z dlouhých saténových per se rozvírá do stran a bývá přirovnáván ke kníru Salvadora Dalího",
+    "en": "Its white moustache of long, satiny feathers fans out to the sides and has been likened to Salvador Dalí's"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/larosterna_inca/bird_1.webp",
+      "author": "Cristóbal Alvarado Minic from Cagua, Venezuela",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larosterna_inca_-Lima,_Peru_-adult-8_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/larosterna_inca/bird_2.webp",
+      "author": "Josue Hermoza",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larosterna_inca3.jpg",
+      "width": 864,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/larosterna_inca/bird_3.webp",
+      "author": "Draceane",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paracas,_2023_(10).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/larosterna_inca/flight_1.webp",
+      "author": "Cristóbal Alvarado Minic from Cagua, Venezuela",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larosterna_inca_-Lima,_Peru_-flying-8.jpg",
+      "width": 900,
+      "height": 677
+    }
+  ]
+}

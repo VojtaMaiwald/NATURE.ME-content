@@ -1,0 +1,82 @@
+{
+  "id": "porphyrio_hochstetteri",
+  "category": "bird",
+  "scientificName": "Porphyrio hochstetteri",
+  "family": "Rallidae",
+  "wikidata": "Q212302",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Slípka novozélandská",
+    "en": "Takahē"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tmavě modrá hlava a hruď, zelenomodrý hřbet a křídla; mohutný červený zobák se štítkem a červené nohy",
+      "size": "Délka asi 63 cm, váha 1,8–4,2 kg; největší žijící chřástal, nelétá",
+      "voice": "Hlasité „klaup“ a hluboké varovné „vomf“",
+      "habitat": "Horské trávníky Jižního ostrova Nového Zélandu a ostrovy bez predátorů; spásá listy trsnatých trav",
+      "lookalike": "Slípka australasijská: štíhlejší, s delšíma nohama, černým hřbetem a dobře létá"
+    },
+    "en": {
+      "plumage": "Dark blue head and breast, teal-green back and wings; massive red bill with a shield and red legs",
+      "size": "About 63 cm long, 1.8–4.2 kg; the largest living rail, flightless",
+      "voice": "A loud “clowp” and a deep warning “womph”",
+      "habitat": "Alpine grassland of New Zealand's South Island and predator-free islands; grazes tussock leaves",
+      "lookalike": "Australasian swamphen (pūkeko) is slimmer and longer-legged, with a black back, and flies well"
+    }
+  },
+  "fact": {
+    "cs": "Po roce 1898 byla považována za vyhynulou. V listopadu 1948 ji však Geoffrey Orbell znovu objevil v odlehlém údolí v pohoří Murchison",
+    "en": "It was presumed extinct after 1898, but in November 1948 Geoffrey Orbell rediscovered it in a remote valley of the Murchison Mountains"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_hochstetteri/bird_1.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_takahe_standing_on_lawn.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_hochstetteri/bird_2.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_takahe_walking_in_shallow_pond.jpg",
+      "width": 900,
+      "height": 759
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_hochstetteri/bird_3.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_takahe_standing_on_grass.jpg",
+      "width": 709,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/porphyrio_hochstetteri/juvenile_1.webp",
+      "author": "Peter Harrison",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_Takahe.jpg",
+      "width": 900,
+      "height": 598
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "carduelis_carduelis",
+  "category": "bird",
+  "scientificName": "Carduelis carduelis",
+  "family": "Fringillidae",
+  "wikidata": "Q25418",
+  "group": "songbird",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Stehlík obecný",
+    "en": "European goldfinch"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Červená maska kolem zobáku, černobílá hlava a černá křídla s výraznou žlutou páskou",
+      "size": "Menší než vrabec, délka 12–13 cm; dlouhý špičatý světlý zobák",
+      "voice": "Zvonivé „stiglit“, zpěv je veselé cvrlikavé štěbetání",
+      "habitat": "Okraje obcí, zahrady, sady a neobdělané plochy; hejnka sbírají semena bodláků"
+    },
+    "en": {
+      "plumage": "Red face, black and white head, and black wings with a bold yellow bar",
+      "size": "Smaller than a sparrow, 12–13 cm; long, pointed, pale bill",
+      "voice": "Tinkling “tickelit” call; song a cheerful, liquid twittering",
+      "habitat": "Village edges, gardens, orchards and waste ground; small flocks feed on thistle seeds"
+    }
+  },
+  "fact": {
+    "cs": "Protože se živí semeny bodláků, symbolizuje v křesťanství Kristovo utrpení a trnovou korunu. Často se objevuje na italských renesančních obrazech Madony s dítětem.",
+    "en": "Because it eats thistle seeds, the goldfinch became a Christian symbol of Christ's Passion and crown of thorns, and it often appears in Italian Renaissance paintings of the Madonna and Child."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/carduelis_carduelis/bird_1.webp",
+      "author": "Francis C. Franklin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carduelis_carduelis_close_up.jpg",
+      "width": 900,
+      "height": 713
+    },
+    {
+      "kind": "bird",
+      "asset": "images/carduelis_carduelis/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_goldfinch_(Carduelis_carduelis)_male.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/carduelis_carduelis/bird_3.webp",
+      "author": "Isiwal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stieglitz_Carduelis_carduelis-8189.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/carduelis_carduelis/flight_1.webp",
+      "author": "cazalegg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldfinch_-_Carduelis_carduelis6.jpg",
+      "width": 858,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/carduelis_carduelis/juvenile_1.webp",
+      "author": "caroline legg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldfinch_-_Carduelis_carduelis_-_Juvenile2.jpg",
+      "width": 900,
+      "height": 643
+    }
+  ]
+}

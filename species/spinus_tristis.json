@@ -1,0 +1,92 @@
+{
+  "id": "spinus_tristis",
+  "category": "bird",
+  "scientificName": "Spinus tristis",
+  "family": "Fringillidae",
+  "wikidata": "Q27075861",
+  "group": "songbird",
+  "difficulty": 2,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Čížek žlutý",
+    "en": "American goldfinch"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec v létě citronově žlutý s černým čelem a černobílými křídly, v zimě olivový; samice matně žlutohnědá",
+      "size": "Délka 11–14 cm, menší než vrabec; drobný kuželovitý zobák, na jaře oranžový",
+      "voice": "V letu volá „per-čik-o-rí“, zpěv tvoří švitořivé trylky",
+      "habitat": "Otevřená krajina s bodláky a slunečnicemi, zahrady a krmítka; let vlnkovitý",
+      "lookalike": "Čížek lesní: žlutozelený s tmavým čárkováním, samec má černou čepičku i bradu"
+    },
+    "en": {
+      "plumage": "Male lemon-yellow in summer, black forehead, black-and-white wings, olive in winter; female dull yellow-brown",
+      "size": "11–14 cm long, smaller than a sparrow; small conical bill, orange in spring",
+      "voice": "“Per-chic-o-ree” in flight; the song is a run of twittering warbles",
+      "habitat": "Open country with thistles and sunflowers, gardens and feeders; bouncy flight",
+      "lookalike": "Eurasian siskin is yellow-green with dark streaks; the male has a black cap and chin"
+    }
+  },
+  "fact": {
+    "cs": "Hnízdí až koncem července, na pěnkavovitého ptáka nezvykle pozdě. Hnízdění načasuje na dobu, kdy má nejvíc potravy.",
+    "en": "It starts breeding only in late July, unusually late for a finch, timing its nesting to the peak of its food supply."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/spinus_tristis/bird_1.webp",
+      "author": "Mdf",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carduelis-tristis-002.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spinus_tristis/bird_2.webp",
+      "author": "Letartean",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carduelis_tristis_male_2011.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spinus_tristis/bird_3.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260421_american_goldfinch_matthaei_botanical_gardens_PD06269.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/spinus_tristis/female_1.webp",
+      "author": "Casey Helton",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldfinch_-_Sitka_Sedge1.jpg",
+      "width": 852,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/spinus_tristis/flight_1.webp",
+      "author": "Casey Helton",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldfinch_chase_-_Sitka_Sedge.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

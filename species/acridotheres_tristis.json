@@ -1,0 +1,92 @@
+{
+  "id": "acridotheres_tristis",
+  "category": "bird",
+  "scientificName": "Acridotheres tristis",
+  "family": "Sturnidae",
+  "wikidata": "Q116667",
+  "group": "songbird",
+  "difficulty": 2,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Majna obecná",
+    "en": "Common myna"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hnědá s černou hlavou, žlutou lysinou za okem a žlutým zobákem a nohama; v letu bílé skvrny na křídlech",
+      "size": "Délka asi 25 cm, o něco větší než špaček",
+      "voice": "Hlučná a pestrá: skřehotání, hvízdání a cvakání, večer společný hluk u nocoviště",
+      "habitat": "Města, vesnice a pole; sebevědomě kráčí po zemi, často v párech",
+      "lookalike": "Špaček obecný: je černý s kovovým leskem a nemá žlutou lysinu za okem"
+    },
+    "en": {
+      "plumage": "Brown with a black head, yellow bare patch behind the eye, yellow bill and legs; white wing patches in flight",
+      "size": "About 25 cm long, a little larger than a starling",
+      "voice": "Noisy and varied: croaks, whistles and clicks, with a communal chorus at the evening roost",
+      "habitat": "Towns, villages and farmland; struts confidently on the ground, often in pairs",
+      "lookalike": "Common starling is black with a metallic gloss and has no yellow patch behind the eye"
+    }
+  },
+  "fact": {
+    "cs": "Rychle se šíří i mimo původní areál. IUCN ji roku 2000 zařadila mezi 100 nejhorších invazních druhů světa, mezi nimiž jsou jen tři ptáci.",
+    "en": "It spreads fast outside its native range. In 2000 the IUCN listed it among the world's 100 worst invasive species, one of only three birds."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/acridotheres_tristis/bird_1.webp",
+      "author": "Md shahanshah bappy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_myna_at_Satchari_National_Park.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/acridotheres_tristis/bird_2.webp",
+      "author": "Shagil Kannur",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_myna001.jpg",
+      "width": 900,
+      "height": 543
+    },
+    {
+      "kind": "bird",
+      "asset": "images/acridotheres_tristis/bird_3.webp",
+      "author": "Creepanta",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Mynah_(%E0%A4%A1%E0%A4%BE%E0%A4%99%E0%A5%8D%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87_%E0%A4%B0%E0%A5%81%E0%A4%AA%E0%A5%80)_3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/acridotheres_tristis/flight_1.webp",
+      "author": "Mohit khanal",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_common_myna_flying_shot_.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/acridotheres_tristis/juvenile_1.webp",
+      "author": "Adhish dulal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feeding_fledglings.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

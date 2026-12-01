@@ -1,0 +1,82 @@
+{
+  "id": "rhipidura_leucophrys",
+  "category": "bird",
+  "scientificName": "Rhipidura leucophrys",
+  "family": "Rhipiduridae",
+  "wikidata": "Q642235",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Pávík černobílý",
+    "en": "Willie wagtail"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černý hřbet, hlava a hrdlo, bílé břicho a bílý proužek nad okem; obě pohlaví stejná",
+      "size": "Délka 19–21,5 cm, o něco větší než vrabec; dlouhý vějířovitý ocas",
+      "voice": "Melodické „sví-prity-litl-krýčr“, často i za měsíčných nocí; jinak štěbetavé hubování",
+      "habitat": "Otevřená krajina, parky a pastviny Austrálie; ocasem kývá do stran, chodí za dobytkem a chytá hmyz",
+      "lookalike": "Konipas bílý (Evropa): šedobílý, ocasem pohupuje nahoru a dolů, není příbuzný"
+    },
+    "en": {
+      "plumage": "Black back, head and throat, white belly and a white eyebrow; sexes alike",
+      "size": "19–21.5 cm long, a little bigger than a sparrow; long fanned tail",
+      "voice": "A sweet “sweet-pretty-little-creature”, often on moonlit nights too; otherwise a scolding chatter",
+      "habitat": "Open country, parks and pasture in Australia; wags its tail sideways, follows livestock for insects",
+      "lookalike": "White wagtail (Europe) is grey and white, bobs its tail up and down and is unrelated"
+    }
+  },
+  "fact": {
+    "cs": "Je velmi bojovný a neohroženě napadá i mnohem větší ptáky, například ledňáka obrovského nebo orla klínoocasého",
+    "en": "It is fiercely territorial and boldly harasses much larger birds, such as the laughing kookaburra and the wedge-tailed eagle"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/rhipidura_leucophrys/bird_1.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhipidura_leucophrys_-_Glen_Davis.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhipidura_leucophrys/bird_2.webp",
+      "author": "Peripitus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_Rhipidura_leucophrys_-_Ingle_Farm_-_4.jpg",
+      "width": 900,
+      "height": 646
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhipidura_leucophrys/bird_3.webp",
+      "author": "Duncan McCaskill",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhipidura_leucophrys_-Canberra,_Australia-8.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "flight",
+      "asset": "images/rhipidura_leucophrys/flight_1.webp",
+      "author": "Jim Bendon from Karratha, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wagtail7_(6951300168).jpg",
+      "width": 900,
+      "height": 655
+    }
+  ]
+}

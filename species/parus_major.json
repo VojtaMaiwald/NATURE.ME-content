@@ -1,0 +1,94 @@
+{
+  "id": "parus_major",
+  "category": "bird",
+  "scientificName": "Parus major",
+  "family": "Paridae",
+  "wikidata": "Q25485",
+  "group": "songbird",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Sýkora koňadra",
+    "en": "Great tit"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černá hlava s bílými tvářemi, žlutá hruď s černým pruhem uprostřed",
+      "size": "Velikost vrabce, délka 14 cm; samec má černý pruh na hrudi širší",
+      "voice": "Hlasité dvojslabičné „ci-ta ci-ta“, ozývá se už koncem zimy",
+      "habitat": "Lesy, parky i zahrady, v zimě často na krmítku",
+      "lookalike": "Sýkora modřinka: menší, s modrou čepičkou a bez černého pruhu na hrudi"
+    },
+    "en": {
+      "plumage": "Black head with white cheeks, yellow breast with a black central stripe",
+      "size": "Sparrow-sized, 14 cm long; the male's breast stripe is wider",
+      "voice": "Loud two-note “tea-cher tea-cher”, heard from late winter",
+      "habitat": "Woods, parks and gardens; a regular at feeders in winter",
+      "lookalike": "Eurasian blue tit is smaller, with a blue cap and no black breast stripe"
+    }
+  },
+  "fact": {
+    "cs": "Koňadry byly pozorovány při používání nástrojů: jehlicí jehličnanu drženou v zobáku vytahují larvy hmyzu z otvorů ve stromech.",
+    "en": "Great tits have been recorded using tools, holding a conifer needle in the bill to pull larvae out of holes in trees."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/parus_major/bird_1.webp",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singende_Kohlmeise_auf_Norderney.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/parus_major/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_tit_(Parus_major)_male.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/parus_major/bird_3.webp",
+      "author": "Rolf Dietrich Brecher from Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cold_feet_(31589329683).jpg",
+      "width": 900,
+      "height": 673
+    },
+    {
+      "kind": "flight",
+      "asset": "images/parus_major/flight_1.webp",
+      "author": "Andrey Gulivanov",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_tit_(50108339941).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/parus_major/juvenile_1.webp",
+      "author": "Jacob Spinks from Northamptonshire, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_great_tit_(9168024040).jpg",
+      "width": 900,
+      "height": 561
+    }
+  ]
+}

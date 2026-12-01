@@ -1,0 +1,94 @@
+{
+  "id": "grus_grus",
+  "category": "bird",
+  "scientificName": "Grus grus",
+  "family": "Gruidae",
+  "wikidata": "Q4764",
+  "group": "wader",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Jeřáb popelavý",
+    "en": "Common crane"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedé tělo, černobílá hlava a krk s červenou skvrnou na temeni, převislá ozdobná pera nad ocasem",
+      "size": "Délka 100–130 cm, rozpětí 180–240 cm; v letu natažený krk i nohy",
+      "voice": "Hlasité troubení „krú-krú“, ozývá se hlavně v letu a při toku",
+      "habitat": "Mokřady, rašeliniště a bažinaté lesy; na tahu velká hejna na polích",
+      "lookalike": "Volavka popelavá: v letu stahuje krk do písmene S a nemá černou hlavu"
+    },
+    "en": {
+      "plumage": "Grey body, black and white head and neck with a red crown, and a drooping ‘bustle’ over the tail",
+      "size": "100–130 cm long with a 180–240 cm wingspan; flies with neck and legs stretched out",
+      "voice": "Loud trumpeting “krroo-krroo”, given mainly in flight and display",
+      "habitat": "Bogs, marshes and swampy woods; large flocks feed on fields on migration",
+      "lookalike": "Grey heron flies with its neck drawn into an S and has no black on the head and neck"
+    }
+  },
+  "fact": {
+    "cs": "Jeřáb se do Česka vrátil jako hnízdící pták v roce 1981 a do roku 2004 se jeho počet zvýšil na 35 párů.",
+    "en": "The common crane returned to the Czech Republic as a breeding bird in 1981, and by 2004 it had increased to 35 pairs."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/grus_grus/bird_1.webp",
+      "author": "Олексій Карпенко",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%96%D1%83%D1%80%D0%B0%D0%B2%D0%B5%D0%BB%D1%8C_%D1%81%D1%96%D1%80%D0%B8%D0%B9_(Grus_grus)_%D0%BD%D0%B0_%D0%B1%D0%BE%D0%BB%D0%BE%D1%82%D1%96.jpg",
+      "width": 900,
+      "height": 592
+    },
+    {
+      "kind": "bird",
+      "asset": "images/grus_grus/bird_2.webp",
+      "author": "Олексій Карпенко",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%96%D1%83%D1%80%D0%B0%D0%B2%D0%B5%D0%BB%D1%8C_%D1%81%D1%96%D1%80%D0%B8%D0%B9_(Grus_grus).jpg",
+      "width": 900,
+      "height": 654
+    },
+    {
+      "kind": "bird",
+      "asset": "images/grus_grus/bird_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_crane_(Grus_grus)_Uckermark.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/grus_grus/flight_1.webp",
+      "author": "מינוזיג - MinoZig",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grus_grus_in_flight,_Israel.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/grus_grus/juvenile_1.webp",
+      "author": "Andreas Weith",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_adult_and_a_juvenile_crane_(Grus_grus).jpg",
+      "width": 900,
+      "height": 506
+    }
+  ]
+}

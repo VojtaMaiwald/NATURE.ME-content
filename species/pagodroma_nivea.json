@@ -1,0 +1,78 @@
+{
+  "id": "pagodroma_nivea",
+  "category": "bird",
+  "scientificName": "Pagodroma nivea",
+  "family": "Procellariidae",
+  "wikidata": "Q166442",
+  "group": "seabird",
+  "difficulty": 3,
+  "regions": [
+    "antarctica"
+  ],
+  "names": {
+    "cs": "Buřňák sněžní",
+    "en": "Snow petrel"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celý čistě bílý, s uhlově černýma očima, malým černým zobákem a modrošedýma nohama",
+      "size": "Velikost holuba, délka 30–40 cm, rozpětí 75–95 cm",
+      "habitat": "Jen studené antarktické vody; hejna sedí na ledovcích, let je trhaný s častými obraty"
+    },
+    "en": {
+      "plumage": "Pure white all over, with coal-black eyes, a small black bill and bluish-grey feet",
+      "size": "Pigeon-sized, 30–40 cm long with a 75–95 cm wingspan",
+      "habitat": "Cold Antarctic waters only; flocks sit on icebergs, flight erratic with frequent turns"
+    }
+  },
+  "fact": {
+    "cs": "Je jedním z pouhých tří ptáků, které kdy lidé viděli na zeměpisném jižním pólu. Hnízdí také jižněji než kterýkoli jiný pták",
+    "en": "It is one of only three birds ever seen at the geographic South Pole, and it breeds farther south than any other bird"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/pagodroma_nivea/bird_1.webp",
+      "author": "This illustration is part of Matthieu Weber 's travels . If you see a media on his website that you're eager to see o...",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C3%A9trel_des_neiges_avec_poussin.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pagodroma_nivea/bird_2.webp",
+      "author": "Akulovz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-04-17_183434_pagodroma_niveas_IMG_7209.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pagodroma_nivea/flight_1.webp",
+      "author": "Paul Balfe",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow_Petrel_in_flight_(32050984205).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/pagodroma_nivea/juvenile_1.webp",
+      "author": "This illustration is part of Matthieu Weber 's travels . If you see a media on his website that you're eager to see o...",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poussin_de_p%C3%A9trel_des_neiges.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

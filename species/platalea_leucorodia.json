@@ -1,0 +1,84 @@
+{
+  "id": "platalea_leucorodia",
+  "category": "bird",
+  "scientificName": "Platalea leucorodia",
+  "family": "Threskiornithidae",
+  "wikidata": "Q171360",
+  "group": "wader",
+  "difficulty": 3,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Kolpík bílý",
+    "en": "Eurasian spoonbill"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celý bílý, černý zobák s lžícovitě rozšířenou žlutou špičkou; v létě chocholka a žlutavá skvrna na hrudi",
+      "size": "Délka 80–93 cm, menší než čáp; v letu natažený krk",
+      "voice": "Většinou mlčí, v koloniích klape zobákem a tiše chrochtá",
+      "habitat": "Mělké mokřady, rybníky a pobřeží; brodí se a máchá zobákem ze strany na stranu",
+      "lookalike": "Volavka bílá: také bílá, ale má rovný špičatý zobák a v letu stažený krk"
+    },
+    "en": {
+      "plumage": "All white; black bill with a yellow, spoon-shaped tip; crest and yellowish breast patch in summer",
+      "size": "80–93 cm long, smaller than a stork; flies with its neck outstretched",
+      "voice": "Mostly silent; bill-snapping and low grunts at colonies",
+      "habitat": "Shallow wetlands, ponds and coasts; wades, sweeping its bill from side to side",
+      "lookalike": "Great egret is also white but has a pointed bill and flies with its neck drawn in"
+    }
+  },
+  "fact": {
+    "cs": "V Česku se kolpík začal pravidelně objevovat až po roce 1945. Poprvé zahnízdil v roce 1949 na jižní Moravě, dnes pravidelně hnízdí v jižních Čechách.",
+    "en": "In Czechia the spoonbill only began to appear regularly after 1945; it first nested in South Moravia in 1949 and now breeds regularly in South Bohemia."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/platalea_leucorodia/bird_1.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_Spoonbill_Walking_Ranganathittu_Karnataka_Jan24_A7C_09151.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platalea_leucorodia/bird_2.webp",
+      "author": "Andreas Trepte",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_Spoonbill.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platalea_leucorodia/bird_3.webp",
+      "author": "Artemy Voikhansky",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Standing_spoonbill.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/platalea_leucorodia/flight_1.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_spoonbill_in_flight.jpg",
+      "width": 900,
+      "height": 553
+    }
+  ]
+}

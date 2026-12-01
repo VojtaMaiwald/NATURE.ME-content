@@ -1,0 +1,102 @@
+{
+  "id": "agelaius_phoeniceus",
+  "category": "bird",
+  "scientificName": "Agelaius phoeniceus",
+  "family": "Icteridae",
+  "wikidata": "Q754043",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Vlhovec červenokřídlý",
+    "en": "Red-winged blackbird"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec leskle černý s červenými nárameníky lemovanými žlutě; samice hnědě čárkovaná, podobná vrabci",
+      "size": "Samec 22–24 cm, velikost špačka; samice menší, 17–18 cm",
+      "voice": "Samec zpívá z rákosu chraplavé „kong-ka-rí“ a přitom ukazuje nárameníky",
+      "habitat": "Rákosiny, mokřady a vlhké louky; v zimě obrovská hejna na polích",
+      "lookalike": "Kos černý: celý černý se žlutým zobákem a bez červených nárameníků"
+    },
+    "en": {
+      "plumage": "Male glossy black with red shoulder patches edged yellow; female streaky brown, sparrow-like",
+      "size": "Male 22–24 cm, starling-sized; the female is smaller at 17–18 cm",
+      "voice": "The male sings a gurgling “conk-la-ree” from reeds while flashing its red shoulders",
+      "habitat": "Marshes, wetlands and wet meadows; huge flocks on fields in winter",
+      "lookalike": "Common blackbird is all black with a yellow bill and no red shoulder patches"
+    }
+  },
+  "fact": {
+    "cs": "Možná je nejpočetnějším suchozemským ptákem Severní Ameriky. Zimní hejna mohou mít přes milion ptáků a v dobrých letech může být přes 250 milionů hnízdících párů.",
+    "en": "It may be the most abundant land bird in North America. Winter flocks can exceed a million birds, and breeding pairs may top 250 million in peak years."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/agelaius_phoeniceus/bird_1.webp",
+      "author": "Walter Siegmund",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agelaius_phoeniceus_0110_taxo.jpg",
+      "width": 900,
+      "height": 715
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agelaius_phoeniceus/bird_2.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-winged_blackbird_singing_(94019).jpg",
+      "width": 900,
+      "height": 645
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agelaius_phoeniceus/bird_3.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260424_red_winged_blackbird_ford_lake_PD07309.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/agelaius_phoeniceus/female_1.webp",
+      "author": "No machine-readable author provided. Mdf assumed (based on copyright claims)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agelaius-phoeniceus-008.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/agelaius_phoeniceus/flight_1.webp",
+      "author": "Scott Robinson",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Redwing_Flight_2.jpg",
+      "width": 900,
+      "height": 524
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/agelaius_phoeniceus/juvenile_1.webp",
+      "author": "U.S. Fish and Wildlife Service - Midwest Region",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fledgling_red-winged_blackbird_on_a_common_milkweed_plant_(51276277521).jpg",
+      "width": 702,
+      "height": 900
+    }
+  ]
+}

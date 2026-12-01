@@ -1,0 +1,95 @@
+{
+  "id": "fulica_atra",
+  "category": "bird",
+  "scientificName": "Fulica atra",
+  "family": "Rallidae",
+  "wikidata": "Q25376",
+  "group": "waterbird",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa",
+    "oceania"
+  ],
+  "names": {
+    "cs": "Lyska černá",
+    "en": "Common coot"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celá matně černá, s bílým zobákem a bílým čelním štítkem, červené oko",
+      "size": "Délka 36–38 cm, menší než kachna divoká; prsty s laloky, ne s plovací blánou",
+      "voice": "Hlasité ostré „kt“ nebo „pix“, ozývá se často i v noci",
+      "habitat": "Rybníky a jezera s rákosím; často se potápí, před vzletem dlouho běží po hladině",
+      "lookalike": "Slípka zelenonohá: menší, s červeným štítkem a červeným zobákem se žlutou špičkou"
+    },
+    "en": {
+      "plumage": "All dull black, with a white bill and white frontal shield; red eye",
+      "size": "36–38 cm long, smaller than a mallard; toes lobed, not webbed",
+      "voice": "Loud, sharp “kowk” and “pitt” calls, often at night too",
+      "habitat": "Ponds and lakes with reeds; dives often and patters along the water to take off",
+      "lookalike": "Common moorhen is smaller, with a red shield and a red, yellow-tipped bill"
+    }
+  },
+  "fact": {
+    "cs": "Podle bílého čelního štítku vzniklo anglické rčení „plešatý jako lyska“, doložené už z roku 1430.",
+    "en": "Its white frontal shield gave rise to the phrase “as bald as a coot”, in use as early as 1430."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/fulica_atra/bird_1.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulica_atra_Georges-Valbon_01.jpg",
+      "width": 900,
+      "height": 559
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fulica_atra/bird_2.webp",
+      "author": "Аимаина хикари",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulica_atra_Kiev2.JPG",
+      "width": 900,
+      "height": 896
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fulica_atra/bird_3.webp",
+      "author": "Sergento",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulica_atra,_Kyiv_03.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/fulica_atra/flight_1.webp",
+      "author": "Prasan Shrestha",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_coot_running_in_water.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/fulica_atra/juvenile_1.webp",
+      "author": "NoRud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bl%C3%A4sshuhn_(Fulica_atra)_young_bird.JPG",
+      "width": 900,
+      "height": 720
+    }
+  ]
+}

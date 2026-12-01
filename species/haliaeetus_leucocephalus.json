@@ -1,0 +1,92 @@
+{
+  "id": "haliaeetus_leucocephalus",
+  "category": "bird",
+  "scientificName": "Haliaeetus leucocephalus",
+  "family": "Accipitridae",
+  "wikidata": "Q127216",
+  "group": "raptor",
+  "difficulty": 1,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Orel bělohlavý",
+    "en": "Bald eagle"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tmavě hnědé tělo, sněhově bílá hlava a ocas, mohutný žlutý zobák; mladí ptáci jsou celí hnědí",
+      "size": "Délka 70–102 cm, rozpětí 1,8–2,3 m; samice je asi o čtvrtinu větší než samec",
+      "voice": "Překvapivě slabé, štěbetavé pískání „kliik kik ik ik“",
+      "habitat": "Pobřeží, velká jezera a řeky s rybami; v zimě se sdružuje u nezamrzlé vody",
+      "lookalike": "Orel mořský: hlava hnědá až světle béžová, bílý má jen ocas"
+    },
+    "en": {
+      "plumage": "Dark brown body, snow-white head and tail, massive yellow bill; young birds are all brown",
+      "size": "70–102 cm long, wingspan 1.8–2.3 m; females are about 25% larger than males",
+      "voice": "Surprisingly weak, chirping whistles, “kleek kik ik ik”",
+      "habitat": "Coasts, large lakes and rivers with fish; gathers at open water in winter",
+      "lookalike": "White-tailed eagle has a brown to pale buff head; only its tail is white"
+    }
+  },
+  "fact": {
+    "cs": "Staví největší hnízda ze všech ptáků Severní Ameriky. Jedno hnízdo používá léta a stále ho přistavuje, až může mít 4 m na hloubku, 2,5 m na šířku a vážit tunu.",
+    "en": "It builds the largest nest of any North American bird. Reused and added to for years, a nest can reach 4 m deep, 2.5 m across and weigh a tonne."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_leucocephalus/bird_1.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240905_bald_eagle_south_meadows_PD202813.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_leucocephalus/bird_2.webp",
+      "author": "Pacific Southwest Region USFWS from Sacramento, US",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Banded_Adult_Bald_Eagle_(5657709617).jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_leucocephalus/bird_3.webp",
+      "author": "Saffron Blaze",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bald_Eagle_Portrait.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haliaeetus_leucocephalus/flight_1.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Is_it_a_Bird%3F_Is_it_a_Plane%3F_(25358405674).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/haliaeetus_leucocephalus/juvenile_1.webp",
+      "author": "KetaDesign",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_Bald_Eagle_Wet.jpg",
+      "width": 900,
+      "height": 719
+    }
+  ]
+}

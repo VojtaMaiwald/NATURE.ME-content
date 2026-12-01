@@ -1,0 +1,72 @@
+{
+  "id": "apteryx_mantelli",
+  "category": "bird",
+  "scientificName": "Apteryx mantelli",
+  "family": "Apterygidae",
+  "wikidata": "Q734829",
+  "group": "other",
+  "difficulty": 1,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Kivi hnědý",
+    "en": "North Island brown kiwi"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hnědé, ostnité a čárkované peří podobné srsti, bez viditelných křídel a ocasu; dlouhý světlý zobák",
+      "size": "Velikost slepice, váha 1,4–3,9 kg, samice větší; zobák 13–20 cm",
+      "voice": "V noci samec ostře píská, samice odpovídá hrubším chraplavým voláním",
+      "habitat": "Lesy a křoviny Severního ostrova Nového Zélandu; v noci hledá v zemi žížaly a hmyz",
+      "lookalike": "Kivi jižní z Jižního ostrova vypadá velmi podobně; rozliší je hlavně místo výskytu"
+    },
+    "en": {
+      "plumage": "Brown, spiky, streaked feathers like hair, no visible wings or tail; long pale bill",
+      "size": "Chicken-sized, 1.4–3.9 kg, females larger; bill 13–20 cm",
+      "voice": "At night the male gives a shrill whistle, the female answers with a hoarser call",
+      "habitat": "Forest and scrub of New Zealand's North Island; probes the soil for worms and insects at night",
+      "lookalike": "Southern brown kiwi of the South Island looks very similar; range is the best clue"
+    }
+  },
+  "fact": {
+    "cs": "Samice snáší jedno z největších vajec v poměru k velikosti těla. Na špičce zobáku má kivi citlivý orgán, kterým nahmatá kořist v zemi",
+    "en": "The female lays one of the largest eggs relative to body size. A sensitive organ at the bill tip lets it feel for prey in the soil"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/apteryx_mantelli/bird_1.webp",
+      "author": "Tomáš Divilek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:59_2017_kivi_hn%C4%9Bd%C3%BD.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/apteryx_mantelli/bird_2.webp",
+      "author": "Allie_Caulfield from Germany",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Zealand_Kiwi.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/apteryx_mantelli/bird_3.webp",
+      "author": "Unuplusunu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiwi_Mantell_(Apteryx_mantelli).jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

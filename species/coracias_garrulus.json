@@ -1,0 +1,84 @@
+{
+  "id": "coracias_garrulus",
+  "category": "bird",
+  "scientificName": "Coracias garrulus",
+  "family": "Coraciidae",
+  "wikidata": "Q179367",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Mandelík hajní",
+    "en": "European roller"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tyrkysově modrá hlava a spodina, rezavě hnědý hřbet, v letu zářivě modrá křídla s černými konci",
+      "size": "Velikost sojky, délka 29–32 cm, rozpětí 52–58 cm",
+      "voice": "Drsné vraní „rak-rak-rak“, při vyrušení hlasitě skřehotá",
+      "habitat": "Teplá otevřená krajina se starými stromy; hmyz vyhlíží z drátů a sloupů",
+      "lookalike": "Sojka obecná: stejně velká, s modrou skvrnou na křídle, ale tělo má růžovohnědé"
+    },
+    "en": {
+      "plumage": "Turquoise-blue head and underparts, chestnut back, bright blue wings with black tips in flight",
+      "size": "Jay-sized, 29–32 cm long with a 52–58 cm wingspan",
+      "voice": "Harsh, crow-like “rak-rak-rak”; raucous calls when alarmed",
+      "habitat": "Warm open country with old trees; watches for insects from wires and posts",
+      "lookalike": "Eurasian jay is the same size with blue in the wing, but its body is pinkish-brown"
+    }
+  },
+  "fact": {
+    "cs": "Anglické jméno roller dostal podle svatebního letu plného prudkých obratů a převalování ve vzduchu.",
+    "en": "The twists and turns of its aerial display gave it its English name, roller."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/coracias_garrulus/bird_1.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coracias_garrulus_-_European_roller_02.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_garrulus/bird_2.webp",
+      "author": "Saeed Davari",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coracias_garrulus_in_Shirahmad_wildlife_refuge_of_Sabzevar_001.jpg",
+      "width": 900,
+      "height": 607
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_garrulus/bird_3.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roller_(14305189190).jpg",
+      "width": 900,
+      "height": 722
+    },
+    {
+      "kind": "flight",
+      "asset": "images/coracias_garrulus/flight_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_roller_(Coracias_garrulus)_in_flight.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

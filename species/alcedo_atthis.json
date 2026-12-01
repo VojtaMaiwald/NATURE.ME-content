@@ -1,0 +1,82 @@
+{
+  "id": "alcedo_atthis",
+  "category": "bird",
+  "scientificName": "Alcedo atthis",
+  "family": "Alcedinidae",
+  "wikidata": "Q79915",
+  "group": "other",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Ledňáček říční",
+    "en": "Common kingfisher"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Zářivě modrý až tyrkysový hřbet, oranžové břicho a tváře, bílé hrdlo a dlouhý dýkovitý zobák",
+      "size": "Menší než špaček, délka asi 16 cm; velká hlava a krátký ocas",
+      "voice": "Pronikavé vysoké „tíí“ nebo „tit-tíí“, často v letu nízko nad vodou",
+      "habitat": "Čisté potoky, řeky a rybníky s keři na březích; pro rybky se střemhlav vrhá do vody"
+    },
+    "en": {
+      "plumage": "Brilliant blue to turquoise upperparts, orange underparts and cheeks, white throat, dagger bill",
+      "size": "Smaller than a starling, about 16 cm; big head and stubby tail",
+      "voice": "Shrill, high “cheee” or “chi-kee”, often given in flight low over water",
+      "habitat": "Clear streams, rivers and ponds with bushy banks; plunge-dives for small fish"
+    }
+  },
+  "fact": {
+    "cs": "Ledňáček je dobrým ukazatelem zdravé vody: nejhustěji hnízdí u čistých toků, v nichž dobře vidí na kořist.",
+    "en": "The kingfisher is a good indicator of healthy fresh water; it breeds most densely where the water is clear enough to spot prey."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/alcedo_atthis/bird_1.webp",
+      "author": "Artemy Voikhansky",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alcedo_Atthis.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/alcedo_atthis/bird_2.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_kingfisher_vocalising.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/alcedo_atthis/bird_3.webp",
+      "author": "caroline legg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_kingfisher_(38602846016).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/alcedo_atthis/flight_1.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Kingfisher_2025_12_25_01.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

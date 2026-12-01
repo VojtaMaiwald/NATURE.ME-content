@@ -1,0 +1,93 @@
+{
+  "id": "antigone_canadensis",
+  "category": "bird",
+  "scientificName": "Antigone canadensis",
+  "family": "Gruidae",
+  "wikidata": "Q28114133",
+  "group": "wader",
+  "difficulty": 3,
+  "regions": [
+    "north_america",
+    "asia"
+  ],
+  "names": {
+    "cs": "Jeřáb kanadský",
+    "en": "Sandhill crane"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedé tělo, často rezavě nahnědlé, holé červené čelo a bělavé tváře",
+      "size": "Výška 80–136 cm, rozpětí kolem 2 m; podobný jeřábu popelavému",
+      "voice": "Hlasité drnčivé troubení, slyšitelné do velké dálky",
+      "habitat": "Mokřady, prérie a pole; na tahu se shromažďuje v obřích hejnech na řece Platte v Nebrasce",
+      "lookalike": "Jeřáb popelavý: černobílá hlava a krk, červenou má jen malou skvrnu na temeni"
+    },
+    "en": {
+      "plumage": "Grey body, often stained rusty brown, bare red forehead and whitish cheeks",
+      "size": "80–136 cm tall, wingspan about 2 m; similar to the common crane",
+      "voice": "Loud, rolling, rattling bugle that carries over long distances",
+      "habitat": "Wetlands, prairies and fields; huge flocks stop over on the Platte River in Nebraska",
+      "lookalike": "Common crane has a black-and-white head and neck with only a small red crown patch"
+    }
+  },
+  "fact": {
+    "cs": "Patří k žijícím ptákům s nejdelší fosilní historií. Nejstarší bezpečně určená fosilie tohoto druhu je stará 2,5 milionu let.",
+    "en": "It has one of the longest fossil histories of any living bird. The oldest fossil that is definitely of this species is 2.5 million years old."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/antigone_canadensis/bird_1.webp",
+      "author": "Nigel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandhill_Crane_-_IMG0288.jpg",
+      "width": 900,
+      "height": 638
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_canadensis/bird_2.webp",
+      "author": "Ianaré Sévi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grus_canadensis_pratensis_(adult_with_juvenile).jpg",
+      "width": 522,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_canadensis/bird_3.webp",
+      "author": "Oregon Department of Fish & Wildlife",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:0172_sandhill_crane_munsel_ODFW_(4421086318).jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "flight",
+      "asset": "images/antigone_canadensis/flight_1.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grus_canadensis_in_flight-2618.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/antigone_canadensis/juvenile_1.webp",
+      "author": "Russ",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandhill_crane_chick_iii,_harns_marsh_(32693737714).jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "podiceps_cristatus",
+  "category": "bird",
+  "scientificName": "Podiceps cristatus",
+  "family": "Podicipedidae",
+  "wikidata": "Q25422",
+  "group": "waterbird",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa",
+    "oceania"
+  ],
+  "names": {
+    "cs": "Potápka roháč",
+    "en": "Great crested grebe"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "V létě rezavočerný límec kolem bílé tváře a černá chocholka, v zimě šedobílá bez ozdob",
+      "size": "Délka 46–51 cm, o něco menší než kachna divoká; dlouhý štíhlý krk a ostrý zobák",
+      "voice": "Hlasité chraplavé „kra-kra“ a vrčení, v době toku velmi hlučná",
+      "habitat": "Větší rybníky a jezera s rákosím; často se potápí, na jaře páry předvádějí tanec",
+      "lookalike": "Potápka rudokrká: menší, s rezavým krkem a šedými tvářemi, bez chocholky"
+    },
+    "en": {
+      "plumage": "Chestnut and black ruff around a white face and a black crest in summer; plain grey and white in winter",
+      "size": "46–51 cm long, a little smaller than a mallard; long slender neck and dagger bill",
+      "voice": "Loud, harsh “kraa” and growling calls; noisy in the breeding season",
+      "habitat": "Larger ponds and lakes with reeds; dives often, and pairs dance in spring",
+      "lookalike": "Red-necked grebe is smaller, with a chestnut neck and grey cheeks, and no crest"
+    }
+  },
+  "fact": {
+    "cs": "V 19. století ji v Británii téměř vyhubili kvůli ozdobným perům na dámské klobouky. Na její ochranu vznikla RSPB a dnes je tam opět běžná.",
+    "en": "In the 19th century it was hunted almost to extinction in Britain for its head plumes, used on ladies' hats. The RSPB was set up to help protect it, and it is common again."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/podiceps_cristatus/bird_1.webp",
+      "author": "GrahamBreeze",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Crested_Grebe_carries_her_chick_on_her_back.jpg",
+      "width": 900,
+      "height": 673
+    },
+    {
+      "kind": "bird",
+      "asset": "images/podiceps_cristatus/bird_2.webp",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podiceps_cristatus_(eating_crab).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/podiceps_cristatus/bird_3.webp",
+      "author": "Julianruizp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_and_juvenile_Podiceps_cristatus_in_Lake_Shkodra.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/podiceps_cristatus/flight_1.webp",
+      "author": "Mdkshots",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_crested_grebe_(Podiceps_cristatus)_running_on_water_before_flight.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/podiceps_cristatus/juvenile_1.webp",
+      "author": "Максим Яковлєв",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BC%D0%B0%D0%BA%D0%BE%D0%BB%D0%B8%D0%BA_%D0%B2%D1%96%D0%B4_%D0%BC%D0%B0%D0%BC%D0%B8.jpg",
+      "width": 900,
+      "height": 619
+    }
+  ]
+}

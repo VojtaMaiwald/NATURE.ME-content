@@ -1,0 +1,92 @@
+{
+  "id": "cygnus_atratus",
+  "category": "bird",
+  "scientificName": "Cygnus atratus",
+  "family": "Anatidae",
+  "wikidata": "Q131044",
+  "group": "waterbird",
+  "difficulty": 2,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Labuť černá",
+    "en": "Black swan"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černé kadeřavé peří, bílé letky viditelné hlavně za letu; jasně červený zobák s bílou páskou",
+      "size": "Délka 110–142 cm, rozpětí 1,6–2 m; o něco menší než labuť velká",
+      "voice": "Melodické, daleko slyšitelné troubení na vodě i za letu; za letu svištící křídla",
+      "habitat": "Jezera, bažiny a řeky Austrálie; kočuje za deštěm, v Evropě občas ptáci uprchlí z chovů",
+      "lookalike": "Labuť velká: celá bílá, s oranžovým zobákem a černým hrbolem u kořene"
+    },
+    "en": {
+      "plumage": "Black, curly-edged plumage with white flight feathers shown mainly in flight; bright red bill with a white band",
+      "size": "110–142 cm long with a 1.6–2 m wingspan; a little smaller than a mute swan",
+      "voice": "Musical, far-carrying bugling on water and in flight; wings whistle in flight",
+      "habitat": "Lakes, swamps and rivers of Australia; follows the rain, escapes from collections in Europe",
+      "lookalike": "Mute swan is all white, with an orange bill and a black knob at its base"
+    }
+  },
+  "fact": {
+    "cs": "Evropané znali „černou labuť“ dlouho jen jako bájný symbol. Skutečné černé labutě poprvé spatřili až roku 1697 na řece Swan River v západní Austrálii",
+    "en": "For centuries the “black swan” was only a mythical symbol in Europe. Europeans first saw real ones in 1697, on the Swan River in Western Australia"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_atratus/bird_1.webp",
+      "author": "EllieRH",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Swan_in_Australia.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_atratus/bird_2.webp",
+      "author": "Francis C. Franklin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Swan_at_Martin_Mere.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_atratus/bird_3.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cygnus_atratus_Running.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cygnus_atratus/flight_1.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Swan_in_Flight.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/cygnus_atratus/juvenile_1.webp",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cygnets._(8899996926).jpg",
+      "width": 900,
+      "height": 564
+    }
+  ]
+}

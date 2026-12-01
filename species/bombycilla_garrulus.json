@@ -1,0 +1,84 @@
+{
+  "id": "bombycilla_garrulus",
+  "category": "bird",
+  "scientificName": "Bombycilla garrulus",
+  "family": "Bombycillidae",
+  "wikidata": "Q26135",
+  "group": "songbird",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "north_america"
+  ],
+  "names": {
+    "cs": "Brkoslav severní",
+    "en": "Bohemian waxwing"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Narůžověle šedohnědý s chocholkou, černou maskou a hrdlem, žlutou špičkou ocasu a červenými voskovými konci letek",
+      "size": "Velikost špačka, délka 19–23 cm, s krátkým ocasem",
+      "voice": "Vysoký zvonivý trylek „sirrrr“, hejno se ozývá neustále",
+      "habitat": "Hnízdí v severské tajze; v některých zimách přilétají velká hejna do měst na jeřabiny a šípky",
+      "lookalike": "Špaček obecný: v letu podobná silueta a hejna, ale nemá chocholku ani žlutou špičku ocasu"
+    },
+    "en": {
+      "plumage": "Pinkish grey-brown with a crest, black mask and throat, yellow tail tip and red waxy wing tips",
+      "size": "Starling-sized, 19–23 cm long, with a short tail",
+      "voice": "High ringing trill “sirrrr”, flocks call constantly",
+      "habitat": "Breeds in northern taiga; in some winters big flocks reach towns to feed on rowan berries and hips",
+      "lookalike": "Common starling looks similar in flight and in flocks, but has no crest or yellow tail tip"
+    }
+  },
+  "fact": {
+    "cs": "Přívlastek v anglickém jménu Bohemian waxwing možná odkazuje na Čechy, odkud pták údajně pocházel, nebo na kočující Romy.",
+    "en": "The “Bohemian” in its name may refer to its presumed origin in Bohemia, or to the wandering Romani people."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/bombycilla_garrulus/bird_1.webp",
+      "author": "Alun Williams333",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cynffon_Sidan_Bombycilla_garrulus.jpg",
+      "width": 900,
+      "height": 899
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bombycilla_garrulus/bird_2.webp",
+      "author": "Frank Vassen from Brussels, Belgium",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bohemian_waxwing_(Bombycilla_garrulus),_Uitkerke,_Belgium_(16366736689).jpg",
+      "width": 900,
+      "height": 688
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bombycilla_garrulus/bird_3.webp",
+      "author": "USFWSAlaska",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bohemian_waxwing_(50828693413).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bombycilla_garrulus/flight_1.webp",
+      "author": "YellowstoneNPS",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bohemian_Waxwing_(55094303998).jpg",
+      "width": 900,
+      "height": 709
+    }
+  ]
+}

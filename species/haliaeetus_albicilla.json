@@ -1,0 +1,93 @@
+{
+  "id": "haliaeetus_albicilla",
+  "category": "bird",
+  "scientificName": "Haliaeetus albicilla",
+  "family": "Accipitridae",
+  "wikidata": "Q25438",
+  "group": "raptor",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Orel mořský",
+    "en": "White-tailed eagle"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hnědý orel se světlejší hlavou, krátkým bílým klínovitým ocasem a mohutným žlutým zobákem",
+      "size": "Délka 66–94 cm, rozpětí 178–245 cm; široká obdélníková křídla",
+      "voice": "Štěkavé „kli-kli-kli“, ozývá se hlavně na jaře u hnízda",
+      "habitat": "Rybníky, velká jezera, řeky a mořská pobřeží; loví ryby a vodní ptáky",
+      "lookalike": "Orel skalní: má delší tmavý ocas bez bílé a zlatavou šíji"
+    },
+    "en": {
+      "plumage": "Brown eagle with a paler head, a short white wedge-shaped tail and a massive yellow bill",
+      "size": "66–94 cm long with a 178–245 cm wingspan; broad, plank-like wings",
+      "voice": "Yelping “klee-klee-klee”, mostly near the nest in spring",
+      "habitat": "Fishponds, large lakes, rivers and coasts; takes fish and waterbirds",
+      "lookalike": "Golden eagle has a longer dark tail without white and a golden nape"
+    }
+  },
+  "fact": {
+    "cs": "Orel mořský je největším z asi tuctu druhů orlů žijících v Evropě a možná má největší rozpětí křídel ze všech žijících orlů.",
+    "en": "It is the largest of the dozen eagle species found in Europe and may have the largest wingspan of any living eagle."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_albicilla/bird_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-tailed_eagle_(Haliaeetus_albicilla)_Danube_delta.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_albicilla/bird_2.webp",
+      "author": "Christoph Müller (http://www.christophmueller.org)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_tailed_eagle_raftsund_square_crop.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_albicilla/bird_3.webp",
+      "author": "Andreas Weith",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_adult_white-tailed_eagle_(Haliaeetus_albicilla)_defending_its_prey.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haliaeetus_albicilla/flight_1.webp",
+      "author": "Andreas Weith",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_white-tailed_eagle_(Haliaeetus_albicilla)_of_central_Poland_in_flight_(2).jpg",
+      "width": 900,
+      "height": 551
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/haliaeetus_albicilla/juvenile_1.webp",
+      "author": "Tauri Pärna",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merikotkas.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

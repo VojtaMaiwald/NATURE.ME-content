@@ -1,0 +1,82 @@
+{
+  "id": "passerina_ciris",
+  "category": "bird",
+  "scientificName": "Passerina ciris",
+  "family": "Cardinalidae",
+  "wikidata": "Q932970",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Papežík zelenohřbetý",
+    "en": "Painted bunting"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec pestrý: modrofialová hlava, zelený hřbet, červená spodina a kostřec; samice celá jasně zelená",
+      "size": "Délka 12–14 cm, rozpětí 21–23 cm; velikost vrabce",
+      "voice": "Rychlý, sladce zvonivý zpěv z krátkých frází",
+      "habitat": "Křoviny, houštiny podél řek a okraje lesů; i když zpívá, drží se skrytě v listí",
+      "lookalike": "Papežík indigový: samec celý modrý, samice hnědá, ne zelená"
+    },
+    "en": {
+      "plumage": "Male dazzling: blue-violet head, green back, red underparts and rump; female bright green all over",
+      "size": "12–14 cm long, wingspan 21–23 cm; sparrow-sized",
+      "voice": "Fast, sweet warbling song of short phrases",
+      "habitat": "Thickets, riverside scrub and woodland edges; skulks in foliage even while singing",
+      "lookalike": "Indigo bunting male is all blue; the female is brown, not green"
+    }
+  },
+  "fact": {
+    "cs": "Samce často označují za nejkrásnějšího ptáka Severní Ameriky. Přezdívá se mu proto nonpareil, tedy „nemající sobě rovného“.",
+    "en": "The male is often described as the most beautiful bird in North America, hence its nickname nonpareil, meaning “without equal”."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/passerina_ciris/bird_1.webp",
+      "author": "Dakota Lynch",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Painted-bunting-branch.jpg",
+      "width": 702,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/passerina_ciris/bird_2.webp",
+      "author": "U.S. Fish & Wildlife Service Southwest Region",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papstfink_(Passerina_ciris),_M%C3%A4nnchen.jpg",
+      "width": 900,
+      "height": 606
+    },
+    {
+      "kind": "bird",
+      "asset": "images/passerina_ciris/bird_3.webp",
+      "author": "Dakota L",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Painted_Bunting_Singing.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/passerina_ciris/female_1.webp",
+      "author": "kcthetc1",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passerina_ciris_463767050.jpg",
+      "width": 759,
+      "height": 900
+    }
+  ]
+}

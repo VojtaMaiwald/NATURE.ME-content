@@ -1,0 +1,92 @@
+{
+  "id": "mimus_polyglottos",
+  "category": "bird",
+  "scientificName": "Mimus polyglottos",
+  "family": "Mimidae",
+  "wikidata": "Q829683",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Drozdec mnohohlasý",
+    "en": "Northern mockingbird"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedý hřbet, světle šedá spodina, tmavá křídla s velkými bílými skvrnami, které v letu blýskají",
+      "size": "Délka 20,5–28 cm, ocas skoro tak dlouhý jako tělo; štíhlejší než kos",
+      "voice": "Neúnavný zpěv z opakovaných frází; napodobuje jiné ptáky i umělé zvuky",
+      "habitat": "Otevřená krajina s keři, zahrady, parky a města; při hledání potravy rozevírá křídla",
+      "lookalike": "Ťuhýk americký: černá maska přes oko, hákovitý zobák a kratší ocas"
+    },
+    "en": {
+      "plumage": "Grey back, pale grey underparts, dark wings with large white patches that flash in flight",
+      "size": "20.5–28 cm long, with a tail almost as long as its body; slimmer than a blackbird",
+      "voice": "Tireless song of repeated phrases, copying other birds and even artificial sounds",
+      "habitat": "Open country with shrubs, gardens, parks and towns; flashes its wings while foraging",
+      "lookalike": "Loggerhead shrike has a black eye mask, hooked bill and shorter tail"
+    }
+  },
+  "fact": {
+    "cs": "Vědecké jméno polyglottos znamená „mnohojazyčný“. Napodobuje ptáky i umělé a elektronické zvuky a je ptákem pěti států USA.",
+    "en": "Its scientific name polyglottos means “many-tongued”. It mimics birds as well as artificial and electronic noises, and is the state bird of five US states."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/mimus_polyglottos/bird_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mockingbird_in_Bay_Ridge_(85082).jpg",
+      "width": 900,
+      "height": 642
+    },
+    {
+      "kind": "bird",
+      "asset": "images/mimus_polyglottos/bird_2.webp",
+      "author": "Korall",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_Mockingbird,_Loxahatchee.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/mimus_polyglottos/bird_3.webp",
+      "author": "David Ratledge",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_Mockingbird_(Mimus_polyglottos)_-_Knoxville,_TN.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/mimus_polyglottos/flight_1.webp",
+      "author": "Russ",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mockingbird_in_flight_west_meadow_(27820213361).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/mimus_polyglottos/juvenile_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_mockingbird_(00952).jpg",
+      "width": 900,
+      "height": 705
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "aquila_audax",
+  "category": "bird",
+  "scientificName": "Aquila audax",
+  "family": "Accipitridae",
+  "wikidata": "Q752465",
+  "group": "raptor",
+  "difficulty": 3,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Orel klínoocasý",
+    "en": "Wedge-tailed eagle"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tmavě hnědý až černý, s rezavou šíjí a opeřenýma nohama; dlouhý klínovitý ocas",
+      "size": "Délka 81–106 cm, rozpětí obvykle 1,8–2,3 m; největší dravec Austrálie",
+      "habitat": "Otevřená krajina celé Austrálie; krouží vysoko na křídlech zdvižených do V, loví králíky a sbírá mršiny",
+      "lookalike": "Orel skalní: má zlatavou šíji a kratší, zaoblený ocas"
+    },
+    "en": {
+      "plumage": "Dark brown to blackish, with a tawny nape and feathered legs; long wedge-shaped tail",
+      "size": "81–106 cm long, wingspan usually 1.8–2.3 m; the largest bird of prey in Australia",
+      "habitat": "Open country all over Australia; soars high on upswept wings, hunts rabbits and eats carrion",
+      "lookalike": "Golden eagle has a golden nape and a shorter, rounded tail"
+    }
+  },
+  "fact": {
+    "cs": "Má největší ověřené rozpětí křídel ze všech orlů: samice ulovená roku 1931 na Tasmánii měřila 284 cm",
+    "en": "It holds the largest verified wingspan of any eagle: a female from Tasmania in 1931 measured 284 cm"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/aquila_audax/bird_1.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aquila_audax_-_Captain%27s_Flat.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aquila_audax/bird_2.webp",
+      "author": "James Niland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedge-tailed_Eagle_portrait.jpg",
+      "width": 900,
+      "height": 740
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aquila_audax/bird_3.webp",
+      "author": "Jean and Fred Hort from Perth, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedge-tailed_eagle_(50978592961).jpg",
+      "width": 900,
+      "height": 638
+    },
+    {
+      "kind": "flight",
+      "asset": "images/aquila_audax/flight_1.webp",
+      "author": "Ed Dunens",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedge-tailed_Eagle_(34944188853).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/aquila_audax/juvenile_1.webp",
+      "author": "Christopher Watson ( http://www.comebirdwatching.blogspot.com/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aquila_audax_dec_-_Christopher_Watson.jpg",
+      "width": 697,
+      "height": 900
+    }
+  ]
+}

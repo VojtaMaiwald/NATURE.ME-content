@@ -1,0 +1,84 @@
+{
+  "id": "sitta_europaea",
+  "category": "bird",
+  "scientificName": "Sitta europaea",
+  "family": "Sittidae",
+  "wikidata": "Q156767",
+  "group": "songbird",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Brhlík lesní",
+    "en": "Eurasian nuthatch"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Modrošedý hřbet, černý proužek přes oko, bílé hrdlo a oranžovohnědé boky a břicho",
+      "size": "Velikost vrabce, délka 14 cm; zavalitý, s krátkým ocasem a dlouhým rovným zobákem",
+      "voice": "Hlasité píšťalkovité „tuí tuí tuí“ a ostré „cvit“",
+      "habitat": "Listnaté a smíšené lesy, parky; šplhá po kmeni nahoru i hlavou dolů",
+      "lookalike": "Strakapoud velký: také šplhá po kmenech, ale je černobílý a hlavou dolů nelézá"
+    },
+    "en": {
+      "plumage": "Blue-grey upperparts, a black eye-stripe, white throat and orange-buff underparts",
+      "size": "Sparrow-sized, 14 cm; stocky and short-tailed, with a long straight bill",
+      "voice": "Loud piping “dwee dwee dwee” and a sharp “twit”",
+      "habitat": "Broadleaf and mixed woods, parks; climbs trunks upwards and head-first downwards",
+      "lookalike": "Great spotted woodpecker also climbs trunks, but is black and white and never goes down head first"
+    }
+  },
+  "fact": {
+    "cs": "Když je vletový otvor dutiny příliš velký, samice ho zmenší omítkou z bláta. Malý otvor nejspíš chrání hnízdo před predátory i před špačky.",
+    "en": "If the entrance to its nest hole is too big, the female plasters it with mud to make it smaller, which probably helps keep out predators and starlings."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/sitta_europaea/bird_1.webp",
+      "author": "Isiwal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kleiber_Sitta_europaea-0447.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sitta_europaea/bird_2.webp",
+      "author": "Frank Vassen",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nuthatch_(Sitta_europaea),_Parc_de_Woluw%C3%A9,_Brussels.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sitta_europaea/bird_3.webp",
+      "author": "Chme82",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kleiber_(Sitta_europaea_caesia)_Val_Roseg.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sitta_europaea/flight_1.webp",
+      "author": "hedera.baltica from Wrocław, Poland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_nuthatch_(52439233334).jpg",
+      "width": 900,
+      "height": 698
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "porphyrio_melanotus",
+  "category": "bird",
+  "scientificName": "Porphyrio melanotus",
+  "family": "Rallidae",
+  "wikidata": "Q27074640",
+  "group": "waterbird",
+  "difficulty": 3,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Slípka australasijská",
+    "en": "Australasian swamphen"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černý hřbet, modrofialové hrdlo a hruď, bílé podocasní krovky; červený zobák se štítkem a červené nohy",
+      "size": "Výška asi 51 cm, větší než lyska černá; dlouhé nohy a prsty",
+      "voice": "Hlasité pronikavé ječení a kvičení",
+      "habitat": "Mokřady, rákosiny a břehy řek, i pastviny a parky; při chůzi cuká bílým ocasem",
+      "lookalike": "Slípka novozélandská (takahē): mohutnější, nelétavá, s kratšíma nohama a zelenomodrým hřbetem"
+    },
+    "en": {
+      "plumage": "Black back, blue-purple throat and breast, white undertail; red bill with a shield and red legs",
+      "size": "Stands about 51 cm tall, bigger than a common coot; long legs and toes",
+      "voice": "Loud, piercing screeches and squeals",
+      "habitat": "Wetlands, reedbeds and riverbanks, also pasture and parks; flicks its white tail as it walks",
+      "lookalike": "Takahē is bulkier and flightless, with shorter legs and a teal-green back"
+    }
+  },
+  "fact": {
+    "cs": "Často hnízdí ve skupinách tří až devíti ptáků, kde se o mláďata starají všichni. Postavení ve skupině ukazuje velikost červeného štítku na čele",
+    "en": "It often breeds in groups of three to nine birds that all help raise the chicks. The size of the red frontal shield signals rank in the group"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_melanotus/bird_1.webp",
+      "author": "Toby Hudson",
+      "license": "CC BY-SA 3.0 AU",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Purple_Swamp_Hen_Wollongong.jpg",
+      "width": 900,
+      "height": 671
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_melanotus/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australasian_swamphen_(Porphyrio_melanotus_melanotus)_Kakadu.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_melanotus/bird_3.webp",
+      "author": "Mike Prince from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australasian_Swamphen_(21245923670).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/porphyrio_melanotus/flight_1.webp",
+      "author": "I Am birdsaspoetry.com  from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australasian_Swamphen%E2%80%A6Landing_Speed_-_Flickr_-_birdsaspoetry.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/porphyrio_melanotus/juvenile_1.webp",
+      "author": "Sardaka",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1)Swamphen_chick_136.jpg",
+      "width": 900,
+      "height": 560
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "archilochus_colubris",
+  "category": "bird",
+  "scientificName": "Archilochus colubris",
+  "family": "Trochilidae",
+  "wikidata": "Q834843",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Kolibřík rubínohrdlý",
+    "en": "Ruby-throated hummingbird"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Kovově zelený hřbet a bělavá spodina; samec má rubínově červené lesklé hrdlo, samice bílé",
+      "size": "Délka 7–9 cm, váha jen asi 3 g; rovný tenký zobák",
+      "voice": "Tiché cvrčivé „čip“; křídla v letu výrazně bzučí",
+      "habitat": "Lesy, zahrady a parky s kvetoucími rostlinami; zastaví se ve vzduchu před květem",
+      "lookalike": "Kolibřík černobradý: samec má černé hrdlo s fialovým lemem dole"
+    },
+    "en": {
+      "plumage": "Metallic green back and whitish underparts; the male has a glittering ruby-red throat, the female a white one",
+      "size": "7–9 cm long and only about 3 g, with a straight, slender bill",
+      "voice": "Soft, chippy calls; the wings hum loudly in flight",
+      "habitat": "Woods, gardens and parks with flowers; hovers in front of blossoms",
+      "lookalike": "Black-chinned hummingbird male has a black throat with a purple band below"
+    }
+  },
+  "fact": {
+    "cs": "Na jaře přelétá Mexický záliv bez zastávky, asi 800 km za 20 hodin. Před cestou zdvojnásobí zásobu tuku a celou ji spotřebuje.",
+    "en": "In spring it flies nonstop across the Gulf of Mexico, about 800 km in 20 hours. It doubles its fat reserves before the trip and burns them all."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/archilochus_colubris/bird_1.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240707_ruby_throated_hummingbird_bafflin_sanctuary_PD204642_39.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/archilochus_colubris/bird_2.webp",
+      "author": "Joe Schneid , Louisville, Kentucky",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archilochus_colubris_(Male).jpg",
+      "width": 900,
+      "height": 619
+    },
+    {
+      "kind": "bird",
+      "asset": "images/archilochus_colubris/bird_3.webp",
+      "author": "Pslawinski",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Ruby-Throated_Hummingbird_Hovering.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/archilochus_colubris/female_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruby-throated_hummingbird_(Archilochus_colubris)_female_Palopo.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/archilochus_colubris/flight_1.webp",
+      "author": "Gareth Rasberry",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruby-Throated_Hummingbird_in_flight.jpg",
+      "width": 900,
+      "height": 596
+    }
+  ]
+}

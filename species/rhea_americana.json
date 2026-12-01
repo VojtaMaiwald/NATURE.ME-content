@@ -1,0 +1,82 @@
+{
+  "id": "rhea_americana",
+  "category": "bird",
+  "scientificName": "Rhea americana",
+  "family": "Rheidae",
+  "wikidata": "Q192044",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Nandu pampový",
+    "en": "Greater rhea"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedé až hnědé načechrané peří, samci mají tmavší krk a hruď; dlouhé nohy se třemi prsty",
+      "size": "Výška asi 1,5 m, váha 20–27 kg; největší původní pták Ameriky",
+      "voice": "Většinou tichý; v době toku samec hluboce duní, mláďata tklivě pískají",
+      "habitat": "Pampy, savany a křovinaté pláně; běží i přes 60 km/h a před pronásledovatelem kličkuje",
+      "lookalike": "Pštros dvouprstý: mnohem větší, samec černobílý a na noze má jen dva prsty"
+    },
+    "en": {
+      "plumage": "Fluffy grey to brown plumage, males darker on the neck and breast; long legs with three toes",
+      "size": "About 1.5 m tall and 20–27 kg; the largest native bird in the Americas",
+      "voice": "Mostly silent; males give a deep boom when courting, chicks a mournful whistle",
+      "habitat": "Pampas, savanna and scrubland; runs at over 60 km/h, zigzagging when chased",
+      "lookalike": "Common ostrich is much larger, the male black and white, with only two toes per foot"
+    }
+  },
+  "fact": {
+    "cs": "Vejce zahřívá a o mláďata se stará jen samec. Do jeho hnízda snáší vejce víc samic, takže v něm může být až 80 vajec od tuctu samic.",
+    "en": "Only the male incubates the eggs and raises the chicks. Several females lay in his nest, which can hold up to 80 eggs from a dozen females."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/rhea_americana/bird_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greater_Rhea_(Rhea_americana)_(28234029614).jpg",
+      "width": 682,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhea_americana/bird_2.webp",
+      "author": "Juan Eduardo De Cristófaro , 'Juanedc'",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandu,_Parque_Luro,_La_Pampa,_Argentina.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhea_americana/bird_3.webp",
+      "author": "Germano Roberto Schüür",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grupo_de_Emas_-_Rhea_americana.jpg",
+      "width": 652,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/rhea_americana/juvenile_1.webp",
+      "author": "NobbiP",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandu_Rhea_americana_6805.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "geospiza_fortis",
+  "category": "bird",
+  "scientificName": "Geospiza fortis",
+  "family": "Thraupidae",
+  "wikidata": "Q762307",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Pěnkavka prostřední",
+    "en": "Medium ground finch"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec celý černý s bílými špičkami podocasních per, samice hnědá a čárkovaná; silný kuželovitý zobák",
+      "size": "Velikost vrabce, délka 12,5 cm; zobák je u různých ptáků různě velký",
+      "habitat": "Suché nížiny Galapág; sbírá semena na zemi, ve městech i lidskou potravu",
+      "lookalike": "Ostatní Darwinovy pěnkavy z Galapág se liší hlavně velikostí a tvarem zobáku"
+    },
+    "en": {
+      "plumage": "Male all black with white-tipped undertail feathers, female brown and streaky; thick conical bill",
+      "size": "Sparrow-sized, 12.5 cm long; bill size varies from bird to bird",
+      "habitat": "Dry lowlands of Galápagos; picks seeds from the ground, in towns also human food",
+      "lookalike": "Other Darwin's finches, such as the small and large ground finches, differ mainly in bill size and shape"
+    }
+  },
+  "fact": {
+    "cs": "Je to první druh, u kterého vědci pozorovali evoluci v přímém přenosu. Po suchu roku 1977 se na ostrově Daphne Major zvětšil průměrný zobák už v další generaci",
+    "en": "It was the first species seen evolving in real time. After a drought on Daphne Major in 1977, the average beak grew larger in the very next generation"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/geospiza_fortis/bird_1.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ground_Finch_(40786114423).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geospiza_fortis/bird_2.webp",
+      "author": "Andrew Katsis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medium_ground_finch_on_Floreana_Island_in_the_Gal%C3%A1pagos_Islands.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/geospiza_fortis/female_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Gal%C3%A1pagos_medium_ground_finch.jpg",
+      "width": 900,
+      "height": 809
+    }
+  ]
+}

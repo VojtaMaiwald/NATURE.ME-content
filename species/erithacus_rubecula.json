@@ -1,0 +1,94 @@
+{
+  "id": "erithacus_rubecula",
+  "category": "bird",
+  "scientificName": "Erithacus rubecula",
+  "family": "Muscicapidae",
+  "wikidata": "Q25334",
+  "group": "songbird",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Červenka obecná",
+    "en": "European robin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Oranžové čelo, hrdlo a hruď lemované šedou, hnědý hřbet a bělavé břicho",
+      "size": "Menší než vrabec, délka 12,5–14 cm; kulatá postava na dlouhých tenkých nohách",
+      "voice": "Tklivý perlivý zpěv skoro po celý rok, varuje ostrým „tik-tik“",
+      "habitat": "Stinné lesy, parky a zahrady s keři; doprovází zahradníka při rytí záhonů",
+      "lookalike": "Hýl obecný: samec má také červenou hruď, ale černou čepičku a krátký silný zobák"
+    },
+    "en": {
+      "plumage": "Orange face and breast edged with grey, brown upperparts and a whitish belly",
+      "size": "Smaller than a sparrow, 12.5–14 cm; round body on long, thin legs",
+      "voice": "Wistful, rippling song almost all year round; sharp “tick-tick” alarm",
+      "habitat": "Shady woods, parks and gardens with shrubs; follows gardeners who are digging",
+      "lookalike": "Male Eurasian bullfinch also has a red breast, but a black cap and a stubby bill"
+    }
+  },
+  "fact": {
+    "cs": "Červenka vnímá magnetické pole Země zrakem: její magnetický kompas závisí na světle, které jí vstupuje do oka.",
+    "en": "The robin senses Earth's magnetic field with its eyes; its magnetic compass depends on the light entering the eye."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/erithacus_rubecula/bird_1.webp",
+      "author": "Francis C. Franklin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_with_cocked_head.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/erithacus_rubecula/bird_2.webp",
+      "author": "Joefrei",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rotkehlchenportrait_aus_ca._1_Meter_Entfernung.jpg",
+      "width": 900,
+      "height": 636
+    },
+    {
+      "kind": "bird",
+      "asset": "images/erithacus_rubecula/bird_3.webp",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rotkehlchen_im_Landschaftsschutzgebiet_%22Unterer_Neckar,_Zwischen_Heidelberg_und_Ladenburg%22_04.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/erithacus_rubecula/flight_1.webp",
+      "author": "Paul Tomlin",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_-RHS_Garden_Harlow_Carr-8c.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/erithacus_rubecula/juvenile_1.webp",
+      "author": "Julian Herzog ( Website )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_European_Robin_Smaithwaite_Banks_Lake_District_2025_01.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

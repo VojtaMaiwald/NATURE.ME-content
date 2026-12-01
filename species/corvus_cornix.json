@@ -1,0 +1,83 @@
+{
+  "id": "corvus_cornix",
+  "category": "bird",
+  "scientificName": "Corvus cornix",
+  "family": "Corvidae",
+  "wikidata": "Q25405",
+  "group": "songbird",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Vrána šedá",
+    "en": "Hooded crow"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedé tělo, černá hlava, hrdlo, křídla a ocas; silný černý zobák",
+      "size": "Délka 48–52 cm, rozpětí kolem 105 cm; mnohem větší než holub",
+      "voice": "Chraplavé „krá krá“, často opakované několikrát za sebou",
+      "habitat": "Pole, louky, břehy vod i města; v zimě nocuje ve velkých hejnech",
+      "lookalike": "Vrána černá: celá černá; kde se areály obou vran stýkají, vznikají kříženci"
+    },
+    "en": {
+      "plumage": "Ash-grey body with black head, throat, wings and tail; stout black bill",
+      "size": "48–52 cm long, wingspan about 105 cm; much bigger than a pigeon",
+      "voice": "Hoarse “kraah kraah”, often repeated several times",
+      "habitat": "Farmland, meadows, riversides and towns; gathers in large roosts in winter",
+      "lookalike": "Carrion crow is all black; the two interbreed where their ranges meet"
+    }
+  },
+  "fact": {
+    "cs": "Vrána šedá a vrána černá jsou si geneticky téměř totožné; šedé tělo dává vráně šedé jen rozdíl v aktivitě necelých 0,28 % genomu.",
+    "en": "Hooded and carrion crows are almost identical genetically; a difference in under 0.28% of the genome gives the hooded crow its grey body."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/corvus_cornix/bird_1.webp",
+      "author": "Andreas Eichler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017.07.04.-17-Scharmuetzelsee-Bad_Saarow--Nebelkraehe.jpg",
+      "width": 900,
+      "height": 785
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corvus_cornix/bird_2.webp",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corvus_cornix_(33515567265).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corvus_cornix/bird_3.webp",
+      "author": "Commonists",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corvus_cornix_in_Locarno.jpg",
+      "width": 900,
+      "height": 677
+    },
+    {
+      "kind": "flight",
+      "asset": "images/corvus_cornix/flight_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hooded_crow_(Corvus_cornix_cornix)_in_flight_Kemeri.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

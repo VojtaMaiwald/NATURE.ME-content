@@ -1,0 +1,94 @@
+{
+  "id": "dendrocopos_major",
+  "category": "bird",
+  "scientificName": "Dendrocopos major",
+  "family": "Picidae",
+  "wikidata": "Q26209",
+  "group": "other",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Strakapoud velký",
+    "en": "Great spotted woodpecker"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černobílý, s velkými bílými skvrnami na plecích a červeným podocasím; samec má červený týl",
+      "size": "Velikost kosa, délka 20–24 cm; v letu výrazně vlnovitá dráha",
+      "voice": "Ostré „kik“, na jaře rychlé krátké bubnování zobákem do suchých větví",
+      "habitat": "Lesy, parky a zahrady; šplhá po kmenech, v zimě chodí na lojové koule",
+      "lookalike": "Strakapoud prostřední: menší, s celou červenou čepičkou a převážně bílou tváří"
+    },
+    "en": {
+      "plumage": "Black and white, with big white shoulder patches and red under the tail; male has a red nape",
+      "size": "Blackbird-sized, 20–24 cm; flies in deep undulations",
+      "voice": "Sharp “kik” call; in spring a fast, short drumming on dead branches",
+      "habitat": "Woods, parks and gardens; climbs tree trunks and visits suet balls in winter",
+      "lookalike": "Middle spotted woodpecker is smaller, with an all-red crown and a mostly white face"
+    }
+  },
+  "fact": {
+    "cs": "Bubnuje rychlostí 10–16 úderů za sekundu. Ještě začátkem 20. století se soudilo, že může jít o hlas; čistě mechanický původ bubnování se prokázal až v roce 1943.",
+    "en": "It drums at 10–16 strikes a second. As late as the early 20th century drumming was thought to be possibly vocal; it was only proved purely mechanical in 1943."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/dendrocopos_major/bird_1.webp",
+      "author": "Bengt Nyman from Vaxholm, Sweden",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dendrocopos_major_EM1B2679_(35219263071).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dendrocopos_major/bird_2.webp",
+      "author": "Gerry Zambonini",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greater_Spotted_Woodpecker_(41554059345).jpg",
+      "width": 626,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dendrocopos_major/bird_3.webp",
+      "author": "caroline legg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dendrocopos_major_-_Dumfries_%26_Galloway_-_Male.jpg",
+      "width": 673,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/dendrocopos_major/flight_1.webp",
+      "author": "Rolf Dietrich Brecher from Germany",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dendrocopos_(47441023271).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/dendrocopos_major/juvenile_1.webp",
+      "author": "caroline legg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Spotted_Woodpecker_-_Dendrocopos_major_-_Juvenile2.jpg",
+      "width": 900,
+      "height": 650
+    }
+  ]
+}

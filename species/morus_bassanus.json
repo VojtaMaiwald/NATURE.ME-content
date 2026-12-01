@@ -1,0 +1,93 @@
+{
+  "id": "morus_bassanus",
+  "category": "bird",
+  "scientificName": "Morus bassanus",
+  "family": "Sulidae",
+  "wikidata": "Q26675",
+  "group": "seabird",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "north_america"
+  ],
+  "names": {
+    "cs": "Terej bílý",
+    "en": "Northern gannet"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Bílý s černými konci křídel, hlava nažloutlá, modrošedý kuželovitý zobák a černá kůže u oka",
+      "size": "Délka 87–100 cm, rozpětí 170–180 cm; největší mořský pták severního Atlantiku",
+      "voice": "V koloniích hlučné drsné „arra-arra“, na moři většinou mlčí",
+      "habitat": "Otevřené moře a skalnaté ostrovy s obrovskými koloniemi; loví střemhlavým pádem do vody",
+      "lookalike": "Velcí racci mají šedý hřbet a tupý ocas; terej je celý bílý s ostrým ocasem a černými konci křídel"
+    },
+    "en": {
+      "plumage": "White with black wingtips, a buff-yellow head, a blue-grey dagger bill and black facial skin",
+      "size": "87–100 cm long, wingspan 170–180 cm; the largest seabird of the North Atlantic",
+      "voice": "Noisy harsh “arrah-arrah” at the colony, mostly silent at sea",
+      "habitat": "Open sea and rocky islands with huge colonies; fishes by plunge-diving from a height",
+      "lookalike": "Large gulls have grey backs and blunt tails; the gannet is all white with a pointed tail and black tips"
+    }
+  },
+  "fact": {
+    "cs": "Do moře se vrhá rychlostí až 100 km/h a rybu obvykle spolkne ještě pod vodou, než se vynoří.",
+    "en": "It hits the water at up to 100 km/h and swallows its fish underwater before surfacing."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/morus_bassanus/bird_1.webp",
+      "author": "Frey Liu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Standing_gannet.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/morus_bassanus/bird_2.webp",
+      "author": "Odd Wellies",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-06-22_Morus_bassanus_on_Bass_Rock_2.jpg",
+      "width": 900,
+      "height": 572
+    },
+    {
+      "kind": "bird",
+      "asset": "images/morus_bassanus/bird_3.webp",
+      "author": "Peffy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lummenfelsen_der_Insel_Helgoland,_Basst%C3%B6lpel_(Morus_bassanus).JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "flight",
+      "asset": "images/morus_bassanus/flight_1.webp",
+      "author": "Philipp Falkenhagen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basst%C3%B6lpel_(Morus_bassanus)_beim_Flug.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/morus_bassanus/juvenile_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_gannet_(Morus_bassanus)_juvenile_Sagres.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

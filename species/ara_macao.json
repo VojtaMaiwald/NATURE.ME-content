@@ -1,0 +1,83 @@
+{
+  "id": "ara_macao",
+  "category": "bird",
+  "scientificName": "Ara macao",
+  "family": "Psittacidae",
+  "wikidata": "Q243761",
+  "group": "parrot",
+  "difficulty": 1,
+  "regions": [
+    "south_america",
+    "north_america"
+  ],
+  "names": {
+    "cs": "Ara arakanga",
+    "en": "Scarlet macaw"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Převážně šarlatově červený, žlutá a modrá na křídlech, modrý kostřec, bílá lysá kůže v obličeji",
+      "size": "Délka kolem 89 cm, velkou část tvoří dlouhý špičatý ocas",
+      "voice": "Velmi hlasité chraplavé skřeky slyšitelné na kilometry daleko",
+      "habitat": "Vlhké stálezelené lesy od Mexika po Amazonii; létá v párech a hejnech nad korunami",
+      "lookalike": "Ara zelenokřídlý: o něco větší, místo žluté má na křídlech zelenou a v obličeji červené linky"
+    },
+    "en": {
+      "plumage": "Mostly scarlet, yellow and blue on the wings, blue rump, bare white facial skin",
+      "size": "About 89 cm long, much of it a long pointed tail",
+      "voice": "Very loud, harsh squawks that carry for kilometres",
+      "habitat": "Humid evergreen forest from Mexico to Amazonia; flies in pairs and flocks above the canopy",
+      "lookalike": "Green-winged macaw is slightly larger, with green, not yellow, on the wings and red lines on the face"
+    }
+  },
+  "fact": {
+    "cs": "Je národním ptákem Hondurasu. V zajetí je po aru ararauna a aru zelenokřídlém třetím nejčastěji chovaným arem.",
+    "en": "It is the national bird of Honduras. In captivity it is the third most commonly kept macaw, after the blue-and-yellow and the red-and-green."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/ara_macao/bird_1.webp",
+      "author": "chuck624 from Upstate NY, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ara_macao_-Puntarenas_Province,_Costa_Rica-8.jpg",
+      "width": 846,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ara_macao/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ara_macao/bird_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarlet_macaws_(Ara_macao_macao)_pair_Yasuni.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ara_macao/flight_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarlet_macaws_Osa.JPG",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

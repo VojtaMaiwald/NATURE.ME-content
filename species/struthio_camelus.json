@@ -1,0 +1,92 @@
+{
+  "id": "struthio_camelus",
+  "category": "bird",
+  "scientificName": "Struthio camelus",
+  "family": "Struthionidae",
+  "wikidata": "Q17592",
+  "group": "other",
+  "difficulty": 1,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Pštros dvouprstý",
+    "en": "Common ostrich"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec černý s bílými křídly a ocasem, samice šedohnědá; holý krk a silné nohy jen se dvěma prsty",
+      "size": "Samec vysoký 2,1–2,75 m a těžký 100–130 kg; největší žijící pták",
+      "voice": "Samec v době toku hluboce duní a řve, rozrušený pštros syčí",
+      "habitat": "Savany a polopouště Afriky ve skupinkách; neumí létat, ale vydrží běžet rychlostí 55 km/h",
+      "lookalike": "Emu hnědý je menší, celý hnědý s opeřeným krkem, má tři prsty a žije v Austrálii"
+    },
+    "en": {
+      "plumage": "Male black with white wings and tail, female grey-brown; bare neck and strong legs with only two toes",
+      "size": "Male 2.1–2.75 m tall and 100–130 kg; the largest living bird",
+      "voice": "Males give a deep booming roar when displaying; a disturbed ostrich hisses",
+      "habitat": "Savanna and semi-desert of Africa, in groups; cannot fly but can run for long at 55 km/h",
+      "lookalike": "Emu is smaller, all brown with a feathered neck, has three toes and lives in Australia"
+    }
+  },
+  "fact": {
+    "cs": "Má největší oči ze všech suchozemských obratlovců, o průměru 50 mm. Díky nim vidí predátory na velkou vzdálenost.",
+    "en": "It has the largest eyes of any land vertebrate, 50 mm across, which help it spot predators from far away."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/struthio_camelus/bird_1.webp",
+      "author": "Christoph Strässler",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Ostrich,_Tarangire_National_Park,_Tanzania.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/struthio_camelus/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:North_African_ostrich_(Struthio_camelus_camelus)_male.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/struthio_camelus/bird_3.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostrich_(Struthio_camelus)_male_(6451390819).jpg",
+      "width": 900,
+      "height": 540
+    },
+    {
+      "kind": "female",
+      "asset": "images/struthio_camelus/female_1.webp",
+      "author": "shankar s. from Dubai, United Emirates",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Masai_Ostrich_(7520079964).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/struthio_camelus/juvenile_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostrich_(Struthio_camelus)_juvenile_(7011235569).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

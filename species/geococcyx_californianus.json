@@ -1,0 +1,70 @@
+{
+  "id": "geococcyx_californianus",
+  "category": "bird",
+  "scientificName": "Geococcyx californianus",
+  "family": "Cuculidae",
+  "wikidata": "Q634804",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Kukačka kohoutí",
+    "en": "Greater roadrunner"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hnědobíle čárkované opeření, chocholka, dlouhý ocas a za okem holá modrooranžová kůže",
+      "size": "Délka 52–62 cm včetně dlouhého ocasu, výška 25–30 cm; největší kukačka Ameriky",
+      "voice": "Pomalá klesající řada asi šesti hlubokých vrkavých tónů, slyšitelná na 250 m",
+      "habitat": "Polopouště a křoviny jihozápadu USA a Mexika; běhá po zemi, létá jen málo"
+    },
+    "en": {
+      "plumage": "Brown-and-white streaked plumage, a crest, long tail and bare blue-and-orange skin behind the eye",
+      "size": "52–62 cm long including the long tail, 25–30 cm tall; the largest cuckoo in the Americas",
+      "voice": "Slow, descending series of about six low, cooing notes, audible at 250 m",
+      "habitat": "Semi-desert and scrub of the south-western US and Mexico; runs on the ground and seldom flies"
+    }
+  },
+  "fact": {
+    "cs": "Běhá rychlostí až 32 km/h, výjimečně byla zaznamenána i 42 km/h. Je to nejrychlejší naměřený běh u ptáka schopného letu.",
+    "en": "It runs at up to 32 km/h, with reports of 42 km/h. That is the fastest running speed clocked for a bird that can fly."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_1.webp",
+      "author": "Gordon Leggett",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-02-02_04_Greater_roadrunner_(Geococcyx_californianus)_-_AZ_USA.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_2.webp",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fluffy_Greater_Roadrunner_-_Flickr_-_treegrow.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_3.webp",
+      "author": "panza-rayada",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Correcaminos_Norte%C3%B1o_-_panoramio_(1).jpg",
+      "width": 900,
+      "height": 506
+    }
+  ]
+}

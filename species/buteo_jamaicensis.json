@@ -1,0 +1,92 @@
+{
+  "id": "buteo_jamaicensis",
+  "category": "bird",
+  "scientificName": "Buteo jamaicensis",
+  "family": "Accipitridae",
+  "wikidata": "Q457471",
+  "group": "raptor",
+  "difficulty": 2,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Káně rudoocasá",
+    "en": "Red-tailed hawk"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hnědý hřbet, světlé břicho s tmavým páskem, dospělí mají cihlově rezavý ocas",
+      "size": "Délka 45–65 cm, rozpětí 110–145 cm; velikost káně lesní",
+      "voice": "Chraplavý sestupný křik „kríí-ár“ trvající dvě až tři sekundy",
+      "habitat": "Otevřená krajina s remízky, okraje silnic i města; krouží nebo sedí na sloupech",
+      "lookalike": "Káně lesní: ocas hnědý s jemným pruhováním, ne rezavý"
+    },
+    "en": {
+      "plumage": "Brown back, pale belly with a dark band; adults have a brick-red tail",
+      "size": "45–65 cm long, wingspan 110–145 cm; similar in size to a common buzzard",
+      "voice": "Hoarse, descending scream “kree-eee-ar”, lasting two to three seconds",
+      "habitat": "Open country with copses, roadsides and even cities; soars or sits on poles",
+      "lookalike": "Common buzzard has a finely barred brown tail, not a red one"
+    }
+  },
+  "fact": {
+    "cs": "Jeho pronikavý křik se ve filmech a seriálech často používá jako univerzální hlas dravce, i když je na obrazovce jiný pták.",
+    "en": "Its fierce scream is often used as a generic raptor sound in films and TV, even when the bird on screen is a different species."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/buteo_jamaicensis/bird_1.webp",
+      "author": "Michael Gäbler",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buteo_jamaicensis_(J._F._Gmelin,_1788).jpg",
+      "width": 900,
+      "height": 770
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_jamaicensis/bird_2.webp",
+      "author": "Carlos Valenzuela",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buteo_jamaicensis_Mex2018p1.jpg",
+      "width": 900,
+      "height": 882
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_jamaicensis/bird_3.webp",
+      "author": "Andy Reago & Chrissy McClarren",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-tailed_Hawk_eating_a_squirrel_(15919213342).jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "flight",
+      "asset": "images/buteo_jamaicensis/flight_1.webp",
+      "author": "Virginia State Parks staff",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buteo_jamaicensis_in_flight_(8365143076).jpg",
+      "width": 900,
+      "height": 868
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/buteo_jamaicensis/juvenile_1.webp",
+      "author": "Andy Reago & Chrissy McClarren",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-tailed_Hawk_(first_year)_(15674378513).jpg",
+      "width": 839,
+      "height": 900
+    }
+  ]
+}

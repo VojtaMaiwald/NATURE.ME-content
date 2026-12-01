@@ -1,0 +1,82 @@
+{
+  "id": "aptenodytes_forsteri",
+  "category": "bird",
+  "scientificName": "Aptenodytes forsteri",
+  "family": "Spheniscidae",
+  "wikidata": "Q161829",
+  "group": "seabird",
+  "difficulty": 1,
+  "regions": [
+    "antarctica"
+  ],
+  "names": {
+    "cs": "Tučňák císařský",
+    "en": "Emperor penguin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černá hlava a hřbet, bílé břicho, světle žlutá hruď a jasně žluté skvrny po stranách krku",
+      "size": "Výška kolem 1 m, váha 22–45 kg; největší a nejtěžší tučňák",
+      "voice": "Troubivé volání, podle kterého se partneři a mláďata poznají v kolonii čítající tisíce ptáků",
+      "habitat": "Mořský led kolem Antarktidy; jediný tučňák hnízdící v zimě, v mrazu se tiskne do hloučků",
+      "lookalike": "Tučňák patagonský: menší a štíhlejší, s oranžovými skvrnami a delším zobákem; žije na ostrovech"
+    },
+    "en": {
+      "plumage": "Black head and back, white belly, pale yellow breast and bright yellow ear patches",
+      "size": "Stands about 1 m tall and weighs 22–45 kg; the largest and heaviest penguin",
+      "voice": "Trumpeting calls by which mates and chicks find each other in colonies of thousands",
+      "habitat": "Sea ice around Antarctica; the only penguin breeding in winter, huddling together against the cold",
+      "lookalike": "King penguin is smaller and sleeker, with orange patches and a longer bill; lives on islands"
+    }
+  },
+  "fact": {
+    "cs": "Samec zahřívá vejce přes dva měsíce uprostřed antarktické zimy. Celou dobu nejí a zhubne asi o 12 kg",
+    "en": "The male incubates the egg for over two months in the Antarctic winter, eating nothing and losing around 12 kg"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_forsteri/bird_1.webp",
+      "author": "Pavan Nair",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_Penguin.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_forsteri/bird_2.webp",
+      "author": "Denis Luyten",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Snow-Hill-Island_Luyten-De-Hauwere-Emperor-Penguin-65.jpg",
+      "width": 900,
+      "height": 847
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_forsteri/bird_3.webp",
+      "author": "Christopher Michel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penguin_in_Antarctica_jumping_out_of_the_water.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/aptenodytes_forsteri/juvenile_1.webp",
+      "author": "Christopher Michel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Expecting_to_fly_(14796841412).jpg",
+      "width": 701,
+      "height": 900
+    }
+  ]
+}

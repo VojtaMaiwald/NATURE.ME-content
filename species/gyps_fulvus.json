@@ -1,0 +1,94 @@
+{
+  "id": "gyps_fulvus",
+  "category": "bird",
+  "scientificName": "Gyps fulvus",
+  "family": "Accipitridae",
+  "wikidata": "Q177856",
+  "group": "raptor",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Sup bělohlavý",
+    "en": "Griffon vulture"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Pískově hnědé tělo, tmavé letky a ocas, bělavá prachově opeřená hlava a krk se světlým límcem",
+      "size": "Délka 93–122 cm, rozpětí 230–280 cm; velmi široká křídla s roztaženými letkami",
+      "voice": "Většinou mlčí, u mršiny syčí a chraptivě skřehotá",
+      "habitat": "Hory a soutěsky jižní Evropy; hnízdí v koloniích na skalách a hodiny plachtí",
+      "lookalike": "Orlosup bradatý: má dlouhý klínovitý ocas, užší křídla a rezavou opeřenou hlavu"
+    },
+    "en": {
+      "plumage": "Sandy-brown body, dark flight feathers and tail, whitish downy head and neck with a pale ruff",
+      "size": "93–122 cm long with a 230–280 cm wingspan; very broad wings with spread ‘fingers’",
+      "voice": "Mostly silent; hisses and croaks at carcasses",
+      "habitat": "Mountains and gorges of southern Europe; nests in cliff colonies and soars for hours",
+      "lookalike": "Bearded vulture has a long wedge-shaped tail, narrower wings and a rusty, feathered head"
+    }
+  },
+  "fact": {
+    "cs": "Při plachtění spotřebuje sup bělohlavý jen asi 1,43násobek klidového metabolismu, zatímco jiní ptáci ho v letu zvyšují i přes šestnáctinásobně.",
+    "en": "When soaring, a griffon vulture uses only about 1.43 times its resting metabolic rate, while other birds raise theirs upwards of 16 times in flight."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/gyps_fulvus/bird_1.webp",
+      "author": "Markel Olano, goierritarra1",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus_-Basque_Country-8.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gyps_fulvus/bird_2.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus_02.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gyps_fulvus/bird_3.webp",
+      "author": "Emiliya Toncheva",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D0%BB%D0%B0%D0%B2_%D0%BB%D0%B5%D1%88%D0%BE%D1%8F%D0%B4_-_3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gyps_fulvus/flight_1.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buitre_leonado_(Gyps_fulvus),_Sierra_del_Moncayo,_Espa%C3%B1a,_2021-12-25,_DD_06.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/gyps_fulvus/juvenile_1.webp",
+      "author": "Juan Lacruz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus_3.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

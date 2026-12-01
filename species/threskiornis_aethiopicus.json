@@ -1,0 +1,92 @@
+{
+  "id": "threskiornis_aethiopicus",
+  "category": "bird",
+  "scientificName": "Threskiornis aethiopicus",
+  "family": "Threskiornithidae",
+  "wikidata": "Q208763",
+  "group": "wader",
+  "difficulty": 2,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Ibis posvátný",
+    "en": "African sacred ibis"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Bílé tělo, lysá černá hlava a krk, dlouhý zahnutý černý zobák, černé konce křídel",
+      "size": "Délka 68 cm, rozpětí 112–124 cm; o něco menší než čáp bílý",
+      "voice": "Většinou tichý, v hnízdních koloniích se ozývá skřehotáním",
+      "habitat": "Mokřady, pole a pastviny; hnízdí v koloniích na stromech u vody",
+      "lookalike": "Kolpík bílý: celý bílý i na hlavě, se zploštělým lžícovitým zobákem"
+    },
+    "en": {
+      "plumage": "White body, bare black head and neck, long down-curved black bill, black wing tips",
+      "size": "68 cm long, wingspan 112–124 cm; a little smaller than a white stork",
+      "voice": "Mostly silent; gives croaking calls at breeding colonies",
+      "habitat": "Wetlands, fields and pastures; nests in colonies in trees near water",
+      "lookalike": "Eurasian spoonbill is white all over, including the head, with a flat spoon-shaped bill"
+    }
+  },
+  "fact": {
+    "cs": "Ve starém Egyptě byl uctíván jako pták boha Thovta. V Egyptě, kde byl kdysi běžný, dnes už nežije.",
+    "en": "In ancient Egypt it was venerated as the bird of the god Thoth. It was once common in Egypt but no longer lives there."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/threskiornis_aethiopicus/bird_1.webp",
+      "author": "Oli Mitra",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_lone_rider.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/threskiornis_aethiopicus/bird_2.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibis_sagrado_(Threskiornis_aethiopicus),_parque_nacional_del_Lago_Mburo,_Uganda,_2024-02-01,_DD_69.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/threskiornis_aethiopicus/bird_3.webp",
+      "author": "Steve Garvie from Dunfermline, Fife, Scotland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Threskiornis_aethiopicus_-Mida_Creek_mud_flats,_Kenya-8.jpg",
+      "width": 900,
+      "height": 617
+    },
+    {
+      "kind": "flight",
+      "asset": "images/threskiornis_aethiopicus/flight_1.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(16591530356).jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/threskiornis_aethiopicus/juvenile_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sacred_ibis_(Threskiornis_aethiopicus)_immature.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

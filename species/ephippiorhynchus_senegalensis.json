@@ -1,0 +1,92 @@
+{
+  "id": "ephippiorhynchus_senegalensis",
+  "category": "bird",
+  "scientificName": "Ephippiorhynchus senegalensis",
+  "family": "Ciconiidae",
+  "wikidata": "Q1219291",
+  "group": "wader",
+  "difficulty": 3,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Čáp sedlatý",
+    "en": "Saddle-billed stork"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černá hlava, krk a křídla, bílé tělo; obří červený zobák s černým pruhem a žlutým „sedlem“ u kořene",
+      "size": "Výška 145–150 cm, rozpětí 2,4–2,7 m; nejspíš nejvyšší čáp světa",
+      "voice": "Mlčí, jen u hnízda klape zobákem",
+      "habitat": "Bažiny, břehy řek a jezer v subsaharské Africe; loví o samotě nebo v páru na mělčině",
+      "lookalike": "Čáp jabiru má celý černý zobák a lysou černou hlavu s červeným pruhem na krku; žije v Americe"
+    },
+    "en": {
+      "plumage": "Black head, neck and wings, white body; huge red bill with a black band and a yellow “saddle” at the base",
+      "size": "145–150 cm tall, wingspan 2.4–2.7 m; likely the tallest stork in the world",
+      "voice": "Silent, apart from bill-clattering at the nest",
+      "habitat": "Marshes, riverbanks and lakeshores of sub-Saharan Africa; hunts alone or in pairs in the shallows",
+      "lookalike": "Jabiru has an all-black bill and a bare black head with a red neck band; it lives in the Americas"
+    }
+  },
+  "fact": {
+    "cs": "Je jedním z mála čápů, u nichž se pohlaví liší barvou: samice má zlatožluté oči, samec hnědé oči a pod zobákem visící žluté laloky.",
+    "en": "It is one of the few storks whose sexes differ in colour: the female has golden-yellow eyes, the male brown eyes and dangling yellow wattles."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/ephippiorhynchus_senegalensis/bird_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saddle-billed_Stork_(Epphippiorhynchus_senegalensis)_female_(32330819443).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ephippiorhynchus_senegalensis/bird_2.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabir%C3%BA_africano_(Ephippiorhynchus_senegalensis),_delta_del_Okavango,_Botsuana,_2018-07-31,_DD_09.jpg",
+      "width": 900,
+      "height": 591
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ephippiorhynchus_senegalensis/bird_3.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saddle-billed_Stork_(Ephippiorhynchus_senegalensis)_female_(33027423052).jpg",
+      "width": 707,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ephippiorhynchus_senegalensis/flight_1.webp",
+      "author": "Adam John Bourke",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saddle-billed_Stork_on_the_wing.jpg",
+      "width": 900,
+      "height": 465
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/ephippiorhynchus_senegalensis/juvenile_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Day_7_Saddle-billed_Storks_(Ephippiorhynchus_senegalensis)_juveniles_..._(53425342429).jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

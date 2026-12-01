@@ -1,0 +1,102 @@
+{
+  "id": "vultur_gryphus",
+  "category": "bird",
+  "scientificName": "Vultur gryphus",
+  "family": "Cathartidae",
+  "wikidata": "Q170598",
+  "group": "raptor",
+  "difficulty": 1,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Kondor andský",
+    "en": "Andean condor"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černé peří, bílý límec kolem krku a bílá pole na křídlech; lysá tmavě červená hlava, samec s hřebínkem",
+      "size": "Rozpětí až 3,3 m, váha až 15 kg; jeden z největších létajících ptáků světa",
+      "voice": "Téměř bez hlasu, ozve se jen syčením a chrochtáním",
+      "habitat": "Andy a tichomořské pobřeží Jižní Ameriky až do 5 000 m; plachtí v termice nad horami",
+      "lookalike": "Kondor kalifornský: bez bílého límce, s oranžovorůžovou hlavou a bílou spodinou křídel"
+    },
+    "en": {
+      "plumage": "Black plumage, white neck ruff and white wing patches; bare dark red head, males with a comb",
+      "size": "Wingspan up to 3.3 m and weight up to 15 kg; one of the largest flying birds in the world",
+      "voice": "Nearly voiceless, making only hisses and grunts",
+      "habitat": "Andes and Pacific coast of South America up to 5,000 m; soars on thermals over mountains",
+      "lookalike": "California condor has no white ruff, an orange-pink head and white under the wings"
+    }
+  },
+  "fact": {
+    "cs": "Záznamníky letu ukázaly, že křídly mává jen 1 % doby letu. Tři čtvrtiny všeho mávání připadají na vzlet.",
+    "en": "Flight recorders showed that it flaps its wings just 1% of the time in flight, and three-quarters of all its flapping is done at take-off."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/vultur_gryphus/bird_1.webp",
+      "author": "Thomas Hartmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Andean_Condor.jpg",
+      "width": 900,
+      "height": 692
+    },
+    {
+      "kind": "bird",
+      "asset": "images/vultur_gryphus/bird_2.webp",
+      "author": "Byron Lasluisa Vásquez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%B3ndor_Andino-4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/vultur_gryphus/bird_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andean_condor_(Vultur_gryphus)_male_head_Farellones.jpg",
+      "width": 695,
+      "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/vultur_gryphus/female_1.webp",
+      "author": "Eric Kilby from USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vultur_gryphus_-Franklin_Park_Zoo,_Massachusetts,_USA_-female-8a.jpg",
+      "width": 900,
+      "height": 608
+    },
+    {
+      "kind": "flight",
+      "asset": "images/vultur_gryphus/flight_1.webp",
+      "author": "Thomas Fuhrmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andean_condor_(Vultur_gryphus)_at_Colca_Canyon.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/vultur_gryphus/juvenile_1.webp",
+      "author": "Hugo Pédel / France",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Condor_des_andes_immature.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

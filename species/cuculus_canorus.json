@@ -1,0 +1,94 @@
+{
+  "id": "cuculus_canorus",
+  "category": "bird",
+  "scientificName": "Cuculus canorus",
+  "family": "Cuculidae",
+  "wikidata": "Q18845",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Kukačka obecná",
+    "en": "Common cuckoo"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedý hřbet a hlava, bělavé břicho s tmavým příčným vlnkováním, žluté oko; některé samice rezavé",
+      "size": "Délka 32–34 cm, rozpětí 55–60 cm; dlouhý ocas a špičatá křídla",
+      "voice": "Samec volá známé „ku-kuk“, samice bublavě chichotá",
+      "habitat": "Okraje lesů, rákosiny a krajina s keři; častěji ji uslyšíte, než uvidíte",
+      "lookalike": "Krahujec obecný: podobně vlnkovaná hruď, ale širší zaoblená křídla a hákovitý zobák"
+    },
+    "en": {
+      "plumage": "Grey upperparts and head, whitish underparts with dark barring, yellow eye; some females rufous",
+      "size": "32–34 cm long with a 55–60 cm wingspan; long tail and pointed wings",
+      "voice": "Male gives the famous “cuck-oo”; female a bubbling chuckle",
+      "habitat": "Woodland edges, reedbeds and scrubby country; more often heard than seen",
+      "lookalike": "Eurasian sparrowhawk has similar barring but broader, rounded wings and a hooked bill"
+    }
+  },
+  "fact": {
+    "cs": "Vlnkovaná hruď kukačky připomíná krahujce, dravce malých ptáků. Podobnost jí nejspíš pomáhá dostat se k hnízdům hostitelů.",
+    "en": "Its barred underparts resemble those of the sparrowhawk, a predator of small birds, and this probably helps the cuckoo get close to host nests."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/cuculus_canorus/bird_1.webp",
+      "author": "Prasan Shrestha",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_cuckoo_in_kathmandu_valley.jpg",
+      "width": 643,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cuculus_canorus/bird_2.webp",
+      "author": "Shino jacob koottanad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_cuckoo_(Cuculus_canorus)_bird.jpg",
+      "width": 900,
+      "height": 575
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cuculus_canorus/bird_3.webp",
+      "author": "Reinhold Möller Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%B6senbechhofen_Weiher_Kuckuck_Cuculus_canorus-20240608-RM-170659.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cuculus_canorus/flight_1.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuckoo_(51190988411).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/cuculus_canorus/juvenile_1.webp",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juveniler_Kuckuck_(Cuculus_canorus)_02.jpg",
+      "width": 900,
+      "height": 900
+    }
+  ]
+}

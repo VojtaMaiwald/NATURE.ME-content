@@ -1,0 +1,94 @@
+{
+  "id": "bubo_bubo",
+  "category": "bird",
+  "scientificName": "Bubo bubo",
+  "family": "Strigidae",
+  "wikidata": "Q130933",
+  "group": "owl",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Výr velký",
+    "en": "Eurasian eagle-owl"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Rezavě hnědá sova s tmavým skvrněním, nápadnými pérovými oušky a oranžovýma očima",
+      "size": "Délka 59–73 cm, rozpětí 138–170 cm; největší evropská sova",
+      "voice": "Hluboké, daleko slyšitelné „hú-o“, hlavně za soumraku v pozdní zimě a na jaře",
+      "habitat": "Skály, lomy a zalesněná údolí; loví v noci, přes den sedí ukrytý",
+      "lookalike": "Kalous ušatý: má také pérová ouška, ale je mnohem menší, velikosti holuba"
+    },
+    "en": {
+      "plumage": "Tawny-brown owl streaked with dark, with prominent ear tufts and orange eyes",
+      "size": "59–73 cm long with a 138–170 cm wingspan; the largest owl in Europe",
+      "voice": "Deep, far-carrying “oo-hu”, mostly at dusk in late winter and spring",
+      "habitat": "Crags, quarries and wooded valleys; hunts at night and hides by day",
+      "lookalike": "Long-eared owl also has ear tufts but is far smaller, about pigeon-sized"
+    }
+  },
+  "fact": {
+    "cs": "Začátkem 20. století byl výr v Česku pronásledováním téměř vyhuben. Po vyhlášení zákonné ochrany v roce 1929 se jeho stavy postupně zotavily.",
+    "en": "By the early 20th century persecution had almost wiped out the eagle-owl in Czechia; after it was legally protected in 1929, its numbers slowly recovered."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/bubo_bubo/bird_1.webp",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_September_2014-5a.jpg",
+      "width": 900,
+      "height": 678
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_bubo/bird_2.webp",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_bubo/bird_3.webp",
+      "author": "Brocken Inaglory",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eagle_Owl_IMG_9203.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bubo_bubo/flight_1.webp",
+      "author": "Charlie Marshall from Bristol UK, United Kingdom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_eagle-owl_beats_in_the_Mossy_Forest_(53702383442).jpg",
+      "width": 900,
+      "height": 641
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/bubo_bubo/juvenile_1.webp",
+      "author": "Protector 66",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_Bubo_Uhuk%C3%BCken_02.JPG",
+      "width": 900,
+      "height": 685
+    }
+  ]
+}

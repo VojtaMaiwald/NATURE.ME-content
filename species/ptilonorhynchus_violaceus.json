@@ -1,0 +1,72 @@
+{
+  "id": "ptilonorhynchus_violaceus",
+  "category": "bird",
+  "scientificName": "Ptilonorhynchus violaceus",
+  "family": "Ptilonorhynchidae",
+  "wikidata": "Q585670",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Lemčík hedvábný",
+    "en": "Satin bowerbird"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec černý s modrým saténovým leskem a fialovomodrýma očima; samice olivově zelená, zespodu šupinkovitá",
+      "size": "Délka asi 30 cm, o něco větší než kos; samci se vybarví až v 7–8 letech",
+      "voice": "Hvízdavé „vii-ú“, bzučení a chrčení; napodobuje i jiné ptáky",
+      "habitat": "Deštné a vlhké lesy východní Austrálie, i zahrady; samec staví na zemi besídku z větviček",
+      "lookalike": "Kos černý: matně černý, se žlutým zobákem a tmavýma očima"
+    },
+    "en": {
+      "plumage": "Male black with a satin-blue sheen and violet-blue eyes; female olive-green, scalloped below",
+      "size": "About 30 cm long, a little bigger than a blackbird; males take 7–8 years to colour up",
+      "voice": "A whistled “wee-oo”, buzzing and churring; also mimics other birds",
+      "habitat": "Rainforest and moist forest of eastern Australia, gardens too; the male builds a twig bower on the ground",
+      "lookalike": "Common blackbird is matt black, with a yellow bill and dark eyes"
+    }
+  },
+  "fact": {
+    "cs": "Samec zdobí svou besídku modrými a lesklými předměty: bobulemi, květy i plastovými propiskami, brčky a kolíčky na prádlo",
+    "en": "The male decorates his bower with blue and shiny objects: berries, flowers and even plastic pens, drinking straws and clothes pegs"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/ptilonorhynchus_violaceus/bird_1.webp",
+      "author": "Joseph C Boone",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_Bowerbird_JCB.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ptilonorhynchus_violaceus/bird_2.webp",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_Bower_Bird_Male_seducing_Female_into_his_Bower_(15810582535).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "female",
+      "asset": "images/ptilonorhynchus_violaceus/female_1.webp",
+      "author": "John Manger, CSIRO",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3574_Satin_Bowerbird.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

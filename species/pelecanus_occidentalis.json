@@ -1,0 +1,93 @@
+{
+  "id": "pelecanus_occidentalis",
+  "category": "bird",
+  "scientificName": "Pelecanus occidentalis",
+  "family": "Pelecanidae",
+  "wikidata": "Q208714",
+  "group": "seabird",
+  "difficulty": 2,
+  "regions": [
+    "north_america",
+    "south_america"
+  ],
+  "names": {
+    "cs": "Pelikán hnědý",
+    "en": "Brown pelican"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedohnědé tělo, bílá hlava se žlutavým temenem, při hnízdění kaštanový zátylek; obrovský zobák s vakem",
+      "size": "Délka 1–1,5 m, rozpětí 2–2,3 m; mnohem větší než husa",
+      "voice": "Dospělí jsou téměř zticha, ozývají se nanejvýš tichým chrčením",
+      "habitat": "Mořská pobřeží a zálivy; hejna letí v řadě nízko nad vlnami",
+      "lookalike": "Pelikán severoamerický: celý bílý s černými letkami, loví vsedě na vodě, ne střemhlav"
+    },
+    "en": {
+      "plumage": "Grey-brown body, white head with a yellowish crown, dark chestnut hindneck when breeding; huge pouched bill",
+      "size": "1–1.5 m long, wingspan 2–2.3 m; much bigger than a goose",
+      "voice": "Adults are almost silent, at most giving low grunts",
+      "habitat": "Sea coasts and bays; flocks fly in lines low over the waves",
+      "lookalike": "American white pelican is white with black flight feathers and fishes while swimming, not diving"
+    }
+  },
+  "fact": {
+    "cs": "Na rozdíl od ostatních pelikánů loví střemhlavými skoky z výšky a na okamžik se celý noří. Podobně loví jen jeho příbuzný z pobřeží Peru a Chile, ale z menší výšky.",
+    "en": "Unlike other pelicans it plunge-dives bill-first from a height, briefly submerging completely. Only the Peruvian pelican fishes this way, and never from so high."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_occidentalis/bird_1.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pelecanus_occidentalis_at_Bodega_Head.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_occidentalis/bird_2.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pel%C3%ADcano_pardo_de_las_Gal%C3%A1pagos_(Pelecanus_occidentalis_urinator),_Punta_Pitt,_isla_de_San_Crist%C3%B3bal,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-24,_DD_81.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_occidentalis/bird_3.webp",
+      "author": "Dori",
+      "license": "CC BY-SA 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pelican_4925.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pelecanus_occidentalis/flight_1.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brown_pelican_(pelecanus_occidentalis)_in_flight_at_Rodeo_Lagoon.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/pelecanus_occidentalis/juvenile_1.webp",
+      "author": "DXR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_Brown_Pelican_in_San_Francisco_20110804_1.jpg",
+      "width": 741,
+      "height": 900
+    }
+  ]
+}

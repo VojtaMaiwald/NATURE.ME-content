@@ -1,7 +1,7 @@
 # NATURE.ME content
 
-Downloadable tree catalog for the NATURE.ME tree-identification quiz app
-(https://github.com/VojtaMaiwald/NATURE.ME). The app bundles 30 trees; this
+Downloadable tree and bird catalog for the NATURE.ME nature quiz app
+(https://github.com/VojtaMaiwald/NATURE.ME). The app bundles 30 trees and 30 birds; this
 repository, served as-is by GitHub Pages, holds the larger catalog that the app
 downloads on demand.
 
@@ -9,9 +9,10 @@ downloads on demand.
 
 ```
 catalog.json                 full index: every processed species, in catalog order
+catalog-birds.json           the same for birds (category "bird")
 species/<id>.json            one species entry each (catalog.json is merged from these)
 images/<id>/<kind>_<n>.webp  photos, kind = tree | leaf | bark | fruit | flower
-packs/index.json             list of downloadable packs (one per region; a region
+packs/index.json             list of downloadable packs, trees and birds (one per region; a region
                              over 80 MB is split by leaf type, e.g. trees-asia-conifer)
 packs/<pack-id>-<v>.zip      pack: pack.json + images/<id>/..., stored uncompressed
 packs/covers/<pack-id>.webp  600 px cover photo for the pack list

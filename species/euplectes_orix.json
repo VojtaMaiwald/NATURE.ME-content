@@ -1,0 +1,82 @@
+{
+  "id": "euplectes_orix",
+  "category": "bird",
+  "scientificName": "Euplectes orix",
+  "family": "Ploceidae",
+  "wikidata": "Q183396",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Snovač kaferský",
+    "en": "Southern red bishop"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec ve svatebním šatu jasně červený s černou tváří a břichem; samice a samec v prostém šatu hnědě čárkovaní",
+      "size": "Délka 10–11 cm, menší než vrabec; silný kuželovitý zobák",
+      "voice": "Cvrlikání a nosové kontaktní volání; samec má bzučivý zpěv",
+      "habitat": "Rákosiny, vysoká tráva a pole u vody; hnízdí v koloniích, potravu hledá v hejnech",
+      "lookalike": "Snovač oranžový: samec má červené hrdlo a víc černé na temeni, žije severně od rovníku"
+    },
+    "en": {
+      "plumage": "Breeding male bright red with black forehead, face and belly; females and non-breeding males streaky brown",
+      "size": "10–11 cm long, smaller than a sparrow, with a thick conical bill",
+      "voice": "Twittering calls and a nasal contact call; the male has a buzzing song",
+      "habitat": "Reedbeds, tall grass and crops near water; nests in colonies and forages in flocks",
+      "lookalike": "Northern red bishop male has a red throat and more black on the crown; lives north of the Equator"
+    }
+  },
+  "fact": {
+    "cs": "Na začátku hnízdní sezóny samec uplete z trav několik hnízd, aby přilákal samice. Páří se pak s více samicemi.",
+    "en": "At the start of the breeding season the male weaves several nests from grass to attract females, and he mates with several of them."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/euplectes_orix/bird_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Red_Bishop_(Euplectes_orix)_male_..._(52656476541).jpg",
+      "width": 900,
+      "height": 584
+    },
+    {
+      "kind": "bird",
+      "asset": "images/euplectes_orix/bird_2.webp",
+      "author": "Charles Patrick Ewing",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Bishop_male.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/euplectes_orix/bird_3.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Bishop_(Euplectes_orix)_male_(31100395106).jpg",
+      "width": 689,
+      "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/euplectes_orix/female_1.webp",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Southern_Red_Bishop,_or_Red_Bishop,_Euplectes_orix_at_Rietvlei_Nature_Reserve,_South_Africa,_-bird_-picture_(6882619639).jpg",
+      "width": 900,
+      "height": 590
+    }
+  ]
+}

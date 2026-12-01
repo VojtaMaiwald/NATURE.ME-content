@@ -1,0 +1,70 @@
+{
+  "id": "furnarius_rufus",
+  "category": "bird",
+  "scientificName": "Furnarius rufus",
+  "family": "Furnariidae",
+  "wikidata": "Q852731",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Hrnčiřík prostý",
+    "en": "Rufous hornero"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celý rezavě hnědý, s matně hnědým temenem a bělavým hrdlem; ocas rovně utnutý, obě pohlaví stejná",
+      "size": "Velikost špačka, délka 18–20 cm; tenký, mírně dolů zahnutý zobák",
+      "voice": "Hlasité rychlé trylky v duetu páru, oba ptáci při zpěvu třepou křídly",
+      "habitat": "Pastviny, pole, savany i vesnice; chodí po zemi a sbírá hmyz, hnízdo z hlíny staví na sloupech a stromech"
+    },
+    "en": {
+      "plumage": "Reddish brown all over with a dull brown crown and whitish throat; square tail, sexes alike",
+      "size": "Starling-sized, 18–20 cm long; slender, slightly decurved bill",
+      "voice": "Loud, rapid trills sung as a pair duet, both birds beating their wings as they sing",
+      "habitat": "Pastures, farmland, savanna and villages; walks on the ground for insects, builds mud nests on posts and trees"
+    }
+  },
+  "fact": {
+    "cs": "Z bláta si staví kulaté hnízdo podobné staré peci na dřevo, odtud jméno hornero (španělsky horno = pec). Je národním ptákem Argentiny",
+    "en": "It builds a mud nest that looks like an old wood-fired oven, hence the name hornero (Spanish horno, oven). It is the national bird of Argentina"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/furnarius_rufus/bird_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rufous_hornero_(Red_ovenbird)(Furnarius_rufus).JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/furnarius_rufus/bird_2.webp",
+      "author": "Dario Sanches from São Paulo, Brasil",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_Dario_Sanches_-_JO%C3%83O-DE-BARRO_(Furnarius_rufus)_(3).jpg",
+      "width": 900,
+      "height": 788
+    },
+    {
+      "kind": "bird",
+      "asset": "images/furnarius_rufus/bird_3.webp",
+      "author": "Leandro Avelar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furnarius_rufus_(Jo%C3%A3o-de-barro).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

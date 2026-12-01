@@ -1,0 +1,94 @@
+{
+  "id": "sturnus_vulgaris",
+  "category": "bird",
+  "scientificName": "Sturnus vulgaris",
+  "family": "Sturnidae",
+  "wikidata": "Q25469",
+  "group": "songbird",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Špaček obecný",
+    "en": "Common starling"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černý s kovově zeleným a fialovým leskem, v zimě hustě bíle tečkovaný; na jaře žlutý zobák",
+      "size": "Menší než kos, délka asi 20 cm; krátký ocas a v letu trojúhelníková křídla",
+      "voice": "Švitořivý zpěv plný cvakání a hvízdání, napodobuje jiné ptáky i různé zvuky",
+      "habitat": "Města, pole a pastviny; po zemi chodí, neskáče, mimo hnízdění tvoří obrovská hejna",
+      "lookalike": "Kos černý: větší, s delším ocasem, matně černý a po zemi poskakuje"
+    },
+    "en": {
+      "plumage": "Black with a green and purple sheen, densely white-spotted in winter; yellow bill in spring",
+      "size": "Smaller than a blackbird, about 20 cm; short tail and triangular wings in flight",
+      "voice": "Chattering song of clicks and whistles, mimicking other birds and all kinds of sounds",
+      "habitat": "Towns, fields and pastures; walks rather than hops and forms huge flocks outside the breeding season",
+      "lookalike": "Common blackbird is larger and longer-tailed, matt black, and hops on the ground"
+    }
+  },
+  "fact": {
+    "cs": "Špaček je skvělý imitátor: do zpěvu vplétá hlasy jiných ptáků i zvuky lidského světa. Volně žijící špaček dokázal napodobit i zvuk, který slyšel jen jednou.",
+    "en": "The starling is a gifted mimic, weaving other birds and man-made noises into its song; a wild starling has been seen copying a sound it heard only once."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/sturnus_vulgaris/bird_1.webp",
+      "author": "PierreSelim",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toulouse_-_Sturnus_vulgaris_-_2012-02-26_-_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sturnus_vulgaris/bird_2.webp",
+      "author": "Jerzy Strzelecki",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starling_Lodz(Poland)(js)03.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sturnus_vulgaris/bird_3.webp",
+      "author": "Marie-Lan Taÿ Pamart",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sturnus_vulgaris_female_Tuileries_20200107.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sturnus_vulgaris/flight_1.webp",
+      "author": "Ralf Hüsges",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steigflug_(54094247446)_v2.jpg",
+      "width": 881,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/sturnus_vulgaris/juvenile_1.webp",
+      "author": "Duncan Brown (Cradlehall) from Inverness, Scotland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fledgling_Starling_Cradlehall.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

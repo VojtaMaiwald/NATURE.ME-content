@@ -1,0 +1,72 @@
+{
+  "id": "buphagus_erythrorynchus",
+  "category": "bird",
+  "scientificName": "Buphagus erythrorynchus",
+  "family": "Buphagidae",
+  "wikidata": "Q1081513",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Klubák červenozobý",
+    "en": "Red-billed oxpecker"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Olivově hnědý hřbet, světle žlutohnědé břicho, jasně červený zobák a žlutý kroužek kolem oka",
+      "size": "Délka asi 20 cm, velikost špačka; tuhý ocas mu slouží jako opora při šplhání",
+      "voice": "Syčivé praskavé „trik-kvíss“, ozývá se často v letu",
+      "habitat": "Savany s velkými zvířaty; šplhá po nosorožcích, buvolech i dobytku a sbírá z nich klíšťata",
+      "lookalike": "Klubák žlutozobý: zobák u kořene žlutý a na špičce červený, bez žlutého kroužku kolem oka"
+    },
+    "en": {
+      "plumage": "Olive-brown back, pale buff belly, bright red bill and a yellow ring around the eye",
+      "size": "About 20 cm long, starling-sized; uses its stiff tail as a prop when climbing",
+      "voice": "Hissing, crackling “trik-quisss”, often given in flight",
+      "habitat": "Savanna with large mammals; clambers over rhinos, buffalo and cattle, picking off ticks",
+      "lookalike": "Yellow-billed oxpecker has a yellow-based, red-tipped bill and no yellow eye-ring"
+    }
+  },
+  "fact": {
+    "cs": "Svahilsky se mu říká „strážce nosorožce“. Pozorování ukázala, že krátkozraké nosorožce varuje před nebezpečím.",
+    "en": "Its Swahili name means “the rhino's guard”. Field observations have shown oxpeckers warning short-sighted rhinoceroses of danger."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/buphagus_erythrorynchus/bird_1.webp",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-billed_Oxpecker,_Buphagus_erythrorhynchus,_at_Kruger_National_Park,_South_Africa_(20716284658).jpg",
+      "width": 900,
+      "height": 633
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buphagus_erythrorynchus/bird_2.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picabueyes_piquirrojo_(Buphagus_erythrorynchus),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_77.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buphagus_erythrorynchus/bird_3.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Impala_(Aepyceros_melampus)_con_picabueyes_piquirrojos_(Buphagus_erythrorynchus),_parque_nacional_Kruger,_Sud%C3%A1frica,_2018-07-24,_DD_08.jpg",
+      "width": 900,
+      "height": 716
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "coracias_benghalensis",
+  "category": "bird",
+  "scientificName": "Coracias benghalensis",
+  "family": "Coraciidae",
+  "wikidata": "Q477133",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Mandelík indický",
+    "en": "Indian roller"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hnědý hřbet, narůžověle hnědá hruď a tvář, tyrkysové temeno; v letu zářivě modrá křídla a ocas",
+      "size": "Délka 30–34 cm, rozpětí 65–74 cm; velikost sojky",
+      "voice": "Drsné „čak“ a skřípavé „kááárš“, hlavně při tokových letech",
+      "habitat": "Otevřená krajina, pole a křoviny od Blízkého východu po Indii; vysedává na drátech a stromech u cest",
+      "lookalike": "Mandelík hajní: má celou hlavu a hruď tyrkysovou a kaštanový hřbet"
+    },
+    "en": {
+      "plumage": "Brown back, pinkish-brown face and breast, turquoise crown; vivid blue wings and tail in flight",
+      "size": "30–34 cm long, wingspan 65–74 cm; about the size of a jay",
+      "voice": "Harsh “chack” and rasping “kaarsch”, mostly during display flights",
+      "habitat": "Open country, farmland and scrub from West Asia to India; perches on wires and roadside trees",
+      "lookalike": "European roller has a fully turquoise head and breast and a chestnut back"
+    }
+  },
+  "fact": {
+    "cs": "V Britské Indii se mu říkalo „modrá sojka“ a vesničané v íránském Chúzistánu mu přezdívají „malý král“.",
+    "en": "In British India it was called the “blue jay”, and villagers in Iran's Khuzestan Province call it the “Little King”."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/coracias_benghalensis/bird_1.webp",
+      "author": "Koshyk",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Roller_(Coracias_benghalensis)2.jpg",
+      "width": 900,
+      "height": 558
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_benghalensis/bird_2.webp",
+      "author": "Bernard Gagnon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_roller_in_Bandhavgarh_National_Park_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_benghalensis/bird_3.webp",
+      "author": "Thomas Fuhrmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Indian_Roller_(Coracias_benghalensis)_in_the_Kanha_National_Park.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/coracias_benghalensis/flight_1.webp",
+      "author": "soumikbiswas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Roller_Flight_(cropped).jpg",
+      "width": 900,
+      "height": 693
+    }
+  ]
+}

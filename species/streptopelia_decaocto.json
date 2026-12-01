@@ -1,0 +1,93 @@
+{
+  "id": "streptopelia_decaocto",
+  "category": "bird",
+  "scientificName": "Streptopelia decaocto",
+  "family": "Columbidae",
+  "wikidata": "Q54696",
+  "group": "other",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Hrdlička zahradní",
+    "en": "Eurasian collared dove"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Světle béžovošedá, s černým bíle lemovaným půlobojkem na šíji a tmavými konci křídel",
+      "size": "Délka kolem 32 cm, menší a štíhlejší než holub hřivnáč",
+      "voice": "Trojslabičné vrkání „vrů-vrůů-vru“ s důrazem uprostřed, v letu nosové zamňoukání",
+      "habitat": "Města a vesnice, parky a zahrady; ráda sedá na antény, střechy a dráty",
+      "lookalike": "Holub hřivnáč: větší a modrošedý, s bílou skvrnou na krku a bílým pruhem na křídle"
+    },
+    "en": {
+      "plumage": "Pale buff-grey, with a black, white-edged half-collar on the nape and dark wingtips",
+      "size": "About 32 cm long, smaller and slimmer than a wood pigeon",
+      "voice": "Three-note cooing “coo-COO-coo”, stressed in the middle; a nasal call in flight",
+      "habitat": "Towns and villages, parks and gardens; likes to perch on aerials, roofs and wires",
+      "lookalike": "Common wood pigeon is bigger and blue-grey, with a white neck patch and white wing bands"
+    }
+  },
+  "fact": {
+    "cs": "Po Evropě se z Balkánu rozšířila až ve 20. století. V Česku ji poprvé zaznamenali v roce 1942 v Brně a do roku 1955 obsadila celou republiku.",
+    "en": "It spread across Europe from the Balkans only in the 20th century. In Czechia it was first recorded in Brno in 1942 and had colonised the whole country by 1955."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/streptopelia_decaocto/bird_1.webp",
+      "author": "xulescu_g",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streptopelia_decaocto,_H%C4%83rman,_Rom%C3%A2nia_(34881606270).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/streptopelia_decaocto/bird_2.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%B3rtola_turca_(Streptopelia_decaocto),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_13.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/streptopelia_decaocto/bird_3.webp",
+      "author": "Godwin Borg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Eurasian_collared_dove_(Streptopelia_decaocto)_perched_on_a_tree_branch.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/streptopelia_decaocto/flight_1.webp",
+      "author": "Florian Pépellin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tourterelle_turque_en_vol_pr%C3%A8s_de_Chamb%C3%A9ry_(avril_2020).JPG",
+      "width": 900,
+      "height": 677
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/streptopelia_decaocto/juvenile_1.webp",
+      "author": "Reinhold Möller Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junge_T%C3%BCrkentaube-20251013-RM-102657.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

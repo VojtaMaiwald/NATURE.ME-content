@@ -1,0 +1,94 @@
+{
+  "id": "strix_aluco",
+  "category": "bird",
+  "scientificName": "Strix aluco",
+  "family": "Strigidae",
+  "wikidata": "Q25756",
+  "group": "owl",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Puštík obecný",
+    "en": "Tawny owl"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Rezavě hnědá nebo šedohnědá sova s kulatou hlavou bez pérových oušek a tmavýma očima",
+      "size": "Velikost vrány, délka 37–46 cm, rozpětí 81–105 cm",
+      "voice": "Samec houká táhlé „hú-hu-hůůů“, samice odpovídá ostrým „kuvik“",
+      "habitat": "Listnaté lesy, parky, staré aleje i hřbitovy; aktivní v noci, ve dne sedí v dutině",
+      "lookalike": "Výr velký: mnohem větší, s pérovými oušky a oranžovýma očima"
+    },
+    "en": {
+      "plumage": "Rufous-brown or grey-brown owl with a round head, no ear tufts and dark eyes",
+      "size": "Crow-sized, 37–46 cm long with an 81–105 cm wingspan",
+      "voice": "Male gives a wavering “hoo-hoo-hoooo”; female replies with a sharp “ke-wick”",
+      "habitat": "Broadleaf woods, parks, old avenues and churchyards; active at night, roosts in holes by day",
+      "lookalike": "Eurasian eagle-owl is far larger, with ear tufts and orange eyes"
+    }
+  },
+  "fact": {
+    "cs": "Známé soví „tu-vit, tu-hú“ ze Shakespearovy hry je ve skutečnosti duet: samice volá „kuvik“ a samec odpovídá „hůů“.",
+    "en": "The famous “tu-whit, tu-whoo” in Shakespeare is really a duet: the female calls “kew-wick” and the male answers “hooo”."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/strix_aluco/bird_1.webp",
+      "author": "Michael Gäbler",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strix_aluco_(Linnaeus,_1758).jpg",
+      "width": 715,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/strix_aluco/bird_2.webp",
+      "author": "Anil Öztas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strix_aluco,_Neuss_(DE)_--_2022_--_0132.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/strix_aluco/bird_3.webp",
+      "author": "Ігор Червоненко",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%B2%D0%B0_%D1%81%D1%96%D1%80%D0%B0.jpg",
+      "width": 835,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/strix_aluco/flight_1.webp",
+      "author": "Peter Trimming",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27Aluco%27_-_geograph.org.uk_-_2448936.jpg",
+      "width": 900,
+      "height": 758
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/strix_aluco/juvenile_1.webp",
+      "author": "Vondemwalde",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tawny_owl_juvenile.jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

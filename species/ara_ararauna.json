@@ -1,0 +1,82 @@
+{
+  "id": "ara_ararauna",
+  "category": "bird",
+  "scientificName": "Ara ararauna",
+  "family": "Psittacidae",
+  "wikidata": "Q205477",
+  "group": "parrot",
+  "difficulty": 2,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Ara ararauna",
+    "en": "Blue-and-yellow macaw"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hřbet a křídla jasně modré, hruď a břicho žlutooranžové, čelo zelené; bílá lysá tvář s černými proužky",
+      "size": "Velký papoušek, délka 81–91 cm i s dlouhým špičatým ocasem; mohutný černý zobák",
+      "voice": "Hlasité drsné křiky „ráá“, nejvíc za letu; jméno ara je napodobením jeho hlasu",
+      "habitat": "Tropické lesy, hlavně zaplavované, a savany; létá v párech a hejnech, často chován jako mazlíček",
+      "lookalike": "Ara arakanga: převážně červený, se žlutými a modrými pery na křídlech, bez žlutého břicha"
+    },
+    "en": {
+      "plumage": "Bright blue back and wings, yellow-orange underparts, green forehead; bare white face with black stripes",
+      "size": "Large parrot, 81–91 cm including the long pointed tail; heavy black bill",
+      "voice": "Loud, harsh “raah” screams, mostly in flight; the name ara imitates its call",
+      "habitat": "Tropical forest, especially flooded forest, and savanna; flies in pairs and flocks, a popular pet",
+      "lookalike": "Scarlet macaw is mostly red, with yellow and blue in the wings and no yellow underparts"
+    }
+  },
+  "fact": {
+    "cs": "Umí se začervenat: při kontaktu s lidmi se mu prokrví holá bílá kůže na tváři a načepýří si peří na hlavě",
+    "en": "It can blush: when interacting with people it flushes its bare white facial skin and fluffs up its head feathers"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/ara_ararauna/bird_1.webp",
+      "author": "TANAKA Juuyoh (田中十洋)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ara_ararauna_-Nanbou_Paradise_-Japan-8b.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ara_ararauna/bird_2.webp",
+      "author": "Luiz Carlos Rocha from Brasil",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arara_canind%C3%A9_-_Ara_ararauna_(43438821382).jpg",
+      "width": 900,
+      "height": 865
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ara_ararauna/bird_3.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ara_ararauna_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ara_ararauna/flight_1.webp",
+      "author": "Mutaz Albar",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Take_Off_(60056882).jpeg",
+      "width": 900,
+      "height": 622
+    }
+  ]
+}

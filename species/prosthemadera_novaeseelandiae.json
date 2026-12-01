@@ -1,0 +1,82 @@
+{
+  "id": "prosthemadera_novaeseelandiae",
+  "category": "bird",
+  "scientificName": "Prosthemadera novaeseelandiae",
+  "family": "Meliphagidae",
+  "wikidata": "Q125142",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Tui zpěvný",
+    "en": "Tūī"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Zdánlivě černý s modrozeleným a bronzovým leskem; dva bílé chomáčky na hrdle a bílá skvrna na křídle",
+      "size": "Délka 27–32 cm, větší než kos",
+      "voice": "Velmi rozmanitý zpěv: zvonivé tóny střídá s cvakáním, chrčením a skřípáním",
+      "habitat": "Lesy, parky a zahrady Nového Zélandu; saje nektar, za letu hlučně šumí křídly",
+      "lookalike": "Kos černý: matně černý, se žlutým zobákem a bez bílých chomáčků na hrdle"
+    },
+    "en": {
+      "plumage": "Looks black but shines blue-green and bronze; two white throat tufts and a white wing patch",
+      "size": "27–32 cm long, bigger than a blackbird",
+      "voice": "Very varied song mixing bell-like notes with clicks, wheezes and creaks",
+      "habitat": "Forest, parks and gardens of New Zealand; feeds on nectar, wings loud in flight",
+      "lookalike": "Common blackbird is matt black, with a yellow bill and no white throat tufts"
+    }
+  },
+  "fact": {
+    "cs": "Kvůli bílému chomáčku na hrdle, který připomíná kněžský límeček, mu první evropští osadníci říkali „farářský pták“",
+    "en": "Because its white throat tuft resembles a clerical collar, early European settlers called it the parson bird"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/prosthemadera_novaeseelandiae/bird_1.webp",
+      "author": "Geoff McKay from Palmerston North, New Zealand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NZ_Tui_(51633459602)_(cropped).jpg",
+      "width": 900,
+      "height": 855
+    },
+    {
+      "kind": "bird",
+      "asset": "images/prosthemadera_novaeseelandiae/bird_2.webp",
+      "author": "Tomas Sobek",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prosthemadera_novaeseelandiae_-Stewart_Island,_New_Zealand-8.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/prosthemadera_novaeseelandiae/bird_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tui_(Prosthemadera_novaeseelandiae)_Tiritiri_Matangi.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/prosthemadera_novaeseelandiae/juvenile_1.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_tui_perched_on_a_branch.jpg",
+      "width": 800,
+      "height": 900
+    }
+  ]
+}

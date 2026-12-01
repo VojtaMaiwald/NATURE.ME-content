@@ -1,0 +1,94 @@
+{
+  "id": "passer_domesticus",
+  "category": "bird",
+  "scientificName": "Passer domesticus",
+  "family": "Passeridae",
+  "wikidata": "Q14683",
+  "group": "songbird",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Vrabec domácí",
+    "en": "House sparrow"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec má šedé temeno, kaštanové strany hlavy a černou bradu, samice je nenápadně hnědošedá",
+      "size": "Délka 16 cm, zavalitý, se silným kuželovitým zobákem",
+      "voice": "Neustálé štěbetavé „čilip, čilip“, nejhlasitější ve skupině",
+      "habitat": "Žije u lidí ve vesnicích, městech a na statcích; hnízdí ve škvírách budov",
+      "lookalike": "Vrabec polní: má celé temeno kaštanové a černou skvrnu na bílé tváři"
+    },
+    "en": {
+      "plumage": "Male has a grey crown, chestnut sides to the head and a black bib; female plain grey-brown",
+      "size": "16 cm long, stocky, with a stout conical bill",
+      "voice": "Endless chirping “chilp, chilp”, loudest from a group",
+      "habitat": "Lives close to people in villages, towns and farms; nests in gaps in buildings",
+      "lookalike": "Eurasian tree sparrow has an all-chestnut crown and a black spot on its white cheek"
+    }
+  },
+  "fact": {
+    "cs": "Díky záměrnému i nechtěnému vysazení v částech Ameriky, Afriky a Australasie se vrabec domácí stal nejrozšířenějším volně žijícím ptákem světa.",
+    "en": "Intentional and accidental introductions to parts of the Americas, Africa and Australasia have made it the world's most widely distributed wild bird."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/passer_domesticus/bird_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg",
+      "width": 900,
+      "height": 700
+    },
+    {
+      "kind": "bird",
+      "asset": "images/passer_domesticus/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_sparrow_(Passer_domesticus)_male_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/passer_domesticus/bird_3.webp",
+      "author": "graph by Mike Peel ( www.mikepeel.net )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:At_Berlin_2024_383.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/passer_domesticus/female_1.webp",
+      "author": "Diliff",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_Sparrow,_England_-_May_09.jpg",
+      "width": 900,
+      "height": 757
+    },
+    {
+      "kind": "flight",
+      "asset": "images/passer_domesticus/flight_1.webp",
+      "author": "Dasrath Shrestha Beejukchhen (Bablu)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_sparrow_Nepal.jpg",
+      "width": 900,
+      "height": 599
+    }
+  ]
+}

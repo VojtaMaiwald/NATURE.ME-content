@@ -1,0 +1,93 @@
+{
+  "id": "gavia_immer",
+  "category": "bird",
+  "scientificName": "Gavia immer",
+  "family": "Gaviidae",
+  "wikidata": "Q190342",
+  "group": "waterbird",
+  "difficulty": 3,
+  "regions": [
+    "north_america",
+    "europe"
+  ],
+  "names": {
+    "cs": "Potáplice lední",
+    "en": "Common loon"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Ve svatebním šatu černá hlava, černý hřbet s bílou šachovnicí, pruhovaný obojek a červené oko",
+      "size": "Délka 66–91 cm, rozpětí 127–147 cm; větší než kachna divoká, na vodě sedí nízko",
+      "voice": "Táhlé kvílení a třaslavé „jódlování“, které se nese nocí nad jezerem",
+      "habitat": "Lesní jezera severu, v zimě mořská pobřeží; skvěle se potápí za rybami",
+      "lookalike": "Potáplice severní: menší, se šedou hlavou a černým hrdlem"
+    },
+    "en": {
+      "plumage": "Breeding: black head, black back chequered with white, striped necklace and red eye",
+      "size": "66–91 cm long, wingspan 127–147 cm; larger than a mallard and sits low in the water",
+      "voice": "Haunting wails and tremulous yodels carrying across lakes at night",
+      "habitat": "Northern forest lakes, sea coasts in winter; a superb diver for fish",
+      "lookalike": "Black-throated loon is smaller, with a grey head and black throat"
+    }
+  },
+  "fact": {
+    "cs": "Je zobrazena na kanadské dolarové minci, které se podle ní říká „loonie“. Na rozdíl od většiny létavých ptáků má plné kosti, které jí pomáhají při potápění.",
+    "en": "It appears on the Canadian one-dollar coin, nicknamed the “loonie”. Unlike most flying birds it has solid bones, which help it dive."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/gavia_immer/bird_1.webp",
+      "author": "John Picken from Chicago, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gavia_immer_-Minocqua,_Wisconsin,_USA_-swimming-8.jpg",
+      "width": 900,
+      "height": 609
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gavia_immer/bird_2.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gavia_immer4_BS.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gavia_immer/bird_3.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gavia_immer1_BS.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gavia_immer/flight_1.webp",
+      "author": "Ano Lobb",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gavia_immer_-Marshfield,_Vermont,_USA_-flying-8_(5).jpg",
+      "width": 900,
+      "height": 499
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/gavia_immer/juvenile_1.webp",
+      "author": "Ryan Hodnett",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Northern_Loons_(Gavia_immer),_Juvenile_-_Algonquin_Provincial_Park,_Ontario_01.jpg",
+      "width": 900,
+      "height": 506
+    }
+  ]
+}

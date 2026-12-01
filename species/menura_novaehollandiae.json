@@ -1,0 +1,72 @@
+{
+  "id": "menura_novaehollandiae",
+  "category": "bird",
+  "scientificName": "Menura novaehollandiae",
+  "family": "Menuridae",
+  "wikidata": "Q757013",
+  "group": "songbird",
+  "difficulty": 2,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Lyrochvost nádherný",
+    "en": "Superb lyrebird"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tmavě hnědý hřbet, šedohnědá spodina; samec má dlouhý ocas, který při tokání vějířovitě roztáhne do tvaru lyry",
+      "size": "Velikost bažanta, samice 86 cm, samec i s ocasem až 1 m; jeden z největších pěvců",
+      "voice": "Mistr napodobování: hlasitě vplétá do zpěvu hlasy jiných ptáků",
+      "habitat": "Vlhké lesy jihovýchodní Austrálie; hrabe v listí na zemi, létá málo a spíš plachtí",
+      "lookalike": "Lyrochvost Albertův: vzácnější, rezavější a samec nemá lyrovitě zahnutá krajní ocasní pera"
+    },
+    "en": {
+      "plumage": "Dark brown above, greyish-brown below; the male's long tail fans out into a lyre shape in display",
+      "size": "Pheasant-sized, female 86 cm, male up to 1 m with tail; one of the largest songbirds",
+      "voice": "A master mimic: loud song woven with the calls of other birds",
+      "habitat": "Wet forest of south-east Australia; scratches through leaf litter, flies weakly and mostly glides",
+      "lookalike": "Albert's lyrebird is rarer and more rufous, and the male lacks the curved lyre-shaped outer tail feathers"
+    }
+  },
+  "fact": {
+    "cs": "Asi 70–80 % zpěvu samce tvoří napodobené hlasy jiných druhů. Napodobuje je tak věrně, že je někdy nerozliší ani samotní ptáci, které imituje",
+    "en": "About 70–80% of a male's song is mimicry of other species, so accurate that at times even the birds being copied cannot tell the difference"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/menura_novaehollandiae/bird_1.webp",
+      "author": "John Manger, CSIRO",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10357_Superb_Lyrebird_Mt_Buffalo_Victoria.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/menura_novaehollandiae/bird_2.webp",
+      "author": "Lip Kee",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Menura_novaehollandiae_novaehollandiae_-_Flickr_-_Lip_Kee.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/menura_novaehollandiae/bird_3.webp",
+      "author": "Deborah Pickett",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lyrebird_(142179671).jpeg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "cyanistes_caeruleus",
+  "category": "bird",
+  "scientificName": "Cyanistes caeruleus",
+  "family": "Paridae",
+  "wikidata": "Q25404",
+  "group": "songbird",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Sýkora modřinka",
+    "en": "Eurasian blue tit"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Modrá čepička, bílé tváře s tmavým proužkem přes oko, žlutá hruď a zelenavý hřbet",
+      "size": "Menší než vrabec, délka 10,5–12 cm; drobná a čilá, často visí hlavou dolů",
+      "voice": "Vysoké „cí-cí-cirrr“ zakončené trylkem, varuje hubujícím „čerrr-r-r“",
+      "habitat": "Listnaté lesy, parky a zahrady; ochotně hnízdí v budkách a chodí na krmítka",
+      "lookalike": "Sýkora koňadra: větší, s černou hlavou a černým pruhem na žluté hrudi"
+    },
+    "en": {
+      "plumage": "Blue cap, white face with a dark eye-stripe, yellow breast and a greenish back",
+      "size": "Smaller than a sparrow, 10.5–12 cm; tiny and agile, often hangs upside down",
+      "voice": "High “tsee-tsee-churrr” ending in a trill; scolds with a “cherr-r-r”",
+      "habitat": "Broadleaf woods, parks and gardens; readily uses nest boxes and feeders",
+      "lookalike": "Great tit is larger, with a black head and a black stripe down the yellow breast"
+    }
+  },
+  "fact": {
+    "cs": "Od 20. let 20. století se modřinky v Británii učily jedna od druhé otevírat alobalová víčka lahví s mlékem a pít smetanu.",
+    "en": "From the 1920s, blue tits in Britain taught one another to open foil-topped milk bottles to get at the cream underneath."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/cyanistes_caeruleus/bird_1.webp",
+      "author": "Francis Franklin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_blue_tit_Lancashire.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanistes_caeruleus/bird_2.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_Blue_Tit_2025_04_07.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanistes_caeruleus/bird_3.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_in_Rodez_16.jpg",
+      "width": 900,
+      "height": 631
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cyanistes_caeruleus/flight_1.webp",
+      "author": "Joe Dyer from Buckhurst Hill, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Tit_in_flight_withe_seed_(8392771124).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/cyanistes_caeruleus/juvenile_1.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Tit_(Juvenile)_(7570741376).jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

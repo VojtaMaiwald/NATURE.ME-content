@@ -1,0 +1,83 @@
+{
+  "id": "emberiza_citrinella",
+  "category": "bird",
+  "scientificName": "Emberiza citrinella",
+  "family": "Emberizidae",
+  "wikidata": "Q26205",
+  "group": "songbird",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Strnad obecný",
+    "en": "Yellowhammer"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec s jasně žlutou hlavou a spodinou, rezavým kostřcem a hnědě čárkovaným hřbetem; samice matnější",
+      "size": "Velikost vrabce, ale štíhlejší, délka 16–16,5 cm, s dlouhým ocasem",
+      "voice": "Zpěv „ci-ci-ci-ci-ci-cííí“, řada krátkých tónů s protaženým koncem",
+      "habitat": "Zemědělská krajina s keři a remízky, okraje polí; zpívá z vrcholků keřů a drátů",
+      "lookalike": "Strnad cvrčivý: samec má černé hrdlo a proužek přes oko, kostřec olivový, ne rezavý"
+    },
+    "en": {
+      "plumage": "Male has a bright yellow head and underparts, chestnut rump and streaked brown back; female duller",
+      "size": "Sparrow-sized but slimmer, 16–16.5 cm, with a long tail",
+      "voice": "Song “a little bit of bread and no cheese”, a run of short notes with a drawn-out end",
+      "habitat": "Farmland with hedges and copses, field edges; sings from bush tops and wires",
+      "lookalike": "Cirl bunting male has a black throat and eye-stripe, and an olive rather than chestnut rump"
+    }
+  },
+  "fact": {
+    "cs": "Beethovenův žák Carl Czerny tvrdil, že úvodní tóny 5. symfonie skladateli vnukl zpěv strnada. Pravděpodobnější je, že šlo o začátek 4. klavírního koncertu.",
+    "en": "Beethoven's pupil Carl Czerny claimed the yellowhammer's song gave the composer the opening notes of his Fifth Symphony, though the Fourth Piano Concerto is the more likely work."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/emberiza_citrinella/bird_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellowhammer_(Emberiza_citrinella)_male_Drenthe.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/emberiza_citrinella/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellowhammer_(Emberiza_citrinella)_male.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/emberiza_citrinella/bird_3.webp",
+      "author": "Andreas Eichler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017.03.26.-01-Rhein_Lampertheim--Goldammer-Maennchen.jpg",
+      "width": 900,
+      "height": 778
+    },
+    {
+      "kind": "female",
+      "asset": "images/emberiza_citrinella/female_1.webp",
+      "author": "Estormiz",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emberiza_Citrinella_Oulu_20120303.JPG",
+      "width": 900,
+      "height": 736
+    }
+  ]
+}

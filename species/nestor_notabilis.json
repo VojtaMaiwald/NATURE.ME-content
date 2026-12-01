@@ -1,0 +1,92 @@
+{
+  "id": "nestor_notabilis",
+  "category": "bird",
+  "scientificName": "Nestor notabilis",
+  "family": "Strigopidae",
+  "wikidata": "Q193337",
+  "group": "parrot",
+  "difficulty": 2,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Nestor kea",
+    "en": "Kea"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Olivově zelený s tmavým lemováním per, pod křídly zářivě oranžový; dlouhý zahnutý šedohnědý zobák",
+      "size": "Délka 46–50 cm, velký a robustní papoušek",
+      "voice": "Za letu hlasité „kíí-aa“, podle kterého dostal jméno",
+      "habitat": "Hory a bukové lesy Jižního ostrova Nového Zélandu; zvědavě obchází chaty, parkoviště i lyžaře",
+      "lookalike": "Kakapo soví: nelétavý, žlutozelený, aktivní v noci, se sovím obličejem"
+    },
+    "en": {
+      "plumage": "Olive-green with dark feather edges, brilliant orange under the wings; long curved grey-brown bill",
+      "size": "46–50 cm long, a large, sturdy parrot",
+      "voice": "A loud “keee-aaa” in flight, which gave it its name",
+      "habitat": "Mountains and beech forest of New Zealand's South Island; curious around huts, car parks and skiers",
+      "lookalike": "Kakapo is flightless, yellow-green, active at night and has an owl-like face"
+    }
+  },
+  "fact": {
+    "cs": "Přezdívá se mu „klaun hor“: zkoumá batohy, boty, lyže i auta a menší věci rád odnese. Umí řešit logické úlohy a používat nástroje",
+    "en": "Called “the clown of the mountains”, it investigates backpacks, boots, skis and cars and flies off with small items. It can solve puzzles and use tools"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/nestor_notabilis/bird_1.webp",
+      "author": "Michal Klajban",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kea_by_Mueller_Hut,_Aoraki_-_Mount_Cook_National_Park,_New_Zealand_22.jpg",
+      "width": 714,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/nestor_notabilis/bird_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nestor_notabilis_in_Arthur%27s_Pass_NP_04.jpg",
+      "width": 900,
+      "height": 634
+    },
+    {
+      "kind": "bird",
+      "asset": "images/nestor_notabilis/bird_3.webp",
+      "author": "Edward the compressor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_Kea_Close-Up.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "flight",
+      "asset": "images/nestor_notabilis/flight_1.webp",
+      "author": "Christian Mehlführer, User:Chmehl",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kea_in_Flight_MC.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/nestor_notabilis/juvenile_1.webp",
+      "author": "Christian Mehlführer, User:Chmehl",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kea_MC.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

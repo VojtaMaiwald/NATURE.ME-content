@@ -1,0 +1,94 @@
+{
+  "id": "phoenicopterus_roseus",
+  "category": "bird",
+  "scientificName": "Phoenicopterus roseus",
+  "family": "Phoenicopteridae",
+  "wikidata": "Q179863",
+  "group": "wader",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Plameňák růžový",
+    "en": "Greater flamingo"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Růžovobílé tělo, v letu sytě červené krovky a černé letky; růžový zobák s černou špičkou",
+      "size": "Výška 110–150 cm, hmotnost 2–4 kg; velmi dlouhé růžové nohy a krk",
+      "voice": "Husí kejhání „ka-hák“, hejna jsou velmi hlučná",
+      "habitat": "Slané laguny a mělká jezera; potravu cedí zobákem drženým hlavou dolů",
+      "lookalike": "Plameňák malý: menší a sytěji růžový, s tmavě karmínovým zobákem"
+    },
+    "en": {
+      "plumage": "Pinkish-white body; red wing coverts and black flight feathers in flight; pink, black-tipped bill",
+      "size": "110–150 cm tall, 2–4 kg; very long pink legs and neck",
+      "voice": "Goose-like honking, very noisy in flocks",
+      "habitat": "Salt lagoons and shallow lakes; filters food with its head held upside down",
+      "lookalike": "Lesser flamingo is smaller and deeper pink, with a dark crimson bill"
+    }
+  },
+  "fact": {
+    "cs": "V době hnízdění si plameňáci častěji roztírají po peří výměšek kostrční žlázy s karotenoidy a zvýrazňují tak svou barvu, jako by se líčili.",
+    "en": "In the breeding season flamingos spread carotenoid-rich preen-gland secretions over their feathers more often, enhancing their colour, a habit likened to applying make-up."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_roseus/bird_1.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamenco_com%C3%BAn_(Phoenicopterus_roseus),_Walvis_Bay,_Namibia,_2018-08-05,_DD_30.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_roseus/bird_2.webp",
+      "author": "El Golli Mohamed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamant_rose_Thyna009.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_roseus/bird_3.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamenco_com%C3%BAn_(Phoenicopterus_roseus),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_36.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/phoenicopterus_roseus/flight_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:015_Greater_flamingo_in_flight_in_the_Camargue_during_golden_hour_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/phoenicopterus_roseus/juvenile_1.webp",
+      "author": "Hobbyfotowiki",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_juvenile_greater_flamingo.jpg",
+      "width": 900,
+      "height": 598
+    }
+  ]
+}

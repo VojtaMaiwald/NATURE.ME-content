@@ -1,0 +1,82 @@
+{
+  "id": "buceros_rhinoceros",
+  "category": "bird",
+  "scientificName": "Buceros rhinoceros",
+  "family": "Bucerotidae",
+  "wikidata": "Q751036",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Dvojzoborožec nosorožčí",
+    "en": "Rhinoceros hornbill"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Převážně černý s bílým břichem a bílým ocasem s černým pruhem; oranžovočervená přilba zahnutá nahoru jako roh",
+      "size": "Délka 80–90 cm, váží 2–3 kg; jeden z největších zoborožců",
+      "voice": "Hlasité hluboké troubení „hok“; v letu je slyšet hlučné svištění křídel",
+      "habitat": "Deštné lesy Malajského poloostrova, Bornea, Sumatry a Jávy do 1 400 m; žije v korunách a živí se plody",
+      "lookalike": "Dvojzoborožec žlutozobý: má bílý krk a bílé pruhy na křídlech a žlutou přilbu"
+    },
+    "en": {
+      "plumage": "Mostly black with a white belly and a white tail with a black band; orange-red casque curving up like a horn",
+      "size": "80–90 cm long, weighing 2–3 kg; one of the largest hornbills",
+      "voice": "Loud, deep honking “hok”; its wingbeats whoosh noisily in flight",
+      "habitat": "Rainforest of the Malay Peninsula, Borneo, Sumatra and Java up to 1,400 m; lives in the canopy, eats fruit",
+      "lookalike": "Great hornbill has a white neck, white wing bars and a yellow casque"
+    }
+  },
+  "fact": {
+    "cs": "Je národním ptákem Malajsie a symbolem státu Sarawak. Někteří Dajákové, zejména Ibanové, ho považují za vládce pozemských ptáků.",
+    "en": "It is the national bird of Malaysia and the state bird of Sarawak. Some Dayak people, especially the Iban, see it as the chief of worldly birds."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/buceros_rhinoceros/bird_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhinoceros_Hornbill_(Buceros_rhinoceros)_female_(7816017424).jpg",
+      "width": 593,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buceros_rhinoceros/bird_2.webp",
+      "author": "JJ Harrison",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhinoceros_Hornbill_0A2A9146.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buceros_rhinoceros/bird_3.webp",
+      "author": "Denis Luyten",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Borneo_Luyten-De-Hauwere-Bird-06.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "flight",
+      "asset": "images/buceros_rhinoceros/flight_1.webp",
+      "author": "A.Baihaqi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rangkong_Badak_(Buceros_rhinoceros).jpg",
+      "width": 900,
+      "height": 768
+    }
+  ]
+}

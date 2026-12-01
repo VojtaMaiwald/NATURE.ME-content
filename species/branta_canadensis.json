@@ -1,0 +1,93 @@
+{
+  "id": "branta_canadensis",
+  "category": "bird",
+  "scientificName": "Branta canadensis",
+  "family": "Anatidae",
+  "wikidata": "Q26733",
+  "group": "waterbird",
+  "difficulty": 1,
+  "regions": [
+    "north_america",
+    "europe"
+  ],
+  "names": {
+    "cs": "Berneška velká",
+    "en": "Canada goose"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hnědošedé tělo, černá hlava a dlouhý černý krk, bílá páska přes bradu a tváře",
+      "size": "Délka 75–110 cm, rozpětí 127–185 cm; velikostí podobná huse velké",
+      "voice": "Hlasité troubivé „honk“ samce, samice volá kratším a vyšším hlasem",
+      "habitat": "Jezera, řeky a parky, pase se na trávnících; táhne v hejnech ve tvaru V",
+      "lookalike": "Berneška bělolící: menší, s bílým obličejem a černou hrudí"
+    },
+    "en": {
+      "plumage": "Brown-grey body, black head and long black neck, white chinstrap across the cheeks",
+      "size": "75–110 cm long, wingspan 127–185 cm; about the size of a greylag goose",
+      "voice": "Loud honking from the male; the female's call is shorter and higher",
+      "habitat": "Lakes, rivers and parks, grazing on lawns; migrates in V-shaped flocks",
+      "lookalike": "Barnacle goose is smaller, with a white face and black breast"
+    }
+  },
+  "fact": {
+    "cs": "Do Evropy se dostala už na počátku 17. století: objevitel Samuel de Champlain poslal několik párů darem francouzskému králi Ludvíku XIII.",
+    "en": "It reached Europe in the early 17th century, when the explorer Samuel de Champlain sent several pairs to France as a gift for King Louis XIII."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/branta_canadensis/bird_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branta_canadensis_-_Karlsruhe_01.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/branta_canadensis/bird_2.webp",
+      "author": "JackyM59",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Roche-en-Ardenne_-_Bernache_du_Canada,_Branta_canadensis.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/branta_canadensis/bird_3.webp",
+      "author": "Michael from Calgary, AB, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:One_male;_Two_Females_(4579107130).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/branta_canadensis/flight_1.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canada_goose_in_flight_at_Llano_Seco-8834.jpg",
+      "width": 900,
+      "height": 695
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/branta_canadensis/juvenile_1.webp",
+      "author": "Grendelkhan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branta_canadensis_gosling_on_grass_at_Campbell_Park_6.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

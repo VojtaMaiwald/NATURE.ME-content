@@ -1,0 +1,82 @@
+{
+  "id": "tockus_leucomelas",
+  "category": "bird",
+  "scientificName": "Tockus leucomelas",
+  "family": "Bucerotidae",
+  "wikidata": "Q754511",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Zoborožec jihoafrický",
+    "en": "Southern yellow-billed hornbill"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Velký žlutý zahnutý zobák, černá křídla s bílými skvrnami, bílé břicho a šedý krk",
+      "size": "Délka 48–60 cm; zobák samce měří průměrně 9 cm, samice 7,4 cm",
+      "voice": "Hlasité kvokavé „tok tok tok“, volání doprovází rozevíráním křídel",
+      "habitat": "Suché savany a trnité křoviny; potravu hledá hodně na zemi",
+      "lookalike": "Zoborožec rudozobý: menší, se štíhlým červeným zobákem"
+    },
+    "en": {
+      "plumage": "Large curved yellow bill, black wings spotted with white, white belly and grey neck",
+      "size": "48–60 cm long; the male's bill averages 9 cm, the female's 7.4 cm",
+      "voice": "Loud clucking “tok tok tok”, given with a wing-spreading display",
+      "habitat": "Dry savanna and thornveld; forages a lot on the ground",
+      "lookalike": "Southern red-billed hornbill is smaller, with a slender red bill"
+    }
+  },
+  "fact": {
+    "cs": "Při hnízdění se samice zazdí ve stromové dutině a nechá jen úzkou svislou škvíru. Samec jí tudy podává potravu.",
+    "en": "When nesting, the female seals herself inside a tree cavity, leaving only a narrow vertical slit through which the male passes her food."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/tockus_leucomelas/bird_1.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toco_piquigualdo_sure%C3%B1o_(Tockus_leucomelas),_parque_nacional_Makgadikgadi_Pans,_Botsuana,_2018-07-30,_DD_12.jpg",
+      "width": 831,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tockus_leucomelas/bird_2.webp",
+      "author": "Mathias",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tockus_leucomelas_-Kalahari_Desert,_Botswana_-8.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tockus_leucomelas/bird_3.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:155_Southern_yellow-billed_hornbill_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/tockus_leucomelas/flight_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:156_Southern_yellow-billed_hornbill_in_flight_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

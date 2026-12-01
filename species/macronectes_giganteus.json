@@ -1,0 +1,90 @@
+{
+  "id": "macronectes_giganteus",
+  "category": "bird",
+  "scientificName": "Macronectes giganteus",
+  "family": "Procellariidae",
+  "wikidata": "Q276185",
+  "group": "seabird",
+  "difficulty": 3,
+  "regions": [
+    "antarctica"
+  ],
+  "names": {
+    "cs": "Buřňák obrovský",
+    "en": "Southern giant petrel"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hnědošedě kropenatý se světlejší hlavou a krkem, vzácně téměř bílý; mohutný žlutavý zobák se zelenou špičkou",
+      "size": "Délka 86–99 cm, rozpětí 1,85–2,05 m, velikost husy",
+      "habitat": "Jižní oceány od Antarktidy po subtropy; na rozdíl od albatrosů dobře chodí po souši",
+      "lookalike": "Buřňák Hallův: téměř stejný, ale špička zobáku je červenavá, ne zelená"
+    },
+    "en": {
+      "plumage": "Mottled grey-brown with a paler head and neck, rarely almost white; huge yellowish bill with a green tip",
+      "size": "86–99 cm long with a 1.85–2.05 m wingspan, goose-sized",
+      "habitat": "Southern oceans from Antarctica to the subtropics; unlike albatrosses it moves well on land",
+      "lookalike": "Northern giant petrel is almost identical, but its bill tip is reddish, not green"
+    }
+  },
+  "fact": {
+    "cs": "V žaludku si tvoří energeticky bohatý olej. Slouží mu jako zásoba na dlouhé lety i jako potrava pro mláďata a při ohrožení ho umí vystříknout na útočníka",
+    "en": "It makes an energy-rich stomach oil that fuels long flights and feeds its chicks, and it can spray it at predators in defence"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/macronectes_giganteus/bird_1.webp",
+      "author": "Brian Gratwicke",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Islas_Georgias_del_Sur,_Macronectes_giganteus.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/macronectes_giganteus/bird_2.webp",
+      "author": "Anna Soina",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_Petrel_at_the_End_of_the_Antarctic_Summer.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "bird",
+      "asset": "images/macronectes_giganteus/bird_3.webp",
+      "author": "Gregory \"Slobirdr\" Smith",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Giant_Petrel_(Macronectes_giganteus)_(11188893686).jpg",
+      "width": 900,
+      "height": 605
+    },
+    {
+      "kind": "flight",
+      "asset": "images/macronectes_giganteus/flight_1.webp",
+      "author": "Liam Quinn from Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_Petrel_flying_over_the_South_Atlantic_(5543709335).jpg",
+      "width": 900,
+      "height": 610
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/macronectes_giganteus/juvenile_1.webp",
+      "author": "Akulovz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-02-25_152354_giant_petrels_chick_IMG_5972.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

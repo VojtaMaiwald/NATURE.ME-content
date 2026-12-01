@@ -1,0 +1,92 @@
+{
+  "id": "aethopyga_gouldiae",
+  "category": "bird",
+  "scientificName": "Aethopyga gouldiae",
+  "family": "Nectariniidae",
+  "wikidata": "Q2743811",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Strdimil rudohřbetý",
+    "en": "Mrs Gould's sunbird"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec s fialovým temenem a hrdlem, šarlatovým hřbetem, žlutým břichem a dlouhým modrým ocasem; samice olivová",
+      "size": "Samec 13–16 cm i s dlouhým ocasem, samice jen 9–11 cm; tenký dolů zahnutý zobák",
+      "voice": "Vysoké tenké „cíííí“ a ostré „cit“",
+      "habitat": "Horské lesy Himálaje a jihovýchodní Asie ve výšce 1 000–3 500 m; saje nektar z trubkovitých květů",
+      "lookalike": "Kolibříci jsou podobně drobní a pestří, ale žijí v Americe a u květů se vznášejí ve vzduchu"
+    },
+    "en": {
+      "plumage": "Male with a violet crown and throat, scarlet back, yellow belly and long blue tail; female olive",
+      "size": "Male 13–16 cm including the long tail, female only 9–11 cm; thin down-curved bill",
+      "voice": "High, thin “tzeeee” and a sharp “tzit”",
+      "habitat": "Mountain forest of the Himalayas and Southeast Asia at 1,000–3,500 m; sips nectar from tubular flowers",
+      "lookalike": "Hummingbirds are similarly tiny and colourful, but live in the Americas and hover at flowers"
+    }
+  },
+  "fact": {
+    "cs": "Vědecké i anglické jméno připomíná Elizabeth Gouldovou, malířku ptáků, která ho nakreslila pro knihu o ptácích Himálaje.",
+    "en": "Its scientific and English names honour Elizabeth Gould, the bird artist who drew it for a book on the birds of the Himalayas."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/aethopyga_gouldiae/bird_1.webp",
+      "author": "Mildeep",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Gould%27s-Sunbird_cropped.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aethopyga_gouldiae/bird_2.webp",
+      "author": "Jason Thompson",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Gould%27s_Sunbird.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aethopyga_gouldiae/bird_3.webp",
+      "author": "AnkitBasu91",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Gould%27s_Sunbird_on_flowers.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/aethopyga_gouldiae/female_1.webp",
+      "author": "Jason Thompson",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs_Gould%27s_Sunbird_(Female).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "flight",
+      "asset": "images/aethopyga_gouldiae/flight_1.webp",
+      "author": "AnkitBasu91",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Gould%27s_Sunbird_hovering_and_foraging.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

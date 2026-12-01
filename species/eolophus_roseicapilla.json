@@ -1,0 +1,82 @@
+{
+  "id": "eolophus_roseicapilla",
+  "category": "bird",
+  "scientificName": "Eolophus roseicapilla",
+  "family": "Cacatuidae",
+  "wikidata": "Q1253755",
+  "group": "parrot",
+  "difficulty": 2,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Kakadu růžový",
+    "en": "Galah"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Růžová hlava, krk a hruď, světle šedý hřbet a křídla; světle růžová pohyblivá chocholka",
+      "size": "Délka asi 35 cm, velikost holuba; světlý zobák",
+      "voice": "Ostré pisklavé „čet čet“ a skřeky, hejna jsou hlučná",
+      "habitat": "Otevřená krajina téměř celé Austrálie, i města; hejna sbírají semena na zemi",
+      "lookalike": "Kakadu inka: celý lososově růžový s bílými křídly a červenožlutě pruhovanou chocholkou"
+    },
+    "en": {
+      "plumage": "Pink face, neck and breast, pale grey back and wings; light pink mobile crest",
+      "size": "About 35 cm long, pigeon-sized; pale bill",
+      "voice": "Shrill “chet chet” calls and screeches; flocks are noisy",
+      "habitat": "Open country across almost all of Australia, towns too; flocks feed on seeds on the ground",
+      "lookalike": "Major Mitchell's cockatoo is salmon-pink all over with white wings and a red-and-yellow banded crest"
+    }
+  },
+  "fact": {
+    "cs": "Jméno galah pochází ze slova gilaa z jazyků domorodých Australanů. V australském slangu přitom „galah“ znamená hlupáka nebo šaška",
+    "en": "The name galah comes from gilaa, a word in Aboriginal languages of New South Wales. In Australian slang, “galah” also means a fool or a clown"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/eolophus_roseicapilla/bird_1.webp",
+      "author": "Toby Hudson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eolophus_roseicapilla.jpg",
+      "width": 900,
+      "height": 619
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eolophus_roseicapilla/bird_2.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eolophus_roseicapilla_-_Vogelburg_Weilrod_01.jpg",
+      "width": 618,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eolophus_roseicapilla/bird_3.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacatua_roseicapilla_-_Austin%27s_Ferry.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/eolophus_roseicapilla/flight_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galah_(Eolophus_roseicapilla)_female_in_flight_Mount_Pleasant.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

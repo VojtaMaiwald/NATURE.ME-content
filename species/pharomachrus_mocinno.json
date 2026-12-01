@@ -1,0 +1,80 @@
+{
+  "id": "pharomachrus_mocinno",
+  "category": "bird",
+  "scientificName": "Pharomachrus mocinno",
+  "family": "Trogonidae",
+  "wikidata": "Q459267",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Kvesal chocholatý",
+    "en": "Resplendent quetzal"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec kovově zelený s karmínovým břichem, chocholkou a velmi dlouhými zelenými vlečkami; samice matnější",
+      "size": "Tělo 36–40 cm, k tomu vlečky samce dlouhé obvykle kolem 75 cm",
+      "voice": "Hluboké dvojslabičné hvízdání opakované v řadách",
+      "habitat": "Horské mlžné lesy Střední Ameriky; živí se hlavně plody vavřínovitých stromů, třeba divokých avokád"
+    },
+    "en": {
+      "plumage": "Male iridescent green with a crimson belly, crest and very long green tail streamers; female duller",
+      "size": "Body 36–40 cm, plus the male's streamers, typically about 75 cm",
+      "voice": "Deep, two-note whistles repeated in series",
+      "habitat": "Montane cloud forests of Central America; feeds mainly on laurel-family fruit such as wild avocados"
+    }
+  },
+  "fact": {
+    "cs": "Je národním symbolem Guatemaly, najdeme ho na vlajce i ve znaku. Podle něj se jmenuje i guatemalská měna, quetzal.",
+    "en": "It is the national animal of Guatemala, shown on its flag and coat of arms, and the country's currency, the quetzal, is named after it."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/pharomachrus_mocinno/bird_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:057_Male_Resplendent_quetzal_in_Los_Quetzales_National_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pharomachrus_mocinno/bird_2.webp",
+      "author": "Bernard Gagnon",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resplendent_quetzal_in_Costa_Rica_02.jpg",
+      "width": 643,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pharomachrus_mocinno/bird_3.webp",
+      "author": "Peter Förster",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pharomachrus_mocinno_-male.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/pharomachrus_mocinno/female_1.webp",
+      "author": "ryanacandee",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_resplendent_quetzal_eating_a_wild_avocado.jpg",
+      "width": 720,
+      "height": 900
+    }
+  ]
+}

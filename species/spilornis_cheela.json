@@ -1,0 +1,92 @@
+{
+  "id": "spilornis_cheela",
+  "category": "bird",
+  "scientificName": "Spilornis cheela",
+  "family": "Accipitridae",
+  "wikidata": "Q431212",
+  "group": "raptor",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Orlík chocholatý",
+    "en": "Crested serpent eagle"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tmavě hnědý s bíle tečkovanou spodinou, černobílou chocholkou v týlu a žlutou lysou tváří a nohama",
+      "size": "Často velikosti káně, s velkou hlavou, širokými zaoblenými křídly a krátkým ocasem",
+      "voice": "Hlasité pronikavé „klí-vip-vip“, často za letu nad lesem",
+      "habitat": "Lesy tropické Asie, často u vlhkých luk; ráno krouží nad korunami, loví hady a ještěrky",
+      "lookalike": "Káně lesní nemá žlutou lysou tvář ani široký bílý pruh přes černý ocas"
+    },
+    "en": {
+      "plumage": "Dark brown with white-spotted underparts, a black-and-white nape crest and yellow bare face and legs",
+      "size": "Often buzzard-sized, with a large head, broad rounded wings and a short tail",
+      "voice": "Loud, piercing “kluee-wip-wip”, often given while soaring over forest",
+      "habitat": "Forests of tropical Asia, often near wet grassland; soars over the canopy, hunts snakes and lizards",
+      "lookalike": "Common buzzard lacks the yellow bare face and the broad white band across a black tail"
+    }
+  },
+  "fact": {
+    "cs": "Velikostí se jednotlivé poddruhy nápadně liší: dospělí ptáci měří od 41 do 75 cm a rozpětí mají 89 až 169 cm.",
+    "en": "Its subspecies vary unusually in size: adults measure from 41 to 75 cm long, with wingspans from 89 to 169 cm."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/spilornis_cheela/bird_1.webp",
+      "author": "T. R. Shankar Raman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_Serpent_Eagle_2.JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spilornis_cheela/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_serpent-eagle_(Spilornis_cheela_spilogaster).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spilornis_cheela/bird_3.webp",
+      "author": "Mildeep",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested-Serpent-Eagle.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/spilornis_cheela/flight_1.webp",
+      "author": "Shino jacob koottanad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_Serpent_Eagle_-_Spilornis_cheela_,flight.jpg",
+      "width": 628,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/spilornis_cheela/juvenile_1.webp",
+      "author": "Ajtjohnsingh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_crested_serpent_eagle,_AJT_Johnsingh.jpg",
+      "width": 900,
+      "height": 506
+    }
+  ]
+}

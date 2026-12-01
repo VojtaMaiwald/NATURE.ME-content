@@ -1,0 +1,82 @@
+{
+  "id": "ramphastos_toco",
+  "category": "bird",
+  "scientificName": "Ramphastos toco",
+  "family": "Ramphastidae",
+  "wikidata": "Q376038",
+  "group": "other",
+  "difficulty": 1,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Tukan obrovský",
+    "en": "Toco toucan"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černé tělo, bílé hrdlo, obrovský oranžový zobák s černou skvrnou na špičce, modrý kroužek kolem oka",
+      "size": "Délka asi 56 cm, z toho zobák až 20 cm; největší tukan",
+      "voice": "Hluboké chrochtavé a skřehotavé tóny podobné ropuše, až 50 za minutu",
+      "habitat": "Polootevřená krajina, savany a okraje lesů; na rozdíl od jiných tukanů nežije v hustém pralese",
+      "lookalike": "Tukan krátkozobý: žlutá hruď a pestrý zelenooranžový zobák s červenou špičkou"
+    },
+    "en": {
+      "plumage": "Black body, white throat, huge orange bill with a black tip spot, blue ring around the eye",
+      "size": "About 56 cm long, of which the bill is up to 20 cm; the largest toucan",
+      "voice": "Deep grunting and croaking notes like a toad, up to 50 a minute",
+      "habitat": "Semi-open country, savanna and forest edges; unlike other toucans, not a bird of closed-canopy forest",
+      "lookalike": "Keel-billed toucan has a yellow breast and a multicoloured green-orange bill with a red tip"
+    }
+  },
+  "fact": {
+    "cs": "Velký zobák mu slouží i jako chladič: změnou průtoku krve jím může odvádět teplo z těla. Uvnitř je převážně dutý, a proto lehký.",
+    "en": "Its huge bill doubles as a radiator: by changing the blood flow through it, the bird can shed body heat. Inside it is largely hollow and light."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/ramphastos_toco/bird_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ramphastos_toco/bird_2.webp",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toco_toucan_in_Igua%C3%A7u_National_Park.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ramphastos_toco/bird_3.webp",
+      "author": "Eduardo Florence",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PARQUE_ESTADUAL_ENCONTRO_DAS_%C3%81GUAS_-_EDUARDO_FLORENCE_(02).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ramphastos_toco/flight_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:137_Toco_toucan_in_flight_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

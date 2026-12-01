@@ -1,0 +1,92 @@
+{
+  "id": "phoenicopterus_chilensis",
+  "category": "bird",
+  "scientificName": "Phoenicopterus chilensis",
+  "family": "Phoenicopteridae",
+  "wikidata": "Q317220",
+  "group": "wader",
+  "difficulty": 3,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Plameňák chilský",
+    "en": "Chilean flamingo"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Světle růžový, s karmínovými krovkami a černými letkami; šedé nohy s růžovými klouby, zobák z více než poloviny černý",
+      "size": "Výška 110–130 cm, o něco menší než plameňák růžový; dlouhý krk a nohy",
+      "voice": "Husí troubení, chrochtání a vytí, hlavně za letu a v koloniích",
+      "habitat": "Slaná a sodná jezera a laguny; hledá potravu s hlavou obrácenou vzhůru nohama, často stojí na jedné noze",
+      "lookalike": "Plameňák růžový: bledší, s celými růžovými nohama a menší černou špičkou zobáku"
+    },
+    "en": {
+      "plumage": "Pale pink with crimson wing coverts and black flight feathers; grey legs with pink joints, bill more than half black",
+      "size": "Stands 110–130 cm tall, slightly smaller than the greater flamingo; long neck and legs",
+      "voice": "Goose-like honking, grunting and howling, mostly in flight and in colonies",
+      "habitat": "Salt lagoons and soda lakes; feeds with its head upside down, often standing on one leg",
+      "lookalike": "Greater flamingo is paler, with all-pink legs and a smaller black bill tip"
+    }
+  },
+  "fact": {
+    "cs": "Každý plameňák má vlastní hlas a rodič pozná volání svého mláděte mezi tisíci dalšími plameňáky",
+    "en": "Each flamingo has its own call, and a parent can pick out its chick's call among thousands of other flamingos"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_chilensis/bird_1.webp",
+      "author": "Satdeep Gill",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilean_Flamingo_at_Chungara_Lake_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_chilensis/bird_2.webp",
+      "author": "Haplochromis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_chilensis_at_Salar_de_Atacama_6.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_chilensis/bird_3.webp",
+      "author": "Rob Zweers from Arnhem, Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamingo%27s_(14092010474).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/phoenicopterus_chilensis/flight_1.webp",
+      "author": "Cláudio Dias Timm from Rio Grande do Sul",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_chilensis_-Tavares,_Rio_Grande_do_Sul,_Brazil_-flying-8.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/phoenicopterus_chilensis/juvenile_1.webp",
+      "author": "Ltshears",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ChileanFlamingo2010_2.jpg",
+      "width": 792,
+      "height": 900
+    }
+  ]
+}

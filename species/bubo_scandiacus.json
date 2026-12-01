@@ -1,0 +1,104 @@
+{
+  "id": "bubo_scandiacus",
+  "category": "bird",
+  "scientificName": "Bubo scandiacus",
+  "family": "Strigidae",
+  "wikidata": "Q170177",
+  "group": "owl",
+  "difficulty": 1,
+  "regions": [
+    "north_america",
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Sovice sněžní",
+    "en": "Snowy owl"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Jediná převážně bílá sova; samec téměř čistě bílý, samice hustě tmavě skvrnitá, oči žluté",
+      "size": "Délka 52–71 cm, rozpětí až 166 cm; samice je větší než samec",
+      "voice": "Většinou tichá; samec na hnízdišti hluboce houká, při vyrušení štěká",
+      "habitat": "Arktická tundra; v zimě otevřená krajina, pobřeží a letiště, loví i ve dne",
+      "lookalike": "Sova pálená: menší, se srdčitým obličejem, zlatavým hřbetem a tmavýma očima"
+    },
+    "en": {
+      "plumage": "The only mainly white owl; males almost pure white, females heavily flecked dark, yellow eyes",
+      "size": "52–71 cm long, wingspan up to 166 cm; females are larger than males",
+      "voice": "Mostly silent; the male hoots deeply on the breeding grounds and barks in alarm",
+      "habitat": "Arctic tundra; in winter open country, coasts and airfields, hunting by day too",
+      "lookalike": "Western barn owl is smaller, with a heart-shaped face, golden back and dark eyes"
+    }
+  },
+  "fact": {
+    "cs": "Linné původně popsal samce a samice jako dva různé druhy, protože se jejich opeření tolik liší.",
+    "en": "Linnaeus originally described the males and females as two separate species, because their plumages differ so much."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/bubo_scandiacus/bird_1.webp",
+      "author": "Michael Gäbler",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_(Linnaeus,_1758)_Male.jpg",
+      "width": 742,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_scandiacus/bird_2.webp",
+      "author": "Bill Bouton from San Luis Obispo, CA, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_scandiacus/bird_3.webp",
+      "author": "Tim Carey4",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coruja_1.jpg",
+      "width": 900,
+      "height": 660
+    },
+    {
+      "kind": "female",
+      "asset": "images/bubo_scandiacus/female_1.webp",
+      "author": "Анастасия Игоревна Петухова",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D0%B0%D1%8F_%D1%81%D0%BE%D0%B2%D0%B0_%D0%B1%D0%BB%D0%B8%D0%B7_%D0%BA%D0%BE%D1%80%D0%B4%D0%BE%D0%BD%D0%B0_%22%D0%A1%D0%BE%D0%BC%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%22.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bubo_scandiacus/flight_1.webp",
+      "author": "Bert de Tilly",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy_owl_landing.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/bubo_scandiacus/juvenile_1.webp",
+      "author": "Adrian Aebischer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow_Owl_Chicks_Traill_Island.jpg",
+      "width": 900,
+      "height": 622
+    }
+  ]
+}

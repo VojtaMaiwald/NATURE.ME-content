@@ -1,0 +1,97 @@
+{
+  "id": "pandion_haliaetus",
+  "category": "bird",
+  "scientificName": "Pandion haliaetus",
+  "family": "Pandionidae",
+  "wikidata": "Q25332",
+  "group": "raptor",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa",
+    "north_america",
+    "south_america",
+    "oceania"
+  ],
+  "names": {
+    "cs": "Orlovec říční",
+    "en": "Osprey"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Shora tmavě hnědý, zespodu bílý; bílá hlava s tmavým pruhem přes oko, na spodku křídel černé zápěstí",
+      "size": "Délka 50–66 cm, rozpětí 127–180 cm; větší než káně, s dlouhými úzkými křídly",
+      "voice": "Řada ostrých hvízdavých „kjip kjip“, nejčastěji u hnízda",
+      "habitat": "Rybníky, jezera, řeky a pobřeží; krouží nad vodou a vrhá se nohama napřed pro rybu",
+      "lookalike": "Káně lesní má kratší a širší křídla, nemá tmavý pruh přes oko a pro ryby se nepotápí"
+    },
+    "en": {
+      "plumage": "Dark brown above, white below; white head with a dark eye stripe, black wrist patches under the wing",
+      "size": "50–66 cm long, wingspan 127–180 cm; bigger than a buzzard, with long narrow wings",
+      "voice": "Series of sharp whistles, “cheep cheep”, mostly near the nest",
+      "habitat": "Ponds, lakes, rivers and coasts; circles over water and plunges feet first for fish",
+      "lookalike": "Common buzzard has shorter, broader wings, no dark eye stripe and does not dive for fish"
+    }
+  },
+  "fact": {
+    "cs": "Spolu se sovami je jediným dravcem, který umí otočit vnější prst dozadu a držet rybu dvěma prsty vpředu a dvěma vzadu.",
+    "en": "With the owls, it is the only raptor with a reversible outer toe, gripping fish with two toes in front and two behind."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/pandion_haliaetus/bird_1.webp",
+      "author": "El Golli Mohamed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balbuzard_pecheur_Lac_de_Tunis.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pandion_haliaetus/bird_2.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osprey_Perched_Fish_Nagarhole_Dec21_D72_21409.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pandion_haliaetus/bird_3.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250719_osprey_hammonasset_beach_state_park_PD200177.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pandion_haliaetus/flight_1.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260411_osprey_wethersfield_cove_PD04100.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/pandion_haliaetus/juvenile_1.webp",
+      "author": "Pete Markham from Loretto, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pandion_haliaetus_-Sanibel_Island,_Florida,_USA_-juvenile-8.jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

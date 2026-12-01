@@ -1,0 +1,82 @@
+{
+  "id": "haliaeetus_pelagicus",
+  "category": "bird",
+  "scientificName": "Haliaeetus pelagicus",
+  "family": "Accipitridae",
+  "wikidata": "Q269896",
+  "group": "raptor",
+  "difficulty": 2,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Orel východní",
+    "en": "Steller's sea eagle"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tmavě hnědý s bílými rameny, stehny a klínovitým ocasem a s obrovským jasně žlutým zobákem",
+      "size": "Délka 85–105 cm, rozpětí 195–250 cm; samice jsou větší než samci",
+      "voice": "Hluboké štěkavé „ra-ra-ra-rau“, při toku i troubení připomínající husy",
+      "habitat": "Mořská pobřeží a ústí řek severovýchodní Asie; loví hlavně ryby a vodní ptáky",
+      "lookalike": "Orel mořský je menší, nemá bílá ramena a jeho zobák je slabší"
+    },
+    "en": {
+      "plumage": "Dark brown with white shoulders, thighs and wedge-shaped tail, and a huge bright yellow bill",
+      "size": "85–105 cm long, wingspan 195–250 cm; females are bigger than males",
+      "voice": "Deep barking “ra-ra-ra-raurau”, and goose-like honking in display",
+      "habitat": "Seacoasts and river mouths of northeast Asia; hunts mainly fish and waterbirds",
+      "lookalike": "White-tailed eagle is smaller, has no white shoulders and a less massive bill"
+    }
+  },
+  "fact": {
+    "cs": "Bývá nejtěžším orlem světa, váží zhruba 5 až 10 kg. Jako jediný mořský orel má žlutý zobák už v mládí.",
+    "en": "It is typically the heaviest eagle in the world, at about 5 to 10 kg, and the only sea eagle with a yellow bill even as a juvenile."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_pelagicus/bird_1.webp",
+      "author": "Michael Pinczolits",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haliaeetus_pelagicus_(Rausu,_Japan).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_pelagicus/bird_2.webp",
+      "author": "Julie Edgley",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steller%27s_sea_eagle.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_pelagicus/bird_3.webp",
+      "author": "Tim https://www.inaturalist.org/photos/364754533",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%AA%E3%82%AA%E3%83%AF%E3%82%B71.jpg",
+      "width": 900,
+      "height": 823
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haliaeetus_pelagicus/flight_1.webp",
+      "author": "Sascha Wenninger",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riesenseeadler_(Haliaeetus_pelagicus),_Beute_suchend_(46336701454).jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

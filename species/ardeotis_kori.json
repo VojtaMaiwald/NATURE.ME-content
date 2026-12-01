@@ -1,0 +1,92 @@
+{
+  "id": "ardeotis_kori",
+  "category": "bird",
+  "scientificName": "Ardeotis kori",
+  "family": "Otididae",
+  "wikidata": "Q686287",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Drop kori",
+    "en": "Kori bustard"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedohnědé jemně vlnkované opeření, šedý krk, černá chocholka na temeni a černobílé skvrny na křídle",
+      "size": "Samec dlouhý 105–135 cm s rozpětím až 275 cm, bývá víc než dvakrát těžší než samice",
+      "voice": "Mimo tok většinou tichý; samec se ozývá hlasitým duněním, nejčastěji před svítáním",
+      "habitat": "Otevřené savany a travnaté pláně; pomalu kráčí po zemi a létá jen nerad",
+      "lookalike": "Drop velký: hřbet rezavě hnědý s tmavým příčným vlnkováním, bez chocholky, samec s bílými vousy"
+    },
+    "en": {
+      "plumage": "Grey-brown, finely vermiculated plumage, grey neck, black crest and black-and-white wing patches",
+      "size": "Male 105–135 cm long with a wingspan up to 275 cm; males can be over twice as heavy as females",
+      "voice": "Mostly silent outside display; the male gives a loud booming call, often just before dawn",
+      "habitat": "Open savanna and grassy plains; walks slowly on the ground and flies only reluctantly",
+      "lookalike": "Great bustard has a rufous, dark-barred back, no crest, and the male has white whiskers"
+    }
+  },
+  "fact": {
+    "cs": "Samec dropa kori je možná nejtěžším žijícím živočichem, který dokáže létat. V Africe je po pštrosovi druhým největším ptákem.",
+    "en": "The male kori bustard may be the heaviest living animal capable of flight. It is Africa's second largest bird after the ostrich."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_1.webp",
+      "author": "Sumeet Moghe",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kori_Bustard_at_Maasai_Mara.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kori_bustard_(Ardeotis_kori_kori)_male.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kori_bustard_(Ardeotis_kori_kori)_female.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ardeotis_kori/flight_1.webp",
+      "author": "Arnstein Rønning",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardeotis_kori_flying.JPG",
+      "width": 900,
+      "height": 699
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/ardeotis_kori/juvenile_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kori_Bustard_(Ardeotis_kori)_chick_..._(50107051378).jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

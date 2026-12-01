@@ -1,0 +1,93 @@
+{
+  "id": "otis_tarda",
+  "category": "bird",
+  "scientificName": "Otis tarda",
+  "family": "Otididae",
+  "wikidata": "Q171655",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Drop velký",
+    "en": "Great bustard"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedá hlava a krk, rezavý černě vlnkovaný hřbet, bílé břicho; samec má na jaře bílé vousy",
+      "size": "Samec dlouhý kolem 115 cm a těžký 5,8–18 kg, samice asi o třetinu menší",
+      "voice": "Skoro němý; samec se při toku nafukuje a obrací peří, až vypadá jako bílá koule",
+      "habitat": "Rozlehlé otevřené pláně a pole; plachý, pomalu kráčí po zemi",
+      "lookalike": "Drop kori: africký příbuzný, šedohnědý, s černou chocholkou a bez rezavého hřbetu"
+    },
+    "en": {
+      "plumage": "Grey head and neck, rusty back barred black, white belly; breeding male has white whiskers",
+      "size": "Male about 115 cm long and 5.8–18 kg; female about a third smaller",
+      "voice": "Nearly silent; the displaying male puffs up and turns his feathers into a white ball",
+      "habitat": "Vast open plains and farmland; shy, walking slowly on the ground",
+      "lookalike": "Kori bustard of Africa is grey-brown with a black crest and no rusty back"
+    }
+  },
+  "fact": {
+    "cs": "Samci dropa patří k nejtěžším létajícím zvířatům. Nejtěžší ověřený exemplář z Mandžuska vážil asi 21 kg, což je světový rekord mezi létajícími ptáky.",
+    "en": "Male great bustards are among the heaviest flying animals; the heaviest verified bird, from Manchuria, weighed about 21 kg, a world record for a flying bird."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/otis_tarda/bird_1.webp",
+      "author": "Luiz Lapa from Oeiras, Portugal",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abetarda-comum,_macho,_com_fato_de_gala_e_len%C3%A7o_na_lapela!_Great_Bustard,_male,_with_formal_suit_with_scarf_on_the_lapel!_(54468983713)_(cropped).jpg",
+      "width": 900,
+      "height": 738
+    },
+    {
+      "kind": "bird",
+      "asset": "images/otis_tarda/bird_2.webp",
+      "author": "Francesco Veronesi from Italy",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otis_tarda,_Hortobagy,_Hungary_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/otis_tarda/bird_3.webp",
+      "author": "Pasztilla aka Attila Terbócs",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C3%A9vav%C3%A1nya,_Hungary_%E2%80%93_Great_bustard_01.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "female",
+      "asset": "images/otis_tarda/female_1.webp",
+      "author": "Francesco Veronesi from Italy",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otis_tarda,_Castuera,_Estremadura,_Spain_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/otis_tarda/flight_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_bustard_(Otis_tarda_tarda)_female_in_flight.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

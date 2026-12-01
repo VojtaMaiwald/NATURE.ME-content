@@ -1,0 +1,102 @@
+{
+  "id": "aix_sponsa",
+  "category": "bird",
+  "scientificName": "Aix sponsa",
+  "family": "Anatidae",
+  "wikidata": "Q322159",
+  "group": "waterbird",
+  "difficulty": 2,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Kachnička karolínská",
+    "en": "Wood duck"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec pestrý: zelená lesklá chocholka s bílými proužky, červené oko, kaštanová hruď; samice šedohnědá",
+      "size": "Délka 47–54 cm, rozpětí 66–73 cm; menší než kachna divoká",
+      "voice": "Samec tence a stoupavě píská „džííí“, samice při vyplašení pištivě volá",
+      "habitat": "Lesní řeky, bažiny a rybníky se stromy; hnízdí ve stromových dutinách a budkách",
+      "lookalike": "Kachnička mandarinská: samec má oranžové plachetky na hřbetě a oranžové licousy"
+    },
+    "en": {
+      "plumage": "Male ornate: glossy green crest with white lines, red eye, chestnut breast; female grey-brown",
+      "size": "47–54 cm long, wingspan 66–73 cm; smaller than a mallard",
+      "voice": "Male a thin rising whistle, “jeeee”; the female squeals when flushed",
+      "habitat": "Wooded rivers, swamps and ponds; nests in tree holes and nest boxes",
+      "lookalike": "Mandarin duck male has orange 'sails' on the back and orange whisker plumes"
+    }
+  },
+  "fact": {
+    "cs": "Den po vylíhnutí kachňata vyšplhají k otvoru dutiny a seskočí dolů, i z výšky 15 m. Dopad jim ztlumí voda nebo spadané listí.",
+    "en": "The day after hatching, ducklings climb to the nest-hole entrance and jump, from as high as 15 m. Water or leaf litter cushions their landing."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/aix_sponsa/bird_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_duck_drake_vocalizing_in_Central_Park_(86815).jpg",
+      "width": 900,
+      "height": 647
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_sponsa/bird_2.webp",
+      "author": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Wood_Duck,_Reifel_Refuge,_British_Columbia_-_6291671882.jpg",
+      "width": 900,
+      "height": 626
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_sponsa/bird_3.webp",
+      "author": "Chuck Homler - FocusOnWildlife.Me",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drake_Wood_duck_(Aix_sponsa)_Wissahickon_Creek,_Philadelphia,_Pennsylvania,_USA.png",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/aix_sponsa/female_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_duck_female_(73443).jpg",
+      "width": 900,
+      "height": 645
+    },
+    {
+      "kind": "flight",
+      "asset": "images/aix_sponsa/flight_1.webp",
+      "author": "Manjithkaini",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_Duck_in_Flight.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/aix_sponsa/juvenile_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_duck_(Aix_sponsa)_juvenile_Prince%27s_Island.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

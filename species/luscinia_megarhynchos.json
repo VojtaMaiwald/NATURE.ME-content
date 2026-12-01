@@ -1,0 +1,74 @@
+{
+  "id": "luscinia_megarhynchos",
+  "category": "bird",
+  "scientificName": "Luscinia megarhynchos",
+  "family": "Muscicapidae",
+  "wikidata": "Q25393",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Slavík obecný",
+    "en": "Common nightingale"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Nenápadně hnědý shora, světle béžový zespodu, s rezavým ocasem; pohlaví se neliší",
+      "size": "Délka 15–16,5 cm, o něco větší než červenka",
+      "voice": "Hlasitá pestrá píseň s trylky a stupňovaným „tjů tjů tjů“, zpívá i v noci; varuje skřehotavě",
+      "habitat": "Hustá křoviska, lužní lesy a zarostlé parky v nížinách; skrývá se nízko v podrostu",
+      "lookalike": "Slavík tmavý: tmavší, s kropenatou hrudí a v písni nemá stupňované hvízdání"
+    },
+    "en": {
+      "plumage": "Plain brown above, pale buff below, with a rufous tail; sexes look alike",
+      "size": "15–16.5 cm long, slightly larger than a European robin",
+      "voice": "Loud, rich song of trills and a rising “pioo pioo pioo” crescendo, also at night; frog-like alarm",
+      "habitat": "Dense scrub, riverside woods and overgrown parks in lowlands; keeps low in cover",
+      "lookalike": "Thrush nightingale is darker, with a mottled breast, and lacks the whistled crescendo"
+    }
+  },
+  "fact": {
+    "cs": "Samec zná v průměru asi 190 různých typů písní, výjimeční jedinci přes 300. V noci pravidelně zpívají hlavně samci bez družky.",
+    "en": "A male knows about 190 different song types on average, exceptional ones over 300. Mostly unpaired males sing regularly at night."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/luscinia_megarhynchos/bird_1.webp",
+      "author": "Romzig",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nachtigall_(April_2025)_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/luscinia_megarhynchos/bird_2.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Nightingale_(Luscinia_megarhynchos)_(25936816473).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/luscinia_megarhynchos/bird_3.webp",
+      "author": "Warrieboy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_Common_nightingale_-_Nachtegaal.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

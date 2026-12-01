@@ -1,0 +1,82 @@
+{
+  "id": "bostrychia_hagedash",
+  "category": "bird",
+  "scientificName": "Bostrychia hagedash",
+  "family": "Threskiornithidae",
+  "wikidata": "Q301777",
+  "group": "wader",
+  "difficulty": 3,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Ibis hagedaš",
+    "en": "Hadada ibis"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedohnědý ibis s dlouhým zahnutým zobákem, křídla s kovově zeleným až fialovým leskem, bílý proužek na tváři",
+      "size": "Délka asi 76 cm, menší než čáp; má silné, poměrně krátké nohy",
+      "voice": "Velmi hlasité „há-há-há-de-dá“, nejčastěji v letu ráno a večer",
+      "habitat": "Mokřady, pole, městské parky i zahrady; hledá potravu v trávníku",
+      "lookalike": "Ibis hnědý: štíhlejší, tmavě kaštanový s kovovým leskem, bez bílého proužku na tváři"
+    },
+    "en": {
+      "plumage": "Grey-brown ibis with a long down-curved bill, wings glossed green to purple, a white cheek stripe",
+      "size": "About 76 cm long, smaller than a stork, with stout, fairly short legs",
+      "voice": "Very loud “haa-haa-haa-de-dah”, mostly in flight at dawn and dusk",
+      "habitat": "Wetlands, fields, city parks and gardens; probes lawns for food",
+      "lookalike": "Glossy ibis is slimmer, dark chestnut with a metallic sheen and has no white cheek stripe"
+    }
+  },
+  "fact": {
+    "cs": "Jméno dostal podle hlasitého volání: osadníci ho podle zvuku nazývali „hagedash“ nebo „hadelde“. Ozývá se hlavně při letu na nocoviště a zpět.",
+    "en": "It is named after its loud call: early colonists called it “hagedash” or “hadelde” after the sound. It calls mostly when flying to or from its roost."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/bostrychia_hagedash/bird_1.webp",
+      "author": "Sumeet Moghe",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hadeda_Ibis_Portrait.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bostrychia_hagedash/bird_2.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibis_hadada_(Bostrychia_hagedash),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_23.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bostrychia_hagedash/bird_3.webp",
+      "author": "Gofei6629",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibis_on_a_branch.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bostrychia_hagedash/flight_1.webp",
+      "author": "Patty McGann",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hadeda_Ibis_(Bostrychia_hagedash)_in_flight,_from_side.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

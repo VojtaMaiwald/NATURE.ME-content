@@ -1,0 +1,92 @@
+{
+  "id": "balearica_regulorum",
+  "category": "bird",
+  "scientificName": "Balearica regulorum",
+  "family": "Gruidae",
+  "wikidata": "Q335992",
+  "group": "wader",
+  "difficulty": 2,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Jeřáb královský",
+    "en": "Grey crowned crane"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedé tělo, bílá křídla, korunka ze ztuhlých zlatých per, bílé tváře a červený lalok na hrdle",
+      "size": "Výška asi 1 m, rozpětí 2 m, váží asi 3,5 kg",
+      "voice": "Kejhavé troubení a hluboké dunění s nafouknutým červeným hrdelním vakem",
+      "habitat": "Savany, mokřady a pole u vody ve východní a jižní Africe; páry tančí, uklánějí se a vyskakují",
+      "lookalike": "Jeřáb paví: tělo má téměř černé a na tvářích bílou i červenou skvrnu"
+    },
+    "en": {
+      "plumage": "Grey body, white wings, a crown of stiff golden feathers, white cheeks and a red throat wattle",
+      "size": "About 1 m tall, wingspan 2 m, weighing about 3.5 kg",
+      "voice": "Honking calls and a deep boom made with the red throat pouch inflated",
+      "habitat": "Savanna, marshes and fields near water in East and Southern Africa; pairs dance, bow and leap",
+      "lookalike": "Black crowned crane has an almost black body and both white and red patches on its cheeks"
+    }
+  },
+  "fact": {
+    "cs": "Spolu s jeřábem pavím jako jediní jeřábi nocují na stromech, díky dlouhému zadnímu prstu. Je národním ptákem Ugandy a je i na její vlajce.",
+    "en": "With the black crowned crane, it is the only crane that roosts in trees, thanks to a long hind toe. It is Uganda's national bird and on its flag."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/balearica_regulorum/bird_1.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grulla_coronada_cuelligr%C3%ADs_(Balearica_regulorum),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_15.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/balearica_regulorum/bird_2.webp",
+      "author": "flowcomm",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crowned_crane,_Masai_Mara_(52447146442).jpg",
+      "width": 900,
+      "height": 586
+    },
+    {
+      "kind": "bird",
+      "asset": "images/balearica_regulorum/bird_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grey_crowned_crane_(Balearica_regulorum_gibbericeps)_female_Arusha.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/balearica_regulorum/flight_1.webp",
+      "author": "Thabreezmuhamed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grey_crowned_crane_(Balearica_regulorum)_in_flight,_Al_Qudra_lake.jpg",
+      "width": 900,
+      "height": 540
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/balearica_regulorum/juvenile_1.webp",
+      "author": "Bingar1234",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F5674BIG23.jpg",
+      "width": 900,
+      "height": 860
+    }
+  ]
+}

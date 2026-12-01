@@ -1,0 +1,94 @@
+{
+  "id": "ardea_cinerea",
+  "category": "bird",
+  "scientificName": "Ardea cinerea",
+  "family": "Ardeidae",
+  "wikidata": "Q25273",
+  "group": "wader",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Volavka popelavá",
+    "en": "Grey heron"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedý hřbet, bílá hlava a krk, černý pruh nad okem končící chocholkou, žlutavý zobák",
+      "size": "Délka 84–102 cm, rozpětí 155–195 cm; v letu stahuje krk do písmene S",
+      "voice": "Hlasité chraplavé „kráák“, hlavně v letu; v koloniích skřehotání a klapání",
+      "habitat": "Rybníky, řeky a mokré louky; dlouho nehybně stojí ve vodě a čeká na rybu",
+      "lookalike": "Jeřáb popelavý: v letu natahuje krk, má černobílou hlavu s červenou skvrnou"
+    },
+    "en": {
+      "plumage": "Grey back, white head and neck, a black stripe over the eye ending in a plume, yellowish bill",
+      "size": "84–102 cm long with a 155–195 cm wingspan; flies with its neck drawn into an S",
+      "voice": "Loud harsh “fraaank”, mostly in flight; croaks and bill-clatter at the colony",
+      "habitat": "Ponds, rivers and wet meadows; stands motionless for long spells waiting for fish",
+      "lookalike": "Common crane flies with its neck outstretched and has a black and white head with a red crown"
+    }
+  },
+  "fact": {
+    "cs": "Volavky hnízdí v koloniích vysoko v korunách stromů a za potravou dokážou zalétat až 20 km od hnízda.",
+    "en": "Grey herons nest in colonies high in trees and sometimes forage as far as 20 km from the nest."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/ardea_cinerea/bird_1.webp",
+      "author": "Bengt Nyman from Vaxholm, Sweden",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea_EM1A2714_(27349354381).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_cinerea/bird_2.webp",
+      "author": "Musicaline",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%A9ron_cendr%C3%A9_DSCF1065.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_cinerea/bird_3.webp",
+      "author": "A.Savin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baden-Baden_10-2015_img14_Hector_Berlioz_Park_Grey_heron.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ardea_cinerea/flight_1.webp",
+      "author": "Nicolas Weghaupt",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_cinera_flying.JPG",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/ardea_cinerea/juvenile_1.webp",
+      "author": "Anil Öztas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea,_Krefeld_(DE)_--_2024_--_0240.jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "bubo_virginianus",
+  "category": "bird",
+  "scientificName": "Bubo virginianus",
+  "family": "Strigidae",
+  "wikidata": "Q81515",
+  "group": "owl",
+  "difficulty": 2,
+  "regions": [
+    "north_america",
+    "south_america"
+  ],
+  "names": {
+    "cs": "Výr virginský",
+    "en": "Great horned owl"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hnědě skvrnité tělo, výrazná péřová ouška, rezavý obličej, bílá skvrna na hrdle a žluté oči",
+      "size": "Délka 43–64 cm, rozpětí 91–153 cm; menší než výr velký",
+      "voice": "Hluboké rytmické houkání „hu hu-hú hú hú“",
+      "habitat": "Lesy, pouště, parky i okraje měst po celé Americe; loví za soumraku a v noci",
+      "lookalike": "Výr velký: výrazně větší, s oranžovýma očima, žije v Eurasii"
+    },
+    "en": {
+      "plumage": "Mottled brown body, prominent ear tufts, rusty facial disc, white throat patch and yellow eyes",
+      "size": "43–64 cm long, wingspan 91–153 cm; smaller than the Eurasian eagle-owl",
+      "voice": "Deep, rhythmic hooting, “hoo h'hoo hoo hoo”",
+      "habitat": "Forest, desert, parks and town edges across the Americas; hunts at dusk and night",
+      "lookalike": "Eurasian eagle-owl is much larger, with orange eyes, and lives in Eurasia"
+    }
+  },
+  "fact": {
+    "cs": "Raní přírodovědci mu říkali „okřídlený tygr“. Hnízdí jako jeden z prvních ptáků Severní Ameriky, často týdny i měsíce před jinými dravci.",
+    "en": "Early naturalists called it the “winged tiger”. It is one of the earliest nesting birds in North America, often weeks or months before other raptors."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/bubo_virginianus/bird_1.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260808_great_horned_owl_cedar_hill_cemetery_PD03701.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_virginianus/bird_2.webp",
+      "author": "brendan.lally",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_virginianus_-Canada-6.jpg",
+      "width": 834,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_virginianus/bird_3.webp",
+      "author": "Don Faulkner",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great-horned_Owl_(female)_(18376669048).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bubo_virginianus/flight_1.webp",
+      "author": "Peter K Burian",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Horned_Owl_in_Flight_C_9508.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/bubo_virginianus/juvenile_1.webp",
+      "author": "Yellowstone National Park from Yellowstone NP, USA",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_horned_owl_chick_in_cottonwood_tree_in_Mammoth_Hot_Springs_(27369438601).jpg",
+      "width": 695,
+      "height": 900
+    }
+  ]
+}

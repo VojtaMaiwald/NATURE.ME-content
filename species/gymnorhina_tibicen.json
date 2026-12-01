@@ -1,0 +1,92 @@
+{
+  "id": "gymnorhina_tibicen",
+  "category": "bird",
+  "scientificName": "Gymnorhina tibicen",
+  "family": "Artamidae",
+  "wikidata": "Q1140949",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Flétňák australský",
+    "en": "Australian magpie"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černobílý, s bílou šíjí (u samice do šeda), bílými plochami na křídlech; světlý klínovitý zobák",
+      "size": "Délka 37–43 cm, velikost vrány; dlouhé nohy",
+      "voice": "Bohaté flétnovité trylkování; páry a skupiny zpívají sborově",
+      "habitat": "Otevřená krajina, parky a hřiště Austrálie; chodí po zemi, na jaře brání hnízdo nálety na lidi",
+      "lookalike": "Straka obecná: má dlouhý ocas, bílé boky a černý zobák"
+    },
+    "en": {
+      "plumage": "Black and white, with a white nape (greyer in females) and white wing patches; pale wedge-shaped bill",
+      "size": "37–43 cm long, crow-sized; long legs",
+      "voice": "Rich, flute-like warbling; pairs and groups carol together",
+      "habitat": "Open country, parks and sports fields of Australia; walks on the ground, swoops on people near nests in spring",
+      "lookalike": "Eurasian magpie has a long tail, white flanks and a black bill"
+    }
+  },
+  "fact": {
+    "cs": "Dokáže rozpoznat nejméně 100 různých lidí, a na ty, se kterými se spřátelí, při obraně hnízda útočí méně",
+    "en": "It can recognise at least 100 different people and is less likely to swoop on those it has befriended"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/gymnorhina_tibicen/bird_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_magpie_(Gymnorhina_tibicen_tibicen)_male_Sydney.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnorhina_tibicen/bird_2.webp",
+      "author": "Aviceda",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magpie_samcem05.jpg",
+      "width": 885,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnorhina_tibicen/bird_3.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cracticus_tibicen_hypoleuca_male_domain.jpg",
+      "width": 877,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gymnorhina_tibicen/flight_1.webp",
+      "author": "Department of Sustainability & Environment",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cracticus_tibicen_-Australia_-flying-8.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/gymnorhina_tibicen/juvenile_1.webp",
+      "author": "Sardaka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1)Immature_magpie_Coogee.jpg",
+      "width": 900,
+      "height": 731
+    }
+  ]
+}

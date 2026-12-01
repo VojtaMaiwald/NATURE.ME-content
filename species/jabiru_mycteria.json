@@ -1,0 +1,83 @@
+{
+  "id": "jabiru_mycteria",
+  "category": "bird",
+  "scientificName": "Jabiru mycteria",
+  "family": "Ciconiidae",
+  "wikidata": "Q17970",
+  "group": "wader",
+  "difficulty": 3,
+  "regions": [
+    "south_america",
+    "north_america"
+  ],
+  "names": {
+    "cs": "Čáp jabiru",
+    "en": "Jabiru"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Bílé tělo, lysá černá hlava a krk s červeným nafukovacím pruhem dole; mohutný černý zobák",
+      "size": "Délka 120–140 cm, rozpětí křídel 2,3–2,8 m; větší než čáp bílý",
+      "voice": "Většinou mlčí; jako jiní čápi se u hnízda ozývá klapáním zobáku",
+      "habitat": "Mokřady, hlavně brazilský Pantanal; brodí se mělkou vodou a loví ryby s pootevřeným zobákem",
+      "lookalike": "Čáp sedlatý (Afrika): má černobílá křídla a červený zobák se žlutým „sedlem“"
+    },
+    "en": {
+      "plumage": "White body, bare black head and neck with a red stretchable band at the base; massive black bill",
+      "size": "120–140 cm long with a 2.3–2.8 m wingspan; bigger than a white stork",
+      "voice": "Mostly silent; like other storks it clatters its bill at the nest",
+      "habitat": "Wetlands, above all Brazil's Pantanal; wades in shallow water, fishing with its bill held open",
+      "lookalike": "Saddle-billed stork (Africa) has black-and-white wings and a red bill with a yellow “saddle”"
+    }
+  },
+  "fact": {
+    "cs": "Jméno jabiru pochází z jazyků tupí-guaraní a znamená „oteklý krk“. Je to nejvyšší létající pták Jižní a Střední Ameriky",
+    "en": "The name jabiru comes from the Tupi–Guaraní languages and means 'swollen neck'. It is the tallest flying bird in South and Central America"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/jabiru_mycteria/bird_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabiru_(Jabiru_mycteria)_2.JPG",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/jabiru_mycteria/bird_2.webp",
+      "author": "Andreas Trepte",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabiru_Mato_Grosso_Pantanal_Brazil-2.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/jabiru_mycteria/bird_3.webp",
+      "author": "Joao Carlos Medau from Campinas, Brazil",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuiui%C3%BA_(8496798280).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/jabiru_mycteria/flight_1.webp",
+      "author": "Andreas Trepte",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabiru_Mato_Grosso_Pantanal_Brazil-3.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

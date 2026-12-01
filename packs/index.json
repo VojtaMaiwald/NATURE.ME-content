@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-28",
+  "generated": "2026-12-01",
   "packs": [
     {
       "id": "trees-europe",
@@ -156,6 +156,160 @@
         "license": "CC BY-SA 4.0",
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Gum_tree_in_Havelock_North_Village_Green.jpg",
         "species": "eucalyptus_globulus"
+      }
+    },
+    {
+      "id": "birds-europe",
+      "version": 2,
+      "category": "bird",
+      "region": "europe",
+      "title": {
+        "cs": "Ptáci Evropy",
+        "en": "Birds of Europe"
+      },
+      "speciesCount": 58,
+      "imageCount": 280,
+      "sizeBytes": 14311175,
+      "sha256": "5b7be397551119e418d4d37d159622fe358bb5fb00cf2c7043369205371041be",
+      "file": "packs/birds-europe-2.zip",
+      "cover": "packs/covers/birds-europe.webp",
+      "coverCredit": {
+        "author": "Stephan Sprinz",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singende_Kohlmeise_auf_Norderney.jpg",
+        "species": "parus_major"
+      }
+    },
+    {
+      "id": "birds-asia",
+      "version": 2,
+      "category": "bird",
+      "region": "asia",
+      "title": {
+        "cs": "Ptáci Asie",
+        "en": "Birds of Asia"
+      },
+      "speciesCount": 80,
+      "imageCount": 381,
+      "sizeBytes": 20390903,
+      "sha256": "7ff4e47d0e8d91a032f7a1dd65ec24d555e0886a0ffbf7ca05f024928154f285",
+      "file": "packs/birds-asia-2.zip",
+      "cover": "packs/covers/birds-asia.webp",
+      "coverCredit": {
+        "author": "Praveenp",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Peacock_in_Tholpetty_Wildlife_Sanctuary_01.JPG",
+        "species": "pavo_cristatus"
+      }
+    },
+    {
+      "id": "birds-africa",
+      "version": 2,
+      "category": "bird",
+      "region": "africa",
+      "title": {
+        "cs": "Ptáci Afriky",
+        "en": "Birds of Africa"
+      },
+      "speciesCount": 66,
+      "imageCount": 311,
+      "sizeBytes": 16838420,
+      "sha256": "bf8fccf52bfe05f5fa29128e0a25d7ccf06ef1f145e1fc28194b0663764a6b21",
+      "file": "packs/birds-africa-2.zip",
+      "cover": "packs/covers/birds-africa.webp",
+      "coverCredit": {
+        "author": "Christoph Strässler",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Ostrich,_Tarangire_National_Park,_Tanzania.jpg",
+        "species": "struthio_camelus"
+      }
+    },
+    {
+      "id": "birds-north_america",
+      "version": 2,
+      "category": "bird",
+      "region": "north_america",
+      "title": {
+        "cs": "Ptáci Severní Ameriky",
+        "en": "Birds of North America"
+      },
+      "speciesCount": 40,
+      "imageCount": 195,
+      "sizeBytes": 11304858,
+      "sha256": "f91952ee6e905c5ffb480d9211616591f98065688dbceffa065779389aa5d4e6",
+      "file": "packs/birds-north_america-2.zip",
+      "cover": "packs/covers/birds-north_america.webp",
+      "coverCredit": {
+        "author": "Paul Danese",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240905_bald_eagle_south_meadows_PD202813.jpg",
+        "species": "haliaeetus_leucocephalus"
+      }
+    },
+    {
+      "id": "birds-south_america",
+      "version": 2,
+      "category": "bird",
+      "region": "south_america",
+      "title": {
+        "cs": "Ptáci Jižní Ameriky",
+        "en": "Birds of South America"
+      },
+      "speciesCount": 28,
+      "imageCount": 122,
+      "sizeBytes": 7325492,
+      "sha256": "76a9b72af0cc83bf0ec0cc96c27022b792fbde11585a9088a622ecf4486c24d5",
+      "file": "packs/birds-south_america-2.zip",
+      "cover": "packs/covers/birds-south_america.webp",
+      "coverCredit": {
+        "author": "Thomas Hartmann",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Andean_Condor.jpg",
+        "species": "vultur_gryphus"
+      }
+    },
+    {
+      "id": "birds-oceania",
+      "version": 2,
+      "category": "bird",
+      "region": "oceania",
+      "title": {
+        "cs": "Ptáci Austrálie a Oceánie",
+        "en": "Birds of Australia & Oceania"
+      },
+      "speciesCount": 30,
+      "imageCount": 124,
+      "sizeBytes": 8141251,
+      "sha256": "87ab01b5c6c090da386a221f15b9ebbd577092141fb01ad72adbf3fa8e93acb8",
+      "file": "packs/birds-oceania-2.zip",
+      "cover": "packs/covers/birds-oceania.webp",
+      "coverCredit": {
+        "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg",
+        "species": "dromaius_novaehollandiae"
+      }
+    },
+    {
+      "id": "birds-antarctica",
+      "version": 2,
+      "category": "bird",
+      "region": "antarctica",
+      "title": {
+        "cs": "Ptáci Antarktidy",
+        "en": "Birds of Antarctica"
+      },
+      "speciesCount": 9,
+      "imageCount": 39,
+      "sizeBytes": 2201931,
+      "sha256": "3ddf75b3a4299301f4f579129dee14e8888d5f6f91eb90834004bfb12062c9b3",
+      "file": "packs/birds-antarctica-2.zip",
+      "cover": "packs/covers/birds-antarctica.webp",
+      "coverCredit": {
+        "author": "Pavan Nair",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_Penguin.jpg",
+        "species": "aptenodytes_forsteri"
       }
     }
   ]

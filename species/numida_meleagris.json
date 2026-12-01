@@ -1,0 +1,92 @@
+{
+  "id": "numida_meleagris",
+  "category": "bird",
+  "scientificName": "Numida meleagris",
+  "family": "Numididae",
+  "wikidata": "Q251842",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Perlička kropenatá",
+    "en": "Helmeted guineafowl"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedočerná s hustými bílými tečkami, lysá modrá hlava s červenými laloky a kostěnou „přilbou“ na temeni",
+      "size": "Délka 53–58 cm, váží asi 1,3 kg; zhruba jako slepice, s malou hlavou a kulatým tělem",
+      "voice": "Hlasité drsné rachtavé „kek-kek-kek-kerrr“, hejno je slyšet zdaleka",
+      "habitat": "Savany a pole s keři v Africe; hejna asi 25 ptáků raději utíkají, než by vzlétla, nocují na stromech",
+      "lookalike": "Perlička chocholatá má místo kostěné přilby na hlavě kadeřavou černou chocholku"
+    },
+    "en": {
+      "plumage": "Grey-black with dense white spots, a bare blue head with red wattles and a bony “helmet” on the crown",
+      "size": "53–58 cm long, weighing about 1.3 kg; about chicken-sized, with a small head and round body",
+      "voice": "Loud, harsh rattling “kek-kek-kek-kerrr”; a flock carries far",
+      "habitat": "Savanna and bushy farmland in Africa; flocks of about 25 run rather than fly and roost in trees",
+      "lookalike": "Crested guineafowl has a curly black crest instead of a bony helmet"
+    }
+  },
+  "fact": {
+    "cs": "Je předkem domácích perliček. Zdivočelé populace z domácích chovů dnes žijí v Amerikách, Austrálii i v Evropě.",
+    "en": "It is the ancestor of the domestic guineafowl, and feral populations from domestic flocks now live in the Americas, Australia and Europe."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/numida_meleagris/bird_1.webp",
+      "author": "New Jersey Birds",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Numida_meleagris_-Kruger_National_Park,_South_Africa-8a.jpg",
+      "width": 900,
+      "height": 831
+    },
+    {
+      "kind": "bird",
+      "asset": "images/numida_meleagris/bird_2.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallina_de_Guinea_(Numida_meleagris),_parque_nacional_del_lago_Nakuru,_Kenia,_2024-05-18,_DD_40.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/numida_meleagris/bird_3.webp",
+      "author": "Bob",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Numida_meleagris_-Serengeti_National_Park,_Tanzania-8_(1).jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "flight",
+      "asset": "images/numida_meleagris/flight_1.webp",
+      "author": "I've Got It On Film!",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helmeted_guineafowl,_South_Luangwa_National_Park_(51866157546).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/numida_meleagris/juvenile_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guineafowl_(Numida_meleagris)_chick_(14030757885).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

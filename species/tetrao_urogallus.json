@@ -1,0 +1,83 @@
+{
+  "id": "tetrao_urogallus",
+  "category": "bird",
+  "scientificName": "Tetrao urogallus",
+  "family": "Phasianidae",
+  "wikidata": "Q129059",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Tetřev hlušec",
+    "en": "Western capercaillie"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Kohout tmavě šedý s kovově zelenou hrudí, červenou kůží nad okem a velkým ocasem; slepice rezavě hnědá",
+      "size": "Kohout 74–85 cm a kolem 4 kg, velikost krocana; slepice je zhruba o polovinu lehčí",
+      "voice": "Kohout při toku klepe, trylkuje, vydá „výlusk“ a končí broušením",
+      "habitat": "Staré horské jehličnaté lesy s borůvčím; v Česku hlavně na Šumavě",
+      "lookalike": "Tetřívek obecný: menší, kohout je modročerný s lyrovitým ocasem"
+    },
+    "en": {
+      "plumage": "Cock dark grey with a glossy green breast, red skin over the eye and a large tail; hen rusty brown",
+      "size": "Cock 74–85 cm and about 4 kg, turkey-sized; the hen weighs less than half as much",
+      "voice": "Displaying cock gives clicks, a trill, a cork-popping note and a final wheezing",
+      "habitat": "Old mountain conifer forests with bilberry; in Czechia mainly in the Šumava",
+      "lookalike": "Black grouse is smaller; the cock is blue-black with a lyre-shaped tail"
+    }
+  },
+  "fact": {
+    "cs": "Jméno hlušec odkazuje ke krátké chvíli při toku, kdy kohout vydává zvuk zvaný broušení a takřka neslyší.",
+    "en": "Its Czech name hlušec, from hluchý (deaf), refers to the brief moment in the display song, the “whetting”, when the cock can hardly hear."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/tetrao_urogallus/bird_1.webp",
+      "author": "Richard Bartz , Munich aka Makro Freak",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetrao_urogallus_Richard_Bartz.jpg",
+      "width": 659,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tetrao_urogallus/bird_2.webp",
+      "author": "sighmanb",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capercaillie_(8751340764).jpg",
+      "width": 900,
+      "height": 782
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tetrao_urogallus/bird_3.webp",
+      "author": "Simon Bailey",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetrao_urogallus,_Glenfeshie,_Scotland_1.jpg",
+      "width": 900,
+      "height": 682
+    },
+    {
+      "kind": "female",
+      "asset": "images/tetrao_urogallus/female_1.webp",
+      "author": "Honza Sterba from Prague, Czech Republic",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetrao_urogallus_-Bayerischer_Wald,_Europe_-female-8a_(4).jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

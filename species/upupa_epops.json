@@ -1,0 +1,82 @@
+{
+  "id": "upupa_epops",
+  "category": "bird",
+  "scientificName": "Upupa epops",
+  "family": "Upupidae",
+  "wikidata": "Q25247",
+  "group": "other",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Dudek chocholatý",
+    "en": "Eurasian hoopoe"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Růžovohnědé tělo, černobíle pruhovaná křídla a ocas, vějířovitá chocholka s černými špičkami",
+      "size": "Délka 25–32 cm, rozpětí 44–48 cm; dlouhý tenký mírně zahnutý zobák",
+      "voice": "Tlumené duté „up-up-up“, odtud nejspíš i latinské jméno Upupa",
+      "habitat": "Teplá otevřená krajina s pastvinami, sady a vinicemi; potravu hledá na zemi"
+    },
+    "en": {
+      "plumage": "Pinkish-buff body, black and white barred wings and tail, a fan-shaped black-tipped crest",
+      "size": "25–32 cm long with a 44–48 cm wingspan; long, thin, slightly curved bill",
+      "voice": "Soft, hollow “oop-oop-oop”, which may have given it its English and Latin names",
+      "habitat": "Warm open country with pastures, orchards and vineyards; feeds on the ground"
+    }
+  },
+  "fact": {
+    "cs": "Samice na hnízdě a mláďata vylučují z kostrční žlázy tekutinu páchnoucí jako zkažené maso. Nejspíš tím odrazují predátory i parazity.",
+    "en": "The nesting female and the chicks produce a preen-gland liquid that smells like rotting meat, probably to deter predators and parasites."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/upupa_epops/bird_1.webp",
+      "author": "Sven Damerow",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiedehopf_mit_Puppe_als_Futter.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/upupa_epops/bird_2.webp",
+      "author": "Pamyd85",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upupa_in_posa.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/upupa_epops/bird_3.webp",
+      "author": "Keta",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upupa_epops_Madrid_02.jpg",
+      "width": 900,
+      "height": 628
+    },
+    {
+      "kind": "flight",
+      "asset": "images/upupa_epops/flight_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:027_Wild_Eurasian_hoopoe_in_flight_at_Pfyn-Finges_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

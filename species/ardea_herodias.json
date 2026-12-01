@@ -1,0 +1,92 @@
+{
+  "id": "ardea_herodias",
+  "category": "bird",
+  "scientificName": "Ardea herodias",
+  "family": "Ardeidae",
+  "wikidata": "Q333796",
+  "group": "wader",
+  "difficulty": 2,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Volavka velká",
+    "en": "Great blue heron"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedomodré tělo, bílý obličej s černým pruhem nad okem, rezavě šedý krk a rezavá stehna",
+      "size": "Délka 91–137 cm, rozpětí 167–201 cm; vyšší než čáp bílý",
+      "voice": "Hluboké chraplavé skřehotání „kraak“, hlavně při vyrušení",
+      "habitat": "Břehy jezer, řek a mokřadů; nehybně stojí ve vodě a loví ryby, v letu má stažený krk",
+      "lookalike": "Volavka popelavá: menší, se světle šedým krkem a bez rezavé barvy na stehnech"
+    },
+    "en": {
+      "plumage": "Blue-grey body, white face with a black stripe above the eye, rusty-grey neck and rusty thighs",
+      "size": "91–137 cm long, wingspan 167–201 cm; taller than a white stork",
+      "voice": "Deep, hoarse croaking “kraak”, mostly when disturbed",
+      "habitat": "Shores of lakes, rivers and wetlands; stands still in the water to fish, flies with its neck tucked in",
+      "lookalike": "Grey heron is smaller, with a pale grey neck and no rusty thighs"
+    }
+  },
+  "fact": {
+    "cs": "Na jihu Floridy a v Karibiku žije celobílá populace, anglicky great white heron. Dosud se neví jistě, zda jde o barevnou formu, poddruh, nebo samostatný druh.",
+    "en": "An all-white population in South Florida and the Caribbean is known as the great white heron. It is still debated whether it is a colour morph, a subspecies or a separate species."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/ardea_herodias/bird_1.webp",
+      "author": "Acarpentier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Grand_Heron_Profil.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_herodias/bird_2.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_blue_heron_in_GWC_(16570).jpg",
+      "width": 665,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_herodias/bird_3.webp",
+      "author": "Cvmontuy",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_herodias_Balancan_2026-01.jpg",
+      "width": 744,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ardea_herodias/flight_1.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260904_great_blue_heron_ct_river_cruise_PD07008.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/ardea_herodias/juvenile_1.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_herodias_CT3.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "lamprotornis_superbus",
+  "category": "bird",
+  "scientificName": "Lamprotornis superbus",
+  "family": "Sturnidae",
+  "wikidata": "Q608635",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Leskoptev nádherná",
+    "en": "Superb starling"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Kovově modrozelený hřbet a hruď, černá hlava, bílý pruh přes hruď, oranžovočervené břicho a krémově bílé oko",
+      "size": "Délka 18–19 cm; menší a kratšího ocasu než špaček obecný",
+      "voice": "Dlouhá hlasitá píseň z trylků a štěbetání, k tomu ostré pronikavé skřeky",
+      "habitat": "Savany s akáciemi, křoviny, zahrady a pole východní Afriky; krotká, hledá potravu na zemi",
+      "lookalike": "Leskoptev Hildebrandtova má červené oči a na hrudi jí chybí bílý pruh"
+    },
+    "en": {
+      "plumage": "Metallic blue-green back and breast, black head, a white breast band, orange-red belly and creamy white eyes",
+      "size": "18–19 cm long; smaller and shorter-tailed than a common starling",
+      "voice": "Long, loud song of trills and chatter, plus shrill screeching calls",
+      "habitat": "Acacia savanna, scrub, gardens and fields in East Africa; tame, feeds on the ground",
+      "lookalike": "Hildebrandt's starling has red eyes and no white breast band"
+    }
+  },
+  "fact": {
+    "cs": "Mladí ptáci mají hnědé oči, které s věkem zesvětlí až do krémově bílé. Bílý pruh na hrudi mají jen dospělí.",
+    "en": "Young birds have brown eyes that turn creamy white with age, and only adults have the white breast band."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/lamprotornis_superbus/bird_1.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estornino_soberbio_(Lamprotornis_superbus),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-25,_DD_77.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lamprotornis_superbus/bird_2.webp",
+      "author": "shankar s. from Dubai, united arab emirates",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_Starling_(7513758732).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lamprotornis_superbus/bird_3.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamprotornis_superbus_-_Karlsruhe_Zoo_02.jpg",
+      "width": 900,
+      "height": 807
+    },
+    {
+      "kind": "flight",
+      "asset": "images/lamprotornis_superbus/flight_1.webp",
+      "author": "Dwergenpaartje",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_starling_flying_MM.jpg",
+      "width": 900,
+      "height": 711
+    }
+  ]
+}

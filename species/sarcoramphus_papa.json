@@ -1,0 +1,93 @@
+{
+  "id": "sarcoramphus_papa",
+  "category": "bird",
+  "scientificName": "Sarcoramphus papa",
+  "family": "Cathartidae",
+  "wikidata": "Q192705",
+  "group": "raptor",
+  "difficulty": 3,
+  "regions": [
+    "south_america",
+    "north_america"
+  ],
+  "names": {
+    "cs": "Kondor královský",
+    "en": "King vulture"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Bílý s černými letkami a ocasem, šedý límec; lysá hlava pestře oranžová, červená a fialová, oranžový lalok na zobáku",
+      "size": "Délka 67–81 cm, rozpětí křídel 1,2–2 m; největší americký sup kromě kondorů",
+      "voice": "Nemá hlasové ústrojí; jen tiše skřehotá a sípe, při ohrožení cvaká zobákem",
+      "habitat": "Tropické nížinné lesy; hodiny krouží nad korunami téměř bez mávnutí křídel",
+      "lookalike": "Kondor andský: mnohem větší, černý s bílým límcem a bílými plochami na křídlech"
+    },
+    "en": {
+      "plumage": "White with black flight and tail feathers and a grey ruff; bare head in orange, red and purple, orange fleshy knob on the bill",
+      "size": "67–81 cm long, 1.2–2 m wingspan; the largest New World vulture apart from the condors",
+      "voice": "Has no voice box; only low croaks and wheezes, and bill-snapping when threatened",
+      "habitat": "Tropical lowland forest; soars for hours over the canopy, hardly flapping",
+      "lookalike": "Andean condor is far bigger, black with a white ruff and white patches on the wings"
+    }
+  },
+  "fact": {
+    "cs": "Druhové jméno papa znamená latinsky biskup a naráží na peří připomínající biskupský oděv. V mayských kodexech patří k nejčastěji zobrazovaným ptákům",
+    "en": "Its species name papa is Latin for bishop, after plumage said to resemble a bishop's robes. It is one of the birds most often shown in the Maya codices"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/sarcoramphus_papa/bird_1.webp",
+      "author": "Wilfredor",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarcoramphus_papa_in_Jardim_Zool%C3%B3gico_de_Curitiba_2.jpg",
+      "width": 900,
+      "height": 572
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sarcoramphus_papa/bird_2.webp",
+      "author": "Olaf Oliviero Riemer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarcoramphus_papa_(K%C3%B6nigsgeier_-_King_Vulture)_-_Weltvogelpark_Walsrode_2013-01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sarcoramphus_papa/bird_3.webp",
+      "author": "Eric Kilby",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarcoramphus_papa_-National_Zoo_-Washington_-USA-8a.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sarcoramphus_papa/flight_1.webp",
+      "author": "Renato Augusto Martins",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Urubu_rei_-_Sarcoramphus_papa.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/sarcoramphus_papa/juvenile_1.webp",
+      "author": "Cyndy Sims Parr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarcoramphus_papa_-Brevard_Zoo,_Florida,_USA-8a_(1).jpg",
+      "width": 640,
+      "height": 900
+    }
+  ]
+}

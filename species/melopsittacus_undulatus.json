@@ -1,0 +1,72 @@
+{
+  "id": "melopsittacus_undulatus",
+  "category": "bird",
+  "scientificName": "Melopsittacus undulatus",
+  "family": "Psittaculidae",
+  "wikidata": "Q121221",
+  "group": "parrot",
+  "difficulty": 1,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Andulka vlnkovaná",
+    "en": "Budgerigar"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "V přírodě zelená se žlutou hlavou a černým vlnkováním na hřbetě; samec má modré ozobí, samice hnědavé",
+      "size": "Délka 18 cm, velikost vrabce s dlouhým ocasem; váha 30–40 g",
+      "voice": "Neustálé švitoření a štěbetání; v zajetí se naučí i slova",
+      "habitat": "Suché vnitrozemí Austrálie; kočuje v hejnech za vodou a semeny trav",
+      "lookalike": "Papoušík růžohrdlý: zavalitější, s růžovou tváří a krátkým ocasem"
+    },
+    "en": {
+      "plumage": "Wild birds green with a yellow head and black wavy bars on the back; male cere blue, female brownish",
+      "size": "18 cm long, a sparrow with a long tail; weighs 30–40 g",
+      "voice": "Constant warbling and chattering; captive birds learn words",
+      "habitat": "Dry inland Australia; nomadic flocks follow water and grass seed",
+      "lookalike": "Rosy-faced lovebird is stockier, with a pink face and a short tail"
+    }
+  },
+  "fact": {
+    "cs": "Andulka je po psovi a kočce třetím nejoblíbenějším domácím zvířetem na světě. Divoké andulky jsou vždy zelenožluté",
+    "en": "The budgerigar is the third most popular pet in the world, after the dog and the cat. Wild budgies are always green and yellow"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/melopsittacus_undulatus/bird_1.webp",
+      "author": "JJ Harrison",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Budgerigar_2480.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/melopsittacus_undulatus/bird_2.webp",
+      "author": "Laurie Boyle from Perth Western Australia, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Budgerigar._-_Flickr_-_Laurie_R_B.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "bird",
+      "asset": "images/melopsittacus_undulatus/bird_3.webp",
+      "author": "Jim Bendon from Karratha, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Budgerigar_1_(20123571788).jpg",
+      "width": 900,
+      "height": 670
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "alopochen_aegyptiaca",
+  "category": "bird",
+  "scientificName": "Alopochen aegyptiaca",
+  "family": "Anatidae",
+  "wikidata": "Q274179",
+  "group": "waterbird",
+  "difficulty": 2,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Husice nilská",
+    "en": "Egyptian goose"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Světle hnědošedé tělo, tmavě hnědá skvrna kolem oka a uprostřed hrudi, v letu velká bílá pole na křídlech",
+      "size": "Délka 63–73 cm, menší než husa velká; samec bývá o něco větší",
+      "voice": "Samice hlasitě a chraplavě kváká, samec sípe v rychlých řadách, které připomínají parní stroj",
+      "habitat": "Řeky, jezera a parky, často se pase na trávě; hnízdí i ve stromových dutinách",
+      "lookalike": "Husice rezavá: celá oranžově rezavá se světlou hlavou, bez tmavé skvrny kolem oka"
+    },
+    "en": {
+      "plumage": "Pale brown-grey body, dark brown patches around the eye and on the breast, large white wing panels in flight",
+      "size": "63–73 cm long, smaller than a greylag goose; males are usually a little larger",
+      "voice": "The female gives a loud, raucous quack; the male a breathy call in rapid series, like a steam engine",
+      "habitat": "Rivers, lakes and parks, often grazing on grass; may nest in tree holes",
+      "lookalike": "Ruddy shelduck is orange-rust all over with a pale head and no dark eye patch"
+    }
+  },
+  "fact": {
+    "cs": "Byla častým motivem staroegyptského umění. Do Evropy ji přivezli jako okrasného ptáka a z Nizozemska a Belgie se rozšířila až do Česka.",
+    "en": "It was a common subject of ancient Egyptian art. Brought to Europe as an ornamental bird, it spread from the Netherlands and Belgium as far as the Czech Republic."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/alopochen_aegyptiaca/bird_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_goose_(05659).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/alopochen_aegyptiaca/bird_2.webp",
+      "author": "Richard Bartz , Munich aka Makro Freak",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilgans_gyptian_Goose_Alopochen_aegyptiacus.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "bird",
+      "asset": "images/alopochen_aegyptiaca/bird_3.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_Goose_Standing_Luangwa_Zambia_Jul23_A7R_06541.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/alopochen_aegyptiaca/flight_1.webp",
+      "author": "Andreas Trepte",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian-Goose.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/alopochen_aegyptiaca/juvenile_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_Gosling_(Alopochen_aegyptiaca)_(53076774846).jpg",
+      "width": 900,
+      "height": 558
+    }
+  ]
+}

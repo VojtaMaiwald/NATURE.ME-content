@@ -1,0 +1,72 @@
+{
+  "id": "corythornis_cristatus",
+  "category": "bird",
+  "scientificName": "Corythornis cristatus",
+  "family": "Alcedinidae",
+  "wikidata": "Q21127307",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Ledňáček modropláštíkový",
+    "en": "Malachite kingfisher"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Kovově modrý hřbet, rezavé tváře i spodina, bílé hrdlo, chocholka s modročernými pruhy, červený zobák",
+      "size": "Délka asi 13 cm, o něco menší než vrabec; nohy jasně červené",
+      "voice": "Ostré vysoké pískání, často v rychlém letu nízko nad vodou",
+      "habitat": "Rákosí a vodní rostliny u pomalu tekoucí vody a rybníků; vysedává nízko nad hladinou",
+      "lookalike": "Ledňáček říční: větší, bez chocholky, s oranžovou skvrnou za okem a převážně tmavým zobákem"
+    },
+    "en": {
+      "plumage": "Metallic blue back, rufous cheeks and underparts, white throat, blue-black barred crest, red bill",
+      "size": "About 13 cm long, a little smaller than a sparrow, with bright red legs",
+      "voice": "Sharp, high-pitched peeps, often in fast flight low over water",
+      "habitat": "Reeds and water plants along slow-moving streams and ponds; perches low above the surface",
+      "lookalike": "Common kingfisher is larger, uncrested, with an orange ear patch and a mostly dark bill"
+    }
+  },
+  "fact": {
+    "cs": "Rybu obvykle nese v zobáku uprostřed těla. Před spolknutím ji přehodí, někdy i vyhozením do vzduchu, aby ji polkl hlavou napřed.",
+    "en": "It usually carries a fish by the middle, then turns it, sometimes by tossing it into the air, so that it can swallow it head first."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_1.webp",
+      "author": "Hans Hillewaert Crop: Osado",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corythornis_cristatus_1b.jpg",
+      "width": 869,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_2.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mart%C3%ADn_pescador_malaquita_(Corythornis_cristatus),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_64.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pr%C3%ADncipe_malachite_kingfisher_(Corythornis_cristatus_nais).jpg",
+      "width": 696,
+      "height": 900
+    }
+  ]
+}

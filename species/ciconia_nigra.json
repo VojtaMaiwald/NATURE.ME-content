@@ -1,0 +1,94 @@
+{
+  "id": "ciconia_nigra",
+  "category": "bird",
+  "scientificName": "Ciconia nigra",
+  "family": "Ciconiidae",
+  "wikidata": "Q25398",
+  "group": "wader",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Čáp černý",
+    "en": "Black stork"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černý s kovově zeleným a fialovým leskem, bílé břicho, červený zobák, nohy a kůže kolem oka",
+      "size": "Délka 95–100 cm, rozpětí 145–155 cm; o něco menší než čáp bílý",
+      "voice": "Hlasitější než čáp bílý, volá „čí-lí“; zobákem klape jen zřídka",
+      "habitat": "Rozsáhlé klidné lesy s potoky a mokřady; plachý, hnízdí vysoko na starých stromech",
+      "lookalike": "Čáp bílý: bílý s černými letkami, hnízdí u lidí ve vesnicích"
+    },
+    "en": {
+      "plumage": "Glossy black with a green and purple sheen, white belly, red bill, legs and eye-ring",
+      "size": "95–100 cm long with a 145–155 cm wingspan; a little smaller than a white stork",
+      "voice": "More vocal than the white stork, with a “chee-leee” call; rarely clatters its bill",
+      "habitat": "Large, quiet forests with streams and wetlands; shy, nesting high in old trees",
+      "lookalike": "White stork is white with black flight feathers and nests near people in villages"
+    }
+  },
+  "fact": {
+    "cs": "V projektu Českého rozhlasu Africká odysea (1995–2000) sledovali čápy černé s vysílačkami na cestě do Afriky. Samice Kristýna z Brd byla sledována 3,5 roku.",
+    "en": "Czech Radio's Africká odysea project (1995–2000) followed black storks to Africa with transmitters; the female Kristýna from the Brdy hills was tracked for 3.5 years."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/ciconia_nigra/bird_1.webp",
+      "author": "Chris Eason",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciconia_nigra_-Kruger_National_Park-8.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ciconia_nigra/bird_2.webp",
+      "author": "Qvidemus",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bocian_Czarny_%C5%BCeruj%C4%85cy_w_Bia%C5%82ce.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ciconia_nigra/bird_3.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciconia_nigra_-_Heidelberg.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ciconia_nigra/flight_1.webp",
+      "author": "מינוזיג - MinoZig",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_stork_(Ciconia_nigra).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/ciconia_nigra/juvenile_1.webp",
+      "author": "מינוזיג - MinoZig",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciconia_nigra,_juvenile.jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "fringilla_coelebs",
+  "category": "bird",
+  "scientificName": "Fringilla coelebs",
+  "family": "Fringillidae",
+  "wikidata": "Q25383",
+  "group": "songbird",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Pěnkava obecná",
+    "en": "Eurasian chaffinch"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec s modrošedým temenem a růžovohnědou hrudí; obě pohlaví mají dvě bílé pásky na křídle",
+      "size": "Velikost vrabce, délka asi 14,5 cm, ale štíhlejší a s delším ocasem",
+      "voice": "Zpěv je rychlá klesající řada tónů s ozdobou na konci, volá „pink pink“",
+      "habitat": "Lesy všeho druhu, parky a zahrady; potravu sbírá hlavně na zemi",
+      "lookalike": "Samice vrabce domácího: bez výrazných bílých pásek na křídle a s hrubším zobákem"
+    },
+    "en": {
+      "plumage": "Male has a blue-grey crown and pinkish breast; both sexes show two white wing bars",
+      "size": "Sparrow-sized, about 14.5 cm long, but slimmer and longer-tailed",
+      "voice": "Song is a quick descending run of notes ending in a flourish; call a bright “pink pink”",
+      "habitat": "All kinds of woodland, parks and gardens; feeds mostly on the ground",
+      "lookalike": "Female house sparrow lacks the bold white wing bars and has a thicker bill"
+    }
+  },
+  "fact": {
+    "cs": "Druhové jméno coelebs znamená latinsky „svobodný“. Linné si všiml, že ze švédské zimy odlétají na jih jen samice.",
+    "en": "Its species name coelebs is Latin for “unmarried”: Linnaeus noted that in the Swedish winter only the females migrated south."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/fringilla_coelebs/bird_1.webp",
+      "author": "Isiwal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_male_Buchfink-3264.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fringilla_coelebs/bird_2.webp",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Chaff_Finch.(Fringilla_coelebs)_(9331143803).jpg",
+      "width": 900,
+      "height": 626
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fringilla_coelebs/bird_3.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_male_in_Queenstown_Gardens.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/fringilla_coelebs/female_1.webp",
+      "author": "caroline legg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaffinch_-_Fringilla_coelebs_(Female)_(54256330771).jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "flight",
+      "asset": "images/fringilla_coelebs/flight_1.webp",
+      "author": "Oringus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaffinch_in_flight.jpg",
+      "width": 900,
+      "height": 703
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/fringilla_coelebs/juvenile_1.webp",
+      "author": "Marie-Lan Taÿ Pamart",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_juvenile_Sigy_20180510_t170531.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

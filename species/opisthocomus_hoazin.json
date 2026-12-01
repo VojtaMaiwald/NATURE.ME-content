@@ -1,0 +1,80 @@
+{
+  "id": "opisthocomus_hoazin",
+  "category": "bird",
+  "scientificName": "Opisthocomus hoazin",
+  "family": "Opisthocomidae",
+  "wikidata": "Q188660",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Hoacin chocholatý",
+    "en": "Hoatzin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hnědé tělo s rezavými boky, lysý modrý obličej, rudé oči a rozčepýřená rezavá chocholka",
+      "size": "Délka asi 65 cm, velikost bažanta; dlouhý krk a malá hlava",
+      "voice": "Hlučný: chraplavé sténání, skřehotání, syčení a chrochtání",
+      "habitat": "Bažiny, lužní lesy a mangrovy v povodí Amazonky a Orinoka; posedává ve skupinách nad vodou"
+    },
+    "en": {
+      "plumage": "Brown body with rufous flanks, bare blue face, maroon eyes and a spiky rufous crest",
+      "size": "About 65 cm long, pheasant-sized, with a long neck and small head",
+      "voice": "Noisy: hoarse groans, croaks, hisses and grunts",
+      "habitat": "Swamps, riverside forest and mangroves of the Amazon and Orinoco basins; sits in groups above water"
+    }
+  },
+  "fact": {
+    "cs": "Mláďata mají na každém křídle dva drápky. Šplhají s nimi po větvích, a když spadnou do vody, vyšplhají se zpět k hnízdu.",
+    "en": "Chicks have two claws on each wing. They use them to clamber through branches, and to climb back to the nest after dropping into the water."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/opisthocomus_hoazin/bird_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoatzin_(Opisthocomus_hoazin)_Rio_Napo.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/opisthocomus_hoazin/bird_2.webp",
+      "author": "Geoff Gallice from Gainesville",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoatzins_in_Ecuador.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/opisthocomus_hoazin/bird_3.webp",
+      "author": "Kate from UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoatzin_in_Peru.jpg",
+      "width": 900,
+      "height": 609
+    },
+    {
+      "kind": "flight",
+      "asset": "images/opisthocomus_hoazin/flight_1.webp",
+      "author": "Adrisub",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserva_de_Desenvolvimento_Sustent%C3%A1vel_Mamirau%C3%A1_Adriana_Brandao_(06).jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

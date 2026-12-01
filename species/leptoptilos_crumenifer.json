@@ -1,0 +1,92 @@
+{
+  "id": "leptoptilos_crumenifer",
+  "category": "bird",
+  "scientificName": "Leptoptilos crumenifer",
+  "family": "Ciconiidae",
+  "wikidata": "Q512737",
+  "group": "wader",
+  "difficulty": 2,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Marabu africký",
+    "en": "Marabou stork"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tmavý hřbet a křídla, bílá spodina, lysá narůžovělá hlava a krk, růžový vak na hrdle a obrovský světlý zobák",
+      "size": "Délka 120–130 cm, výška až 150 cm, váží 4,5–8 kg",
+      "voice": "Většinou mlčí; při námluvách klape zobákem a vydává hrdelní zvuky",
+      "habitat": "Savany, mokřady i okraje měst a skládky v subsaharské Africe; u zdechlin často se supy",
+      "lookalike": "Supi mají také lysou hlavu, ale krátké nohy a hákovitý zobák"
+    },
+    "en": {
+      "plumage": "Dark back and wings, white underparts, bare pinkish head and neck, pink throat pouch and a huge pale bill",
+      "size": "120–130 cm long, up to 150 cm tall, weighing 4.5–8 kg",
+      "voice": "Mostly silent; clatters its bill and makes throaty sounds in courtship",
+      "habitat": "Savanna, wetlands, town edges and rubbish dumps in sub-Saharan Africa; often with vultures at carcasses",
+      "lookalike": "Vultures also have bare heads, but short legs and a hooked bill"
+    }
+  },
+  "fact": {
+    "cs": "Často se uvádí jako suchozemský pták s největším rozpětím křídel: v průměru 2,6 m, u některých jedinců naměřili až 3,2 m.",
+    "en": "It is often credited with the largest wingspan of any land bird, averaging 2.6 m, with some recorded at up to 3.2 m."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/leptoptilos_crumenifer/bird_1.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marab%C3%BA_africano_(Leptoptilos_crumenifer),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-25,_DD_46.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/leptoptilos_crumenifer/bird_2.webp",
+      "author": "Olga Ernst",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marabou_stork_at_Etosha_National_Park,_Namibia.jpg",
+      "width": 900,
+      "height": 580
+    },
+    {
+      "kind": "bird",
+      "asset": "images/leptoptilos_crumenifer/bird_3.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marab%C3%BA_africano_(Leptoptilos_crumenifer),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-25,_DD_33.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/leptoptilos_crumenifer/flight_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marabou_stork_(Leptoptilos_crumenifer)_in_flight.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/leptoptilos_crumenifer/juvenile_1.webp",
+      "author": "SharonDawn",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marabou_stork_and_its_young_ones.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

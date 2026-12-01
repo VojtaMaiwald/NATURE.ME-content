@@ -1,0 +1,72 @@
+{
+  "id": "pavo_muticus",
+  "category": "bird",
+  "scientificName": "Pavo muticus",
+  "family": "Phasianidae",
+  "wikidata": "Q254636",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Páv zelený",
+    "en": "Green peafowl"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Obě pohlaví jsou zelená, s lesklým šupinatým krkem a hrudí a úzkou vztyčenou chocholkou; samec má vlečku s očky",
+      "size": "Samec i s vlečkou 1,8–3 m, samice asi 1–1,1 m; rozpětí kolem 1,2 m",
+      "voice": "Samec za úsvitu a soumraku hlasité opakované „ki-vao“, samice „áo-a“",
+      "habitat": "Řídké lesy u vody, bambusové porosty a savany jihovýchodní Asie; dnes jen v ostrůvcích",
+      "lookalike": "Páv korunkatý: samec má modrý krk a hruď a vějířovitou chocholku"
+    },
+    "en": {
+      "plumage": "Both sexes green, with glossy scaly neck and breast and a tall narrow crest; the male has an eyespotted train",
+      "size": "Male 1.8–3 m including the train, female about 1–1.1 m; wingspan about 1.2 m",
+      "voice": "Male gives a loud repeated “ki-wao” at dawn and dusk, the female “aow-aa”",
+      "habitat": "Open forest near water, bamboo and savanna in Southeast Asia; now only in scattered pockets",
+      "lookalike": "Indian peafowl male has a blue neck and breast and a fan-shaped crest"
+    }
+  },
+  "fact": {
+    "cs": "Linné uvedl jako jeho domovinu Japonsko, protože ho Evropa znala z japonských maleb. Tam ale původní není, Japonci ho po staletí dováželi.",
+    "en": "Linnaeus gave Japan as its home, since Europe knew it from Japanese paintings. It is not native there; the Japanese imported it for centuries."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/pavo_muticus/bird_1.webp",
+      "author": "Ari hidayat11",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merak_Jawa.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_muticus/bird_2.webp",
+      "author": "Nyonyofoto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merak_Hijau_Jantan_(_Pavo_muticus_).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_muticus/bird_3.webp",
+      "author": "Francesco Veronesi from Italy",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Peafowl_-_Baluran_NP_-_East_Java_MG_7995_(29726908551).jpg",
+      "width": 900,
+      "height": 450
+    }
+  ]
+}

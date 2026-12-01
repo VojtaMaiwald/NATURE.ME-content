@@ -1,0 +1,82 @@
+{
+  "id": "dacelo_novaeguineae",
+  "category": "bird",
+  "scientificName": "Dacelo novaeguineae",
+  "family": "Alcedinidae",
+  "wikidata": "Q824974",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Ledňák obrovský",
+    "en": "Laughing kookaburra"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Bělavá hlava s hnědým pruhem přes oko, tmavě hnědý hřbet, modravá skvrna na křídle, rezavě pruhovaný ocas",
+      "size": "Délka 41–47 cm, velikost vrány; největší ledňák na světě, mohutný zobák",
+      "voice": "Hlasitý „smích“ „ku-ku-ku-ka-ka-ka“, často sborově několika ptáků najednou",
+      "habitat": "Světlé lesy, parky a zahrady východní Austrálie; číhá na větvi a vrhá se na kořist na zemi",
+      "lookalike": "Ledňák modrokřídlý: má světlé oči, víc modré na křídlech a chybí mu tmavý pruh přes oko"
+    },
+    "en": {
+      "plumage": "Whitish head with a brown eye-stripe, dark brown back, blue wing patch, rufous-and-black barred tail",
+      "size": "41–47 cm long, crow-sized; the largest kingfisher in the world, with a heavy bill",
+      "voice": "Loud “laughing” “koo-koo-koo-kah-kah-kah”, often several birds at once",
+      "habitat": "Open woodland, parks and gardens of eastern Australia; watches from a branch, then pounces on prey",
+      "lookalike": "Blue-winged kookaburra has pale eyes, more blue in the wing and no dark eye-stripe"
+    }
+  },
+  "fact": {
+    "cs": "Jeho chechtavý hlas se běžně používá jako zvukový efekt ve filmech, kdykoli se děj odehrává v džungli",
+    "en": "Its laughing call is widely used as a stock sound effect whenever a film is set in the jungle"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/dacelo_novaeguineae/bird_1.webp",
+      "author": "JJ Harrison ( jjharrison89@facebook.com )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dacelo_novaeguineae_waterworks_-_edit.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dacelo_novaeguineae/bird_2.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dacelo_novaeguineae_-_head.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dacelo_novaeguineae/bird_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laughing_kookaburra_(Dacelo_novaeguineae_novaeguineae)_Hobart_3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/dacelo_novaeguineae/flight_1.webp",
+      "author": "Jim Bendon from Karratha, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kookaburra_flight_(21692753614).jpg",
+      "width": 900,
+      "height": 648
+    }
+  ]
+}

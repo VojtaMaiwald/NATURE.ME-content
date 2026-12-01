@@ -1,0 +1,90 @@
+{
+  "id": "eudocimus_ruber",
+  "category": "bird",
+  "scientificName": "Eudocimus ruber",
+  "family": "Threskiornithidae",
+  "wikidata": "Q467996",
+  "group": "wader",
+  "difficulty": 2,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Ibis rudý",
+    "en": "Scarlet ibis"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celý zářivě šarlatový, jen špičky nejdelších letek černé; dlouhý, tenký, dolů zahnutý zobák",
+      "size": "Délka 55–63 cm, o něco větší než vrána; dlouhé nohy, za letu natažený krk",
+      "habitat": "Mangrovy, bažiny a bahnité pobřeží; v hejnech prohrabává bahno, létá v klínu",
+      "lookalike": "Plameňák karibský: mnohem větší, s velmi dlouhýma nohama a krkem a lomeným zobákem"
+    },
+    "en": {
+      "plumage": "Brilliant scarlet all over except black tips to the longest primaries; long, thin, decurved bill",
+      "size": "55–63 cm long, a little bigger than a crow; long legs, neck stretched out in flight",
+      "habitat": "Mangroves, swamps and mudflats; probes the mud in flocks and flies in V formation",
+      "lookalike": "American flamingo is much larger, with very long legs and neck and a bent bill"
+    }
+  },
+  "fact": {
+    "cs": "Šarlatovou barvu mu dává astaxantin z krevet a krabů, kterými se živí. V zoo proto dostává do krmení červenou řepu a mrkev",
+    "en": "Its scarlet colour comes from astaxanthin in the shrimp and crabs it eats. In zoos its diet is topped up with beetroot and carrot"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/eudocimus_ruber/bird_1.webp",
+      "author": "Fernando Flores from Caracas, Venezuela",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarlet_Ibis_-_Corocoro_Colorado_(Eudocimus_ruber)_(12462385423).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudocimus_ruber/bird_2.webp",
+      "author": "Félix Uribe from Rionegro, Antioquia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eudocimus_ruber_Corocora_Scarlet_Ibis_(6264848783).jpg",
+      "width": 900,
+      "height": 755
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudocimus_ruber/bird_3.webp",
+      "author": "De Acuyo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guar%C3%A1_no_banho_de_sol.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/eudocimus_ruber/flight_1.webp",
+      "author": "Mike's Birds",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarlet_Ibises_in_Flight_(5544533600).jpg",
+      "width": 900,
+      "height": 644
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/eudocimus_ruber/juvenile_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eudocimus_ruber_-_Loro_Parque_01.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

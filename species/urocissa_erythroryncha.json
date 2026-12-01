@@ -1,0 +1,92 @@
+{
+  "id": "urocissa_erythroryncha",
+  "category": "bird",
+  "scientificName": "Urocissa erythroryncha",
+  "family": "Corvidae",
+  "wikidata": "Q766306",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Kraska červenozobá",
+    "en": "Red-billed blue magpie"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černá hlava a hruď s modrobílou skvrnou na temeni, fialovomodrý hřbet a dlouhý modrý ocas s bílými konci",
+      "size": "Tělo zhruba jako straka, ale ocas je mnohem delší; zářivě oranžovočervený zobák a nohy",
+      "voice": "Skřípavé rachtání a vysoké flétnové hvízdání, napodobuje i jiné ptáky",
+      "habitat": "Stálezelené lesy a křoviny v horách od Himálaje po Čínu, přizpůsobuje se i městům",
+      "lookalike": "Straka obecná je černobílá a má černý zobák i nohy"
+    },
+    "en": {
+      "plumage": "Black head and breast with a blue-white crown patch, violet-blue back and a long blue tail with white tips",
+      "size": "Body about the size of a Eurasian magpie, but the tail is far longer; bright orange-red bill and legs",
+      "voice": "Grating rattles and a high flute-like whistle; also mimics other birds",
+      "habitat": "Evergreen forest and scrub in hills from the Himalayas to China; adapts to towns too",
+      "lookalike": "Eurasian magpie is black and white, with a black bill and legs"
+    }
+  },
+  "fact": {
+    "cs": "Má jeden z nejdelších ocasů ze všech krkavcovitých: s ocasem měří 65–68 cm, ale váží jen asi 200 g.",
+    "en": "It has one of the longest tails of any corvid: 65–68 cm long including the tail, yet it weighs only about 200 g."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/urocissa_erythroryncha/bird_1.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Urocissa_erythrorhyncha.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/urocissa_erythroryncha/bird_2.webp",
+      "author": "Nicholas Iyadurai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1DSCN0133.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/urocissa_erythroryncha/bird_3.webp",
+      "author": "Shiv's fotografia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-billed_Blue_Magpie_the_royal_ribbon_of_the_Himalayas_painted_in_shades_of_blue_and_fire_08.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/urocissa_erythroryncha/flight_1.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(37383228335).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/urocissa_erythroryncha/juvenile_1.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hungry_Chick_(26156093164).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

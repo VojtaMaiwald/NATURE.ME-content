@@ -1,0 +1,82 @@
+{
+  "id": "spheniscus_magellanicus",
+  "category": "bird",
+  "scientificName": "Spheniscus magellanicus",
+  "family": "Spheniscidae",
+  "wikidata": "Q207246",
+  "group": "seabird",
+  "difficulty": 2,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Tučňák magellanský",
+    "en": "Magellanic penguin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černý hřbet, bílé břicho, dva černé pruhy přes hruď, spodní ve tvaru obrácené podkovy; bílý pruh na hlavě",
+      "size": "Výška 61–76 cm, váha 2,7–6,5 kg; středně velký tučňák",
+      "voice": "Hlasité hýkání podobné oslímu, hlavně v hnízdních koloniích",
+      "habitat": "Pobřeží Patagonie a Falkland; hnízdí v norách, v zimě táhne na sever až k Brazílii",
+      "lookalike": "Tučňák Humboldtův: jen jeden černý pruh přes hruď a víc růžové kůže u zobáku"
+    },
+    "en": {
+      "plumage": "Black back, white belly, two black breast bands, the lower one a horseshoe; white stripe on the head",
+      "size": "61–76 cm tall, weighing 2.7–6.5 kg; a medium-sized penguin",
+      "voice": "Loud, donkey-like braying, especially at breeding colonies",
+      "habitat": "Coasts of Patagonia and the Falklands; nests in burrows and winters north to Brazil",
+      "lookalike": "Humboldt penguin has only one black breast band and more pink skin at the bill"
+    }
+  },
+  "fact": {
+    "cs": "Jméno nese po mořeplavci Fernãovi de Magalhães, který tyto tučňáky spatřil v roce 1520.",
+    "en": "It is named after the explorer Ferdinand Magellan, who spotted the birds in 1520."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_magellanicus/bird_1.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spheniscus_magellanicus,_Seno_Otway,_Tierra_de_Fuego,_Chile1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_magellanicus/bird_2.webp",
+      "author": "99of9 (derivative of work by Ankara)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PuntaTombo2007c.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_magellanicus/bird_3.webp",
+      "author": "Picture by Rafael Azambuja Ramos ( Rafaelrms at en.wikipedia )",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magellanic_peng_beagle_chanel.JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/spheniscus_magellanicus/juvenile_1.webp",
+      "author": "Liam Quinn from Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magellanic_Penguin_with_chicks_(5540907691).jpg",
+      "width": 900,
+      "height": 867
+    }
+  ]
+}

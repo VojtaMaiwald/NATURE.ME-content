@@ -1,0 +1,82 @@
+{
+  "id": "psittacus_erithacus",
+  "category": "bird",
+  "scientificName": "Psittacus erithacus",
+  "family": "Psittacidae",
+  "wikidata": "Q220328",
+  "group": "parrot",
+  "difficulty": 2,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Papoušek šedý",
+    "en": "Grey parrot"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedý se světlými lemy per, černým zobákem, bílou lysinou kolem žlutého oka a jasně červeným ocasem",
+      "size": "Délka asi 33 cm, rozpětí 46–52 cm, váží kolem 400 g",
+      "voice": "Hlasité hvízdání a skřeky; i ve volné přírodě napodobuje různé zvuky",
+      "habitat": "Husté deštné lesy rovníkové Afriky; večer se hejna slétají na společná nocoviště",
+      "lookalike": "Papoušek timneh: je tmavší, s kaštanově hnědým ocasem a světlou horní čelistí"
+    },
+    "en": {
+      "plumage": "Grey with pale feather edges, a black bill, white bare skin around the yellow eye and a bright red tail",
+      "size": "About 33 cm long, wingspan 46–52 cm, weighing about 400 g",
+      "voice": "Loud whistles and screeches; even in the wild it imitates many sounds",
+      "habitat": "Dense rainforest of equatorial Africa; flocks gather at shared roosts in the evening",
+      "lookalike": "Timneh parrot is darker, with a maroon tail and a pale upper bill"
+    }
+  },
+  "fact": {
+    "cs": "Patří k nejinteligentnějším ptákům. Papoušek Alex, se kterým pracovala Irene Pepperbergová, se naučil přes 100 slov a rozlišoval barvy, tvary i materiály.",
+    "en": "It is among the most intelligent birds. Alex, studied by Irene Pepperberg, learned more than 100 words and told apart colours, shapes and materials."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/psittacus_erithacus/bird_1.webp",
+      "author": "Quartl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacus_erithacus_qtl1.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/psittacus_erithacus/bird_2.webp",
+      "author": "Nina R from Africa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grey_Parrot,_Nairobi_(53343125760).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/psittacus_erithacus/bird_3.webp",
+      "author": "Florettesokeng",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perroquet_%C3%A0_Yampopo_Beach_-_Douala.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "flight",
+      "asset": "images/psittacus_erithacus/flight_1.webp",
+      "author": "Robert01",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacus_erithacus_-flying-8a.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

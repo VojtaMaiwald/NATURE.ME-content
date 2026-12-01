@@ -1,0 +1,92 @@
+{
+  "id": "haliaeetus_vocifer",
+  "category": "bird",
+  "scientificName": "Haliaeetus vocifer",
+  "family": "Accipitridae",
+  "wikidata": "Q217497",
+  "group": "raptor",
+  "difficulty": 2,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Orel jasnohlasý",
+    "en": "African fish eagle"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Sněhobílá hlava, hruď a ocas, kaštanové břicho a ramena, černá křídla a žlutá lysina u zobáku",
+      "size": "Délka 63–75 cm, rozpětí 2–2,4 m; samice je větší než samec",
+      "voice": "Zvučné „víí-a, hjo-hjo-hjo“, pro mnoho lidí typický zvuk Afriky",
+      "habitat": "Jezera, řeky a nádrže v subsaharské Africe; vysedává na stromech u vody a slétá pro ryby",
+      "lookalike": "Orel bělohlavý má hnědou hruď i břicho a žije v Severní Americe"
+    },
+    "en": {
+      "plumage": "Snow-white head, breast and tail, chestnut belly and shoulders, black wings and a yellow face",
+      "size": "63–75 cm long, wingspan 2–2.4 m; the female is bigger than the male",
+      "voice": "Ringing “weee-ah, hyo-hyo-hyo”, for many people the sound of Africa",
+      "habitat": "Lakes, rivers and reservoirs of sub-Saharan Africa; perches by water and swoops down for fish",
+      "lookalike": "Bald eagle has a brown breast and belly and lives in North America"
+    }
+  },
+  "fact": {
+    "cs": "Je národním ptákem Malawi, Namibie, Zambie a Zimbabwe a objevuje se na vlajkách Zambie i Zimbabwe.",
+    "en": "It is the national bird of Malawi, Namibia, Zambia and Zimbabwe, and appears on the flags of Zambia and Zimbabwe."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_vocifer/bird_1.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigargo_vocinglero_(Haliaeetus_vocifer),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_41.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_vocifer/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_fish_eagle_(Haliaeetus_vocifer)_Ethiopia.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_vocifer/bird_3.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigargo_vocinglero_(Haliaeetus_vocifer),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_65.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haliaeetus_vocifer/flight_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_fish_eagle_(Haliaeetus_vocifer)_with_fish.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/haliaeetus_vocifer/juvenile_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Day_85_African_Fish-Eagle_(Icthyophaga_vocifer),_immature_..._(53860361761).jpg",
+      "width": 629,
+      "height": 900
+    }
+  ]
+}

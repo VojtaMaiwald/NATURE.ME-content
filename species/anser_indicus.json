@@ -1,0 +1,92 @@
+{
+  "id": "anser_indicus",
+  "category": "bird",
+  "scientificName": "Anser indicus",
+  "family": "Anatidae",
+  "wikidata": "Q191125",
+  "group": "waterbird",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Husa indická",
+    "en": "Bar-headed goose"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Světle šedá husa s bílou hlavou a dvěma černými pruhy v týlu, bílým pruhem na krku a oranžovým zobákem",
+      "size": "Délka 71–76 cm, váží 1,9–3,2 kg; menší než husa velká",
+      "voice": "Typické husí kejhání, nejčastěji v letu",
+      "habitat": "Hnízdí u vysokohorských jezer Střední Asie, zimuje na polích a mokřadech v Indii",
+      "lookalike": "Husa velká: je tmavší šedohnědá a na hlavě nemá černé pruhy"
+    },
+    "en": {
+      "plumage": "Pale grey goose with a white head, two black bars on the back of the head, a white neck stripe and orange bill",
+      "size": "71–76 cm long, weighing 1.9–3.2 kg; smaller than a greylag goose",
+      "voice": "Typical goose honking, mostly in flight",
+      "habitat": "Breeds by high mountain lakes in Central Asia, winters on fields and wetlands in India",
+      "lookalike": "Greylag goose is darker grey-brown and has no black bars on the head"
+    }
+  },
+  "fact": {
+    "cs": "Patří k nejvýše létajícím ptákům: na tahu přes Himálaj ji slyšeli přeletět nad horou Makalu, vysokou 8 481 m.",
+    "en": "It is one of the highest-flying birds: on migration over the Himalayas it has been heard flying over Mount Makalu, 8,481 m high."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/anser_indicus/bird_1.webp",
+      "author": "S.J. de Waard",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-headed_Goose_-_Zoetermeer,_The_Netherlands_(05).JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anser_indicus/bird_2.webp",
+      "author": "Dr. Raju Kasambe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-headed_Goose_by_Dr._Raju_Kasambe_DSCN7530_(23).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anser_indicus/bird_3.webp",
+      "author": "Rohit Sharma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-headed_goose_at_Keoladeo_national_park_(Jan,2023)_13.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/anser_indicus/flight_1.webp",
+      "author": "Neha Sharma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar_Headed_Geese_Flight_Pong_Jan20_DSC_0776.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/anser_indicus/juvenile_1.webp",
+      "author": "Ton Koops (= user Ajkoops )",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indische_gans_met_jongen.jpg",
+      "width": 900,
+      "height": 695
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "eudynamys_scolopaceus",
+  "category": "bird",
+  "scientificName": "Eudynamys scolopaceus",
+  "family": "Cuculidae",
+  "wikidata": "Q798401",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Kukačka koel",
+    "en": "Asian koel"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec leskle modročerný s červeným okem a světle zelenavým zobákem; samice hnědá, bíle skvrnitá a pruhovaná",
+      "size": "Délka 39–46 cm; štíhlý, s dlouhým ocasem",
+      "voice": "Samec opakuje hlasité stoupavé „ku-úú“, samice ostré „kik-kik-kik“",
+      "habitat": "Zahrady, parky a lesíky s plodícími stromy v jižní a jihovýchodní Asii; spíš ho uslyšíte, než uvidíte",
+      "lookalike": "Vrány jsou podsaditější, s černým zobákem a tmavým okem; samec koela má červené oko"
+    },
+    "en": {
+      "plumage": "Male glossy blue-black with a red eye and a pale greenish bill; female brown, spotted and barred with white",
+      "size": "39–46 cm long; slim, with a long tail",
+      "voice": "Male repeats a loud rising “koo-Ooo”, the female a shrill “kik-kik-kik”",
+      "habitat": "Gardens, parks and groves with fruit trees in South and Southeast Asia; heard far more often than seen",
+      "lookalike": "Crows are stockier, with a black bill and dark eye; the male koel has a red eye"
+    }
+  },
+  "fact": {
+    "cs": "Jméno koel napodobuje jeho volání. Jako hnízdní parazit klade vejce hlavně do hnízd vran, které pak jeho mládě vychovají.",
+    "en": "The name koel echoes its call. A brood parasite, it lays its eggs mainly in crows' nests, and the crows raise its young."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/eudynamys_scolopaceus/bird_1.webp",
+      "author": "Primejyothi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AsianKoel_8576.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudynamys_scolopaceus/bird_2.webp",
+      "author": "Challiyan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_koel.jpg",
+      "width": 624,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudynamys_scolopaceus/bird_3.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Koel_in_Rabindra_Sarobar_January_2024_by_Tisha_Mukherjee_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/eudynamys_scolopaceus/female_1.webp",
+      "author": "Swamy HKM",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Koel_Female.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/eudynamys_scolopaceus/juvenile_1.webp",
+      "author": "Rafatalam100",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Developed_Cuckoo_Chick-1.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

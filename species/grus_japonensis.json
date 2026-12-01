@@ -1,0 +1,92 @@
+{
+  "id": "grus_japonensis",
+  "category": "bird",
+  "scientificName": "Grus japonensis",
+  "family": "Gruidae",
+  "wikidata": "Q232906",
+  "group": "wader",
+  "difficulty": 2,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Jeřáb mandžuský",
+    "en": "Red-crowned crane"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Sněhobílý s červenou lysinou na temeni a černým krkem; černé loketní letky vypadají jako černý ocas",
+      "size": "Výška asi 150 cm, rozpětí 220–250 cm; v průměru nejtěžší jeřáb světa",
+      "voice": "Hlasité troubení; páry se ozývají v sehraném duetu",
+      "habitat": "Mokřady a říční nivy východní Asie; na Hokkaidu zůstává i v zimě na zasněžených polích",
+      "lookalike": "Jeřáb popelavý je celý šedý, s bílým pruhem na černém krku a jen malou červenou skvrnou"
+    },
+    "en": {
+      "plumage": "Snow-white with a red bare crown and a black neck; black inner wing feathers look like a black tail",
+      "size": "About 150 cm tall, wingspan 220–250 cm; on average the heaviest crane in the world",
+      "voice": "Loud trumpeting; pairs call together in a coordinated duet",
+      "habitat": "Wetlands and river plains of East Asia; on Hokkaido it stays through winter on snowy fields",
+      "lookalike": "Common crane is grey all over, with a white stripe on its black neck and only a small red patch"
+    }
+  },
+  "fact": {
+    "cs": "Ainuové na Hokkaidu ho uctívali jako boha mokřadů. V Číně symbolizuje dlouhověkost a nesmrtelnost, v Koreji je na minci 500 wonů.",
+    "en": "The Ainu of Hokkaido revered it as the god of the wetland. In China it symbolises longevity, and it appears on the South Korean 500 won coin."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/grus_japonensis/bird_1.webp",
+      "author": "Julien Seguinot",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Far_from_the_ground.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/grus_japonensis/bird_2.webp",
+      "author": "Christoph Moning",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grus_japonensis_102480843.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "bird",
+      "asset": "images/grus_japonensis/bird_3.webp",
+      "author": "Isiwal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gr%C3%BCnau_Manschurenkranich_Grus_japonensis-0835.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/grus_japonensis/flight_1.webp",
+      "author": "Casumma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-crowned-overhead_DSC9943.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/grus_japonensis/juvenile_1.webp",
+      "author": "Dezidor",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZOO_Praha_(33).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

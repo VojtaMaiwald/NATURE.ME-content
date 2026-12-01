@@ -1,0 +1,82 @@
+{
+  "id": "ketupa_blakistoni",
+  "category": "bird",
+  "scientificName": "Ketupa blakistoni",
+  "family": "Strigidae",
+  "wikidata": "Q25654576",
+  "group": "owl",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Výr Blakistonův",
+    "en": "Blakiston's fish owl"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hnědý s tmavým pruhováním, bílým hrdlem, žlutýma očima a širokými, do stran svěšenými ušními pery",
+      "size": "Největší sova světa: délka 60–72 cm, samice váží až 4,6 kg",
+      "voice": "Hluboké houkání páru v duetu, například „HU-hu, HUBO-húú“",
+      "habitat": "Staré lužní lesy u řek, které v zimě nezamrzají; loví ryby a brodí se přitom po břehu",
+      "lookalike": "Výr velký: ušní pera nosí vztyčená a oči má oranžové"
+    },
+    "en": {
+      "plumage": "Brown with dark streaks, a white throat, yellow eyes and broad, ragged ear tufts hanging to the sides",
+      "size": "The largest owl in the world: 60–72 cm long, females up to 4.6 kg",
+      "voice": "Deep hooting duet of the pair, such as “HOO-hoo, HOBO-hoooo”",
+      "habitat": "Old riverside forest along rivers that stay unfrozen in winter; wades along the banks to catch fish",
+      "lookalike": "Eurasian eagle-owl holds its ear tufts upright and has orange eyes"
+    }
+  },
+  "fact": {
+    "cs": "Ainuové na Hokkaidu ho uctívají jako božstvo Kotan koru Kamuy, tedy boha, který chrání vesnici.",
+    "en": "The Ainu of Hokkaido revere it as Kotan koru Kamuy, the god that protects the village."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/ketupa_blakistoni/bird_1.webp",
+      "author": "Tokumi",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_blakistoni.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ketupa_blakistoni/bird_2.webp",
+      "author": "Julia Wittmann",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ketupa_blakistoni_60370198.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ketupa_blakistoni/bird_3.webp",
+      "author": "Takashi Muramatsu",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_couple_of_Blakiston%27s_fish_owls_(1)_(31558421096)_(cropped).jpg",
+      "width": 900,
+      "height": 898
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ketupa_blakistoni/flight_1.webp",
+      "author": "Julie Edgley",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blakiston%27s_fish_owl.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

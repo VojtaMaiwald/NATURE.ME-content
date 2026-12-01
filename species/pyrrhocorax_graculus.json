@@ -1,0 +1,83 @@
+{
+  "id": "pyrrhocorax_graculus",
+  "category": "bird",
+  "scientificName": "Pyrrhocorax graculus",
+  "family": "Corvidae",
+  "wikidata": "Q191386",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Kavče žlutozobé",
+    "en": "Alpine chough"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celé lesklé černé, s krátkým žlutým zobákem a červenýma nohama; pohlaví se neliší",
+      "size": "Délka 37–39 cm, rozpětí 75–85 cm; zhruba jako holub, s delším ocasem",
+      "voice": "Zvonivé „prrí“ a hvízdavé „cíuu“, úplně jiné než krákání vran",
+      "habitat": "Velehory nad hranicí lesa; hejna akrobaticky plachtí u skal a v zimě chodí k chatám a lanovkám",
+      "lookalike": "Kavka je menší, se šedou šíjí a černým zobákem; kavče červenozobé má dlouhý červený zobák"
+    },
+    "en": {
+      "plumage": "Glossy black all over, with a short yellow bill and red legs; sexes look alike",
+      "size": "37–39 cm long, wingspan 75–85 cm; about pigeon-sized, with a longer tail",
+      "voice": "Rippling “preep” and whistled “sweeeooo”, quite unlike the cawing of crows",
+      "habitat": "High mountains above the treeline; flocks soar acrobatically at cliffs and visit ski resorts in winter",
+      "lookalike": "Western jackdaw is smaller, with a grey nape and black bill; red-billed chough has a long red bill"
+    }
+  },
+  "fact": {
+    "cs": "Hnízdí výš než kterýkoli jiný pták, až v 6 500 m. Na Mount Everestu doprovázelo horolezce do výšky 8 200 m.",
+    "en": "It nests higher than any other bird, at up to 6,500 m, and has been seen following climbers on Mount Everest at 8,200 m."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhocorax_graculus/bird_1.webp",
+      "author": "Böhringer Friedrich",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpendohle,_Pyrrhocorax_graculus_2.JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhocorax_graculus/bird_2.webp",
+      "author": "Pethan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpine_Chough.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhocorax_graculus/bird_3.webp",
+      "author": "Mbdortmund",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyrrhocorax-graculus-0016-a.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pyrrhocorax_graculus/flight_1.webp",
+      "author": "Ken Billington",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpine_Chough_(Pyrrhocorax_graculus)_(8).jpg",
+      "width": 900,
+      "height": 541
+    }
+  ]
+}

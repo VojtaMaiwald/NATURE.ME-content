@@ -1,0 +1,70 @@
+{
+  "id": "nipponia_nippon",
+  "category": "bird",
+  "scientificName": "Nipponia nippon",
+  "family": "Threskiornithidae",
+  "wikidata": "Q493173",
+  "group": "wader",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Ibis čínský",
+    "en": "Crested ibis"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Bílý s lososově růžovými křídly, červenou lysou tváří a chocholkou v týlu; v době hnízdění šedý",
+      "size": "Délka 55–78 cm; dlouhý dolů zahnutý černý zobák s červenou špičkou a červené nohy",
+      "habitat": "Rýžová pole, břehy řek a mokřady v kopcovité krajině; hnízdí na vysokých stromech",
+      "lookalike": "Kolpík bílý: je celý bílý, s plochým lžícovitým zobákem a černýma nohama"
+    },
+    "en": {
+      "plumage": "White with salmon-pink wings, a red bare face and a crest on the nape; greyish when breeding",
+      "size": "55–78 cm long; long down-curved black bill with a red tip, and red legs",
+      "habitat": "Rice paddies, riverbanks and marshes in hilly country; nests in tall trees",
+      "lookalike": "Eurasian spoonbill is all white, with a flat spoon-shaped bill and black legs"
+    }
+  },
+  "fact": {
+    "cs": "V Číně ho považovali za vyhynulého, ale roku 1981 byl znovu objeven. Od roku 2008 se díky chovu vrací i do přírody japonského ostrova Sado.",
+    "en": "It was thought extinct in China until its rediscovery in 1981. Since 2008, captive-bred birds have been returned to the wild on Japan's Sado Island."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/nipponia_nippon/bird_1.webp",
+      "author": "Totti",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nipponia_nippon_Sado_Toki_Hogo_Center_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/nipponia_nippon/bird_2.webp",
+      "author": "belvedere04",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nipponia_nippon_77371852.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/nipponia_nippon/bird_3.webp",
+      "author": "Danielinblue",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zhuhuan2_xi%27an.jpg",
+      "width": 900,
+      "height": 650
+    }
+  ]
+}

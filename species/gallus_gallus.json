@@ -1,0 +1,82 @@
+{
+  "id": "gallus_gallus",
+  "category": "bird",
+  "scientificName": "Gallus gallus",
+  "family": "Phasianidae",
+  "wikidata": "Q184774",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Kur bankivský",
+    "en": "Red junglefowl"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Kohout se zlatooranžovým krkem, tmavě červeným hřbetem a zeleně lesklým ocasem, s červeným hřebínkem; slepice hnědá",
+      "size": "Kohout dlouhý až 70 cm i s ocasem a váží asi 1,5 kg, slepice asi 1 kg; menší než domácí kur",
+      "voice": "Kohout kokrhá „kykyryký“; kokrhání je kratší než u domácího kohouta a na konci náhle utnuté",
+      "habitat": "Okraje lesů, bambusové porosty a plantáže jižní a jihovýchodní Asie; je plachý a nocuje na stromech",
+      "lookalike": "Kur domácí: bývá těžší a zbarvený velmi různě, kokrhá déle a táhleji"
+    },
+    "en": {
+      "plumage": "Rooster with golden-orange neck, dark red back and glossy green tail, red comb; hen plain brown",
+      "size": "Rooster up to 70 cm long with tail and about 1.5 kg, hen about 1 kg; smaller than a farmyard chicken",
+      "voice": "The rooster crows “cock-a-doodle-doo”, shorter than a farm rooster and cut off abruptly",
+      "habitat": "Forest edges, bamboo and plantations in South and Southeast Asia; shy, roosts in trees",
+      "lookalike": "Domestic chicken is usually heavier, comes in many colours and has a longer, drawn-out crow"
+    }
+  },
+  "fact": {
+    "cs": "Je hlavním předkem domácí slepice. Podle sekvenování genomu byla zdomácněna zhruba před 8 000 lety.",
+    "en": "It is the main ancestor of the domestic chicken. Genome sequencing shows it was first domesticated about 8,000 years ago."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/gallus_gallus/bird_1.webp",
+      "author": "Philip Pikart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junglefowl_on_tree.jpg",
+      "width": 900,
+      "height": 683
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gallus_gallus/bird_2.webp",
+      "author": "dhfischer",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallus_gallus,_Khao_Yai_Lam_Ta_Khong,_Thailand_477443293.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gallus_gallus/bird_3.webp",
+      "author": "Davidvraju",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_red_junglefowl_(Gallus_gallus),_male_Davidraju_IMG_9106.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/gallus_gallus/female_1.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_female_-_Kaeng_Krachan.jpg",
+      "width": 900,
+      "height": 638
+    }
+  ]
+}

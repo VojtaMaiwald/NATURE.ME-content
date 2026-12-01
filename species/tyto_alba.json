@@ -1,0 +1,97 @@
+{
+  "id": "tyto_alba",
+  "category": "bird",
+  "scientificName": "Tyto alba",
+  "family": "Tytonidae",
+  "wikidata": "Q25317",
+  "group": "owl",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa",
+    "north_america",
+    "south_america",
+    "oceania"
+  ],
+  "names": {
+    "cs": "Sova pálená",
+    "en": "Western barn owl"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Bílý srdčitý závoj s černýma očima, hřbet zlatavě šedý, spodina bílá až béžová",
+      "size": "Délka 33–35 cm, rozpětí 80–95 cm; zhruba jako holub, ale s dlouhými křídly",
+      "voice": "Nehouká; vydává protáhlý chraplavý skřek „šrrííí“, mláďata syčí",
+      "habitat": "Zemědělská krajina s loukami; hnízdí ve stodolách a věžích kostelů, loví v noci tichým letem",
+      "lookalike": "Puštík obecný: hnědý, s kulatou hlavou, a ozývá se známým houkáním"
+    },
+    "en": {
+      "plumage": "White heart-shaped face with black eyes, golden-grey back, white to buff underparts",
+      "size": "33–35 cm long, wingspan 80–95 cm; about pigeon-sized but long-winged",
+      "voice": "Does not hoot; gives an eerie drawn-out screech “shreee”, young birds hiss",
+      "habitat": "Farmland with meadows; nests in barns and church towers, hunts at night on silent wings",
+      "lookalike": "Tawny owl is brown, with a round head, and gives the familiar hooting call"
+    }
+  },
+  "fact": {
+    "cs": "Létá neslyšně: drobné zoubky na přední hraně letek a třásně na jejich zadní hraně tlumí víření vzduchu.",
+    "en": "It flies silently: tiny serrations on the leading edge of its flight feathers and a soft fringe at the back reduce turbulence."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/tyto_alba/bird_1.webp",
+      "author": "User:Alun Williams333",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tyto_alba_tylluan_wen_detail.jpg",
+      "width": 900,
+      "height": 766
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tyto_alba/bird_2.webp",
+      "author": "André Eijkenaar",
+      "license": "CC BY 3.0 NL",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/nl/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerkuil_Andr%C3%A9.JPG",
+      "width": 900,
+      "height": 656
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tyto_alba/bird_3.webp",
+      "author": "Michael Gäbler",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tyto_alba_(Scopoli,_1769).jpg",
+      "width": 738,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/tyto_alba/flight_1.webp",
+      "author": "Luc Viatour",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tyto_alba_1_Luc_Viatour.jpg",
+      "width": 900,
+      "height": 627
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/tyto_alba/juvenile_1.webp",
+      "author": "AquaTek - Thomas ROUSSEL",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poussins_Chouette_Effraie.JPG",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

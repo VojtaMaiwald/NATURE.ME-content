@@ -1,0 +1,92 @@
+{
+  "id": "halcyon_smyrnensis",
+  "category": "bird",
+  "scientificName": "Halcyon smyrnensis",
+  "family": "Alcedinidae",
+  "wikidata": "Q735158",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Ledňáček hnědohlavý",
+    "en": "White-throated kingfisher"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Zářivě tyrkysový hřbet, křídla a ocas, kaštanová hlava a břicho, bílé hrdlo a hruď, velký červený zobák",
+      "size": "Délka 27–28 cm, o něco větší než kos; mohutný zobák a krátký ocas",
+      "voice": "Hlasité řehtavé volání, které zní hlavně ráno z drátů a střech",
+      "habitat": "Pole, zahrady, okraje vod i města od Blízkého východu po Čínu; často daleko od vody",
+      "lookalike": "Ledňáček říční je mnohem menší, má oranžové břicho a tmavý zobák"
+    },
+    "en": {
+      "plumage": "Bright turquoise back, wings and tail, chestnut head and belly, white throat and breast, big red bill",
+      "size": "27–28 cm long, a little bigger than a blackbird; massive bill and short tail",
+      "voice": "Loud rattling call, mostly in the morning from wires and rooftops",
+      "habitat": "Fields, gardens, waterside and towns from the Middle East to China; often far from water",
+      "lookalike": "Common kingfisher is much smaller, with an orange belly and a dark bill"
+    }
+  },
+  "fact": {
+    "cs": "Často loví daleko od vody. Kromě hmyzu chytá i ještěrky, žáby, kraby, drobné hlodavce a dokonce i ptáky.",
+    "en": "It often hunts far from water, taking not only insects but also lizards, frogs, crabs, small rodents and even birds."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/halcyon_smyrnensis/bird_1.webp",
+      "author": "Manjith Kainickara from Dallas, Texas, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halcyon_smyrnensis_-Kerala,_India-8_(1).jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "bird",
+      "asset": "images/halcyon_smyrnensis/bird_2.webp",
+      "author": "Satdeep Gill",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-throated_Kingfisher_in_Ludhiana_district,_Punjab_03.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/halcyon_smyrnensis/bird_3.webp",
+      "author": "Yunus Mony",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%A7%E0%A6%B2%E0%A6%BE%E0%A6%97%E0%A6%B2%E0%A6%BE_%E0%A6%AE%E0%A6%BE%E0%A6%9B%E0%A6%B0%E0%A6%BE%E0%A6%99%E0%A6%BE.jpg",
+      "width": 900,
+      "height": 811
+    },
+    {
+      "kind": "flight",
+      "asset": "images/halcyon_smyrnensis/flight_1.webp",
+      "author": "Ehsan Ali Biswas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_breasted_kingfisher_flying.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/halcyon_smyrnensis/juvenile_1.webp",
+      "author": "Aapendse",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-throated_Kingfisher_(juvenile),_Nagpur.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "falco_tinnunculus",
+  "category": "bird",
+  "scientificName": "Falco tinnunculus",
+  "family": "Falconidae",
+  "wikidata": "Q26490",
+  "group": "raptor",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Poštolka obecná",
+    "en": "Common kestrel"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec se šedou hlavou a ocasem a rezavým hřbetem s černými skvrnami, samice celá rezavě hnědá",
+      "size": "Velikost holuba, délka 32–39 cm; dlouhý ocas a štíhlá špičatá křídla",
+      "voice": "Pronikavé rychlé „kli-kli-kli“, hlavně u hnízda",
+      "habitat": "Pole, louky a okraje měst; při lovu se třepetá na jednom místě ve vzduchu",
+      "lookalike": "Kukačka obecná: v letu podobná, ale šedá s vlnkovaným břichem a nikdy se netřepetá"
+    },
+    "en": {
+      "plumage": "Male has a grey head and tail and a black-spotted chestnut back; female rufous-brown all over",
+      "size": "Pigeon-sized, 32–39 cm; long tail and slender pointed wings",
+      "voice": "Shrill, rapid “kee-kee-kee”, mainly near the nest",
+      "habitat": "Farmland, meadows and town edges; hovers in one spot while hunting",
+      "lookalike": "Common cuckoo looks similar in flight but is grey with barred underparts and never hovers"
+    }
+  },
+  "fact": {
+    "cs": "Při lovu se poštolka třepetá 10–20 m nad zemí a podle ročního období potřebuje denně ekvivalent 4–8 hrabošů.",
+    "en": "When hunting, the kestrel hovers 10–20 m above the ground, and it needs the equivalent of 4–8 voles a day."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/falco_tinnunculus/bird_1.webp",
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_kestrel_male_on_a_tree_in_Krak%C3%B3w,_20250412_1051_3620.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/falco_tinnunculus/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kestrel_(Falco_tinnunculus)_male_Farmoor.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/falco_tinnunculus/bird_3.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_kestrel_prepares_to_swoop_down_on_its_next_meal_(54297184736).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "female",
+      "asset": "images/falco_tinnunculus/female_1.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_kestrel_female_France.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/falco_tinnunculus/flight_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:078_Wild_Common_kestrel_in_flight_at_Pfyn-Finges_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/falco_tinnunculus/juvenile_1.webp",
+      "author": "Maurizio Carlini",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giovane_gheppio.jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

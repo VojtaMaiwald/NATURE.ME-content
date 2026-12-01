@@ -1,0 +1,81 @@
+{
+  "id": "pica_pica",
+  "category": "bird",
+  "scientificName": "Pica pica",
+  "family": "Corvidae",
+  "wikidata": "Q25307",
+  "group": "songbird",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Straka obecná",
+    "en": "Eurasian magpie"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černobílé opeření, křídla a ocas s kovově modrozeleným leskem",
+      "size": "Délka 44–46 cm, z toho více než polovinu tvoří dlouhý ocas; menší než vrána",
+      "voice": "Hlasité rachotivé „čak-čak-čak“, hlavně při vyrušení",
+      "habitat": "Krajina s keři a stromy, parky i sídliště; často na zemi v páru nebo ve skupince"
+    },
+    "en": {
+      "plumage": "Black and white, with a blue-green gloss on the wings and tail",
+      "size": "44–46 cm long, more than half of it tail; smaller than a crow",
+      "voice": "Loud rattling “chak-chak-chak”, especially when alarmed",
+      "habitat": "Open country with bushes and trees, parks and towns; often on the ground in pairs or groups"
+    }
+  },
+  "fact": {
+    "cs": "Straka patří k několika málo druhům zvířat, u nichž se prokázalo, že poznají samy sebe v zrcadle.",
+    "en": "The magpie is one of only a few species shown to recognise itself in a mirror."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/pica_pica/bird_1.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_2024_03_03_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pica_pica/bird_2.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_(10860).jpg",
+      "width": 900,
+      "height": 664
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pica_pica/bird_3.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Urraca_(Pica_pica),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_18.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pica_pica/flight_1.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_Magpie_2023-10-16_01.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "pygoscelis_antarcticus",
+  "category": "bird",
+  "scientificName": "Pygoscelis antarcticus",
+  "family": "Spheniscidae",
+  "wikidata": "Q126643",
+  "group": "seabird",
+  "difficulty": 3,
+  "regions": [
+    "antarctica"
+  ],
+  "names": {
+    "cs": "Tučňák uzdičkový",
+    "en": "Chinstrap penguin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Bílá tvář a hrdlo, černé temeno a tenký černý proužek pod bradou jako podbradní řemínek",
+      "size": "Délka 68–76 cm, váha 3,2–5,3 kg",
+      "voice": "Hlasité, drsné troubení",
+      "habitat": "Antarktický poloostrov a okolní ostrovy; hnízdí na skalnatých svazích, za potravou plave až 80 km",
+      "lookalike": "Tučňák kroužkový: má celou hlavu černou s bílým kroužkem kolem oka"
+    },
+    "en": {
+      "plumage": "White face and throat, black cap and a thin black band under the chin like a helmet strap",
+      "size": "68–76 cm long, 3.2–5.3 kg",
+      "voice": "A loud, harsh call",
+      "habitat": "Antarctic Peninsula and nearby islands; nests on rocky slopes, swims up to 80 km out to feed",
+      "lookalike": "Adélie penguin has an all-black head with a white eye-ring"
+    }
+  },
+  "fact": {
+    "cs": "Spí po kouskách: denně si zdřímne přes 10 000krát, pokaždé jen na 4 sekundy",
+    "en": "It sleeps in tiny pieces, taking over 10,000 microsleeps a day, each lasting about 4 seconds"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_antarcticus/bird_1.webp",
+      "author": "Christopher Michel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_chinstrap_penguin_(Pygoscelis_antarcticus)_on_Deception_Island_in_Antarctica.jpg",
+      "width": 753,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_antarcticus/bird_2.webp",
+      "author": "Gilad Rom from Israel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chinstrap_Penguin.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_antarcticus/bird_3.webp",
+      "author": "Stefan Brending ( 2eight )",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Pygoscelis_antarctica_-_Zuegelpinguin_-_by_2eight_-_9SC4074.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/pygoscelis_antarcticus/juvenile_1.webp",
+      "author": "Brocken Inaglory",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pygoscelis_antarctica_feeding_a_chick.jpg",
+      "width": 900,
+      "height": 800
+    }
+  ]
+}

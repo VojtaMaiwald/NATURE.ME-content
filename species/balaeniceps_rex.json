@@ -1,0 +1,92 @@
+{
+  "id": "balaeniceps_rex",
+  "category": "bird",
+  "scientificName": "Balaeniceps rex",
+  "family": "Balaenicipitidae",
+  "wikidata": "Q18700",
+  "group": "wader",
+  "difficulty": 2,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Člunozobec africký",
+    "en": "Shoebill"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Modrošedý, s obrovským baňatým zobákem tvaru dřeváku, narůžovělým a šedě skvrnitým",
+      "size": "Výška 110–140 cm, rozpětí 230–260 cm; krk kratší a silnější než u volavek",
+      "voice": "Většinou mlčí; u hnízda hlasitě klape zobákem a někdy bučí jako kráva",
+      "habitat": "Rozsáhlé papyrusové bažiny východní a střední Afriky; dlouho stojí nehybně jako socha a číhá na ryby",
+      "lookalike": "Volavky a čápi mají štíhlý špičatý zobák; člunozobce hned prozradí jeho obří zobák"
+    },
+    "en": {
+      "plumage": "Blue-grey, with a huge bulbous clog-shaped bill, pinkish with grey blotches",
+      "size": "110–140 cm tall, wingspan 230–260 cm; neck shorter and thicker than a heron's",
+      "voice": "Mostly silent; claps its bill loudly at the nest and sometimes moos like a cow",
+      "habitat": "Large papyrus swamps of East and Central Africa; stands statue-still for long periods, waiting for fish",
+      "lookalike": "Herons and storks have slim pointed bills; the shoebill's giant bill gives it away at once"
+    }
+  },
+  "fact": {
+    "cs": "Mláďata žadoní o potravu zvukem, který nápadně připomíná lidské škytání.",
+    "en": "When begging for food, the chicks call with a sound uncannily like human hiccups."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/balaeniceps_rex/bird_1.webp",
+      "author": "Olaf Oliviero Riemer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_-_Weltvogelpark_Walsrode_09-2010.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/balaeniceps_rex/bird_2.webp",
+      "author": "Just chaos",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/balaeniceps_rex/bird_3.webp",
+      "author": "Eric Inafuku",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_-East_Africa-8.jpg",
+      "width": 900,
+      "height": 735
+    },
+    {
+      "kind": "flight",
+      "asset": "images/balaeniceps_rex/flight_1.webp",
+      "author": "Johannes Bahrdt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schoebill-Lake-Albert.jpg",
+      "width": 900,
+      "height": 730
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/balaeniceps_rex/juvenile_1.webp",
+      "author": "Ludu57",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schuhschnabel_mit_Jungvogel.jpg",
+      "width": 600,
+      "height": 900
+    }
+  ]
+}

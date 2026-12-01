@@ -1,0 +1,92 @@
+{
+  "id": "cyanocitta_cristata",
+  "category": "bird",
+  "scientificName": "Cyanocitta cristata",
+  "family": "Corvidae",
+  "wikidata": "Q199758",
+  "group": "songbird",
+  "difficulty": 2,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Sojka chocholatá",
+    "en": "Blue jay"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Modrý hřbet a chocholka, bělavá spodina, černý obojek, černobílé pruhování na křídlech a ocase",
+      "size": "Délka 22–30 cm, zhruba velikost sojky obecné",
+      "voice": "Hlasité křiklavé „džej džej“ a různé zvonivé a cvakavé hlasy",
+      "habitat": "Listnaté a smíšené lesy s duby a buky, parky a zahrady; schovává si žaludy",
+      "lookalike": "Sojka Stellerova: tmavší, s černou hlavou i chocholkou a bez bílé na spodině"
+    },
+    "en": {
+      "plumage": "Blue back and crest, whitish underparts, black necklace, black-and-white barring on wings and tail",
+      "size": "22–30 cm long, about the size of a Eurasian jay",
+      "voice": "Loud, harsh “jay jay” plus various bell-like and clicking calls",
+      "habitat": "Deciduous and mixed woods with oaks and beeches, parks and gardens; caches acorns",
+      "lookalike": "Steller's jay is darker, with a black head and crest and no white below"
+    }
+  },
+  "fact": {
+    "cs": "Její modrá barva není pigment, ale vzniká lomem světla ve stavbě peří. Když se pero rozdrtí, modrá zmizí.",
+    "en": "Its blue is not a pigment but comes from light interference in the structure of the feathers. If a blue feather is crushed, the blue disappears."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/cyanocitta_cristata/bird_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_jay_in_PP_(30960).jpg",
+      "width": 660,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanocitta_cristata/bird_2.webp",
+      "author": "Mdf",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyanocitta-cristata-004.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanocitta_cristata/bird_3.webp",
+      "author": "Greg Goebel from Loveland CO, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ybjay_1b_(7672639428).jpg",
+      "width": 900,
+      "height": 621
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cyanocitta_cristata/flight_1.webp",
+      "author": "Barbara Schelkle",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Jay_in_flight.jpg",
+      "width": 900,
+      "height": 564
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/cyanocitta_cristata/juvenile_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_jay_fledgling_(53541).jpg",
+      "width": 900,
+      "height": 712
+    }
+  ]
+}

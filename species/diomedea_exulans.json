@@ -1,0 +1,92 @@
+{
+  "id": "diomedea_exulans",
+  "category": "bird",
+  "scientificName": "Diomedea exulans",
+  "family": "Diomedeidae",
+  "wikidata": "Q208682",
+  "group": "seabird",
+  "difficulty": 2,
+  "regions": [
+    "antarctica"
+  ],
+  "names": {
+    "cs": "Albatros stěhovavý",
+    "en": "Wandering albatross"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Dospělý bílý, křídla bílá s černými špičkami a zadním okrajem; růžový zobák; mladí čokoládově hnědí",
+      "size": "Délka 107–135 cm, rozpětí kolem 3 m, až 3,7 m; nejdelší křídla ze všech ptáků",
+      "voice": "Na moři mlčí; při tokání na hnízdišti klape zobákem a hýká",
+      "habitat": "Otevřený Jižní oceán; hodiny plachtí nad vlnami bez mávnutí křídel, hnízdí na subantarktických ostrovech",
+      "lookalike": "Albatros královský: velmi podobný, má ale černou linku podél ostří zobáku"
+    },
+    "en": {
+      "plumage": "Adult white, wings white with black tips and trailing edge; pink bill; young birds chocolate brown",
+      "size": "107–135 cm long, wingspan about 3 m and up to 3.7 m; the longest wings of any bird",
+      "voice": "Silent at sea; at the nest it claps its bill and brays during courtship",
+      "habitat": "Open Southern Ocean; glides for hours over the waves without flapping, breeds on subantarctic islands",
+      "lookalike": "Southern royal albatross is very similar but has a black line along the cutting edge of the bill"
+    }
+  },
+  "fact": {
+    "cs": "Někteří albatrosi obletí Jižní oceán kolem Antarktidy třikrát za jediný rok a urazí přes 120 000 km",
+    "en": "Some birds circle the Southern Ocean three times in a single year, covering more than 120,000 km"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/diomedea_exulans/bird_1.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_3_-_SE_Tasmania.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/diomedea_exulans/bird_2.webp",
+      "author": "Ed Dunens",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wandering_Albatross_(26003097815).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/diomedea_exulans/bird_3.webp",
+      "author": "Benoit Gineste",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albatros_hurleur_portrait.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/diomedea_exulans/flight_1.webp",
+      "author": "JJ Harrison",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy_Albatross_0A2A8292.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/diomedea_exulans/juvenile_1.webp",
+      "author": "David Stanley from Nanaimo, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wandering_Albatross_Chick_(15878860999).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "spheniscus_demersus",
+  "category": "bird",
+  "scientificName": "Spheniscus demersus",
+  "family": "Spheniscidae",
+  "wikidata": "Q244813",
+  "group": "seabird",
+  "difficulty": 2,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Tučňák brýlový",
+    "en": "African penguin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černý hřbet, bílé břicho s černými tečkami a jedním černým pruhem přes hruď, růžová kůže nad okem",
+      "size": "Výška 60–70 cm, hmotnost 2,2–3,5 kg; středně velký tučňák",
+      "voice": "Hlasité hýkání podobné oslímu, ozývá se hlavně v koloniích",
+      "habitat": "Pobřeží a ostrovy jižní Afriky; hnízdí v koloniích, některé i na plážích u Kapského Města",
+      "lookalike": "Tučňák magellanský: na hrudi má dva černé pruhy místo jednoho"
+    },
+    "en": {
+      "plumage": "Black back, white belly with black spots and a single black breast band, pink skin above the eye",
+      "size": "60–70 cm tall, weighing 2.2–3.5 kg; a medium-sized penguin",
+      "voice": "Loud, donkey-like braying, mostly heard at colonies",
+      "habitat": "Coasts and islands of southern Africa; nests in colonies, some on beaches near Cape Town",
+      "lookalike": "Magellanic penguin has two black breast bands instead of one"
+    }
+  },
+  "fact": {
+    "cs": "Růžová kůže nad očima mu pomáhá chladit krev. Když je horko, přitéká do ní víc krve a zrůžoví ještě víc.",
+    "en": "The pink patches above its eyes help cool its blood. As the temperature rises, more blood flows through them and they turn pinker."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_demersus/bird_1.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping%C3%BCino_de_El_Cabo_(Spheniscus_demersus),_Playa_de_Boulders,_Simon%27s_Town,_Sud%C3%A1frica,_2018-07-23,_DD_11.jpg",
+      "width": 657,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_demersus/bird_2.webp",
+      "author": "lumoplank",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boulders_Beach_-_BouldersBeach4296.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_demersus/bird_3.webp",
+      "author": "Josep M. Gracia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BB_-_African_penguins_among_coastal_vegetation_at_Stony_Point,_Betty%27s_Bay,_2017.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/spheniscus_demersus/juvenile_1.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping%C3%BCinos_de_El_Cabo_(Spheniscus_demersus),_Playa_de_Boulders,_Simon%27s_Town,_Sud%C3%A1frica,_2018-07-23,_DD_17.jpg",
+      "width": 900,
+      "height": 814
+    }
+  ]
+}

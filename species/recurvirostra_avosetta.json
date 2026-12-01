@@ -1,0 +1,94 @@
+{
+  "id": "recurvirostra_avosetta",
+  "category": "bird",
+  "scientificName": "Recurvirostra avosetta",
+  "family": "Recurvirostridae",
+  "wikidata": "Q26147",
+  "group": "wader",
+  "difficulty": 3,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Tenkozobec opačný",
+    "en": "Pied avocet"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Bílý s černým temenem a černými pruhy na hřbetě a křídlech, tenký nahoru zahnutý zobák",
+      "size": "Délka asi 40 cm, rozpětí asi 70 cm; dlouhé modrošedé nohy",
+      "voice": "Zvučné flétnové „klyit klyit“, u hnízda velmi hlasité",
+      "habitat": "Mělké slané laguny, pobřežní bahniska a slaniska; máchá zobákem ze strany na stranu",
+      "lookalike": "Ústřičník velký: také černobílý, ale má rovný oranžový zobák a růžové nohy"
+    },
+    "en": {
+      "plumage": "White with a black cap and black bands on the back and wings; thin, upcurved bill",
+      "size": "About 40 cm long with a 70 cm wingspan; long blue-grey legs",
+      "voice": "Clear, fluty “kloo-it”, very loud near the nest",
+      "habitat": "Shallow brackish lagoons, coastal mudflats and salt marshes; sweeps its bill side to side",
+      "lookalike": "Eurasian oystercatcher is also pied but has a straight orange bill and pink legs"
+    }
+  },
+  "fact": {
+    "cs": "Do Británie se vrátil hnízdit v roce 1947 po zmizení v polovině 19. století. Díky tomuto návratu se stal logem britské ochranářské organizace RSPB.",
+    "en": "It returned to breed in Britain in 1947, at Minsmere in Suffolk, after vanishing in the mid-19th century; that success made it the logo of the RSPB."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/recurvirostra_avosetta/bird_1.webp",
+      "author": "El Golli Mohamed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avocette_%C3%A9l%C3%A9gante_Thyna019.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/recurvirostra_avosetta/bird_2.webp",
+      "author": "Airwolfhound from Hertfordshire, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avocet_-_RSPB_Minsmere_(34224198102).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/recurvirostra_avosetta/bird_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pied_avocet_(Recurvirostra_avosetta)_France.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/recurvirostra_avosetta/flight_1.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(5685467892).jpg",
+      "width": 900,
+      "height": 637
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/recurvirostra_avosetta/juvenile_1.webp",
+      "author": "Andreas Trepte",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pied_Avocet_chick.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

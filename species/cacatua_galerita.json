@@ -1,0 +1,82 @@
+{
+  "id": "cacatua_galerita",
+  "category": "bird",
+  "scientificName": "Cacatua galerita",
+  "family": "Cacatuidae",
+  "wikidata": "Q207107",
+  "group": "parrot",
+  "difficulty": 2,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Kakadu žlutočečelatý",
+    "en": "Sulphur-crested cockatoo"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celý bílý, se vztyčitelnou sírově žlutou chocholkou a černým zobákem",
+      "size": "Délka 44–55 cm, větší než holub; australští ptáci větší než novoguinejští",
+      "voice": "Velmi hlasitý, drsný skřek, slyšitelný daleko lesem",
+      "habitat": "Lesy, parky i města Austrálie a Nové Guineje; v hejnech, často se krmí na zemi",
+      "lookalike": "Kakadu naholící: menší, bez žluté chocholky, se světlým zobákem"
+    },
+    "en": {
+      "plumage": "All white, with an erectile sulphur-yellow crest and black bill",
+      "size": "44–55 cm long, bigger than a pigeon; Australian birds larger than New Guinea ones",
+      "voice": "A very loud, raucous screech that carries far through the forest",
+      "habitat": "Woodland, parks and cities of Australia and New Guinea; in flocks, often feeding on the ground",
+      "lookalike": "Little corella is smaller, with no yellow crest and a pale bill"
+    }
+  },
+  "fact": {
+    "cs": "V Sydney se tito kakaduové naučili otevírat popelnice a hledat v nich potravu",
+    "en": "In Sydney these cockatoos have learned to open garbage bins to get at the food inside"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/cacatua_galerita/bird_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_-_Vogelburg_Weilrod_03.jpg",
+      "width": 900,
+      "height": 882
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cacatua_galerita/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sulphur-crested_cockatoo_(Cacatua_galerita_galerita)_Sydney.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cacatua_galerita/bird_3.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_-_Vogelburg_Weilrod_01.jpg",
+      "width": 900,
+      "height": 810
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cacatua_galerita/flight_1.webp",
+      "author": "Sascha Wenninger",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_-Hanging_Rock,_Victoria,_Australia_-flying-8b.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

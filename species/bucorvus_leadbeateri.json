@@ -1,0 +1,92 @@
+{
+  "id": "bucorvus_leadbeateri",
+  "category": "bird",
+  "scientificName": "Bucorvus leadbeateri",
+  "family": "Bucorvidae",
+  "wikidata": "Q685074",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Zoborožec kaferský",
+    "en": "Southern ground hornbill"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celý černý s jasně červenou lysou tváří a hrdelním lalokem (samice s modrofialovou skvrnou); v letu bílé letky",
+      "size": "Délka 90–129 cm, váží 2,2–6,2 kg; největší zoborožec světa",
+      "voice": "Skupina se ozývá hlubokým duněním ve sboru, slyšitelným až na 3 km",
+      "habitat": "Savany a řídké lesy od Keni po Jižní Afriku; skupiny po 5–10 ptácích chodí po zemi a loví",
+      "lookalike": "Krocan divoký: také chodí po zemi a má červenou lysinu, ale je hnědý a má krátký zobák"
+    },
+    "en": {
+      "plumage": "All black with a vivid red bare face and throat wattle (violet-blue patch on the female); white wingtips in flight",
+      "size": "90–129 cm long, weighing 2.2–6.2 kg; the largest hornbill in the world",
+      "voice": "Groups give deep booming choruses that carry up to 3 km",
+      "habitat": "Savanna and woodland from Kenya to South Africa; groups of 5–10 walk the ground hunting",
+      "lookalike": "Wild turkey also walks the ground and has red bare skin, but it is brown with a short bill"
+    }
+  },
+  "fact": {
+    "cs": "Hnízdící páru vždy pomáhají nejméně dva další ptáci. Mláďata zůstávají závislá na dospělých jeden až dva roky, déle než u kteréhokoli jiného ptáka.",
+    "en": "Each breeding pair is always helped by at least two other birds, and the young depend on the group for one to two years, longer than any other bird."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/bucorvus_leadbeateri/bird_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Ground_Hornbill_(Bucorvus_leadbeateri)_male,_Kruger_NP_(51889201069).jpg",
+      "width": 900,
+      "height": 748
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bucorvus_leadbeateri/bird_2.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Day_71_Southern_Ground-Hornbill_(Bucorvus_leadbeateri)_female_crossing_the_road_..._(53363836715).jpg",
+      "width": 900,
+      "height": 754
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bucorvus_leadbeateri/bird_3.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Ground_Hornbill_(Bucorvus_leadbeateri)_male_(33459204695).jpg",
+      "width": 900,
+      "height": 878
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bucorvus_leadbeateri/flight_1.webp",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ground_Hornbill,_Chobe_National_Park,_Botswana_(36427414050).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/bucorvus_leadbeateri/juvenile_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Ground_Hornbill_(Bucorvus_leadbeateri)_juvenile,_Kruger_NP_(52338583635).jpg",
+      "width": 900,
+      "height": 622
+    }
+  ]
+}

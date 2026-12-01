@@ -1,0 +1,82 @@
+{
+  "id": "eudyptula_minor",
+  "category": "bird",
+  "scientificName": "Eudyptula minor",
+  "family": "Spheniscidae",
+  "wikidata": "Q203628",
+  "group": "seabird",
+  "difficulty": 2,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Tučňák nejmenší",
+    "en": "Little penguin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hřbet a ploutve břidlicově modré, spodina bílá; tmavý zobák a růžové nohy",
+      "size": "Výška 30–33 cm, váha kolem 1,5 kg; nejmenší tučňák na světě",
+      "voice": "V koloniích v noci hlasité hýkání a ječení",
+      "habitat": "Pobřeží jižní Austrálie a Nového Zélandu; ve dne loví na moři, za soumraku se vrací do nor na břehu",
+      "lookalike": "Tučňák galapážský: větší, černobílý, s bílým proužkem na hlavě a pruhy na hrudi"
+    },
+    "en": {
+      "plumage": "Slate-blue back and flippers, white underparts; dark bill and pink feet",
+      "size": "30–33 cm tall and about 1.5 kg; the smallest penguin in the world",
+      "voice": "Loud braying and screeching at colonies at night",
+      "habitat": "Coasts of southern Australia and New Zealand; fishes at sea by day, returns to burrows at dusk",
+      "lookalike": "Galápagos penguin is larger and black and white, with a white head stripe and breast bands"
+    }
+  },
+  "fact": {
+    "cs": "Na ostrově Phillip Island v Austrálii se tučňáci každý večer vracejí z moře v „průvodu“ přes pláž. Turisté se na něj chodí dívat už od 20. let 20. století",
+    "en": "On Phillip Island in Australia the penguins come ashore every evening in a “parade” across the beach, a tourist attraction since the 1920s"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/eudyptula_minor/bird_1.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eudyptula_minor_Bruny_1.jpg",
+      "width": 811,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudyptula_minor/bird_2.webp",
+      "author": "Tanya Dropbear",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Blue_Penguin_(Eudyptula_minor)_-Adelaide_Zoo.jpg",
+      "width": 882,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudyptula_minor/bird_3.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Blue_Penguins_queuing_to_climb_up_the_rocks_(Stewart_Island).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/eudyptula_minor/juvenile_1.webp",
+      "author": "Magnus Kjaergaard",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eudyptula_minor_molting.JPG",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

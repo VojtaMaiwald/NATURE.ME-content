@@ -1,0 +1,93 @@
+{
+  "id": "cygnus_olor",
+  "category": "bird",
+  "scientificName": "Cygnus olor",
+  "family": "Anatidae",
+  "wikidata": "Q25402",
+  "group": "waterbird",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Labuť velká",
+    "en": "Mute swan"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celá bílá, oranžový zobák s černým hrbolem u kořene; mláďata šedohnědá",
+      "size": "Délka 140–160 cm, rozpětí 200–240 cm; jeden z našich největších ptáků",
+      "voice": "Málo hlasitá, při vyrušení syčí; křídla v letu hlasitě svištějí",
+      "habitat": "Rybníky, řeky a jezera i ve městech; plave s krkem prohnutým do písmene S",
+      "lookalike": "Labuť zpěvná: má žlutočerný zobák bez hrbolu a krk drží rovně"
+    },
+    "en": {
+      "plumage": "All white, with an orange bill and a black knob at its base; young are grey-brown",
+      "size": "140–160 cm long with a 200–240 cm wingspan; one of our largest birds",
+      "voice": "Fairly quiet and hisses when disturbed; the wings throb loudly in flight",
+      "habitat": "Ponds, rivers and lakes, also in towns; swims with its neck curved in an S",
+      "lookalike": "Whooper swan has a yellow and black bill with no knob and holds its neck straight"
+    }
+  },
+  "fact": {
+    "cs": "Labuť umí „surfovat“: v hrozivém postoji se zdviženými křídly se nechá nést větrem po hladině i několik set metrů.",
+    "en": "Mute swans can windsurf: raising their wings in the threat posture, they let the wind carry them across the water for several hundred metres."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_olor/bird_1.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20251016_mute_swan_ford_lake_PD204878.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_olor/bird_2.webp",
+      "author": "NorbertNagel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cygnus_olor_-_March_1st_2026_-_08.jpg",
+      "width": 900,
+      "height": 618
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_olor/bird_3.webp",
+      "author": "Gzen92",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cygne_tubercul%C3%A9_(Cygnus_olor)_-_t%C3%AAte_(7).jpg",
+      "width": 900,
+      "height": 821
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cygnus_olor/flight_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:092_Wild_Mute_swan_in_flight_at_Lake_Geneva_during_golden_hour_of_sunset_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/cygnus_olor/juvenile_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mute_swan_cygnet_pontoon_in_Prospect_Park_(80364).jpg",
+      "width": 900,
+      "height": 589
+    }
+  ]
+}

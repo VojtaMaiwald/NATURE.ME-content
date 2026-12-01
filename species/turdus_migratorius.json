@@ -1,0 +1,92 @@
+{
+  "id": "turdus_migratorius",
+  "category": "bird",
+  "scientificName": "Turdus migratorius",
+  "family": "Turdidae",
+  "wikidata": "Q460967",
+  "group": "songbird",
+  "difficulty": 2,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Drozd stěhovavý",
+    "en": "American robin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tmavě šedý hřbet, černá hlava s bílými půlkruhy u oka, oranžově cihlová hruď, žlutý zobák",
+      "size": "Délka 23–28 cm, rozpětí 31–41 cm; velikost kosa",
+      "voice": "Melodický zpěv z krátkých flétnových frází, ozývá se už před svítáním",
+      "habitat": "Lesy, parky a zahrady; běhá po trávníku, zastaví se a sbírá žížaly",
+      "lookalike": "Červenka obecná: mnohem menší (14 cm), oranžovou má i tvář a čelo"
+    },
+    "en": {
+      "plumage": "Dark grey back, black head with white eye crescents, orange-red breast, yellow bill",
+      "size": "23–28 cm long, the size of a common blackbird",
+      "voice": "Musical song of short, carolling phrases, “cheerily cheer-up”, often before dawn",
+      "habitat": "Woods, parks and gardens; runs across lawns, stops and picks up earthworms",
+      "lookalike": "European robin is much smaller (14 cm), with orange on the face and forehead too"
+    }
+  },
+  "fact": {
+    "cs": "Pojmenovali ho podle evropské červenky kvůli oranžové hrudi, ačkoli jde o drozda a s červenkou není blízce příbuzný.",
+    "en": "It was named after the European robin for its orange breast, although it is a thrush and not closely related to the robin."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/turdus_migratorius/bird_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_robin_(71307).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/turdus_migratorius/bird_2.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_robin_with_nesting_material_(83084).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/turdus_migratorius/bird_3.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Robin_(Female)_(8234762055).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/turdus_migratorius/flight_1.webp",
+      "author": "Mykola Swarnyk",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turdus_migratorius_in_flight_Toronto.jpg",
+      "width": 900,
+      "height": 797
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/turdus_migratorius/juvenile_1.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240627_juvenile_american_robin_south_meadows_PD202566.jpg",
+      "width": 900,
+      "height": 900
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "pygoscelis_adeliae",
+  "category": "bird",
+  "scientificName": "Pygoscelis adeliae",
+  "family": "Spheniscidae",
+  "wikidata": "Q187958",
+  "group": "seabird",
+  "difficulty": 2,
+  "regions": [
+    "antarctica"
+  ],
+  "names": {
+    "cs": "Tučňák kroužkový",
+    "en": "Adélie penguin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celá hlava a hřbet černé, břicho bílé; výrazný bílý kroužek kolem oka a krátký zobák",
+      "size": "Délka 70–73 cm, váha 3,8–8,2 kg; středně velký tučňák",
+      "voice": "V koloniích hlučné chraplavé troubení a skřehotání",
+      "habitat": "Pobřeží celé Antarktidy; hnízdí na holých skalách a hnízdo staví z kamínků",
+      "lookalike": "Tučňák uzdičkový: má bílou tvář s tenkou černou linkou pod bradou"
+    },
+    "en": {
+      "plumage": "Entirely black head and back, white belly; a bold white ring around the eye and a short bill",
+      "size": "70–73 cm long, 3.8–8.2 kg; a medium-sized penguin",
+      "voice": "Noisy, hoarse trumpeting and croaking at colonies",
+      "habitat": "The whole Antarctic coast; nests on bare rock and builds its nest of pebbles",
+      "lookalike": "Chinstrap penguin has a white face with a thin black line under the chin"
+    }
+  },
+  "fact": {
+    "cs": "Jmenuje se podle Adéliny země v Antarktidě. Tu pojmenoval francouzský objevitel Jules Dumont d'Urville po své manželce Adèle",
+    "en": "It is named after Adélie Land in Antarctica, which French explorer Jules Dumont d'Urville named after his wife, Adèle"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_adeliae/bird_1.webp",
+      "author": "Nanosmile = Reinhard Jahn, Mannheim",
+      "license": "CC BY-SA 2.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adeliepinguin-01.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_adeliae/bird_2.webp",
+      "author": "TESSIER Ewan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adlies_6.jpg",
+      "width": 505,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_adeliae/bird_3.webp",
+      "author": "Jason Auch",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penguin_flying.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/pygoscelis_adeliae/juvenile_1.webp",
+      "author": "Murray Foubister",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afternoon_landing_(-5)_on_Gourdin_Island_just_of_the_N_tip_of_the_Antarctic_Peninsula_-_more_Aselie_Penguins_(Pygoscelis_adeliae)_nesting_with_young_-_(25906042651).jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

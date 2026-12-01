@@ -1,0 +1,82 @@
+{
+  "id": "pygoscelis_papua",
+  "category": "bird",
+  "scientificName": "Pygoscelis papua",
+  "family": "Spheniscidae",
+  "wikidata": "Q213021",
+  "group": "seabird",
+  "difficulty": 3,
+  "regions": [
+    "antarctica"
+  ],
+  "names": {
+    "cs": "Tučňák oslí",
+    "en": "Gentoo penguin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černá hlava s širokým bílým pruhem přes temeno od oka k oku; jasně oranžovočervený zobák, růžové nohy",
+      "size": "Délka 70–90 cm; po tučňákovi císařském a patagonském třetí největší tučňák",
+      "voice": "Hlasité troubení se zakloněnou hlavou",
+      "habitat": "Subantarktické ostrovy a Antarktický poloostrov; hnízdí mezi trsy trávy na hromádkách kamínků",
+      "lookalike": "Tučňák kroužkový: celá hlava černá s bílým kroužkem kolem oka a tmavý zobák"
+    },
+    "en": {
+      "plumage": "Black head with a broad white band across the crown from eye to eye; bright orange-red bill, pinkish feet",
+      "size": "70–90 cm long; the third-largest penguin after the emperor and king",
+      "voice": "A loud trumpeting call given with the head thrown back",
+      "habitat": "Subantarctic islands and the Antarctic Peninsula; nests among tussock grass on piles of pebbles",
+      "lookalike": "Adélie penguin has an all-black head with a white eye-ring and a dark bill"
+    }
+  },
+  "fact": {
+    "cs": "Je to nejrychlejší plavec mezi tučňáky: pod vodou dosáhne rychlosti až 36 km/h",
+    "en": "It is the fastest underwater swimmer of all penguins, reaching speeds of up to 36 km/h"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_papua/bird_1.webp",
+      "author": "Liam Quinn",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gentoo_Penguin_at_Cooper_Bay,_South_Georgia.jpg",
+      "width": 642,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_papua/bird_2.webp",
+      "author": "Godot13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brown_Bluff-2016-Tabarin_Peninsula%E2%80%93Gentoo_penguin_(Pygoscelis_papua)_02.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_papua/bird_3.webp",
+      "author": "Gilad Rom from Israel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porpoising_Gentoos.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/pygoscelis_papua/juvenile_1.webp",
+      "author": "Jens Bludau",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gentoo_penguin_juvenile_Petermann_Island.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

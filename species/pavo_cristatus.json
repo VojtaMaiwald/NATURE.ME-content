@@ -1,0 +1,102 @@
+{
+  "id": "pavo_cristatus",
+  "category": "bird",
+  "scientificName": "Pavo cristatus",
+  "family": "Phasianidae",
+  "wikidata": "Q61865",
+  "group": "other",
+  "difficulty": 1,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Páv korunkatý",
+    "en": "Indian peafowl"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec kovově modrý s vějířovitou chocholkou a dlouhou vlečkou s očky; samice hnědá s bílou tváří a zeleným krkem",
+      "size": "Samec bez vlečky 100–120 cm, s vlečkou až 230 cm, váží 4–5 kg; samice je menší",
+      "voice": "Velmi hlasité mňoukavé „pi-áo“, nejčastěji před obdobím dešťů a za soumraku",
+      "habitat": "Řídké lesy a pole Indie, často u vesnic; shání potravu na zemi, nocuje vysoko na stromech",
+      "lookalike": "Páv zelený: má zelený šupinatý krk a hruď a úzkou vztyčenou chocholku"
+    },
+    "en": {
+      "plumage": "Male metallic blue with a fan-shaped crest and a long eyespotted train; female brown with a white face and green neck",
+      "size": "Male 100–120 cm without the train, up to 230 cm with it, weighing 4–5 kg; the female is smaller",
+      "voice": "Very loud, cat-like “may-awe”, most often before the monsoon and at dusk",
+      "habitat": "Open forest and farmland in India, often near villages; feeds on the ground, roosts high in trees",
+      "lookalike": "Green peafowl has a scaly green neck and breast and a narrow upright crest"
+    }
+  },
+  "fact": {
+    "cs": "Barvu per páví vlečky nevytvářejí barviva, ale jemná mikrostruktura per, na které se láme a odráží světlo.",
+    "en": "The colours of the train feathers come not from pigments but from the micro-structure of the feathers and how it plays with light."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/pavo_cristatus/bird_1.webp",
+      "author": "Praveenp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Peacock_in_Tholpetty_Wildlife_Sanctuary_01.JPG",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_cristatus/bird_2.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pavo_cristatus_-_Maroparque_03.jpg",
+      "width": 573,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_cristatus/bird_3.webp",
+      "author": "Davidvraju",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_peafowl_(2016)_4311.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/pavo_cristatus/female_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_peafowl_(Pavo_cristatus)_female_with_chick.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pavo_cristatus/flight_1.webp",
+      "author": "Prasan Shrestha",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peafowl_flying.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/pavo_cristatus/juvenile_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peachick_(42803).jpg",
+      "width": 900,
+      "height": 666
+    }
+  ]
+}

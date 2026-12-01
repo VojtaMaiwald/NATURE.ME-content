@@ -1,0 +1,83 @@
+{
+  "id": "ramphastos_sulfuratus",
+  "category": "bird",
+  "scientificName": "Ramphastos sulfuratus",
+  "family": "Ramphastidae",
+  "wikidata": "Q47501",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "north_america",
+    "south_america"
+  ],
+  "names": {
+    "cs": "Tukan krátkozobý",
+    "en": "Keel-billed toucan"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černý, s jasně žlutým hrdlem a hrudí a červenými podocasními krovkami; obrovský duhový zobák",
+      "size": "Délka 42–55 cm i se zobákem, který měří 12–15 cm, asi třetinu délky ptáka",
+      "voice": "Skřehotavé, žabám podobné „grr“, „trrii“ a „rrrk“",
+      "habitat": "Koruny nížinných deštných lesů; poletuje krátce v malých hejnech po 6–12 ptácích",
+      "lookalike": "Tukan obrovský: větší, má bílé hrdlo a oranžový zobák s černou skvrnou na špičce"
+    },
+    "en": {
+      "plumage": "Black with a bright yellow throat and breast and red undertail; huge rainbow-coloured bill",
+      "size": "42–55 cm long including the bill, which is 12–15 cm, about a third of the bird's length",
+      "voice": "Frog-like croaking “grr”, “trrii” and “rrrk”",
+      "habitat": "Canopy of lowland rainforest; makes short flights in small flocks of six to twelve",
+      "lookalike": "Toco toucan is larger, with a white throat and an orange bill with a black tip"
+    }
+  },
+  "fact": {
+    "cs": "Obří zobák jen vypadá těžce: je to lehká, houbovitá dutá kost potažená keratinem. Tukan krátkozobý je národním ptákem Belize",
+    "en": "The huge bill only looks heavy: it is a light, spongy, hollow bone covered in keratin. It is the national bird of Belize"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/ramphastos_sulfuratus/bird_1.webp",
+      "author": "Ttschleuder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keel_billed_toucan_costa_rica_(cropped).jpg",
+      "width": 900,
+      "height": 749
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ramphastos_sulfuratus/bird_2.webp",
+      "author": "Bernard Gagnon",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keel-billed_toucan_in_Costa_Rica_03.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ramphastos_sulfuratus/bird_3.webp",
+      "author": "Sripr.80",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toucan_Bird.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ramphastos_sulfuratus/flight_1.webp",
+      "author": "john norton from Salt Lake City, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramphastos_sulfuratus_-Belize_-flying-8.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

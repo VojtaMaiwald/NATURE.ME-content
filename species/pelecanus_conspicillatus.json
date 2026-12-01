@@ -1,0 +1,90 @@
+{
+  "id": "pelecanus_conspicillatus",
+  "category": "bird",
+  "scientificName": "Pelecanus conspicillatus",
+  "family": "Pelecanidae",
+  "wikidata": "Q26063",
+  "group": "seabird",
+  "difficulty": 3,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Pelikán australský",
+    "en": "Australian pelican"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Bílý s černými křídly, na nich bílé pole; obrovský růžový zobák a světlý kroužek kolem oka",
+      "size": "Délka 152–188 cm, rozpětí 2,3–2,6 m",
+      "habitat": "Jezera, řeky a pobřeží celé Austrálie; ve skupinách nahání ryby na mělčinu, po deštích táhne do vnitrozemí",
+      "lookalike": "Pelikán hnědý (Amerika): menší, šedohnědý, loví střemhlavými skoky do moře"
+    },
+    "en": {
+      "plumage": "White with black wings bearing a white panel; huge pink bill and a pale eye-ring",
+      "size": "152–188 cm long with a 2.3–2.6 m wingspan",
+      "habitat": "Lakes, rivers and coasts all over Australia; groups herd fish into shallows, moves inland after rain",
+      "lookalike": "Brown pelican (Americas) is smaller and grey-brown and plunge-dives for fish"
+    }
+  },
+  "fact": {
+    "cs": "Má nejdelší zobák ze všech žijících ptáků. Ten rekordní měřil 50 cm",
+    "en": "It has been recorded with the longest bill of any living bird. The record bill was 50 cm long"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_conspicillatus/bird_1.webp",
+      "author": "Toby Hudson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Pelican_Kioloa.jpg",
+      "width": 900,
+      "height": 688
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_conspicillatus/bird_2.webp",
+      "author": "Diego Delso",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Pelican-St_Helens-Tasmania02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_conspicillatus/bird_3.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Pelicans.jpg",
+      "width": 900,
+      "height": 630
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pelecanus_conspicillatus/flight_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_pelican_(Pelecanus_conspicillatus)_in_flight_Blanchetown.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/pelecanus_conspicillatus/juvenile_1.webp",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_Australian_pelican_(Pelecanus_conspicillatus)_on_Penguin_Island,_November_2025_03.jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

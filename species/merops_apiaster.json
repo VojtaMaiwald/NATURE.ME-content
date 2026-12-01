@@ -1,0 +1,94 @@
+{
+  "id": "merops_apiaster",
+  "category": "bird",
+  "scientificName": "Merops apiaster",
+  "family": "Meropidae",
+  "wikidata": "Q170718",
+  "group": "other",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Vlha pestrá",
+    "en": "European bee-eater"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Kaštanové temeno a hřbet, žluté hrdlo s černým lemem, tyrkysové břicho a zelenomodrá křídla",
+      "size": "Délka 27–29 cm včetně dvou prodloužených středních ocasních per",
+      "voice": "Měkké zvučné „prrüp prrüp“, ozývá se často z letících hejn",
+      "habitat": "Teplá otevřená krajina; hnízdí v koloniích v norách v písčitých stěnách",
+      "lookalike": "Mandelík hajní: také pestrý a modravý, ale bez žlutého hrdla a se silnějším zobákem"
+    },
+    "en": {
+      "plumage": "Chestnut crown and back, yellow throat edged black, turquoise underparts and green-blue wings",
+      "size": "27–29 cm long including the two elongated central tail feathers",
+      "voice": "Soft, liquid “prruup prruup”, often heard from flocks overhead",
+      "habitat": "Warm open country; nests in colonies, in tunnels dug into sandy banks",
+      "lookalike": "European roller is also bright and bluish, but has no yellow throat and a heavier bill"
+    }
+  },
+  "fact": {
+    "cs": "Než vlha sní včelu, opakovaně s ní udeří o tvrdou podložku a zbaví ji tak žihadla. Za den dokáže sníst kolem 250 včel.",
+    "en": "Before eating a bee, the bee-eater removes the sting by hitting the insect repeatedly on a hard surface. It can eat around 250 bees a day."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/merops_apiaster/bird_1.webp",
+      "author": "El Golli Mohamed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gu%C3%A9pier_d%27Europe_ichkeul_(Merops_apiaster)_European_Bee-eater.jpg",
+      "width": 900,
+      "height": 629
+    },
+    {
+      "kind": "bird",
+      "asset": "images/merops_apiaster/bird_2.webp",
+      "author": "El Golli Mohamed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gu%C3%A9pier_d%27Europe_ichkeul128.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/merops_apiaster/bird_3.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Day_35_European_Bee-Eater_(Merops_apiaster)_(53285011105).jpg",
+      "width": 900,
+      "height": 586
+    },
+    {
+      "kind": "flight",
+      "asset": "images/merops_apiaster/flight_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:019_European_bee-eater_in_flight_in_in_Pfyn-Finges_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/merops_apiaster/juvenile_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_Bee-eater_(Merops_apiaster)_juvenile_(33338324465).jpg",
+      "width": 900,
+      "height": 648
+    }
+  ]
+}

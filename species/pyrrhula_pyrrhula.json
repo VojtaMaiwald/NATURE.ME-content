@@ -1,0 +1,103 @@
+{
+  "id": "pyrrhula_pyrrhula",
+  "category": "bird",
+  "scientificName": "Pyrrhula pyrrhula",
+  "family": "Fringillidae",
+  "wikidata": "Q25382",
+  "group": "songbird",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Hýl obecný",
+    "en": "Eurasian bullfinch"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec s jasně růžovočervenou hrudí, oba s černou čepičkou, šedým hřbetem a bílým kostřecem",
+      "size": "O něco větší a zavalitější než vrabec, se silným krátkým černým zobákem",
+      "voice": "Tiché měkké pískání „pjů“, píseň je slabé švitoření slyšitelné jen zblízka",
+      "habitat": "Smíšené lesy, parky a zahrady; v zimě v párech na jasanech, jeřabinách a na krmítku",
+      "lookalike": "Pěnkava obecná: samec má růžovou hruď, ale modrošedou čepičku a hnědý hřbet"
+    },
+    "en": {
+      "plumage": "Male with a bright rose-red breast; both have a black cap, grey back and white rump",
+      "size": "A little bigger and much chunkier than a sparrow, with a short stout black bill",
+      "voice": "Soft, low whistled “peeu”; the song is a weak warble heard only at close range",
+      "habitat": "Mixed woods, parks and gardens; in winter in pairs on ash and rowan and at feeders",
+      "lookalike": "Common chaffinch male also has a pinkish breast, but a blue-grey cap and brown back"
+    }
+  },
+  "fact": {
+    "cs": "Ochočené hýly lze naučit opakovat konkrétní melodie, přestože jejich vlastní píseň je tichá a slyšet ji jde jen zblízka.",
+    "en": "Tamed bullfinches can be taught to repeat specific melodies, even though their own song is quiet and audible only at close range."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhula_pyrrhula/bird_1.webp",
+      "author": "Francis Franklin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhula_pyrrhula/bird_2.webp",
+      "author": "Andy Morffew",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bullfinch_in_Hampshire.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhula_pyrrhula/bird_3.webp",
+      "author": "caroline legg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Bullfinch_feeding_on_seeds_(49409874927).jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "female",
+      "asset": "images/pyrrhula_pyrrhula/female_1.webp",
+      "author": "Francis C. Franklin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyrrhula_pyrrhula_female_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pyrrhula_pyrrhula/flight_1.webp",
+      "author": "Holger Uwe Schmitt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:26_Gramm_Fluggewicht_erreicht_ein_Dompfaff._03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/pyrrhula_pyrrhula/juvenile_1.webp",
+      "author": "jo.filler1998",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_Bullfinch_at_the_Bird_Bath_-_Junger_Gimpel_am_Vogelbad_-_Flickr_-_jo.filler1998.jpg",
+      "width": 900,
+      "height": 672
+    }
+  ]
+}

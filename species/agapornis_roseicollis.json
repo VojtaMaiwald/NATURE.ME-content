@@ -1,0 +1,82 @@
+{
+  "id": "agapornis_roseicollis",
+  "category": "bird",
+  "scientificName": "Agapornis roseicollis",
+  "family": "Psittaculidae",
+  "wikidata": "Q632213",
+  "group": "parrot",
+  "difficulty": 2,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Papoušík růžohrdlý",
+    "en": "Rosy-faced lovebird"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Zelené tělo, růžová tvář a hrdlo, nejtmavší na čele, modrý kostřec a světlý zobák",
+      "size": "Délka 17–18 cm, o něco větší než vrabec, s krátkým ocasem",
+      "voice": "Pronikavé vysoké pištění, hejna jsou velmi hlučná",
+      "habitat": "Suchá otevřená krajina jihozápadní Afriky; nikdy daleko od vody, kde se slétá pít",
+      "lookalike": "Papoušík Fischerův: oranžová tvář, červený zobák a výrazný bílý kroužek kolem oka"
+    },
+    "en": {
+      "plumage": "Green body, pink face and throat, darkest on the forehead, blue rump and pale bill",
+      "size": "17–18 cm long, a little bigger than a sparrow, with a short tail",
+      "voice": "Shrill, high-pitched shrieks; flocks are very noisy",
+      "habitat": "Dry open country in south-west Africa; never far from water, where flocks gather to drink",
+      "lookalike": "Fischer's lovebird has an orange face, red bill and a bold white eye-ring"
+    }
+  },
+  "fact": {
+    "cs": "Jako první druh papouška prošel zrcadlovým testem: pozná se v zrcadle. Hnízdí i v obřích společných hnízdech snovačů.",
+    "en": "It was the first parrot species to pass the mirror test, recognising itself in a mirror. It also nests inside the huge communal nests of sociable weavers."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosy-faced_lovebird_(Agapornis_roseicollis_roseicollis).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_2.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:090_Rosy-faced_lovebirds_kissing_in_Otjozondjupa_Region_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosy-faced_lovebird_(Agapornis_roseicollis_roseicollis)_2.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/agapornis_roseicollis/flight_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:162_Rosy-faced_lovebird_in_flight_in_Damaraland_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

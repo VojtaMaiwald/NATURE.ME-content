@@ -1,0 +1,94 @@
+{
+  "id": "buteo_buteo",
+  "category": "bird",
+  "scientificName": "Buteo buteo",
+  "family": "Accipitridae",
+  "wikidata": "Q25385",
+  "group": "raptor",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Káně lesní",
+    "en": "Common buzzard"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Velmi proměnlivé opeření od tmavě hnědé po skoro bílou, často se světlým pruhem přes hruď",
+      "size": "Délka 40–58 cm, rozpětí 109–140 cm; široká zaoblená křídla a krátký ocas",
+      "voice": "Táhlé mňoukavé „hijé“, často při kroužení",
+      "habitat": "Okraje lesů a pole; krouží ve stoupavých proudech nebo číhá na sloupech u silnic",
+      "lookalike": "Včelojed lesní: má malou hlavu jako holub a delší ocas s tmavými pruhy"
+    },
+    "en": {
+      "plumage": "Very variable, from dark brown to almost white, often with a pale band across the breast",
+      "size": "40–58 cm long with a 109–140 cm wingspan; broad rounded wings and a short tail",
+      "voice": "Plaintive mewing “peeyow”, often given while soaring",
+      "habitat": "Woodland edges and farmland; soars in circles or waits on posts by roads",
+      "lookalike": "European honey buzzard has a small, pigeon-like head and a longer, banded tail"
+    }
+  },
+  "fact": {
+    "cs": "Káně lesní je zřejmě nejhojnějším denním dravcem Evropy; její světová populace se odhaduje na miliony ptáků.",
+    "en": "The common buzzard appears to be Europe's most common diurnal raptor, with a global population well into the millions."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/buteo_buteo/bird_1.webp",
+      "author": "caroline legg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Buzzard_by_caroline_legg_(cropped).jpg",
+      "width": 676,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_buteo/bird_2.webp",
+      "author": "Laurens R. Krol",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-05-08_Germany,_Berlin_DSC_1854_DxO_2.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_buteo/bird_3.webp",
+      "author": "Fischer.H",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A4usebussard_IMG_4922.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/buteo_buteo/flight_1.webp",
+      "author": "Jac. Janssen from Baarlo lb, NL",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150726_033_Kessel_Weerdbeemden_(20022894445).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/buteo_buteo/juvenile_1.webp",
+      "author": "Yerpo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buteo_buteo_juv_Log_(2).jpg",
+      "width": 900,
+      "height": 824
+    }
+  ]
+}

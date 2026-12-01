@@ -1,0 +1,82 @@
+{
+  "id": "torgos_tracheliotos",
+  "category": "bird",
+  "scientificName": "Torgos tracheliotos",
+  "family": "Accipitridae",
+  "wikidata": "Q838162",
+  "group": "raptor",
+  "difficulty": 3,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Sup královský",
+    "en": "Lappet-faced vulture"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černohnědý sup s bílými stehny a světlou spodinou, lysá červená až růžová hlava s kožními záhyby",
+      "size": "Délka 95–115 cm, rozpětí 2,5–2,9 m; mohutný zobák dlouhý až 10 cm",
+      "voice": "Většinou tichý, u potravy syčí a skřehotá",
+      "habitat": "Suché savany a polopouště; žije samotářsky, k mršině přilétá jednotlivě nebo v páru",
+      "lookalike": "Sup bělohlavý: světle hnědý, s bělavou opeřenou hlavou a bez kožních záhybů"
+    },
+    "en": {
+      "plumage": "Blackish-brown vulture with white thighs, pale underparts and a bare red to pink head with skin folds",
+      "size": "95–115 cm long, wingspan 2.5–2.9 m; massive bill up to 10 cm long",
+      "voice": "Mostly silent; hisses and croaks when feeding",
+      "habitat": "Dry savanna and semi-desert; solitary, arriving at a carcass alone or in a pair",
+      "lookalike": "Griffon vulture is pale brown, with a whitish feathered head and no skin folds"
+    }
+  },
+  "fact": {
+    "cs": "Je nejsilnějším z afrických supů a ostatní mu u potravy obvykle ustoupí. Těží z toho i oni, protože prorazí tuhou kůži, kterou slabší supi nezvládnou.",
+    "en": "It is the most powerful African vulture, and others usually give way to it at a carcass. They benefit too, as it can tear through tough hides they cannot."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/torgos_tracheliotos/bird_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lappet-faced_vulture_(Torgos_tracheliotus)_Namibia.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/torgos_tracheliotos/bird_2.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lappet-faced_Vulture_(Torgos_tracheliotos),_Kgalagadi,_South_Africa_(6526355327).jpg",
+      "width": 900,
+      "height": 540
+    },
+    {
+      "kind": "bird",
+      "asset": "images/torgos_tracheliotos/bird_3.webp",
+      "author": "Bingar1234",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gribb.jpg",
+      "width": 900,
+      "height": 883
+    },
+    {
+      "kind": "flight",
+      "asset": "images/torgos_tracheliotos/flight_1.webp",
+      "author": "Dwergenpaartje",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torgos_tracheliotus_MM_flight.jpg",
+      "width": 900,
+      "height": 727
+    }
+  ]
+}

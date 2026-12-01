@@ -1,0 +1,102 @@
+{
+  "id": "aix_galericulata",
+  "category": "bird",
+  "scientificName": "Aix galericulata",
+  "family": "Anatidae",
+  "wikidata": "Q200339",
+  "group": "waterbird",
+  "difficulty": 2,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Kachnička mandarinská",
+    "en": "Mandarin duck"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec pestrý: červený zobák, bílý půlměsíc nad okem, oranžové „licousy“ a dvě oranžové plachetky na hřbetě",
+      "size": "Délka 41–49 cm, rozpětí 65–75 cm; menší než kachna divoká",
+      "voice": "Většinou tichá; samec jemně pískavě hvízdá, samice tlumeně kváká",
+      "habitat": "Lesnaté rybníky a řeky s převislými stromy; hnízdí v dutinách, zdivočelá žije i v západní Evropě",
+      "lookalike": "Kachnička karolínská: samec má zelenou hlavu s bílými pruhy; samice obou druhů jsou si velmi podobné"
+    },
+    "en": {
+      "plumage": "Showy male: red bill, white crescent over the eye, orange “whiskers” and two orange sail feathers on the back",
+      "size": "41–49 cm long, wingspan 65–75 cm; smaller than a mallard",
+      "voice": "Mostly quiet; the male gives a soft whistle, the female a low quack",
+      "habitat": "Wooded ponds and rivers with overhanging trees; nests in tree holes, feral in western Europe too",
+      "lookalike": "Wood duck male has a green head with white stripes; the females of the two are very alike"
+    }
+  },
+  "fact": {
+    "cs": "Hnízdí v dutinách stromů u vody. Brzy po vylíhnutí matka sletí na zem a vábí káčata, aby z dutiny seskočila za ní.",
+    "en": "It nests in tree holes near water. Soon after hatching, the mother flies to the ground and coaxes the ducklings to leap from the nest."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/aix_galericulata/bird_1.webp",
+      "author": "Diliff",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aix_galericulata_(Male),_Richmond_Park,_UK_-_May_2013.jpg",
+      "width": 900,
+      "height": 607
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_galericulata/bird_2.webp",
+      "author": "星外之神",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandarin_ducks_by_the_Weiming_Lake_of_Peking_University_16.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_galericulata/bird_3.webp",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandarin_duck_(Aix_galericulata)_on_ice_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/aix_galericulata/female_1.webp",
+      "author": "Diliff",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aix_galericulata_(Female),_Richmond_Park,_UK_-_May_2013.jpg",
+      "width": 900,
+      "height": 584
+    },
+    {
+      "kind": "flight",
+      "asset": "images/aix_galericulata/flight_1.webp",
+      "author": "Stephen Heron",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aix_galericulata_-Bushy_Park,_Terenure,_Dublin,_Ireland_-male-8.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/aix_galericulata/juvenile_1.webp",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aix_galericulata_juvenile.JPG",
+      "width": 900,
+      "height": 619
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "chroicocephalus_ridibundus",
+  "category": "bird",
+  "scientificName": "Chroicocephalus ridibundus",
+  "family": "Laridae",
+  "wikidata": "Q25634",
+  "group": "seabird",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Racek chechtavý",
+    "en": "Black-headed gull"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "V létě čokoládově hnědá hlava, v zimě bílá s tmavou skvrnou za okem; červený zobák a nohy",
+      "size": "Délka 34–39 cm, rozpětí 100–110 cm; v letu bílý klín na přední hraně křídla",
+      "voice": "Hlasité skřehotavé „krrjé“ a chechtavé „kek-kek“",
+      "habitat": "Rybníky, řeky, pole za pluhem i města; hnízdí v hlučných koloniích",
+      "lookalike": "Racek bouřní: nemá tmavou hlavu, zobák a nohy má žlutozelené"
+    },
+    "en": {
+      "plumage": "Chocolate-brown hood in summer, white head with a dark ear spot in winter; red bill and legs",
+      "size": "34–39 cm long with a 100–110 cm wingspan; a white wedge on the leading edge of the wing",
+      "voice": "Loud, grating “kree-ar” and laughing “kek-kek” calls",
+      "habitat": "Ponds, rivers, ploughed fields and towns; nests in noisy colonies",
+      "lookalike": "Common gull has no dark hood, and a yellow-green bill and legs"
+    }
+  },
+  "fact": {
+    "cs": "Navzdory jménu nemá v létě hlavu černou, ale čokoládově hnědou. Latinské ridibundus znamená „smějící se“.",
+    "en": "Despite its name, its summer hood is chocolate brown, not black. The Latin ridibundus means “laughing”."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/chroicocephalus_ridibundus/bird_1.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black-headed_gull_on_a_rock.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chroicocephalus_ridibundus/bird_2.webp",
+      "author": "Slaunger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gull_3_at_Borgvold_Viborg_2015-03-22-2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chroicocephalus_ridibundus/bird_3.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black-headed_gull_(05557).jpg",
+      "width": 900,
+      "height": 645
+    },
+    {
+      "kind": "flight",
+      "asset": "images/chroicocephalus_ridibundus/flight_1.webp",
+      "author": "Andreas Eichler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016.07.15.-22-Badestrand_Friedrichskoog--Lachmoewe_im_Flug.jpg",
+      "width": 900,
+      "height": 560
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/chroicocephalus_ridibundus/juvenile_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black-headed_gull_(Chroicocephalus_ridibundus)_juvenile_Standlake.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

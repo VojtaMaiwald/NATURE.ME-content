@@ -1,0 +1,82 @@
+{
+  "id": "sagittarius_serpentarius",
+  "category": "bird",
+  "scientificName": "Sagittarius serpentarius",
+  "family": "Sagittariidae",
+  "wikidata": "Q168748",
+  "group": "raptor",
+  "difficulty": 2,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Hadilov písař",
+    "en": "Secretarybird"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedý s černými letkami a černými „kalhotami“, oranžovočervenou lysou tváří a dlouhými černými pery v týlu",
+      "size": "Výška asi 1,3 m, rozpětí 1,9–2,1 m; nejvyšší dravec, tělo orla na nohou jeřába",
+      "voice": "Obvykle mlčí, při toku a u hnízda hluboce chraplavě skřehotá",
+      "habitat": "Otevřené travnaté savany Afriky; chodí po zemi a kořist zabíjí dupáním, hnízdí na trnitých stromech",
+      "lookalike": "Jeřáb královský má také dlouhé nohy, ale krátký zobák bez háku a zlatou korunku"
+    },
+    "en": {
+      "plumage": "Grey with black flight feathers and black “trousers”, a red-orange bare face and long black nape plumes",
+      "size": "About 1.3 m tall, wingspan 1.9–2.1 m; the tallest raptor, an eagle's body on a crane's legs",
+      "voice": "Usually silent; a deep, guttural croak in display and at the nest",
+      "habitat": "Open grassy savanna of Africa; walks on the ground and stamps on prey, nests on thorny trees",
+      "lookalike": "Grey crowned crane also has long legs, but a short unhooked bill and a golden crown"
+    }
+  },
+  "fact": {
+    "cs": "Jméno sekretář podle Buffona možná dostal kvůli dlouhým perům v týlu, která připomínají brk zastrčený za uchem písaře.",
+    "en": "Buffon suggested that the name “secretary” came from its long nape feathers, like a quill pen tucked behind a scribe's ear."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/sagittarius_serpentarius/bird_1.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walking_Secretarybird_Serengeti_Nov26_A7CR_16555.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sagittarius_serpentarius/bird_2.webp",
+      "author": "Mark Kent",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secratary_Bird,_Strutting_Stuff.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sagittarius_serpentarius/bird_3.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretario_(Sagittarius_serpentarius),_parque_nacional_de_Amboseli,_Kenia,_2024-05-23,_DD_13.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sagittarius_serpentarius/flight_1.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_bird_in_flight._(52632827170).jpg",
+      "width": 900,
+      "height": 720
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "phoenicopterus_ruber",
+  "category": "bird",
+  "scientificName": "Phoenicopterus ruber",
+  "family": "Phoenicopteridae",
+  "wikidata": "Q208004",
+  "group": "wader",
+  "difficulty": 2,
+  "regions": [
+    "north_america",
+    "south_america"
+  ],
+  "names": {
+    "cs": "Plameňák karibský",
+    "en": "American flamingo"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Celé tělo sytě růžovočervené, černé letky, zobák růžovobílý s velkou černou špičkou, nohy růžové",
+      "size": "Výška 120–145 cm; velmi dlouhý krk a nohy",
+      "voice": "Husí kejhání; velká hejna jsou velmi hlučná",
+      "habitat": "Slané laguny, bahnité mělčiny a pobřežní jezera; potravu filtruje z vody zobákem",
+      "lookalike": "Plameňák růžový: mnohem světlejší, téměř bílý s růžovým nádechem"
+    },
+    "en": {
+      "plumage": "Deep reddish-pink all over, black flight feathers, pink-and-white bill with a large black tip, pink legs",
+      "size": "120–145 cm tall, with a very long neck and legs",
+      "voice": "Goose-like honking; flocks are very noisy",
+      "habitat": "Salt lagoons, mudflats and coastal lakes; filters food from the water with its bill",
+      "lookalike": "Greater flamingo is much paler, almost white with a pink tinge"
+    }
+  },
+  "fact": {
+    "cs": "Je jediným plameňákem, který přirozeně žije v Severní Americe. Patří k symbolům Floridy, kde byl kdysi hojný, ale kolem roku 1900 odtud téměř vymizel.",
+    "en": "It is the only flamingo that naturally lives in North America. It is an icon of Florida, where it was once abundant but had largely disappeared by 1900."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_ruber/bird_1.webp",
+      "author": "Paul Asman and Jill Lenoble",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_Bonaire_1.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_ruber/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_flamingo_(Phoenicopterus_ruber).JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_ruber/bird_3.webp",
+      "author": "Adrian Pingstone",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caribbean_Flamingo.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "flight",
+      "asset": "images/phoenicopterus_ruber/flight_1.webp",
+      "author": "kuhnmi",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_Flamingos_(47892735771).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/phoenicopterus_ruber/juvenile_1.webp",
+      "author": "JeffreyGammon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Flamingo_Juvenile_JG.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "rupicola_peruvianus",
+  "category": "bird",
+  "scientificName": "Rupicola peruvianus",
+  "family": "Cotingidae",
+  "wikidata": "Q490393",
+  "group": "songbird",
+  "difficulty": 2,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Skalňák andský",
+    "en": "Andean cock-of-the-rock"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec zářivě oranžový až šarlatový s velkou kotoučovitou chocholkou, černými křídly a ocasem; samice hnědá",
+      "size": "Délka asi 32 cm, velikost hrdličky; samec je o něco větší než samice",
+      "voice": "Na tokaništi samci kvičí a skřehotají; vyplašený pták hlasitě volá „tank?“",
+      "habitat": "Mlžné horské lesy And v roklích a podél potoků; plachý a nenápadný",
+      "lookalike": "Skalňák oranžový: samec má hřbet i křídla převážně oranžové, žije na Guyanské vysočině"
+    },
+    "en": {
+      "plumage": "Male brilliant orange to scarlet with a large disc-like crest and black wings and tail; female brown",
+      "size": "About 32 cm long, dove-sized; males are slightly larger than females",
+      "voice": "Males squawk and squeal at the display ground; a flushed bird gives a loud “tank?”",
+      "habitat": "Andean cloud forest in ravines and along streams; shy and inconspicuous",
+      "lookalike": "Guianan cock-of-the-rock male has a mostly orange back and wings; lives in the Guiana Highlands"
+    }
+  },
+  "fact": {
+    "cs": "Je národním ptákem Peru, kečuánsky se mu říká tunki. Samci se scházejí na společných tokaništích, kde poskakují, uklánějí se a předvádějí peří.",
+    "en": "It is the national bird of Peru, called tunki in Quechua. Males gather at shared display grounds, bobbing, hopping and showing off their plumage."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/rupicola_peruvianus/bird_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andean_cock-of-the-rock_(Rupicola_peruvianus_sanguinolentus)_male_Antioquia.jpg",
+      "width": 696,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rupicola_peruvianus/bird_2.webp",
+      "author": "Félix Uribe from Rionegro, Antioquia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rupicola_peruvianus_Gallito_de_roca_andino_Andean-Cock-of-the-Rock_(male)_(13995876801).jpg",
+      "width": 900,
+      "height": 592
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rupicola_peruvianus/bird_3.webp",
+      "author": "Angelo Brathot from Sologne-France",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coq-de-roche_p%C3%A9ruvien_(48370769571).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/rupicola_peruvianus/female_1.webp",
+      "author": "Jean",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rupicola_peruvianus_-San_Diego_Zoo,_USA_-female-8a.jpg",
+      "width": 866,
+      "height": 900
+    }
+  ]
+}

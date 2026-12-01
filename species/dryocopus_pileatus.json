@@ -1,0 +1,82 @@
+{
+  "id": "dryocopus_pileatus",
+  "category": "bird",
+  "scientificName": "Dryocopus pileatus",
+  "family": "Picidae",
+  "wikidata": "Q930712",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Datel chocholatý",
+    "en": "Pileated woodpecker"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Převážně černý s jasně červenou chocholkou a bílým pruhem na krku; samec má červený vous",
+      "size": "Délka 40–49 cm, rozpětí 66–75 cm; velikost vrány",
+      "voice": "Hlasité pronikavé „kuk-kuk-kuk“ a mohutné bubnování",
+      "habitat": "Vzrostlé listnaté a smíšené lesy; tesá do kmenů velké, téměř obdélníkové otvory",
+      "lookalike": "Datel černý: celý černý, červené má jen temeno, bez bílých pruhů na hlavě"
+    },
+    "en": {
+      "plumage": "Mostly black with a bright red crest and a white neck stripe; the male has a red moustache",
+      "size": "40–49 cm long, wingspan 66–75 cm; crow-sized",
+      "voice": "Loud, ringing “wuk-wuk-wuk” calls and powerful drumming",
+      "habitat": "Mature deciduous and mixed forest; carves large, almost rectangular holes in trunks",
+      "lookalike": "Black woodpecker is all black with red only on the crown and no white head stripes"
+    }
+  },
+  "fact": {
+    "cs": "Je třetím největším žijícím datlem světa. Větší jsou jen jeden asijský druh a datel černý, kterého známe i z našich lesů.",
+    "en": "It is the third-largest living woodpecker in the world, after the great slaty woodpecker of Asia and the Eurasian black woodpecker."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/dryocopus_pileatus/bird_1.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250419_Pleated_woodpecker_lincoln_dr_PD206374.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dryocopus_pileatus/bird_2.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pileated_Woodpecker_(4342538696).jpg",
+      "width": 761,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dryocopus_pileatus/bird_3.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-05-15_11_00_11_A_pileated_woodpecker_in_a_yard_along_Windybush_Way_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/dryocopus_pileatus/juvenile_1.webp",
+      "author": "Seney Natural History Association",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seney_National_Wildlife_Refuge_(5861135807).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

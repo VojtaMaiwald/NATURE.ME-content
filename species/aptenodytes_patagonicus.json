@@ -1,0 +1,83 @@
+{
+  "id": "aptenodytes_patagonicus",
+  "category": "bird",
+  "scientificName": "Aptenodytes patagonicus",
+  "family": "Spheniscidae",
+  "wikidata": "Q182209",
+  "group": "seabird",
+  "difficulty": 2,
+  "regions": [
+    "antarctica",
+    "south_america"
+  ],
+  "names": {
+    "cs": "Tučňák patagonský",
+    "en": "King penguin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Stříbrošedý hřbet, bílé břicho, oranžové skvrny za tváří a oranžová horní hruď; mláďata hnědá a chlupatá",
+      "size": "Výška 70–100 cm, váha 9,3–18 kg; druhý největší tučňák",
+      "voice": "Hlasité troubení; samce a samici lze rozlišit jen podle hlasu",
+      "habitat": "Subantarktické ostrovy, třeba Jižní Georgie a Falklandy; obrovské kolonie na plážích obsazené celý rok",
+      "lookalike": "Tučňák císařský: větší, se světle žlutými skvrnami na krku a kratším zobákem; žije na antarktickém ledu"
+    },
+    "en": {
+      "plumage": "Silver-grey back, white belly, orange ear patches and orange upper breast; chicks brown and woolly",
+      "size": "70–100 cm tall and 9.3–18 kg; the second-largest penguin",
+      "voice": "Loud trumpeting; males and females can only be told apart by their calls",
+      "habitat": "Subantarctic islands such as South Georgia and the Falklands; huge beach colonies occupied all year",
+      "lookalike": "Emperor penguin is larger, with pale yellow neck patches and a shorter bill; lives on Antarctic ice"
+    }
+  },
+  "fact": {
+    "cs": "Odchov jednoho mláděte mu trvá 14–16 měsíců. Pár proto obvykle úspěšně vyvede mládě jen jednou za dva roky",
+    "en": "Raising one chick takes 14–16 months, so a pair usually succeeds in breeding only one year in two"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_patagonicus/bird_1.webp",
+      "author": "Godot13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SGI-2016-South_Georgia_(Fortuna_Bay)%E2%80%93King_penguin_(Aptenodytes_patagonicus)_04.jpg",
+      "width": 767,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_patagonicus/bird_2.webp",
+      "author": "Liam Quinn from Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Penguins_on_Saunders_Island_(5586254113).jpg",
+      "width": 900,
+      "height": 804
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_patagonicus/bird_3.webp",
+      "author": "Isiwal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_penguin_Aptenodytes_patagonicus-4932.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/aptenodytes_patagonicus/juvenile_1.webp",
+      "author": "Pismire",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_Aptenodytes_patagonicus.jpg",
+      "width": 675,
+      "height": 900
+    }
+  ]
+}

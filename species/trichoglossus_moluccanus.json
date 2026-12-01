@@ -1,0 +1,82 @@
+{
+  "id": "trichoglossus_moluccanus",
+  "category": "bird",
+  "scientificName": "Trichoglossus moluccanus",
+  "family": "Psittaculidae",
+  "wikidata": "Q1809222",
+  "group": "parrot",
+  "difficulty": 2,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Lori horský",
+    "en": "Rainbow lorikeet"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tmavě modrá hlava a břicho, zelený hřbet a ocas, oranžovožlutá hruď; oranžovočervený zobák",
+      "size": "Délka 25–30 cm i s ocasem, velikost kosa",
+      "voice": "Pronikavé skřehotání a švitoření, hejna jsou velmi hlučná",
+      "habitat": "Lesy, zahrady a města východní Austrálie; v hejnech saje nektar z kvetoucích eukalyptů",
+      "lookalike": "Rosela Pennantova: karmínová s modrými tvářemi, bez modré hlavy a zeleného hřbetu"
+    },
+    "en": {
+      "plumage": "Deep blue head and belly, green back and tail, orange-yellow breast; orange-red bill",
+      "size": "25–30 cm long including the tail, blackbird-sized",
+      "voice": "Shrill screeching and chattering; flocks are very noisy",
+      "habitat": "Forest, gardens and towns of eastern Australia; flocks feed on nectar of flowering eucalypts",
+      "lookalike": "Crimson rosella is crimson with blue cheeks, without the blue head and green back"
+    }
+  },
+  "fact": {
+    "cs": "Na konci jazyka má štětičkovitý výběžek, kterým sbírá pyl a nektar z květů",
+    "en": "The tip of its tongue carries a brush-like appendage for gathering pollen and nectar from flowers"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/trichoglossus_moluccanus/bird_1.webp",
+      "author": "Andrew Mercer (www.baldwhiteguy.co.nz)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Lorikeet_-_AndrewMercer_IMG08212.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/trichoglossus_moluccanus/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_lorikeet_(Trichoglossus_moluccanus_moluccanus)_Sydney.jpg",
+      "width": 696,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/trichoglossus_moluccanus/bird_3.webp",
+      "author": "Maximus0107",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swainson%27s_lorikeet.jpg",
+      "width": 900,
+      "height": 593
+    },
+    {
+      "kind": "flight",
+      "asset": "images/trichoglossus_moluccanus/flight_1.webp",
+      "author": "Caroline Jones",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regenbogenlori_(Trichoglossus_moluccanus),_fliegend.jpg",
+      "width": 900,
+      "height": 497
+    }
+  ]
+}

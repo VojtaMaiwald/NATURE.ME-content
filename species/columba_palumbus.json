@@ -1,0 +1,94 @@
+{
+  "id": "columba_palumbus",
+  "category": "bird",
+  "scientificName": "Columba palumbus",
+  "family": "Columbidae",
+  "wikidata": "Q26026",
+  "group": "other",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa"
+  ],
+  "names": {
+    "cs": "Holub hřivnáč",
+    "en": "Common wood pigeon"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Modrošedý holub s bílou skvrnou na boku krku, bílým pruhem přes křídlo a vínovou hrudí",
+      "size": "Náš největší holub, délka 38–44 cm a rozpětí křídel 68–80 cm",
+      "voice": "Hluboké pětislabičné vrkání „vrú-vrúú-vru, vrú-vru“",
+      "habitat": "Lesy, pole, parky i města; při vzletu hlasitě tleská křídly",
+      "lookalike": "Hrdlička zahradní: menší a štíhlejší, béžová, s černým půlobojkem na šíji"
+    },
+    "en": {
+      "plumage": "Blue-grey pigeon with a white neck patch, a white wing band and a wine-pink breast",
+      "size": "Our largest pigeon, 38–44 cm long with a 68–80 cm wingspan",
+      "voice": "Deep five-note cooing, “coo-COO-coo, coo-coo”",
+      "habitat": "Woods, farmland, parks and towns; claps its wings loudly on take-off",
+      "lookalike": "Eurasian collared dove is smaller and slimmer, buff, with a black half-collar"
+    }
+  },
+  "fact": {
+    "cs": "Při svatebním letu hřivnáč vystoupá vzhůru, hlasitě pleskne křídly jako bičem a pak klouže dolů na nehybných křídlech.",
+    "en": "In its display flight the wood pigeon climbs, cracks its wings like a whip and then glides down on stiff wings."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/columba_palumbus/bird_1.webp",
+      "author": "Tristan Ferne from UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Columba_palumbus_-garden_post-8.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/columba_palumbus/bird_2.webp",
+      "author": "Don Loarie",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Columba_palumbus_ssp._palumbus.jpg",
+      "width": 900,
+      "height": 721
+    },
+    {
+      "kind": "bird",
+      "asset": "images/columba_palumbus/bird_3.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paloma_torcaz_(Columba_palumbus),_Hartelholz,_M%C3%BAnich,_Alemania,_2016-04-03,_DD_04.jpg",
+      "width": 900,
+      "height": 655
+    },
+    {
+      "kind": "flight",
+      "asset": "images/columba_palumbus/flight_1.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Wood_Pigeon_2025_05_23.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/columba_palumbus/juvenile_1.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_wood-pigeon_(00262).jpg",
+      "width": 900,
+      "height": 648
+    }
+  ]
+}

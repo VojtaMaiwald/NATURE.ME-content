@@ -1,0 +1,90 @@
+{
+  "id": "chauna_torquata",
+  "category": "bird",
+  "scientificName": "Chauna torquata",
+  "family": "Anhimidae",
+  "wikidata": "Q602961",
+  "group": "waterbird",
+  "difficulty": 3,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Čája obojková",
+    "en": "Southern screamer"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedá, s černým sametovým obojkem na krku, malou hlavou a krátkým slepičím zobákem; nohy růžové",
+      "size": "Délka 83–90 cm, váha kolem 4,4 kg, velikost husy; na křídlech dvě ostré ostruhy",
+      "voice": "Hlasité dvojslabičné troubení „o-VÓÓ“, slyšitelné až na 3 km",
+      "habitat": "Mokřady, bažiny a zaplavené louky; chodí po břehu, ale umí i plavat a dobře létá"
+    },
+    "en": {
+      "plumage": "Grey, with a black velvety collar, small head and short chicken-like bill; pink legs",
+      "size": "83–90 cm long and about 4.4 kg, goose-sized; two sharp spurs on each wing",
+      "voice": "Loud two-note trumpeting “oh-WOOOW”, audible up to 3 km away",
+      "habitat": "Wetlands, marshes and flooded meadows; walks the shore but also swims and flies well"
+    }
+  },
+  "fact": {
+    "cs": "Jeho troubení je slyšet až na 3 km. Ochočení ptáci proto mohou sloužit jako spolehliví hlídači",
+    "en": "Its call carries up to 3 km, which is why tame southern screamers can make good guard animals"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/chauna_torquata/bird_1.webp",
+      "author": "Murray Foubister",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:At_Possa_da_Londra_in_the_Brazilian_Patanal_(105m)_-_the_weird_looking_Southern_Screamer_(Chauna_torquata)_-_(24213807344).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chauna_torquata/bird_2.webp",
+      "author": "Rick elis.simpson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Screamer_(Chauna_torquata).jpg",
+      "width": 900,
+      "height": 558
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chauna_torquata/bird_3.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Screamer_(Chauna_torquata)_(48418226446).jpg",
+      "width": 900,
+      "height": 608
+    },
+    {
+      "kind": "flight",
+      "asset": "images/chauna_torquata/flight_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_screamer_(Chauna_torquata)_in_flight.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/chauna_torquata/juvenile_1.webp",
+      "author": "Cláudio Dias Timm from Rio Grande do Sul",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chauna_torquata_-Santa_Vitoria_do_Palmar,_Rio_Grande_do_Sul,_Brazil_-adult_and_chicks-8.jpg",
+      "width": 900,
+      "height": 598
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "id": "megaceryle_alcyon",
+  "category": "bird",
+  "scientificName": "Megaceryle alcyon",
+  "family": "Alcedinidae",
+  "wikidata": "Q736052",
+  "group": "other",
+  "difficulty": 3,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Rybařík pruhoprsý",
+    "en": "Belted kingfisher"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Modrošedá hlava s rozcuchanou chocholkou, bílý obojek, modrošedý pás přes hruď; samice má navíc rezavý pás",
+      "size": "Délka 28–35 cm, rozpětí 48–58 cm; větší než kos, velká hlava a dlouhý zobák",
+      "voice": "Hlasité suché rachotání, ozývá se hlavně v letu",
+      "habitat": "Řeky, jezera a pobřeží; vysedává nad vodou nebo se třepetá na místě a střemhlav loví ryby",
+      "lookalike": "Ledňáček říční: mnohem menší (16 cm), zářivě modrý s oranžovou spodinou"
+    },
+    "en": {
+      "plumage": "Blue-grey head with a ragged crest, white collar, blue-grey breast band; females also have a rufous band",
+      "size": "28–35 cm long, wingspan 48–58 cm; bigger than a blackbird, with a big head and long bill",
+      "voice": "Loud, dry rattle, mostly given in flight",
+      "habitat": "Rivers, lakes and coasts; perches over water or hovers, then plunges for fish",
+      "lookalike": "Common kingfisher is much smaller (16 cm), bright blue with orange underparts"
+    }
+  },
+  "fact": {
+    "cs": "Samice je pestřejší než samec: má navíc rezavý pás přes břicho a bývá i o něco větší. Hnízdí v norách v březích hlubokých až 1,8 m.",
+    "en": "The female is more colourful than the male, with an extra rufous belly band, and is slightly larger. It nests in bank burrows up to 1.8 m deep."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/megaceryle_alcyon/bird_1.webp",
+      "author": "Kevin Cole from Pacific Coast, USA ( en:User:Kevinlcole )",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_Kingfisher.jpg",
+      "width": 900,
+      "height": 704
+    },
+    {
+      "kind": "bird",
+      "asset": "images/megaceryle_alcyon/bird_2.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Megaceryle_alcyon_PIB.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/megaceryle_alcyon/bird_3.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_Kingfisher_(24120918989).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "female",
+      "asset": "images/megaceryle_alcyon/female_1.webp",
+      "author": "mikebaird",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Megaceryle_alcyon_femelle.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/megaceryle_alcyon/flight_1.webp",
+      "author": "Mister Pingo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_kingfisher_in_flight.jpg",
+      "width": 900,
+      "height": 720
+    }
+  ]
+}

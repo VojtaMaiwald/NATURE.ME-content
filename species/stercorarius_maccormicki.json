@@ -1,0 +1,90 @@
+{
+  "id": "stercorarius_maccormicki",
+  "category": "bird",
+  "scientificName": "Stercorarius maccormicki",
+  "family": "Stercorariidae",
+  "wikidata": "Q571268",
+  "group": "seabird",
+  "difficulty": 3,
+  "regions": [
+    "antarctica"
+  ],
+  "names": {
+    "cs": "Chaluha antarktická",
+    "en": "South polar skua"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedohnědý hřbet, světlá hlava a spodina; za letu výrazné bílé skvrny na křídlech",
+      "size": "Délka asi 53 cm, velikost velkého racka; mohutná hruď",
+      "habitat": "Pobřeží Antarktidy, mimo hnízdění širé oceány; útočí na hlavu každého, kdo se přiblíží k hnízdu",
+      "lookalike": "Chaluha velká (severní Atlantik): teplejší hnědá, celá kropenatá a bez kontrastu světlé hlavy"
+    },
+    "en": {
+      "plumage": "Greyish-brown back, pale head and underparts; bold white wing flashes in flight",
+      "size": "About 53 cm long, the size of a large gull; barrel-chested",
+      "habitat": "Antarctic coasts, wintering on the open oceans; dives at the head of anyone who nears its nest",
+      "lookalike": "Great skua (North Atlantic) is warmer brown and streaked, without the contrasting pale head"
+    }
+  },
+  "fact": {
+    "cs": "Ryby často krade jiným ptákům, rackům, rybákům i terejům. Tomuto pirátství se věnuje po celý rok",
+    "en": "It often steals fish from other birds, including gulls, terns and even gannets, and keeps up this piracy all year round"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/stercorarius_maccormicki/bird_1.webp",
+      "author": "TESSIER Ewan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skuas_4.jpg",
+      "width": 900,
+      "height": 505
+    },
+    {
+      "kind": "bird",
+      "asset": "images/stercorarius_maccormicki/bird_2.webp",
+      "author": "Francisco Ardini/PNRA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skua_Terra_Nova_Bay_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/stercorarius_maccormicki/bird_3.webp",
+      "author": "TESSIER Ewan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skuas_5.jpg",
+      "width": 900,
+      "height": 505
+    },
+    {
+      "kind": "flight",
+      "asset": "images/stercorarius_maccormicki/flight_1.webp",
+      "author": "GeSHaFish",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catharacta_maccormicki_flight_Ross_Sea.jpg",
+      "width": 900,
+      "height": 562
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/stercorarius_maccormicki/juvenile_1.webp",
+      "author": "Dargaud",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skua_chick.jpg",
+      "width": 900,
+      "height": 582
+    }
+  ]
+}

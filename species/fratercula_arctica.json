@@ -1,0 +1,83 @@
+{
+  "id": "fratercula_arctica",
+  "category": "bird",
+  "scientificName": "Fratercula arctica",
+  "family": "Alcidae",
+  "wikidata": "Q26685",
+  "group": "seabird",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "north_america"
+  ],
+  "names": {
+    "cs": "Papuchalk severní",
+    "en": "Atlantic puffin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černý hřbet, bílé tváře a břicho, vysoký trojúhelníkový zobák v létě pestře pruhovaný",
+      "size": "Menší než holub, délka 28–30 cm; oranžové nohy a rychle vířící křídla",
+      "voice": "Na moři mlčí, z hnízdních nor se ozývá hluboké vrčivé „arr-ra“",
+      "habitat": "Útesy a ostrovy severního Atlantiku, hnízdí v norách; ryby loví potápěním",
+      "lookalike": "Alka malá: také černobílá, ale má úzký černý zobák s bílou čárkou"
+    },
+    "en": {
+      "plumage": "Black back, white face and belly; tall triangular bill, brightly striped in summer",
+      "size": "Smaller than a pigeon, 28–30 cm; orange legs and whirring wings",
+      "voice": "Silent at sea; a deep growling “arr-ra” from nest burrows",
+      "habitat": "Cliffs and islands of the North Atlantic, nesting in burrows; dives for fish",
+      "lookalike": "Razorbill is also black and white but has a narrow black bill with a white line"
+    }
+  },
+  "fact": {
+    "cs": "Papuchalkovi na jaře narostou pestré destičky na zobáku a po hnízdění je při částečném pelichání shodí. Pro svůj vzhled si vysloužil přezdívku „mořský klaun“.",
+    "en": "Its bright bill plates grow in spring and are shed in a partial moult after breeding. Its looks earned it the nickname “clown of the sea”."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/fratercula_arctica/bird_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fratercula_arctica/bird_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica)_with_lesser_sand_eels_(Ammodytes_tobianus).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fratercula_arctica/bird_3.webp",
+      "author": "Romaniviatores",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:02_Atlantic_puffin_on_Treshnish_Isles_by_Romaniviatores.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/fratercula_arctica/flight_1.webp",
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fratercula_arctica,_Borgarfj%C3%B6r%C3%B0ur_eystri,_Iceland,_20240717_1131_1638.jpg",
+      "width": 900,
+      "height": 599
+    }
+  ]
+}

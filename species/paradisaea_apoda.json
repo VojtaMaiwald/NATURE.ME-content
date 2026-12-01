@@ -1,0 +1,62 @@
+{
+  "id": "paradisaea_apoda",
+  "category": "bird",
+  "scientificName": "Paradisaea apoda",
+  "family": "Paradisaeidae",
+  "wikidata": "Q325356",
+  "group": "songbird",
+  "difficulty": 2,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Rajka velká",
+    "en": "Greater bird-of-paradise"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec kaštanově hnědý se zelenou leskle duhovou tváří, žlutou hlavou a obrovskými žlutobílými chocholy na bocích",
+      "size": "Samec do 43 cm bez dvou dlouhých drátovitých ocasních per, samice asi 35 cm a celá hnědá",
+      "voice": "Hlasité, daleko slyšitelné „vák vák vák“, hlavně ráno při tokání",
+      "habitat": "Nížinné a pahorkatinné lesy jihozápadní Nové Guineje a ostrovů Aru; samci tokají skupinově v korunách",
+      "lookalike": "Rajka malá: menší, se žlutým hřbetem a sytěji žlutými chocholy"
+    },
+    "en": {
+      "plumage": "Male maroon-brown with an iridescent green face, yellow head and huge yellow-and-white flank plumes",
+      "size": "Male up to 43 cm excluding two long tail-wires; female about 35 cm and all brown",
+      "voice": "Loud, far-carrying “wauk wauk wauk”, mainly in the morning at display sites",
+      "habitat": "Lowland and hill forest of south-west New Guinea and the Aru Islands; males display together in the canopy",
+      "lookalike": "Lesser bird-of-paradise is smaller, with a yellow back and brighter yellow plumes"
+    }
+  },
+  "fact": {
+    "cs": "Linné ji pojmenoval apoda, tedy „beznohá“. První kůže dovezené do Evropy totiž neměly nohy a lidé věřili, že tito ptáci nikdy nepřistávají",
+    "en": "Linnaeus named it apoda, “legless”, because the first skins reaching Europe had no feet, and people believed these birds never touched the ground"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/paradisaea_apoda/bird_1.webp",
+      "author": "Andrea Lawardi",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paradisaea_apoda_-Bali_Bird_Park-6.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/paradisaea_apoda/bird_2.webp",
+      "author": "Andrea Lawardi",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paradisaea_apoda_-Bali_Bird_Park-5.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "aquila_chrysaetos",
+  "category": "bird",
+  "scientificName": "Aquila chrysaetos",
+  "family": "Accipitridae",
+  "wikidata": "Q41181",
+  "group": "raptor",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia",
+    "africa",
+    "north_america"
+  ],
+  "names": {
+    "cs": "Orel skalní",
+    "en": "Golden eagle"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tmavě hnědý, se zlatavým temenem a šíjí; mladí ptáci mají bílé skvrny na křídlech a ocase",
+      "size": "Rozpětí křídel kolem 2 m, mnohem větší než káně; dlouhá křídla drží v mírném V",
+      "voice": "Většinou mlčí, jen občas tence pisklavě volá",
+      "habitat": "Hory a skalnaté otevřené oblasti; plachtí nad svahy a loví zajíce a sviště",
+      "lookalike": "Orel mořský: má krátký bílý ocas, mohutnější žlutý zobák a širší křídla"
+    },
+    "en": {
+      "plumage": "Dark brown with a golden crown and nape; young birds show white patches on wings and tail",
+      "size": "Wingspan around 2 m, far bigger than a buzzard; holds its long wings in a shallow V",
+      "voice": "Mostly silent, with an occasional thin yelping call",
+      "habitat": "Mountains and rocky open country; soars over slopes hunting hares and marmots",
+      "lookalike": "White-tailed eagle has a short white tail, a heavier yellow bill and broader wings"
+    }
+  },
+  "fact": {
+    "cs": "Při střemhlavém útoku na kořist dosahuje orel skalní rychlosti 240–320 km/h. Je také orlem ze státního znaku Mexika.",
+    "en": "Diving after prey, a golden eagle can reach 240–320 km/h. It is also the eagle on the coat of arms of Mexico."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/aquila_chrysaetos/bird_1.webp",
+      "author": "Jarkko Järvinen",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maakotka_(Aquila_chrysaetos)_by_Jarkko_J%C3%A4rvinen.jpg",
+      "width": 900,
+      "height": 658
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aquila_chrysaetos/bird_2.webp",
+      "author": "Garst, Warren, 1922-2016, photographer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_eagle_perched_on_rock_-_DPLA_-_adcd79c37d7ba3294209854bf402b46d.jpg",
+      "width": 614,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aquila_chrysaetos/bird_3.webp",
+      "author": "Мухаммадсолех Оев",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BE%D2%B3%D1%83%D2%9B%D0%BE%D0%B1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/aquila_chrysaetos/flight_1.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:016_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/aquila_chrysaetos/juvenile_1.webp",
+      "author": "USFWS - Pacific Region",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:USFWS_Golden_eagle_chick_(19124847696).jpg",
+      "width": 900,
+      "height": 675
+    }
+  ]
+}

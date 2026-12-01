@@ -1,0 +1,102 @@
+{
+  "id": "meleagris_gallopavo",
+  "category": "bird",
+  "scientificName": "Meleagris gallopavo",
+  "family": "Phasianidae",
+  "wikidata": "Q26844",
+  "group": "other",
+  "difficulty": 1,
+  "regions": [
+    "north_america"
+  ],
+  "names": {
+    "cs": "Krocan divoký",
+    "en": "Wild turkey"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Tmavé bronzově lesklé peří, lysá modročervená hlava s laloky; samec má na hrudi štětku vousů",
+      "size": "Samec dlouhý 100–125 cm a těžký 5–11 kg, samice výrazně menší",
+      "voice": "Samec se ozývá hlasitým hudrováním, slepice tichým kvokáním",
+      "habitat": "Řídké lesy a lesní louky; potravu hledá na zemi, noc tráví vysoko na stromech",
+      "lookalike": "Krocan domácí, jeho zdomácnělý potomek: bývá bílý nebo světlejší, těžší a skoro nelétá"
+    },
+    "en": {
+      "plumage": "Dark bronze, iridescent plumage, bare blue-and-red head with wattles; males have a hair-like breast beard",
+      "size": "Males 100–125 cm long and 5–11 kg; females much smaller",
+      "voice": "Males give a loud gobble; hens a soft clucking",
+      "habitat": "Open woods and clearings; feeds on the ground and roosts high in trees at night",
+      "lookalike": "Domestic turkey, its descendant, is often white or paler, heavier and barely flies"
+    }
+  },
+  "fact": {
+    "cs": "Na rozdíl od domácích krocanů je divoký krocan i přes svou váhu obratný a rychlý letec. Na noc vylétá vysoko do korun stromů.",
+    "en": "Despite its weight, the wild turkey, unlike domestic birds, is an agile, fast flier. At twilight it flies up to roost high in the trees."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/meleagris_gallopavo/bird_1.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_wild_turkey_(Meleagris_gallopavo)_strutting.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/meleagris_gallopavo/bird_2.webp",
+      "author": "The Cosmonaut",
+      "license": "CC BY-SA 2.5 CA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wild_turkey_-_Lynde_Shores.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/meleagris_gallopavo/bird_3.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260428_wild_turkey_tom_matthaei_botanical_cargens_PD08953.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/meleagris_gallopavo/female_1.webp",
+      "author": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wild_Turkey_(female)_-_Meleagris_gallopavo,_Occoquan_Bay_National_Wildlife_Refuge,_Woodbridge,_Virginia.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/meleagris_gallopavo/flight_1.webp",
+      "author": "Andy Reago & Chrissy McClarren",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wild_Turkey_(25473218982).jpg",
+      "width": 900,
+      "height": 647
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/meleagris_gallopavo/juvenile_1.webp",
+      "author": "ALAN SCHMIERER",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TURKEY,_WILD_(6-2-06)_-_young,_morro_bay,_slo_co,_ca_(543359252).jpg",
+      "width": 900,
+      "height": 736
+    }
+  ]
+}

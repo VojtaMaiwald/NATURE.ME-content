@@ -1,0 +1,93 @@
+{
+  "id": "sula_nebouxii",
+  "category": "bird",
+  "scientificName": "Sula nebouxii",
+  "family": "Sulidae",
+  "wikidata": "Q457267",
+  "group": "seabird",
+  "difficulty": 2,
+  "regions": [
+    "south_america",
+    "north_america"
+  ],
+  "names": {
+    "cs": "Terej modronohý",
+    "en": "Blue-footed booby"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Hnědobílá hlava a krk, hnědá křídla, bílé břicho; zářivě modré blanité nohy",
+      "size": "Délka kolem 81 cm, rozpětí až 1,5 m, velikost husy; samice o něco větší",
+      "voice": "Drsné chrochtání a pokřiky; samec píská na samici, která letí kolem",
+      "habitat": "Pobřeží a ostrovy východního Pacifiku, polovina párů na Galapágách; loví střemhlavými skoky do moře",
+      "lookalike": "Terej guánový: má šedé nohy, bělejší hlavu a bílé skvrny na křídlech"
+    },
+    "en": {
+      "plumage": "Brown-and-white streaked head and neck, brown wings, white belly; bright blue webbed feet",
+      "size": "About 81 cm long with up to 1.5 m wingspan, goose-sized; females slightly larger",
+      "voice": "Harsh grunts and shouts; males whistle at females flying past",
+      "habitat": "Coasts and islands of the eastern Pacific, half the pairs on Galápagos; plunge-dives for fish",
+      "lookalike": "Peruvian booby has grey feet, a whiter head and white spots on the wings"
+    }
+  },
+  "fact": {
+    "cs": "Do moře se vrhá střemhlav z výšky desítek metrů, někdy až ze 100 m. Nozdry má proto trvale uzavřené a dýchá koutky zobáku",
+    "en": "It plunge-dives into the sea from tens of metres up, sometimes from as high as 100 m. Its nostrils are permanently closed, so it breathes through the corners of its mouth"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/sula_nebouxii/bird_1.webp",
+      "author": "Ndecam from London, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sula_nebouxii_-Santa_Cruz,_Galapagos_Islands,_Ecuador-8_(1).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sula_nebouxii/bird_2.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piquero_patiazul_(Sula_nebouxii),_isla_Lobos,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-25,_DD_60.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sula_nebouxii/bird_3.webp",
+      "author": "SantiagoGG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alcatraz_Patiazul.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sula_nebouxii/flight_1.webp",
+      "author": "Richard Ricciardi",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blaufu%C3%9Ft%C3%B6lpel_(Sula_nebouxii)_fliegend_%C3%BCber_dem_Pazifischen_Ozean_(52949820809).jpg",
+      "width": 900,
+      "height": 602
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/sula_nebouxii/juvenile_1.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piquero_patiazul_(Sula_nebouxii),_Punta_Pitt,_isla_de_San_Crist%C3%B3bal,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-24,_DD_49.JPG",
+      "width": 900,
+      "height": 728
+    }
+  ]
+}

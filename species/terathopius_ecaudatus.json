@@ -1,0 +1,92 @@
+{
+  "id": "terathopius_ecaudatus",
+  "category": "bird",
+  "scientificName": "Terathopius ecaudatus",
+  "family": "Accipitridae",
+  "wikidata": "Q726387",
+  "group": "raptor",
+  "difficulty": 3,
+  "regions": [
+    "africa"
+  ],
+  "names": {
+    "cs": "Orlík kejklíř",
+    "en": "Bateleur"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černý orel s kaštanovým hřbetem, šedými rameny a jasně červeným obličejem i nohama",
+      "size": "Délka 55–70 cm; rozpětí je 2,9krát větší než délka těla, ocas velmi krátký",
+      "voice": "Většinou tichý, občas se ozve hlasitým štěkavým „kau-kau“",
+      "habitat": "Savany a řídké lesy; dlouho plachtí nízko nad zemí a kolébá se ze strany na stranu",
+      "lookalike": "Orel jasnohlasý: bílá hlava, hruď i ocas, delší ocas a bez červené kůže v obličeji"
+    },
+    "en": {
+      "plumage": "Black eagle with a chestnut back, grey shoulders and bright red face and legs",
+      "size": "55–70 cm long; its wingspan is 2.9 times its body length, and the tail is very short",
+      "voice": "Mostly silent; occasionally a loud barking “kow-wow”",
+      "habitat": "Savanna and open woodland; glides low for long periods, rocking from side to side",
+      "lookalike": "African fish eagle has a white head, breast and tail, a longer tail and no red face"
+    }
+  },
+  "fact": {
+    "cs": "Jméno bateleur znamená francouzsky „pouliční umělec“. Dal mu ho francouzský přírodovědec a cestovatel François Levaillant.",
+    "en": "Its name, bateleur, is French for “street performer”. It was given by the French naturalist and explorer François Levaillant."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/terathopius_ecaudatus/bird_1.webp",
+      "author": "Bernard DUPONT",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleur_(Terathopius_ecaudatus)_male.jpg",
+      "width": 816,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/terathopius_ecaudatus/bird_2.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleur_Eagle_(Terathopius_ecaudatus)_female_(12908938095).jpg",
+      "width": 900,
+      "height": 594
+    },
+    {
+      "kind": "bird",
+      "asset": "images/terathopius_ecaudatus/bird_3.webp",
+      "author": "AMADOU BAHLEMAN FARID",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleur_des_savanes.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/terathopius_ecaudatus/flight_1.webp",
+      "author": "Lip Kee from Singapore, Republic of Singapore",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleur_(Terathopius_ecaudatus)_-_Flickr_-_Lip_Kee.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/terathopius_ecaudatus/juvenile_1.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleur_(Terathopius_ecaudatus)_immature_foraging_on_the_ground_..._(51891610332).jpg",
+      "width": 900,
+      "height": 608
+    }
+  ]
+}

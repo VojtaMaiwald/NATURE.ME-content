@@ -1,0 +1,102 @@
+{
+  "id": "copsychus_saularis",
+  "category": "bird",
+  "scientificName": "Copsychus saularis",
+  "family": "Muscicapidae",
+  "wikidata": "Q266761",
+  "group": "songbird",
+  "difficulty": 3,
+  "regions": [
+    "asia"
+  ],
+  "names": {
+    "cs": "Šáma stračí",
+    "en": "Oriental magpie-robin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec leskle černý s bílým břichem, bílým pruhem na křídle a bílými stranami ocasu; samice šedá místo černé",
+      "size": "Délka 19 cm i s dlouhým ocasem, o něco větší než červenka",
+      "voice": "Melodický hvízdavý zpěv z vyvýšeného místa, napodobuje i jiné ptáky",
+      "habitat": "Zahrady, parky, vesnice i lesy jižní Asie; poskakuje po zemi se vztyčeným ocasem",
+      "lookalike": "Pávík černobílý: nemá bílý pruh na křídle, zato má bílé obočí; žije v Austrálii"
+    },
+    "en": {
+      "plumage": "Male glossy black with a white belly, white wing stripe and white tail sides; female grey instead of black",
+      "size": "19 cm long including the long tail, a little bigger than a European robin",
+      "voice": "Melodious whistled song from a high perch; also mimics other birds",
+      "habitat": "Gardens, parks, villages and forest in South Asia; hops on the ground with its tail cocked",
+      "lookalike": "Willie wagtail has no white wing stripe but a white eyebrow; it lives in Australia"
+    }
+  },
+  "fact": {
+    "cs": "Je národním ptákem Bangladéše. Pro svůj zpěv je oblíbený jako klecový pták a jeho písně mají místní nářečí.",
+    "en": "It is the national bird of Bangladesh. It is a popular cage bird for its song, and its songs show local dialects."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/copsychus_saularis/bird_1.webp",
+      "author": "Nrik kiran",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_magpie-robin_(Copsychus_saularis).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/copsychus_saularis/bird_2.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_Magpie_Robin_Sheikalmudi_Feb26_A7CR_10360.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/copsychus_saularis/bird_3.webp",
+      "author": "Anjan Kumar Kundu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_Magpie_Robin_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/copsychus_saularis/female_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_magpie-robin_(Copsychus_saularis_saularis)_female_Siem_Reap.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/copsychus_saularis/flight_1.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Busy_Dad_(19540961835).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/copsychus_saularis/juvenile_1.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fledgling_Oriental_Magpie-robin_Left_Front_Ooty_Jun26_A7CR_10902.jpg",
+      "width": 900,
+      "height": 900
+    }
+  ]
+}

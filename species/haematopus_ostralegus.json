@@ -1,0 +1,93 @@
+{
+  "id": "haematopus_ostralegus",
+  "category": "bird",
+  "scientificName": "Haematopus ostralegus",
+  "family": "Haematopodidae",
+  "wikidata": "Q25928",
+  "group": "wader",
+  "difficulty": 2,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "names": {
+    "cs": "Ústřičník velký",
+    "en": "Eurasian oystercatcher"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černobílý pták s dlouhým rovným oranžovočerveným zobákem, červeným okem a růžovými nohami",
+      "size": "Délka 40–45 cm, rozpětí 80–85 cm; o něco větší než holub, samice má delší zobák",
+      "voice": "Hlasité pronikavé pískání „klíp klíp“, ozývá se často i v letu a v hejnech",
+      "habitat": "Mořská pobřeží a ústí řek, ve vnitrozemí štěrkové náplavy a louky u vody",
+      "lookalike": "Tenkozobec opačný: také černobílý, ale má tenký nahoru zahnutý zobák a modrošedé nohy"
+    },
+    "en": {
+      "plumage": "Black-and-white wader with a long straight orange-red bill, red eyes and pink legs",
+      "size": "40–45 cm long, wingspan 80–85 cm; a little bigger than a pigeon, the female's bill is longer",
+      "voice": "Loud, piercing piping “kleep kleep”, often given in flight and in flocks",
+      "habitat": "Seashores and estuaries; inland on shingle river islands and wet meadows",
+      "lookalike": "Pied avocet is also black and white, but has a thin upturned bill and blue-grey legs"
+    }
+  },
+  "fact": {
+    "cs": "Patří k dlouhověkým ptákům: jedinec okroužkovaný v Anglii roku 1982 byl znovu chycen v roce 2025 a bylo mu nejméně 46 let.",
+    "en": "It is a long-lived bird: one ringed in England in 1982 was recaptured in 2025, making it at least 46 years old."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/haematopus_ostralegus/bird_1.webp",
+      "author": "Richard Bartz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austernfischer_Haematopus_ostralegus_Iceland_RB.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haematopus_ostralegus/bird_2.webp",
+      "author": "Andreas Trepte",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haematopus_ostralegus_He.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haematopus_ostralegus/bird_3.webp",
+      "author": "Greenbox",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huitrier_pie_20220409_0557.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haematopus_ostralegus/flight_1.webp",
+      "author": "TeKappa",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haematopus_ostralegus_in_volo.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/haematopus_ostralegus/juvenile_1.webp",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austernfischer_mit_K%C3%BCken_05.jpg",
+      "width": 900,
+      "height": 720
+    }
+  ]
+}

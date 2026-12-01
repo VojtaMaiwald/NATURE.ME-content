@@ -1,0 +1,83 @@
+{
+  "id": "antigone_antigone",
+  "category": "bird",
+  "scientificName": "Antigone antigone",
+  "family": "Gruidae",
+  "wikidata": "Q28114126",
+  "group": "wader",
+  "difficulty": 3,
+  "regions": [
+    "asia",
+    "oceania"
+  ],
+  "names": {
+    "cs": "Jeřáb Antigonin",
+    "en": "Sarus crane"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Šedý s lysou červenou hlavou a horní částí krku, šedavým temenem a růžovýma nohama",
+      "size": "Výška až 180 cm, rozpětí 220–250 cm; nejvyšší pták, který umí létat",
+      "voice": "Hlasité troubení, páry ho doprovázejí výskoky a tanečními pohyby",
+      "habitat": "Mokřady a zaplavená rýžová pole Indie, často blízko lidí; nikam netáhne",
+      "lookalike": "Jeřáb popelavý je menší, s černobílým krkem a jen malou červenou skvrnou na temeni"
+    },
+    "en": {
+      "plumage": "Grey with a bare red head and upper neck, greyish crown and pink legs",
+      "size": "Up to 180 cm tall, wingspan 220–250 cm; the tallest flying bird",
+      "voice": "Loud trumpeting, which pairs accompany with leaps and dance-like moves",
+      "habitat": "Wetlands and flooded rice fields in India, often close to people; does not migrate",
+      "lookalike": "Common crane is smaller, with a black-and-white neck and only a small red crown patch"
+    }
+  },
+  "fact": {
+    "cs": "Pár staví v mělké vodě obrovský hnízdní „ostrov“ z rákosu a trávy o průměru téměř dvou metrů. V Indii je symbolem manželské věrnosti.",
+    "en": "The pair builds a huge nest “island” of reeds and grass, almost two metres across, in shallow water. In India it symbolises marital fidelity."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/antigone_antigone/bird_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarus_crane_(Grus_antigone).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_antigone/bird_2.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:054_Sarus_crane_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_antigone/bird_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarus_cranes_(Grus_antigone).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/antigone_antigone/flight_1.webp",
+      "author": "Mike Prince from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarus_Cranes_(23277626629).jpg",
+      "width": 900,
+      "height": 506
+    }
+  ]
+}

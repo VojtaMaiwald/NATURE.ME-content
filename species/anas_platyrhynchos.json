@@ -1,0 +1,105 @@
+{
+  "id": "anas_platyrhynchos",
+  "category": "bird",
+  "scientificName": "Anas platyrhynchos",
+  "family": "Anatidae",
+  "wikidata": "Q25348",
+  "group": "waterbird",
+  "difficulty": 1,
+  "regions": [
+    "europe",
+    "asia",
+    "africa",
+    "north_america"
+  ],
+  "names": {
+    "cs": "Kachna divoká",
+    "en": "Mallard"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Samec s lesklou zelenou hlavou, bílým obojkem a hnědou hrudí, samice hnědě skvrnitá; obě s modrým zrcátkem",
+      "size": "Délka 50–65 cm, rozpětí 81–98 cm; samec má žlutý zobák, samice oranžovohnědý",
+      "voice": "Samice hlasitě kváká „kvák-kvák-kvák“ se slábnoucí hlasitostí, samec je tišší",
+      "habitat": "Rybníky, řeky i městské parky; potravu sbírá na hladině nebo se překlápí ocasem vzhůru",
+      "lookalike": "Kopřivka obecná: samice podobně hnědá, ale s bílým zrcátkem na křídle"
+    },
+    "en": {
+      "plumage": "Male has a glossy green head, white collar and brown breast; female mottled brown; both show a blue wing patch",
+      "size": "50–65 cm long with an 81–98 cm wingspan; male has a yellow bill, female an orange-brown one",
+      "voice": "Female gives the classic loud “quack”, fading over a series; male is quieter",
+      "habitat": "Ponds, rivers and town parks; feeds at the surface or by up-ending",
+      "lookalike": "Female gadwall is a similar brown but shows a white patch on the wing"
+    }
+  },
+  "fact": {
+    "cs": "Kachna divoká je hlavním předkem většiny plemen domácích kachen a s domácími kachnami se může volně křížit.",
+    "en": "The mallard is the main ancestor of most domestic duck breeds, and the two are fully interfertile."
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/anas_platyrhynchos/bird_1.webp",
+      "author": "Calibas (edit by Aqwis )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_mallard3.jpg",
+      "width": 900,
+      "height": 581
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anas_platyrhynchos/bird_2.webp",
+      "author": "Acarpentier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_mallard_duck_2.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anas_platyrhynchos/bird_3.webp",
+      "author": "Commonists",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_(Male)_on_the_ground.jpg",
+      "width": 900,
+      "height": 740
+    },
+    {
+      "kind": "female",
+      "asset": "images/anas_platyrhynchos/female_1.webp",
+      "author": "ALAN SCHMIERER",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:027_-_MALLARD_(Northern_female)_(12-5-2016)_farmington,_san_juan_co,_new_mexico_-01_(31680928225).jpg",
+      "width": 900,
+      "height": 689
+    },
+    {
+      "kind": "flight",
+      "asset": "images/anas_platyrhynchos/flight_1.webp",
+      "author": "Dennis G. Jarvis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drake_mallard_flight_(cropped).jpg",
+      "width": 900,
+      "height": 575
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/anas_platyrhynchos/juvenile_1.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250709_mallard_duckling_wethersfield_cove_PD208370.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}

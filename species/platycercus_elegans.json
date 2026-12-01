@@ -1,0 +1,82 @@
+{
+  "id": "platycercus_elegans",
+  "category": "bird",
+  "scientificName": "Platycercus elegans",
+  "family": "Psittaculidae",
+  "wikidata": "Q53731",
+  "group": "parrot",
+  "difficulty": 3,
+  "regions": [
+    "oceania"
+  ],
+  "names": {
+    "cs": "Rosela Pennantova",
+    "en": "Crimson rosella"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Karmínově červená s modrými tvářemi, černě šupinkovaný hřbet, modrá křídla a ocas; mladí místy zelení",
+      "size": "Délka 36 cm, z velké části ocas; velikost hrdličky",
+      "voice": "Zvonivé hvízdání, za letu ostré pokřiky",
+      "habitat": "Horské lesy a zahrady jihovýchodní Austrálie; ochotně chodí ke krmítkům",
+      "lookalike": "Rosela pestrá: má červenou hlavu s bílými tvářemi, žluté břicho a zelenavý hřbet"
+    },
+    "en": {
+      "plumage": "Crimson with blue cheeks, black-scalloped back, blue wings and tail; young birds partly green",
+      "size": "36 cm long, much of it tail; about dove-sized",
+      "voice": "Ringing whistles and sharp calls in flight",
+      "habitat": "Mountain forest and gardens of south-east Australia; readily visits feeders",
+      "lookalike": "Eastern rosella has a red head with white cheeks, a yellow belly and a greenish back"
+    }
+  },
+  "fact": {
+    "cs": "Její modrá ocasní pera patří k nejoblíbenějším ozdobám, kterými si lemčík hedvábný zdobí svou besídku",
+    "en": "Its blue tail feathers are among the favourite decorations the satin bowerbird uses for its bower"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/platycercus_elegans/bird_1.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platycercus_elegans_Wilsons_Prom.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platycercus_elegans/bird_2.webp",
+      "author": "Brendan Lambourne from Mittagong, New South Wales, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australia_Day_2013_(8415827703).jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platycercus_elegans/bird_3.webp",
+      "author": "Ungherkedkin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B001269-R1-14-11.jpg",
+      "width": 900,
+      "height": 602
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/platycercus_elegans/juvenile_1.webp",
+      "author": "James Cridland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platycercus_elegans_-Victoria,_Australia_-juvenile-8.jpg",
+      "width": 900,
+      "height": 599
+    }
+  ]
+}

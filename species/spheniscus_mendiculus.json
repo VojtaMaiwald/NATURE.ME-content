@@ -1,0 +1,72 @@
+{
+  "id": "spheniscus_mendiculus",
+  "category": "bird",
+  "scientificName": "Spheniscus mendiculus",
+  "family": "Spheniscidae",
+  "wikidata": "Q206668",
+  "group": "seabird",
+  "difficulty": 3,
+  "regions": [
+    "south_america"
+  ],
+  "names": {
+    "cs": "Tučňák galapážský",
+    "en": "Galápagos penguin"
+  },
+  "altNames": {
+    "cs": [],
+    "en": []
+  },
+  "features": {
+    "cs": {
+      "plumage": "Černý hřbet a hlava, bílé břicho; úzký bílý proužek od oka kolem tváře a dva černé pruhy na hrudi",
+      "size": "Výška 48–50 cm, váha 2–4 kg; po tučňákovi nejmenším druhý nejmenší tučňák",
+      "voice": "Hýkavé volání podobné oslu, jako u ostatních tučňáků rodu Spheniscus",
+      "habitat": "Lávová pobřeží Galapág; přes den loví ve studeném moři, v horku se schovává do stínu a jeskyní",
+      "lookalike": "Tučňák magellanský: mnohem větší, s širokým bílým pruhem kolem tváře; žije u jihu Ameriky"
+    },
+    "en": {
+      "plumage": "Black back and head, white belly; thin white stripe from the eye round the face and two black breast bands",
+      "size": "48–50 cm tall and 2–4 kg; the second-smallest penguin after the little penguin",
+      "voice": "Donkey-like braying, like the other Spheniscus penguins",
+      "habitat": "Lava coasts of Galápagos; fishes in cool water by day and shelters from the heat in shade and caves",
+      "lookalike": "Magellanic penguin is much larger, with a broad white face stripe; lives off southern South America"
+    }
+  },
+  "fact": {
+    "cs": "Je to jediný tučňák, který žije i severně od rovníku. Přežít v tropech mu umožňují studené mořské proudy kolem Galapág",
+    "en": "It is the only penguin found north of the equator. Cool ocean currents around Galápagos let it survive in the tropics"
+  },
+  "images": [
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_1.webp",
+      "author": "Enoch Leung from Canada",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_penguin_2025-09-02_(54873244259).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_2.webp",
+      "author": "putneymark",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_penguin_(Spheniscus_mendiculus)_-Isabela2.jpg",
+      "width": 617,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_3.webp",
+      "author": "Andrew Skujins",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_Penguin_Swimming.jpg",
+      "width": 900,
+      "height": 600
+    }
+  ]
+}
