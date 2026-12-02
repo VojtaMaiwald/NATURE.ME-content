@@ -37,6 +37,7 @@
     "cs": "Jedlou gumu z tohoto stromu lze použít jako arabskou gumu. Lusky a listy jsou v poušti důležitým krmivem pro pasoucí se zvířata.",
     "en": "Gum from the tree is edible and can be used as gum arabic. The pods and foliage are fodder for desert grazing animals."
   },
+  "factSource": "https://en.wikipedia.org/wiki/Vachellia_tortilis",
   "images": [
     {
       "kind": "tree",

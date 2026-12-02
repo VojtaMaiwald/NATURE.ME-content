@@ -37,6 +37,7 @@
     "cs": "Je to nejrychlejší plavec mezi tučňáky: pod vodou dosáhne rychlosti až 36 km/h",
     "en": "It is the fastest underwater swimmer of all penguins, reaching speeds of up to 36 km/h"
   },
+  "factSource": "https://en.wikipedia.org/wiki/Gentoo_penguin",
   "images": [
     {
       "kind": "bird",

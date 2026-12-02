@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "species": [
     {
       "id": "parus_major",
@@ -43,6 +43,7 @@
         "cs": "Koňadry byly pozorovány při používání nástrojů: jehlicí jehličnanu drženou v zobáku vytahují larvy hmyzu z otvorů ve stromech.",
         "en": "Great tits have been recorded using tools, holding a conifer needle in the bill to pull larvae out of holes in trees."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Great_tit",
       "images": [
         {
           "kind": "bird",
@@ -137,6 +138,7 @@
         "cs": "Od 20. let 20. století se modřinky v Británii učily jedna od druhé otevírat alobalová víčka lahví s mlékem a pít smetanu.",
         "en": "From the 1920s, blue tits in Britain taught one another to open foil-topped milk bottles to get at the cream underneath."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Eurasian_blue_tit",
       "images": [
         {
           "kind": "bird",
@@ -231,6 +233,7 @@
         "cs": "Srbský název Kosova pochází ze slova kos: Kosovo Polje znamená „Kosí pole“.",
         "en": "The Serbian name for Kosovo comes from kos, the word for blackbird: Kosovo Polje means “Blackbird Field”."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_blackbird",
       "images": [
         {
           "kind": "bird",
@@ -335,6 +338,7 @@
         "cs": "Červenka vnímá magnetické pole Země zrakem: její magnetický kompas závisí na světle, které jí vstupuje do oka.",
         "en": "The robin senses Earth's magnetic field with its eyes; its magnetic compass depends on the light entering the eye."
       },
+      "factSource": "https://en.wikipedia.org/wiki/European_robin",
       "images": [
         {
           "kind": "bird",
@@ -429,6 +433,7 @@
         "cs": "Díky záměrnému i nechtěnému vysazení v částech Ameriky, Afriky a Australasie se vrabec domácí stal nejrozšířenějším volně žijícím ptákem světa.",
         "en": "Intentional and accidental introductions to parts of the Americas, Africa and Australasia have made it the world's most widely distributed wild bird."
       },
+      "factSource": "https://en.wikipedia.org/wiki/House_sparrow",
       "images": [
         {
           "kind": "bird",
@@ -523,6 +528,7 @@
         "cs": "Druhové jméno coelebs znamená latinsky „svobodný“. Linné si všiml, že ze švédské zimy odlétají na jih jen samice.",
         "en": "Its species name coelebs is Latin for “unmarried”: Linnaeus noted that in the Swedish winter only the females migrated south."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Eurasian_chaffinch",
       "images": [
         {
           "kind": "bird",
@@ -624,6 +630,7 @@
         "cs": "Straka patří k několika málo druhům zvířat, u nichž se prokázalo, že poznají samy sebe v zrcadle.",
         "en": "The magpie is one of only a few species shown to recognise itself in a mirror."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Eurasian_magpie",
       "images": [
         {
           "kind": "bird",
@@ -708,6 +715,7 @@
         "cs": "Jedna sojka dokáže za rok roznést přes tisíc žaludů, některé až 20 km daleko. Připisuje se jí rychlé šíření dubů na sever po poslední době ledové.",
         "en": "A single jay can spread over a thousand acorns a year, some as far as 20 km, and jays are credited with the rapid northward spread of oaks after the last ice age."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Eurasian_jay",
       "images": [
         {
           "kind": "bird",
@@ -801,6 +809,7 @@
         "cs": "Vrána šedá a vrána černá jsou si geneticky téměř totožné; šedé tělo dává vráně šedé jen rozdíl v aktivitě necelých 0,28 % genomu.",
         "en": "Hooded and carrion crows are almost identical genetically; a difference in under 0.28% of the genome gives the hooded crow its grey body."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Hooded_crow",
       "images": [
         {
           "kind": "bird",
@@ -885,6 +894,7 @@
         "cs": "Špaček je skvělý imitátor: do zpěvu vplétá hlasy jiných ptáků i zvuky lidského světa. Volně žijící špaček dokázal napodobit i zvuk, který slyšel jen jednou.",
         "en": "The starling is a gifted mimic, weaving other birds and man-made noises into its song; a wild starling has been seen copying a sound it heard only once."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_starling",
       "images": [
         {
           "kind": "bird",
@@ -980,6 +990,7 @@
         "cs": "Vlaštovky zimující v jižní Africe přilétají z celé Eurasie a na svém každoročním tahu urazí až 11 660 km.",
         "en": "Barn swallows wintering in southern Africa come from across Eurasia and have been recorded covering up to 11,660 km on their annual migration."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Barn_swallow",
       "images": [
         {
           "kind": "bird",
@@ -1074,6 +1085,7 @@
         "cs": "Mimo hnízdění tráví rorýs celý život ve vzduchu: loví, pije, často se páří i spí v letu a někteří jedinci nepřistanou 10 měsíců.",
         "en": "Apart from nesting, swifts spend their lives in the air, feeding, drinking and often mating and sleeping on the wing; some go 10 months without landing."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_swift",
       "images": [
         {
           "kind": "bird",
@@ -1158,6 +1170,7 @@
         "cs": "Při svatebním letu hřivnáč vystoupá vzhůru, hlasitě pleskne křídly jako bičem a pak klouže dolů na nehybných křídlech.",
         "en": "In its display flight the wood pigeon climbs, cracks its wings like a whip and then glides down on stiff wings."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_wood_pigeon",
       "images": [
         {
           "kind": "bird",
@@ -1251,6 +1264,7 @@
         "cs": "Po Evropě se z Balkánu rozšířila až ve 20. století. V Česku ji poprvé zaznamenali v roce 1942 v Brně a do roku 1955 obsadila celou republiku.",
         "en": "It spread across Europe from the Balkans only in the 20th century. In Czechia it was first recorded in Brno in 1942 and had colonised the whole country by 1955."
       },
+      "factSource": "https://cs.wikipedia.org/wiki/Hrdli%C4%8Dka_zahradn%C3%AD",
       "images": [
         {
           "kind": "bird",
@@ -1345,6 +1359,7 @@
         "cs": "Bubnuje rychlostí 10–16 úderů za sekundu. Ještě začátkem 20. století se soudilo, že může jít o hlas; čistě mechanický původ bubnování se prokázal až v roce 1943.",
         "en": "It drums at 10–16 strikes a second. As late as the early 20th century drumming was thought to be possibly vocal; it was only proved purely mechanical in 1943."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Great_spotted_woodpecker",
       "images": [
         {
           "kind": "bird",
@@ -1439,6 +1454,7 @@
         "cs": "Když je vletový otvor dutiny příliš velký, samice ho zmenší omítkou z bláta. Malý otvor nejspíš chrání hnízdo před predátory i před špačky.",
         "en": "If the entrance to its nest hole is too big, the female plasters it with mud to make it smaller, which probably helps keep out predators and starlings."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Eurasian_nuthatch",
       "images": [
         {
           "kind": "bird",
@@ -1521,6 +1537,7 @@
         "cs": "Protože se živí semeny bodláků, symbolizuje v křesťanství Kristovo utrpení a trnovou korunu. Často se objevuje na italských renesančních obrazech Madony s dítětem.",
         "en": "Because it eats thistle seeds, the goldfinch became a Christian symbol of Christ's Passion and crown of thorns, and it often appears in Italian Renaissance paintings of the Madonna and Child."
       },
+      "factSource": "https://en.wikipedia.org/wiki/European_goldfinch",
       "images": [
         {
           "kind": "bird",
@@ -1614,6 +1631,7 @@
         "cs": "Beethovenův žák Carl Czerny tvrdil, že úvodní tóny 5. symfonie skladateli vnukl zpěv strnada. Pravděpodobnější je, že šlo o začátek 4. klavírního koncertu.",
         "en": "Beethoven's pupil Carl Czerny claimed the yellowhammer's song gave the composer the opening notes of his Fifth Symphony, though the Fourth Piano Concerto is the more likely work."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Yellowhammer",
       "images": [
         {
           "kind": "bird",
@@ -1698,6 +1716,7 @@
         "cs": "Vlnkovaná hruď kukačky připomíná krahujce, dravce malých ptáků. Podobnost jí nejspíš pomáhá dostat se k hnízdům hostitelů.",
         "en": "Its barred underparts resemble those of the sparrowhawk, a predator of small birds, and this probably helps the cuckoo get close to host nests."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_cuckoo",
       "images": [
         {
           "kind": "bird",
@@ -1790,6 +1809,7 @@
         "cs": "Samice na hnízdě a mláďata vylučují z kostrční žlázy tekutinu páchnoucí jako zkažené maso. Nejspíš tím odrazují predátory i parazity.",
         "en": "The nesting female and the chicks produce a preen-gland liquid that smells like rotting meat, probably to deter predators and parasites."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_hoopoe",
       "images": [
         {
           "kind": "bird",
@@ -1872,6 +1892,7 @@
         "cs": "Ledňáček je dobrým ukazatelem zdravé vody: nejhustěji hnízdí u čistých toků, v nichž dobře vidí na kořist.",
         "en": "The kingfisher is a good indicator of healthy fresh water; it breeds most densely where the water is clear enough to spot prey."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_kingfisher",
       "images": [
         {
           "kind": "bird",
@@ -1956,6 +1977,7 @@
         "cs": "Na tahu do Afriky obletuje Středozemní moře přes Bospor nebo Gibraltar, protože nad vodou nevznikají teplé stoupavé proudy, na kterých plachtí.",
         "en": "On migration it avoids crossing the Mediterranean, detouring via the Bosphorus or Gibraltar, because the thermals it soars on do not form over water."
       },
+      "factSource": "https://en.wikipedia.org/wiki/White_stork",
       "images": [
         {
           "kind": "bird",
@@ -2050,6 +2072,7 @@
         "cs": "Volavky hnízdí v koloniích vysoko v korunách stromů a za potravou dokážou zalétat až 20 km od hnízda.",
         "en": "Grey herons nest in colonies high in trees and sometimes forage as far as 20 km from the nest."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Grey_heron",
       "images": [
         {
           "kind": "bird",
@@ -2145,6 +2168,7 @@
         "cs": "Kachna divoká je hlavním předkem většiny plemen domácích kachen a s domácími kachnami se může volně křížit.",
         "en": "The mallard is the main ancestor of most domestic duck breeds, and the two are fully interfertile."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Mallard",
       "images": [
         {
           "kind": "bird",
@@ -2248,6 +2272,7 @@
         "cs": "Labuť umí „surfovat“: v hrozivém postoji se zdviženými křídly se nechá nést větrem po hladině i několik set metrů.",
         "en": "Mute swans can windsurf: raising their wings in the threat posture, they let the wind carry them across the water for several hundred metres."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Mute_swan",
       "images": [
         {
           "kind": "bird",
@@ -2343,6 +2368,7 @@
         "cs": "Podle bílého čelního štítku vzniklo anglické rčení „plešatý jako lyska“, doložené už z roku 1430.",
         "en": "Its white frontal shield gave rise to the phrase “as bald as a coot”, in use as early as 1430."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Eurasian_coot",
       "images": [
         {
           "kind": "bird",
@@ -2436,6 +2462,7 @@
         "cs": "Navzdory jménu nemá v létě hlavu černou, ale čokoládově hnědou. Latinské ridibundus znamená „smějící se“.",
         "en": "Despite its name, its summer hood is chocolate brown, not black. The Latin ridibundus means “laughing”."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Black-headed_gull",
       "images": [
         {
           "kind": "bird",
@@ -2530,6 +2557,7 @@
         "cs": "Káně lesní je zřejmě nejhojnějším denním dravcem Evropy; její světová populace se odhaduje na miliony ptáků.",
         "en": "The common buzzard appears to be Europe's most common diurnal raptor, with a global population well into the millions."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_buzzard",
       "images": [
         {
           "kind": "bird",
@@ -2624,6 +2652,7 @@
         "cs": "Při lovu se poštolka třepetá 10–20 m nad zemí a podle ročního období potřebuje denně ekvivalent 4–8 hrabošů.",
         "en": "When hunting, the kestrel hovers 10–20 m above the ground, and it needs the equivalent of 4–8 voles a day."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_kestrel",
       "images": [
         {
           "kind": "bird",
@@ -2728,6 +2757,7 @@
         "cs": "Známé soví „tu-vit, tu-hú“ ze Shakespearovy hry je ve skutečnosti duet: samice volá „kuvik“ a samec odpovídá „hůů“.",
         "en": "The famous “tu-whit, tu-whoo” in Shakespeare is really a duet: the female calls “kew-wick” and the male answers “hooo”."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tawny_owl",
       "images": [
         {
           "kind": "bird",
@@ -2821,6 +2851,7 @@
         "cs": "Papuchalkovi na jaře narostou pestré destičky na zobáku a po hnízdění je při částečném pelichání shodí. Pro svůj vzhled si vysloužil přezdívku „mořský klaun“.",
         "en": "Its bright bill plates grow in spring and are shed in a partial moult after breeding. Its looks earned it the nickname “clown of the sea”."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Atlantic_puffin",
       "images": [
         {
           "kind": "bird",
@@ -2905,6 +2936,7 @@
         "cs": "V době hnízdění si plameňáci častěji roztírají po peří výměšek kostrční žlázy s karotenoidy a zvýrazňují tak svou barvu, jako by se líčili.",
         "en": "In the breeding season flamingos spread carotenoid-rich preen-gland secretions over their feathers more often, enhancing their colour, a habit likened to applying make-up."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Greater_flamingo",
       "images": [
         {
           "kind": "bird",
@@ -2998,6 +3030,7 @@
         "cs": "Orel mořský je největším z asi tuctu druhů orlů žijících v Evropě a možná má největší rozpětí křídel ze všech žijících orlů.",
         "en": "It is the largest of the dozen eagle species found in Europe and may have the largest wingspan of any living eagle."
       },
+      "factSource": "https://en.wikipedia.org/wiki/White-tailed_eagle",
       "images": [
         {
           "kind": "bird",
@@ -3093,6 +3126,7 @@
         "cs": "Při střemhlavém útoku na kořist dosahuje orel skalní rychlosti 240–320 km/h. Je také orlem ze státního znaku Mexika.",
         "en": "Diving after prey, a golden eagle can reach 240–320 km/h. It is also the eagle on the coat of arms of Mexico."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Golden_eagle",
       "images": [
         {
           "kind": "bird",
@@ -3187,6 +3221,7 @@
         "cs": "Začátkem 20. století byl výr v Česku pronásledováním téměř vyhuben. Po vyhlášení zákonné ochrany v roce 1929 se jeho stavy postupně zotavily.",
         "en": "By the early 20th century persecution had almost wiped out the eagle-owl in Czechia; after it was legally protected in 1929, its numbers slowly recovered."
       },
+      "factSource": "https://cs.wikipedia.org/wiki/V%C3%BDr_velk%C3%BD",
       "images": [
         {
           "kind": "bird",
@@ -3280,6 +3315,7 @@
         "cs": "Jméno hlušec odkazuje ke krátké chvíli při toku, kdy kohout vydává zvuk zvaný broušení a takřka neslyší.",
         "en": "Its Czech name hlušec, from hluchý (deaf), refers to the brief moment in the display song, the “whetting”, when the cock can hardly hear."
       },
+      "factSource": "https://cs.wikipedia.org/wiki/Tet%C5%99ev_hlu%C5%A1ec",
       "images": [
         {
           "kind": "bird",
@@ -3364,6 +3400,7 @@
         "cs": "Než vlha sní včelu, opakovaně s ní udeří o tvrdou podložku a zbaví ji tak žihadla. Za den dokáže sníst kolem 250 včel.",
         "en": "Before eating a bee, the bee-eater removes the sting by hitting the insect repeatedly on a hard surface. It can eat around 250 bees a day."
       },
+      "factSource": "https://en.wikipedia.org/wiki/European_bee-eater",
       "images": [
         {
           "kind": "bird",
@@ -3458,6 +3495,7 @@
         "cs": "Anglické jméno roller dostal podle svatebního letu plného prudkých obratů a převalování ve vzduchu.",
         "en": "The twists and turns of its aerial display gave it its English name, roller."
       },
+      "factSource": "https://en.wikipedia.org/wiki/European_roller",
       "images": [
         {
           "kind": "bird",
@@ -3542,6 +3580,7 @@
         "cs": "Orlosup je jediný známý obratlovec, jehož potrava se ze 70–90 % skládá z kostí. Velké kosti pouští z výšky 50–150 m na skály, aby se rozbily.",
         "en": "The bearded vulture is the only known vertebrate whose diet is 70–90% bone. It drops large bones from 50–150 m onto rocks to break them."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Bearded_vulture",
       "images": [
         {
           "kind": "bird",
@@ -3636,6 +3675,7 @@
         "cs": "Při plachtění spotřebuje sup bělohlavý jen asi 1,43násobek klidového metabolismu, zatímco jiní ptáci ho v letu zvyšují i přes šestnáctinásobně.",
         "en": "When soaring, a griffon vulture uses only about 1.43 times its resting metabolic rate, while other birds raise theirs upwards of 16 times in flight."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Griffon_vulture",
       "images": [
         {
           "kind": "bird",
@@ -3729,6 +3769,7 @@
         "cs": "Samci dropa patří k nejtěžším létajícím zvířatům. Nejtěžší ověřený exemplář z Mandžuska vážil asi 21 kg, což je světový rekord mezi létajícími ptáky.",
         "en": "Male great bustards are among the heaviest flying animals; the heaviest verified bird, from Manchuria, weighed about 21 kg, a world record for a flying bird."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Great_bustard",
       "images": [
         {
           "kind": "bird",
@@ -3823,6 +3864,7 @@
         "cs": "Jeřáb se do Česka vrátil jako hnízdící pták v roce 1981 a do roku 2004 se jeho počet zvýšil na 35 párů.",
         "en": "The common crane returned to the Czech Republic as a breeding bird in 1981, and by 2004 it had increased to 35 pairs."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_crane",
       "images": [
         {
           "kind": "bird",
@@ -3917,6 +3959,7 @@
         "cs": "V projektu Českého rozhlasu Africká odysea (1995–2000) sledovali čápy černé s vysílačkami na cestě do Afriky. Samice Kristýna z Brd byla sledována 3,5 roku.",
         "en": "Czech Radio's Africká odysea project (1995–2000) followed black storks to Africa with transmitters; the female Kristýna from the Brdy hills was tracked for 3.5 years."
       },
+      "factSource": "https://cs.wikipedia.org/wiki/%C4%8C%C3%A1p_%C4%8Dern%C3%BD",
       "images": [
         {
           "kind": "bird",
@@ -4012,6 +4055,7 @@
         "cs": "V 19. století ji v Británii téměř vyhubili kvůli ozdobným perům na dámské klobouky. Na její ochranu vznikla RSPB a dnes je tam opět běžná.",
         "en": "In the 19th century it was hunted almost to extinction in Britain for its head plumes, used on ladies' hats. The RSPB was set up to help protect it, and it is common again."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Great_crested_grebe",
       "images": [
         {
           "kind": "bird",
@@ -4106,6 +4150,7 @@
         "cs": "V Česku se kolpík začal pravidelně objevovat až po roce 1945. Poprvé zahnízdil v roce 1949 na jižní Moravě, dnes pravidelně hnízdí v jižních Čechách.",
         "en": "In Czechia the spoonbill only began to appear regularly after 1945; it first nested in South Moravia in 1949 and now breeds regularly in South Bohemia."
       },
+      "factSource": "https://cs.wikipedia.org/wiki/Kolp%C3%ADk_b%C3%ADl%C3%BD",
       "images": [
         {
           "kind": "bird",
@@ -4190,6 +4235,7 @@
         "cs": "Do Británie se vrátil hnízdit v roce 1947 po zmizení v polovině 19. století. Díky tomuto návratu se stal logem britské ochranářské organizace RSPB.",
         "en": "It returned to breed in Britain in 1947, at Minsmere in Suffolk, after vanishing in the mid-19th century; that success made it the logo of the RSPB."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pied_avocet",
       "images": [
         {
           "kind": "bird",
@@ -4283,6 +4329,7 @@
         "cs": "Patří k dlouhověkým ptákům: jedinec okroužkovaný v Anglii roku 1982 byl znovu chycen v roce 2025 a bylo mu nejméně 46 let.",
         "en": "It is a long-lived bird: one ringed in England in 1982 was recaptured in 2025, making it at least 46 years old."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Eurasian_oystercatcher",
       "images": [
         {
           "kind": "bird",
@@ -4376,6 +4423,7 @@
         "cs": "Do moře se vrhá rychlostí až 100 km/h a rybu obvykle spolkne ještě pod vodou, než se vynoří.",
         "en": "It hits the water at up to 100 km/h and swallows its fish underwater before surfacing."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Northern_gannet",
       "images": [
         {
           "kind": "bird",
@@ -4469,6 +4517,7 @@
         "cs": "Zimuje i v nížinách na stavbách: jeden zedníček strávil v letech 1989–1991 dvě zimy po sobě na budově univerzity v Amsterdamu.",
         "en": "It also winters on buildings in the lowlands: one spent two winters in a row, 1989–1991, at a university in Amsterdam."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Wallcreeper",
       "images": [
         {
           "kind": "bird",
@@ -4552,6 +4601,7 @@
         "cs": "Hnízdí výš než kterýkoli jiný pták, až v 6 500 m. Na Mount Everestu doprovázelo horolezce do výšky 8 200 m.",
         "en": "It nests higher than any other bird, at up to 6,500 m, and has been seen following climbers on Mount Everest at 8,200 m."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Alpine_chough",
       "images": [
         {
           "kind": "bird",
@@ -4636,6 +4686,7 @@
         "cs": "Samec zná v průměru asi 190 různých typů písní, výjimeční jedinci přes 300. V noci pravidelně zpívají hlavně samci bez družky.",
         "en": "A male knows about 190 different song types on average, exceptional ones over 300. Mostly unpaired males sing regularly at night."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_nightingale",
       "images": [
         {
           "kind": "bird",
@@ -4709,6 +4760,7 @@
         "cs": "Ochočené hýly lze naučit opakovat konkrétní melodie, přestože jejich vlastní píseň je tichá a slyšet ji jde jen zblízka.",
         "en": "Tamed bullfinches can be taught to repeat specific melodies, even though their own song is quiet and audible only at close range."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Eurasian_bullfinch",
       "images": [
         {
           "kind": "bird",
@@ -4816,6 +4868,7 @@
         "cs": "Létá neslyšně: drobné zoubky na přední hraně letek a třásně na jejich zadní hraně tlumí víření vzduchu.",
         "en": "It flies silently: tiny serrations on the leading edge of its flight feathers and a soft fringe at the back reduce turbulence."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Western_barn_owl",
       "images": [
         {
           "kind": "bird",
@@ -4913,6 +4966,7 @@
         "cs": "Spolu se sovami je jediným dravcem, který umí otočit vnější prst dozadu a držet rybu dvěma prsty vpředu a dvěma vzadu.",
         "en": "With the owls, it is the only raptor with a reversible outer toe, gripping fish with two toes in front and two behind."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Osprey",
       "images": [
         {
           "kind": "bird",
@@ -5007,6 +5061,7 @@
         "cs": "Přívlastek v anglickém jménu Bohemian waxwing možná odkazuje na Čechy, odkud pták údajně pocházel, nebo na kočující Romy.",
         "en": "The “Bohemian” in its name may refer to its presumed origin in Bohemia, or to the wandering Romani people."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Bohemian_waxwing",
       "images": [
         {
           "kind": "bird",
@@ -5089,6 +5144,7 @@
         "cs": "Barvu per páví vlečky nevytvářejí barviva, ale jemná mikrostruktura per, na které se láme a odráží světlo.",
         "en": "The colours of the train feathers come not from pigments but from the micro-structure of the feathers and how it plays with light."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Indian_peafowl",
       "images": [
         {
           "kind": "bird",
@@ -5191,6 +5247,7 @@
         "cs": "Ainuové na Hokkaidu ho uctívali jako boha mokřadů. V Číně symbolizuje dlouhověkost a nesmrtelnost, v Koreji je na minci 500 wonů.",
         "en": "The Ainu of Hokkaido revered it as the god of the wetland. In China it symbolises longevity, and it appears on the South Korean 500 won coin."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Red-crowned_crane",
       "images": [
         {
           "kind": "bird",
@@ -5283,6 +5340,7 @@
         "cs": "Hnízdí v dutinách stromů u vody. Brzy po vylíhnutí matka sletí na zem a vábí káčata, aby z dutiny seskočila za ní.",
         "en": "It nests in tree holes near water. Soon after hatching, the mother flies to the ground and coaxes the ducklings to leap from the nest."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Mandarin_duck",
       "images": [
         {
           "kind": "bird",
@@ -5385,6 +5443,7 @@
         "cs": "Rodové jméno Chrysolophus znamená řecky „se zlatou chocholkou“ a druhové jméno pictus latinsky „malovaný“.",
         "en": "The genus name Chrysolophus is Greek for “with a golden crest”, and the species name pictus is Latin for “painted”."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Golden_pheasant",
       "images": [
         {
           "kind": "bird",
@@ -5467,6 +5526,7 @@
         "cs": "Samice se při hnízdění zazdí v dutině stromu a samec ji živí úzkou škvírou. Uvnitř přepeří a zůstává tam, dokud mláďata nepovyrostou.",
         "en": "The nesting female seals herself into a tree hollow and is fed by the male through a slit. She moults inside and stays until the chicks are half grown."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Great_hornbill",
       "images": [
         {
           "kind": "bird",
@@ -5549,6 +5609,7 @@
         "cs": "Je národním ptákem Malajsie a symbolem státu Sarawak. Někteří Dajákové, zejména Ibanové, ho považují za vládce pozemských ptáků.",
         "en": "It is the national bird of Malaysia and the state bird of Sarawak. Some Dayak people, especially the Iban, see it as the chief of worldly birds."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Rhinoceros_hornbill",
       "images": [
         {
           "kind": "bird",
@@ -5631,6 +5692,7 @@
         "cs": "Je národním ptákem Nepálu, kde mu říkají danphe. Vědecké jméno připomíná lady Mary Impeyovou, manželku britského soudce v Bengálsku.",
         "en": "It is the national bird of Nepal, where it is called danphe. Its scientific name honours Lady Mary Impey, wife of a British judge in Bengal."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Himalayan_monal",
       "images": [
         {
           "kind": "bird",
@@ -5723,6 +5785,7 @@
         "cs": "Je hlavním předkem domácí slepice. Podle sekvenování genomu byla zdomácněna zhruba před 8 000 lety.",
         "en": "It is the main ancestor of the domestic chicken. Genome sequencing shows it was first domesticated about 8,000 years ago."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Red_junglefowl",
       "images": [
         {
           "kind": "bird",
@@ -5805,6 +5868,7 @@
         "cs": "Rychle se šíří i mimo původní areál. IUCN ji roku 2000 zařadila mezi 100 nejhorších invazních druhů světa, mezi nimiž jsou jen tři ptáci.",
         "en": "It spreads fast outside its native range. In 2000 the IUCN listed it among the world's 100 worst invasive species, one of only three birds."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_myna",
       "images": [
         {
           "kind": "bird",
@@ -5897,6 +5961,7 @@
         "cs": "Je národním ptákem Bangladéše. Pro svůj zpěv je oblíbený jako klecový pták a jeho písně mají místní nářečí.",
         "en": "It is the national bird of Bangladesh. It is a popular cage bird for its song, and its songs show local dialects."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Oriental_magpie-robin",
       "images": [
         {
           "kind": "bird",
@@ -5999,6 +6064,7 @@
         "cs": "Bývá nejtěžším orlem světa, váží zhruba 5 až 10 kg. Jako jediný mořský orel má žlutý zobák už v mládí.",
         "en": "It is typically the heaviest eagle in the world, at about 5 to 10 kg, and the only sea eagle with a yellow bill even as a juvenile."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Steller%27s_sea_eagle",
       "images": [
         {
           "kind": "bird",
@@ -6081,6 +6147,7 @@
         "cs": "Ainuové na Hokkaidu ho uctívají jako božstvo Kotan koru Kamuy, tedy boha, který chrání vesnici.",
         "en": "The Ainu of Hokkaido revere it as Kotan koru Kamuy, the god that protects the village."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Blakiston%27s_fish_owl",
       "images": [
         {
           "kind": "bird",
@@ -6164,6 +6231,7 @@
         "cs": "Pár staví v mělké vodě obrovský hnízdní „ostrov“ z rákosu a trávy o průměru téměř dvou metrů. V Indii je symbolem manželské věrnosti.",
         "en": "The pair builds a huge nest “island” of reeds and grass, almost two metres across, in shallow water. In India it symbolises marital fidelity."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Sarus_crane",
       "images": [
         {
           "kind": "bird",
@@ -6246,6 +6314,7 @@
         "cs": "V Britské Indii se mu říkalo „modrá sojka“ a vesničané v íránském Chúzistánu mu přezdívají „malý král“.",
         "en": "In British India it was called the “blue jay”, and villagers in Iran's Khuzestan Province call it the “Little King”."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Indian_roller",
       "images": [
         {
           "kind": "bird",
@@ -6328,6 +6397,7 @@
         "cs": "Často loví daleko od vody. Kromě hmyzu chytá i ještěrky, žáby, kraby, drobné hlodavce a dokonce i ptáky.",
         "en": "It often hunts far from water, taking not only insects but also lizards, frogs, crabs, small rodents and even birds."
       },
+      "factSource": "https://en.wikipedia.org/wiki/White-throated_kingfisher",
       "images": [
         {
           "kind": "bird",
@@ -6418,6 +6488,7 @@
         "cs": "V Číně ho považovali za vyhynulého, ale roku 1981 byl znovu objeven. Od roku 2008 se díky chovu vrací i do přírody japonského ostrova Sado.",
         "en": "It was thought extinct in China until its rediscovery in 1981. Since 2008, captive-bred birds have been returned to the wild on Japan's Sado Island."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Crested_ibis",
       "images": [
         {
           "kind": "bird",
@@ -6490,6 +6561,7 @@
         "cs": "Patří k nejvýše létajícím ptákům: na tahu přes Himálaj ji slyšeli přeletět nad horou Makalu, vysokou 8 481 m.",
         "en": "It is one of the highest-flying birds: on migration over the Himalayas it has been heard flying over Mount Makalu, 8,481 m high."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Bar-headed_goose",
       "images": [
         {
           "kind": "bird",
@@ -6582,6 +6654,7 @@
         "cs": "Má jeden z nejdelších ocasů ze všech krkavcovitých: s ocasem měří 65–68 cm, ale váží jen asi 200 g.",
         "en": "It has one of the longest tails of any corvid: 65–68 cm long including the tail, yet it weighs only about 200 g."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Red-billed_blue_magpie",
       "images": [
         {
           "kind": "bird",
@@ -6674,6 +6747,7 @@
         "cs": "Linné uvedl jako jeho domovinu Japonsko, protože ho Evropa znala z japonských maleb. Tam ale původní není, Japonci ho po staletí dováželi.",
         "en": "Linnaeus gave Japan as its home, since Europe knew it from Japanese paintings. It is not native there; the Japanese imported it for centuries."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Green_peafowl",
       "images": [
         {
           "kind": "bird",
@@ -6746,6 +6820,7 @@
         "cs": "Jméno koel napodobuje jeho volání. Jako hnízdní parazit klade vejce hlavně do hnízd vran, které pak jeho mládě vychovají.",
         "en": "The name koel echoes its call. A brood parasite, it lays its eggs mainly in crows' nests, and the crows raise its young."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Asian_koel",
       "images": [
         {
           "kind": "bird",
@@ -6838,6 +6913,7 @@
         "cs": "Na Havaj ho vysadili roku 1929 na ostrově Oahu. Rychle se rozšířilo na všechny ostrovy a už v roce 1987 bylo nejpočetnějším tamním suchozemským ptákem.",
         "en": "It was introduced to Oahu in 1929, spread to every Hawaiian island and by 1987 was already the most abundant land bird there."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Warbling_white-eye",
       "images": [
         {
           "kind": "bird",
@@ -6921,6 +6997,7 @@
         "cs": "Uprchlí ptáci z chovů osídlili řadu měst v Evropě. Dnes hnízdí severněji než kterýkoli jiný papoušek a snesou i mrazivé zimy.",
         "en": "Escaped birds have colonised many European cities. It now breeds further north than any other parrot and survives cold winters."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Rose-ringed_parakeet",
       "images": [
         {
           "kind": "bird",
@@ -7013,6 +7090,7 @@
         "cs": "Vědecké i anglické jméno připomíná Elizabeth Gouldovou, malířku ptáků, která ho nakreslila pro knihu o ptácích Himálaje.",
         "en": "Its scientific and English names honour Elizabeth Gould, the bird artist who drew it for a book on the birds of the Himalayas."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Mrs._Gould%27s_sunbird",
       "images": [
         {
           "kind": "bird",
@@ -7105,6 +7183,7 @@
         "cs": "Velikostí se jednotlivé poddruhy nápadně liší: dospělí ptáci měří od 41 do 75 cm a rozpětí mají 89 až 169 cm.",
         "en": "Its subspecies vary unusually in size: adults measure from 41 to 75 cm long, with wingspans from 89 to 169 cm."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Crested_serpent_eagle",
       "images": [
         {
           "kind": "bird",
@@ -7197,6 +7276,7 @@
         "cs": "Má největší oči ze všech suchozemských obratlovců, o průměru 50 mm. Díky nim vidí predátory na velkou vzdálenost.",
         "en": "It has the largest eyes of any land vertebrate, 50 mm across, which help it spot predators from far away."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_ostrich",
       "images": [
         {
           "kind": "bird",
@@ -7289,6 +7369,7 @@
         "cs": "Jméno sekretář podle Buffona možná dostal kvůli dlouhým perům v týlu, která připomínají brk zastrčený za uchem písaře.",
         "en": "Buffon suggested that the name “secretary” came from its long nape feathers, like a quill pen tucked behind a scribe's ear."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Secretarybird",
       "images": [
         {
           "kind": "bird",
@@ -7371,6 +7452,7 @@
         "cs": "Mláďata žadoní o potravu zvukem, který nápadně připomíná lidské škytání.",
         "en": "When begging for food, the chicks call with a sound uncannily like human hiccups."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Shoebill",
       "images": [
         {
           "kind": "bird",
@@ -7463,6 +7545,7 @@
         "cs": "Je národním ptákem Malawi, Namibie, Zambie a Zimbabwe a objevuje se na vlajkách Zambie i Zimbabwe.",
         "en": "It is the national bird of Malawi, Namibia, Zambia and Zimbabwe, and appears on the flags of Zambia and Zimbabwe."
       },
+      "factSource": "https://en.wikipedia.org/wiki/African_fish_eagle",
       "images": [
         {
           "kind": "bird",
@@ -7555,6 +7638,7 @@
         "cs": "Při toku samec vystoupá do výšky 69–144 m a pak se s drsným křikem střemhlav vrhá a převaluje dolů. V Keni je neoficiálním národním ptákem.",
         "en": "In display the male climbs to 69–144 m, then swoops and dives down with harsh cries. It is unofficially Kenya's national bird."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Lilac-breasted_roller",
       "images": [
         {
           "kind": "bird",
@@ -7637,6 +7721,7 @@
         "cs": "Spolu s jeřábem pavím jako jediní jeřábi nocují na stromech, díky dlouhému zadnímu prstu. Je národním ptákem Ugandy a je i na její vlajce.",
         "en": "With the black crowned crane, it is the only crane that roosts in trees, thanks to a long hind toe. It is Uganda's national bird and on its flag."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Grey_crowned_crane",
       "images": [
         {
           "kind": "bird",
@@ -7729,6 +7814,7 @@
         "cs": "Často se uvádí jako suchozemský pták s největším rozpětím křídel: v průměru 2,6 m, u některých jedinců naměřili až 3,2 m.",
         "en": "It is often credited with the largest wingspan of any land bird, averaging 2.6 m, with some recorded at up to 3.2 m."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Marabou_stork",
       "images": [
         {
           "kind": "bird",
@@ -7821,6 +7907,7 @@
         "cs": "Staví obří hnízda přes 1,5 m široká, která unesou i dospělého člověka. Pár jich postaví tři až pět za rok, i když zrovna nehnízdí.",
         "en": "It builds huge nests over 1.5 m across, strong enough to hold a man's weight. A pair builds three to five a year, breeding or not."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Hamerkop",
       "images": [
         {
           "kind": "bird",
@@ -7903,6 +7990,7 @@
         "cs": "Hnízdící páru vždy pomáhají nejméně dva další ptáci. Mláďata zůstávají závislá na dospělých jeden až dva roky, déle než u kteréhokoli jiného ptáka.",
         "en": "Each breeding pair is always helped by at least two other birds, and the young depend on the group for one to two years, longer than any other bird."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Southern_ground_hornbill",
       "images": [
         {
           "kind": "bird",
@@ -7995,6 +8083,7 @@
         "cs": "Mladí ptáci mají hnědé oči, které s věkem zesvětlí až do krémově bílé. Bílý pruh na hrudi mají jen dospělí.",
         "en": "Young birds have brown eyes that turn creamy white with age, and only adults have the white breast band."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Superb_starling",
       "images": [
         {
           "kind": "bird",
@@ -8077,6 +8166,7 @@
         "cs": "Patří k nejinteligentnějším ptákům. Papoušek Alex, se kterým pracovala Irene Pepperbergová, se naučil přes 100 slov a rozlišoval barvy, tvary i materiály.",
         "en": "It is among the most intelligent birds. Alex, studied by Irene Pepperberg, learned more than 100 words and told apart colours, shapes and materials."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Grey_parrot",
       "images": [
         {
           "kind": "bird",
@@ -8160,6 +8250,7 @@
         "cs": "Možná je nejpočetnějším plameňákem, jeho počty na vrcholu dosahovaly nejspíš až dvou milionů ptáků. Hnízdí hlavně na silně zásaditém jezeře Natron v Tanzanii.",
         "en": "It may be the most numerous flamingo, at its peak probably up to two million birds. It breeds mainly on the highly caustic Lake Natron in Tanzania."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Lesser_flamingo",
       "images": [
         {
           "kind": "bird",
@@ -8252,6 +8343,7 @@
         "cs": "Je jedním z mála čápů, u nichž se pohlaví liší barvou: samice má zlatožluté oči, samec hnědé oči a pod zobákem visící žluté laloky.",
         "en": "It is one of the few storks whose sexes differ in colour: the female has golden-yellow eyes, the male brown eyes and dangling yellow wattles."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Saddle-billed_stork",
       "images": [
         {
           "kind": "bird",
@@ -8344,6 +8436,7 @@
         "cs": "Je předkem domácích perliček. Zdivočelé populace z domácích chovů dnes žijí v Amerikách, Austrálii i v Evropě.",
         "en": "It is the ancestor of the domestic guineafowl, and feral populations from domestic flocks now live in the Americas, Australia and Europe."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Helmeted_guinea_fowl",
       "images": [
         {
           "kind": "bird",
@@ -8436,6 +8529,7 @@
         "cs": "Samec dropa kori je možná nejtěžším žijícím živočichem, který dokáže létat. V Africe je po pštrosovi druhým největším ptákem.",
         "en": "The male kori bustard may be the heaviest living animal capable of flight. It is Africa's second largest bird after the ostrich."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Kori_bustard",
       "images": [
         {
           "kind": "bird",
@@ -8528,6 +8622,7 @@
         "cs": "Jméno dostal podle hlasitého volání: osadníci ho podle zvuku nazývali „hagedash“ nebo „hadelde“. Ozývá se hlavně při letu na nocoviště a zpět.",
         "en": "It is named after its loud call: early colonists called it “hagedash” or “hadelde” after the sound. It calls mostly when flying to or from its roost."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Hadada_ibis",
       "images": [
         {
           "kind": "bird",
@@ -8610,6 +8705,7 @@
         "cs": "Růžová kůže nad očima mu pomáhá chladit krev. Když je horko, přitéká do ní víc krve a zrůžoví ještě víc.",
         "en": "The pink patches above its eyes help cool its blood. As the temperature rises, more blood flows through them and they turn pinker."
       },
+      "factSource": "https://en.wikipedia.org/wiki/African_penguin",
       "images": [
         {
           "kind": "bird",
@@ -8692,6 +8788,7 @@
         "cs": "Byla častým motivem staroegyptského umění. Do Evropy ji přivezli jako okrasného ptáka a z Nizozemska a Belgie se rozšířila až do Česka.",
         "en": "It was a common subject of ancient Egyptian art. Brought to Europe as an ornamental bird, it spread from the Netherlands and Belgium as far as the Czech Republic."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Egyptian_goose",
       "images": [
         {
           "kind": "bird",
@@ -8784,6 +8881,7 @@
         "cs": "Ve starém Egyptě byl uctíván jako pták boha Thovta. V Egyptě, kde byl kdysi běžný, dnes už nežije.",
         "en": "In ancient Egypt it was venerated as the bird of the god Thoth. It was once common in Egypt but no longer lives there."
       },
+      "factSource": "https://en.wikipedia.org/wiki/African_sacred_ibis",
       "images": [
         {
           "kind": "bird",
@@ -8876,6 +8974,7 @@
         "cs": "Jméno bateleur znamená francouzsky „pouliční umělec“. Dal mu ho francouzský přírodovědec a cestovatel François Levaillant.",
         "en": "Its name, bateleur, is French for “street performer”. It was given by the French naturalist and explorer François Levaillant."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Bateleur",
       "images": [
         {
           "kind": "bird",
@@ -8968,6 +9067,7 @@
         "cs": "Rybu obvykle nese v zobáku uprostřed těla. Před spolknutím ji přehodí, někdy i vyhozením do vzduchu, aby ji polkl hlavou napřed.",
         "en": "It usually carries a fish by the middle, then turns it, sometimes by tossing it into the air, so that it can swallow it head first."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Malachite_kingfisher",
       "images": [
         {
           "kind": "bird",
@@ -9040,6 +9140,7 @@
         "cs": "Na začátku hnízdní sezóny samec uplete z trav několik hnízd, aby přilákal samice. Páří se pak s více samicemi.",
         "en": "At the start of the breeding season the male weaves several nests from grass to attract females, and he mates with several of them."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Southern_red_bishop",
       "images": [
         {
           "kind": "bird",
@@ -9122,6 +9223,7 @@
         "cs": "Svahilsky se mu říká „strážce nosorožce“. Pozorování ukázala, že krátkozraké nosorožce varuje před nebezpečím.",
         "en": "Its Swahili name means “the rhino's guard”. Field observations have shown oxpeckers warning short-sighted rhinoceroses of danger."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Red-billed_oxpecker",
       "images": [
         {
           "kind": "bird",
@@ -9194,6 +9296,7 @@
         "cs": "Je nejsilnějším z afrických supů a ostatní mu u potravy obvykle ustoupí. Těží z toho i oni, protože prorazí tuhou kůži, kterou slabší supi nezvládnou.",
         "en": "It is the most powerful African vulture, and others usually give way to it at a carcass. They benefit too, as it can tear through tough hides they cannot."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Lappet-faced_vulture",
       "images": [
         {
           "kind": "bird",
@@ -9276,6 +9379,7 @@
         "cs": "Při hnízdění se samice zazdí ve stromové dutině a nechá jen úzkou svislou škvíru. Samec jí tudy podává potravu.",
         "en": "When nesting, the female seals herself inside a tree cavity, leaving only a narrow vertical slit through which the male passes her food."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Southern_yellow-billed_hornbill",
       "images": [
         {
           "kind": "bird",
@@ -9358,6 +9462,7 @@
         "cs": "Jako první druh papouška prošel zrcadlovým testem: pozná se v zrcadle. Hnízdí i v obřích společných hnízdech snovačů.",
         "en": "It was the first parrot species to pass the mirror test, recognising itself in a mirror. It also nests inside the huge communal nests of sociable weavers."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Rosy-faced_lovebird",
       "images": [
         {
           "kind": "bird",
@@ -9440,6 +9545,7 @@
         "cs": "Staví největší hnízda ze všech ptáků Severní Ameriky. Jedno hnízdo používá léta a stále ho přistavuje, až může mít 4 m na hloubku, 2,5 m na šířku a vážit tunu.",
         "en": "It builds the largest nest of any North American bird. Reused and added to for years, a nest can reach 4 m deep, 2.5 m across and weigh a tonne."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Bald_eagle",
       "images": [
         {
           "kind": "bird",
@@ -9532,6 +9638,7 @@
         "cs": "Pojmenovali ho podle evropské červenky kvůli oranžové hrudi, ačkoli jde o drozda a s červenkou není blízce příbuzný.",
         "en": "It was named after the European robin for its orange breast, although it is a thrush and not closely related to the robin."
       },
+      "factSource": "https://en.wikipedia.org/wiki/American_robin",
       "images": [
         {
           "kind": "bird",
@@ -9624,6 +9731,7 @@
         "cs": "Zpívají samci i samice a jejich písně se liší, i když lidské ucho to těžko pozná. Je ptákem sedmi států USA.",
         "en": "Both males and females sing, and their songs differ, though the difference is hard for human ears to hear. It is the state bird of seven US states."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Northern_cardinal",
       "images": [
         {
           "kind": "bird",
@@ -9726,6 +9834,7 @@
         "cs": "Její modrá barva není pigment, ale vzniká lomem světla ve stavbě peří. Když se pero rozdrtí, modrá zmizí.",
         "en": "Its blue is not a pigment but comes from light interference in the structure of the feathers. If a blue feather is crushed, the blue disappears."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Blue_jay",
       "images": [
         {
           "kind": "bird",
@@ -9818,6 +9927,7 @@
         "cs": "Na rozdíl od domácích krocanů je divoký krocan i přes svou váhu obratný a rychlý letec. Na noc vylétá vysoko do korun stromů.",
         "en": "Despite its weight, the wild turkey, unlike domestic birds, is an agile, fast flier. At twilight it flies up to roost high in the trees."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Wild_turkey",
       "images": [
         {
           "kind": "bird",
@@ -9920,6 +10030,7 @@
         "cs": "Na jaře přelétá Mexický záliv bez zastávky, asi 800 km za 20 hodin. Před cestou zdvojnásobí zásobu tuku a celou ji spotřebuje.",
         "en": "In spring it flies nonstop across the Gulf of Mexico, about 800 km in 20 hours. It doubles its fat reserves before the trip and burns them all."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ruby-throated_hummingbird",
       "images": [
         {
           "kind": "bird",
@@ -10012,6 +10123,7 @@
         "cs": "Na jihu Floridy a v Karibiku žije celobílá populace, anglicky great white heron. Dosud se neví jistě, zda jde o barevnou formu, poddruh, nebo samostatný druh.",
         "en": "An all-white population in South Florida and the Caribbean is known as the great white heron. It is still debated whether it is a colour morph, a subspecies or a separate species."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Great_blue_heron",
       "images": [
         {
           "kind": "bird",
@@ -10105,6 +10217,7 @@
         "cs": "Do Evropy se dostala už na počátku 17. století: objevitel Samuel de Champlain poslal několik párů darem francouzskému králi Ludvíku XIII.",
         "en": "It reached Europe in the early 17th century, when the explorer Samuel de Champlain sent several pairs to France as a gift for King Louis XIII."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Canada_goose",
       "images": [
         {
           "kind": "bird",
@@ -10197,6 +10310,7 @@
         "cs": "Do roku 1987 byli odchyceni všichni zbývající kondoři z přírody, celý druh tehdy čítal 27 jedinců. Od roku 1991 se ptáci z odchovu vracejí do volné přírody.",
         "en": "By 1987 every remaining wild condor had been captured, leaving a total population of 27. Since 1991, captive-bred birds have been released back into the wild."
       },
+      "factSource": "https://en.wikipedia.org/wiki/California_condor",
       "images": [
         {
           "kind": "bird",
@@ -10277,6 +10391,7 @@
         "cs": "Běhá rychlostí až 32 km/h, výjimečně byla zaznamenána i 42 km/h. Je to nejrychlejší naměřený běh u ptáka schopného letu.",
         "en": "It runs at up to 32 km/h, with reports of 42 km/h. That is the fastest running speed clocked for a bird that can fly."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Greater_roadrunner",
       "images": [
         {
           "kind": "bird",
@@ -10349,6 +10464,7 @@
         "cs": "Hnízdí až koncem července, na pěnkavovitého ptáka nezvykle pozdě. Hnízdění načasuje na dobu, kdy má nejvíc potravy.",
         "en": "It starts breeding only in late July, unusually late for a finch, timing its nesting to the peak of its food supply."
       },
+      "factSource": "https://en.wikipedia.org/wiki/American_goldfinch",
       "images": [
         {
           "kind": "bird",
@@ -10441,6 +10557,7 @@
         "cs": "Jeho pronikavý křik se ve filmech a seriálech často používá jako univerzální hlas dravce, i když je na obrazovce jiný pták.",
         "en": "Its fierce scream is often used as a generic raptor sound in films and TV, even when the bird on screen is a different species."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Red-tailed_hawk",
       "images": [
         {
           "kind": "bird",
@@ -10535,6 +10652,7 @@
         "cs": "Linné původně popsal samce a samice jako dva různé druhy, protože se jejich opeření tolik liší.",
         "en": "Linnaeus originally described the males and females as two separate species, because their plumages differ so much."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Snowy_owl",
       "images": [
         {
           "kind": "bird",
@@ -10638,6 +10756,7 @@
         "cs": "Raní přírodovědci mu říkali „okřídlený tygr“. Hnízdí jako jeden z prvních ptáků Severní Ameriky, často týdny i měsíce před jinými dravci.",
         "en": "Early naturalists called it the “winged tiger”. It is one of the earliest nesting birds in North America, often weeks or months before other raptors."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Great_horned_owl",
       "images": [
         {
           "kind": "bird",
@@ -10731,6 +10850,7 @@
         "cs": "Je zobrazena na kanadské dolarové minci, které se podle ní říká „loonie“. Na rozdíl od většiny létavých ptáků má plné kosti, které jí pomáhají při potápění.",
         "en": "It appears on the Canadian one-dollar coin, nicknamed the “loonie”. Unlike most flying birds it has solid bones, which help it dive."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Common_loon",
       "images": [
         {
           "kind": "bird",
@@ -10823,6 +10943,7 @@
         "cs": "Den po vylíhnutí kachňata vyšplhají k otvoru dutiny a seskočí dolů, i z výšky 15 m. Dopad jim ztlumí voda nebo spadané listí.",
         "en": "The day after hatching, ducklings climb to the nest-hole entrance and jump, from as high as 15 m. Water or leaf litter cushions their landing."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Wood_duck",
       "images": [
         {
           "kind": "bird",
@@ -10925,6 +11046,7 @@
         "cs": "Možná je nejpočetnějším suchozemským ptákem Severní Ameriky. Zimní hejna mohou mít přes milion ptáků a v dobrých letech může být přes 250 milionů hnízdících párů.",
         "en": "It may be the most abundant land bird in North America. Winter flocks can exceed a million birds, and breeding pairs may top 250 million in peak years."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Red-winged_blackbird",
       "images": [
         {
           "kind": "bird",
@@ -11027,6 +11149,7 @@
         "cs": "Rod Zenaida pojmenoval francouzský přírodovědec Charles Lucien Bonaparte po své manželce Zénaïde. Anglické jméno „smuteční“ dostala podle tklivého hlasu.",
         "en": "The genus Zenaida was named by the French naturalist Charles Lucien Bonaparte after his wife, Zénaïde. Its common name comes from its doleful call."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Mourning_dove",
       "images": [
         {
           "kind": "bird",
@@ -11119,6 +11242,7 @@
         "cs": "Vědecké jméno polyglottos znamená „mnohojazyčný“. Napodobuje ptáky i umělé a elektronické zvuky a je ptákem pěti států USA.",
         "en": "Its scientific name polyglottos means “many-tongued”. It mimics birds as well as artificial and electronic noises, and is the state bird of five US states."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Northern_mockingbird",
       "images": [
         {
           "kind": "bird",
@@ -11212,6 +11336,7 @@
         "cs": "Na rozdíl od ostatních pelikánů loví střemhlavými skoky z výšky a na okamžik se celý noří. Podobně loví jen jeho příbuzný z pobřeží Peru a Chile, ale z menší výšky.",
         "en": "Unlike other pelicans it plunge-dives bill-first from a height, briefly submerging completely. Only the Peruvian pelican fishes this way, and never from so high."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Brown_pelican",
       "images": [
         {
           "kind": "bird",
@@ -11305,6 +11430,7 @@
         "cs": "Patří k žijícím ptákům s nejdelší fosilní historií. Nejstarší bezpečně určená fosilie tohoto druhu je stará 2,5 milionu let.",
         "en": "It has one of the longest fossil histories of any living bird. The oldest fossil that is definitely of this species is 2.5 million years old."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Sandhill_crane",
       "images": [
         {
           "kind": "bird",
@@ -11397,6 +11523,7 @@
         "cs": "Je třetím největším žijícím datlem světa. Větší jsou jen jeden asijský druh a datel černý, kterého známe i z našich lesů.",
         "en": "It is the third-largest living woodpecker in the world, after the great slaty woodpecker of Asia and the Eurasian black woodpecker."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pileated_woodpecker",
       "images": [
         {
           "kind": "bird",
@@ -11479,6 +11606,7 @@
         "cs": "Samice je pestřejší než samec: má navíc rezavý pás přes břicho a bývá i o něco větší. Hnízdí v norách v březích hlubokých až 1,8 m.",
         "en": "The female is more colourful than the male, with an extra rufous belly band, and is slightly larger. It nests in bank burrows up to 1.8 m deep."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Belted_kingfisher",
       "images": [
         {
           "kind": "bird",
@@ -11569,6 +11697,7 @@
         "cs": "Je národním symbolem Guatemaly, najdeme ho na vlajce i ve znaku. Podle něj se jmenuje i guatemalská měna, quetzal.",
         "en": "It is the national animal of Guatemala, shown on its flag and coat of arms, and the country's currency, the quetzal, is named after it."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Resplendent_quetzal",
       "images": [
         {
           "kind": "bird",
@@ -11652,6 +11781,7 @@
         "cs": "Je jediným plameňákem, který přirozeně žije v Severní Americe. Patří k symbolům Floridy, kde byl kdysi hojný, ale kolem roku 1900 odtud téměř vymizel.",
         "en": "It is the only flamingo that naturally lives in North America. It is an icon of Florida, where it was once abundant but had largely disappeared by 1900."
       },
+      "factSource": "https://en.wikipedia.org/wiki/American_flamingo",
       "images": [
         {
           "kind": "bird",
@@ -11744,6 +11874,7 @@
         "cs": "Samce často označují za nejkrásnějšího ptáka Severní Ameriky. Přezdívá se mu proto nonpareil, tedy „nemající sobě rovného“.",
         "en": "The male is often described as the most beautiful bird in North America, hence its nickname nonpareil, meaning “without equal”."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Painted_bunting",
       "images": [
         {
           "kind": "bird",
@@ -11826,6 +11957,7 @@
         "cs": "Záznamníky letu ukázaly, že křídly mává jen 1 % doby letu. Tři čtvrtiny všeho mávání připadají na vzlet.",
         "en": "Flight recorders showed that it flaps its wings just 1% of the time in flight, and three-quarters of all its flapping is done at take-off."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Andean_condor",
       "images": [
         {
           "kind": "bird",
@@ -11928,6 +12060,7 @@
         "cs": "Velký zobák mu slouží i jako chladič: změnou průtoku krve jím může odvádět teplo z těla. Uvnitř je převážně dutý, a proto lehký.",
         "en": "Its huge bill doubles as a radiator: by changing the blood flow through it, the bird can shed body heat. Inside it is largely hollow and light."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Toco_toucan",
       "images": [
         {
           "kind": "bird",
@@ -12011,6 +12144,7 @@
         "cs": "Je národním ptákem Hondurasu. V zajetí je po aru ararauna a aru zelenokřídlém třetím nejčastěji chovaným arem.",
         "en": "It is the national bird of Honduras. In captivity it is the third most commonly kept macaw, after the blue-and-yellow and the red-and-green."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Scarlet_macaw",
       "images": [
         {
           "kind": "bird",
@@ -12093,6 +12227,7 @@
         "cs": "Je největším létavým papouškem. Silným zobákem rozlouskne i kokosové ořechy, tobolky para ořechů nebo makadamové ořechy.",
         "en": "It is the largest flying parrot. Its powerful bill can crack coconuts, Brazil nut pods and even macadamia nuts."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Hyacinth_macaw",
       "images": [
         {
           "kind": "bird",
@@ -12174,6 +12309,7 @@
         "cs": "Drápy samice měří v průměru 12,3 cm. Jméno jí dal Linné podle harpyjí, okřídlených bytostí z řecké mytologie.",
         "en": "The female's talons average 12.3 cm. Linnaeus named it after the harpies, winged creatures of Greek mythology."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Harpy_eagle",
       "images": [
         {
           "kind": "bird",
@@ -12264,6 +12400,7 @@
         "cs": "Mláďata mají na každém křídle dva drápky. Šplhají s nimi po větvích, a když spadnou do vody, vyšplhají se zpět k hnízdu.",
         "en": "Chicks have two claws on each wing. They use them to clamber through branches, and to climb back to the nest after dropping into the water."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Hoatzin",
       "images": [
         {
           "kind": "bird",
@@ -12346,6 +12483,7 @@
         "cs": "Vejce zahřívá a o mláďata se stará jen samec. Do jeho hnízda snáší vejce víc samic, takže v něm může být až 80 vajec od tuctu samic.",
         "en": "Only the male incubates the eggs and raises the chicks. Several females lay in his nest, which can hold up to 80 eggs from a dozen females."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Greater_rhea",
       "images": [
         {
           "kind": "bird",
@@ -12428,6 +12566,7 @@
         "cs": "Je národním ptákem Peru, kečuánsky se mu říká tunki. Samci se scházejí na společných tokaništích, kde poskakují, uklánějí se a předvádějí peří.",
         "en": "It is the national bird of Peru, called tunki in Quechua. Males gather at shared display grounds, bobbing, hopping and showing off their plumage."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Andean_cock-of-the-rock",
       "images": [
         {
           "kind": "bird",
@@ -12510,6 +12649,7 @@
         "cs": "Jméno nese po mořeplavci Fernãovi de Magalhães, který tyto tučňáky spatřil v roce 1520.",
         "en": "It is named after the explorer Ferdinand Magellan, who spotted the birds in 1520."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Magellanic_penguin",
       "images": [
         {
           "kind": "bird",
@@ -12590,6 +12730,7 @@
         "cs": "Z bláta si staví kulaté hnízdo podobné staré peci na dřevo, odtud jméno hornero (španělsky horno = pec). Je národním ptákem Argentiny",
         "en": "It builds a mud nest that looks like an old wood-fired oven, hence the name hornero (Spanish horno, oven). It is the national bird of Argentina"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Rufous_hornero",
       "images": [
         {
           "kind": "bird",
@@ -12662,6 +12803,7 @@
         "cs": "Umí se začervenat: při kontaktu s lidmi se mu prokrví holá bílá kůže na tváři a načepýří si peří na hlavě",
         "en": "It can blush: when interacting with people it flushes its bare white facial skin and fluffs up its head feathers"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Blue-and-yellow_macaw",
       "images": [
         {
           "kind": "bird",
@@ -12745,6 +12887,7 @@
         "cs": "Obří zobák jen vypadá těžce: je to lehká, houbovitá dutá kost potažená keratinem. Tukan krátkozobý je národním ptákem Belize",
         "en": "The huge bill only looks heavy: it is a light, spongy, hollow bone covered in keratin. It is the national bird of Belize"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Keel-billed_toucan",
       "images": [
         {
           "kind": "bird",
@@ -12827,6 +12970,7 @@
         "cs": "Každý plameňák má vlastní hlas a rodič pozná volání svého mláděte mezi tisíci dalšími plameňáky",
         "en": "Each flamingo has its own call, and a parent can pick out its chick's call among thousands of other flamingos"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Chilean_flamingo",
       "images": [
         {
           "kind": "bird",
@@ -12917,6 +13061,7 @@
         "cs": "Jeho bílý knír z dlouhých saténových per se rozvírá do stran a bývá přirovnáván ke kníru Salvadora Dalího",
         "en": "Its white moustache of long, satiny feathers fans out to the sides and has been likened to Salvador Dalí's"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Inca_tern",
       "images": [
         {
           "kind": "bird",
@@ -13000,6 +13145,7 @@
         "cs": "Jméno jabiru pochází z jazyků tupí-guaraní a znamená „oteklý krk“. Je to nejvyšší létající pták Jižní a Střední Ameriky",
         "en": "The name jabiru comes from the Tupi–Guaraní languages and means 'swollen neck'. It is the tallest flying bird in South and Central America"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Jabiru",
       "images": [
         {
           "kind": "bird",
@@ -13080,6 +13226,7 @@
         "cs": "Šarlatovou barvu mu dává astaxantin z krevet a krabů, kterými se živí. V zoo proto dostává do krmení červenou řepu a mrkev",
         "en": "Its scarlet colour comes from astaxanthin in the shrimp and crabs it eats. In zoos its diet is topped up with beetroot and carrot"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Scarlet_ibis",
       "images": [
         {
           "kind": "bird",
@@ -13170,6 +13317,7 @@
         "cs": "Je to jediný pták, jehož zobák je delší než zbytek těla bez ocasu. Peří si proto nemůže čistit zobákem a češe se nohama",
         "en": "It is the only bird whose bill is longer than the rest of its body, excluding the tail. Unable to preen with it, it grooms with its feet"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Sword-billed_hummingbird",
       "images": [
         {
           "kind": "bird",
@@ -13253,6 +13401,7 @@
         "cs": "Druhové jméno papa znamená latinsky biskup a naráží na peří připomínající biskupský oděv. V mayských kodexech patří k nejčastěji zobrazovaným ptákům",
         "en": "Its species name papa is Latin for bishop, after plumage said to resemble a bishop's robes. It is one of the birds most often shown in the Maya codices"
       },
+      "factSource": "https://en.wikipedia.org/wiki/King_vulture",
       "images": [
         {
           "kind": "bird",
@@ -13346,6 +13495,7 @@
         "cs": "Do moře se vrhá střemhlav z výšky desítek metrů, někdy až ze 100 m. Nozdry má proto trvale uzavřené a dýchá koutky zobáku",
         "en": "It plunge-dives into the sea from tens of metres up, sometimes from as high as 100 m. Its nostrils are permanently closed, so it breathes through the corners of its mouth"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Blue-footed_booby",
       "images": [
         {
           "kind": "bird",
@@ -13436,6 +13586,7 @@
         "cs": "Jeho troubení je slyšet až na 3 km. Ochočení ptáci proto mohou sloužit jako spolehliví hlídači",
         "en": "Its call carries up to 3 km, which is why tame southern screamers can make good guard animals"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Southern_screamer",
       "images": [
         {
           "kind": "bird",
@@ -13528,6 +13679,7 @@
         "cs": "Je to jediný tučňák, který žije i severně od rovníku. Přežít v tropech mu umožňují studené mořské proudy kolem Galapág",
         "en": "It is the only penguin found north of the equator. Cool ocean currents around Galápagos let it survive in the tropics"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Galápagos_penguin",
       "images": [
         {
           "kind": "bird",
@@ -13598,6 +13750,7 @@
         "cs": "Je to první druh, u kterého vědci pozorovali evoluci v přímém přenosu. Po suchu roku 1977 se na ostrově Daphne Major zvětšil průměrný zobák už v další generaci",
         "en": "It was the first species seen evolving in real time. After a drought on Daphne Major in 1977, the average beak grew larger in the very next generation"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Medium_ground_finch",
       "images": [
         {
           "kind": "bird",
@@ -13670,6 +13823,7 @@
         "cs": "Vejce zahřívá jen samec, a to asi osm týdnů. Během té doby skoro nejí ani nepije, takže výrazně zhubne",
         "en": "The male incubates the eggs, for about eight weeks. During that time he hardly eats or drinks and loses a lot of weight"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Emu",
       "images": [
         {
           "kind": "bird",
@@ -13752,6 +13906,7 @@
         "cs": "Přestože nelétá, dokáže běžet rychlostí až 50 km/h a vyskočit téměř 2 m vysoko",
         "en": "Though flightless, it can run at up to 50 km/h and jump nearly 2 m straight up"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Southern_cassowary",
       "images": [
         {
           "kind": "bird",
@@ -13834,6 +13989,7 @@
         "cs": "Jeho chechtavý hlas se běžně používá jako zvukový efekt ve filmech, kdykoli se děj odehrává v džungli",
         "en": "Its laughing call is widely used as a stock sound effect whenever a film is set in the jungle"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Laughing_kookaburra",
       "images": [
         {
           "kind": "bird",
@@ -13916,6 +14072,7 @@
         "cs": "Samice snáší jedno z největších vajec v poměru k velikosti těla. Na špičce zobáku má kivi citlivý orgán, kterým nahmatá kořist v zemi",
         "en": "The female lays one of the largest eggs relative to body size. A sensitive organ at the bill tip lets it feel for prey in the soil"
       },
+      "factSource": "https://en.wikipedia.org/wiki/North_Island_brown_kiwi",
       "images": [
         {
           "kind": "bird",
@@ -13988,6 +14145,7 @@
         "cs": "Přezdívá se mu „klaun hor“: zkoumá batohy, boty, lyže i auta a menší věci rád odnese. Umí řešit logické úlohy a používat nástroje",
         "en": "Called “the clown of the mountains”, it investigates backpacks, boots, skis and cars and flies off with small items. It can solve puzzles and use tools"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Kea",
       "images": [
         {
           "kind": "bird",
@@ -14080,6 +14238,7 @@
         "cs": "Je to jediný nelétavý papoušek a zároveň nejtěžší papoušek světa. Každý žijící jedinec má jméno; v roce 2026 jich bylo 325",
         "en": "It is the world's only flightless parrot and also the heaviest. Every known bird has a name; in 2026 there were 325 of them"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Kākāpō",
       "images": [
         {
           "kind": "bird",
@@ -14162,6 +14321,7 @@
         "cs": "Asi 70–80 % zpěvu samce tvoří napodobené hlasy jiných druhů. Napodobuje je tak věrně, že je někdy nerozliší ani samotní ptáci, které imituje",
         "en": "About 70–80% of a male's song is mimicry of other species, so accurate that at times even the birds being copied cannot tell the difference"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Superb_lyrebird",
       "images": [
         {
           "kind": "bird",
@@ -14234,6 +14394,7 @@
         "cs": "V Sydney se tito kakaduové naučili otevírat popelnice a hledat v nich potravu",
         "en": "In Sydney these cockatoos have learned to open garbage bins to get at the food inside"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Sulphur-crested_cockatoo",
       "images": [
         {
           "kind": "bird",
@@ -14316,6 +14477,7 @@
         "cs": "Jméno galah pochází ze slova gilaa z jazyků domorodých Australanů. V australském slangu přitom „galah“ znamená hlupáka nebo šaška",
         "en": "The name galah comes from gilaa, a word in Aboriginal languages of New South Wales. In Australian slang, “galah” also means a fool or a clown"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Galah",
       "images": [
         {
           "kind": "bird",
@@ -14398,6 +14560,7 @@
         "cs": "Na konci jazyka má štětičkovitý výběžek, kterým sbírá pyl a nektar z květů",
         "en": "The tip of its tongue carries a brush-like appendage for gathering pollen and nectar from flowers"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Rainbow_lorikeet",
       "images": [
         {
           "kind": "bird",
@@ -14480,6 +14643,7 @@
         "cs": "Andulka je po psovi a kočce třetím nejoblíbenějším domácím zvířetem na světě. Divoké andulky jsou vždy zelenožluté",
         "en": "The budgerigar is the third most popular pet in the world, after the dog and the cat. Wild budgies are always green and yellow"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Budgerigar",
       "images": [
         {
           "kind": "bird",
@@ -14552,6 +14716,7 @@
         "cs": "Evropané znali „černou labuť“ dlouho jen jako bájný symbol. Skutečné černé labutě poprvé spatřili až roku 1697 na řece Swan River v západní Austrálii",
         "en": "For centuries the “black swan” was only a mythical symbol in Europe. Europeans first saw real ones in 1697, on the Swan River in Western Australia"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Black_swan",
       "images": [
         {
           "kind": "bird",
@@ -14644,6 +14809,7 @@
         "cs": "Dokáže rozpoznat nejméně 100 různých lidí, a na ty, se kterými se spřátelí, při obraně hnízda útočí méně",
         "en": "It can recognise at least 100 different people and is less likely to swoop on those it has befriended"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Australian_magpie",
       "images": [
         {
           "kind": "bird",
@@ -14736,6 +14902,7 @@
         "cs": "Ve dne sedí na zlomené větvi se zobákem vztyčeným vzhůru a tak dokonale splývá se dřevem, že je téměř neviditelný. Často bývá mylně považován za sovu",
         "en": "By day it perches on a broken branch with its bill tilted up, blending in so well that it is almost invisible. It is often mistaken for an owl"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tawny_frogmouth",
       "images": [
         {
           "kind": "bird",
@@ -14806,6 +14973,7 @@
         "cs": "Samci při námluvách trhají žluté okvětní lístky a ukazují je samicím, někdy i samicím ze sousedních teritorií",
         "en": "During courtship males pluck yellow petals and show them to females, sometimes even to females in other territories"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Superb_fairywren",
       "images": [
         {
           "kind": "bird",
@@ -14898,6 +15066,7 @@
         "cs": "Linné ji pojmenoval apoda, tedy „beznohá“. První kůže dovezené do Evropy totiž neměly nohy a lidé věřili, že tito ptáci nikdy nepřistávají",
         "en": "Linnaeus named it apoda, “legless”, because the first skins reaching Europe had no feet, and people believed these birds never touched the ground"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Greater_bird-of-paradise",
       "images": [
         {
           "kind": "bird",
@@ -14958,6 +15127,7 @@
         "cs": "Má největší ověřené rozpětí křídel ze všech orlů: samice ulovená roku 1931 na Tasmánii měřila 284 cm",
         "en": "It holds the largest verified wingspan of any eagle: a female from Tasmania in 1931 measured 284 cm"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Wedge-tailed_eagle",
       "images": [
         {
           "kind": "bird",
@@ -15050,6 +15220,7 @@
         "cs": "Kvůli bílému chomáčku na hrdle, který připomíná kněžský límeček, mu první evropští osadníci říkali „farářský pták“",
         "en": "Because its white throat tuft resembles a clerical collar, early European settlers called it the parson bird"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tūī",
       "images": [
         {
           "kind": "bird",
@@ -15130,6 +15301,7 @@
         "cs": "Má nejdelší zobák ze všech žijících ptáků. Ten rekordní měřil 50 cm",
         "en": "It has been recorded with the longest bill of any living bird. The record bill was 50 cm long"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Australian_pelican",
       "images": [
         {
           "kind": "bird",
@@ -15222,6 +15394,7 @@
         "cs": "Samec zdobí svou besídku modrými a lesklými předměty: bobulemi, květy i plastovými propiskami, brčky a kolíčky na prádlo",
         "en": "The male decorates his bower with blue and shiny objects: berries, flowers and even plastic pens, drinking straws and clothes pegs"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Satin_bowerbird",
       "images": [
         {
           "kind": "bird",
@@ -15294,6 +15467,7 @@
         "cs": "Po roce 1898 byla považována za vyhynulou. V listopadu 1948 ji však Geoffrey Orbell znovu objevil v odlehlém údolí v pohoří Murchison",
         "en": "It was presumed extinct after 1898, but in November 1948 Geoffrey Orbell rediscovered it in a remote valley of the Murchison Mountains"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Takahē",
       "images": [
         {
           "kind": "bird",
@@ -15376,6 +15550,7 @@
         "cs": "Na ostrově Phillip Island v Austrálii se tučňáci každý večer vracejí z moře v „průvodu“ přes pláž. Turisté se na něj chodí dívat už od 20. let 20. století",
         "en": "On Phillip Island in Australia the penguins come ashore every evening in a “parade” across the beach, a tourist attraction since the 1920s"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Little_penguin",
       "images": [
         {
           "kind": "bird",
@@ -15458,6 +15633,7 @@
         "cs": "Často hnízdí ve skupinách tří až devíti ptáků, kde se o mláďata starají všichni. Postavení ve skupině ukazuje velikost červeného štítku na čele",
         "en": "It often breeds in groups of three to nine birds that all help raise the chicks. The size of the red frontal shield signals rank in the group"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Australasian_swamphen",
       "images": [
         {
           "kind": "bird",
@@ -15550,6 +15726,7 @@
         "cs": "Je velmi bojovný a neohroženě napadá i mnohem větší ptáky, například ledňáka obrovského nebo orla klínoocasého",
         "en": "It is fiercely territorial and boldly harasses much larger birds, such as the laughing kookaburra and the wedge-tailed eagle"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Willie_wagtail",
       "images": [
         {
           "kind": "bird",
@@ -15632,6 +15809,7 @@
         "cs": "Její modrá ocasní pera patří k nejoblíbenějším ozdobám, kterými si lemčík hedvábný zdobí svou besídku",
         "en": "Its blue tail feathers are among the favourite decorations the satin bowerbird uses for its bower"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Crimson_rosella",
       "images": [
         {
           "kind": "bird",
@@ -15714,6 +15892,7 @@
         "cs": "Samec zahřívá vejce přes dva měsíce uprostřed antarktické zimy. Celou dobu nejí a zhubne asi o 12 kg",
         "en": "The male incubates the egg for over two months in the Antarctic winter, eating nothing and losing around 12 kg"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Emperor_penguin",
       "images": [
         {
           "kind": "bird",
@@ -15796,6 +15975,7 @@
         "cs": "Jmenuje se podle Adéliny země v Antarktidě. Tu pojmenoval francouzský objevitel Jules Dumont d'Urville po své manželce Adèle",
         "en": "It is named after Adélie Land in Antarctica, which French explorer Jules Dumont d'Urville named after his wife, Adèle"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Adélie_penguin",
       "images": [
         {
           "kind": "bird",
@@ -15878,6 +16058,7 @@
         "cs": "Spí po kouskách: denně si zdřímne přes 10 000krát, pokaždé jen na 4 sekundy",
         "en": "It sleeps in tiny pieces, taking over 10,000 microsleeps a day, each lasting about 4 seconds"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Chinstrap_penguin",
       "images": [
         {
           "kind": "bird",
@@ -15960,6 +16141,7 @@
         "cs": "Je to nejrychlejší plavec mezi tučňáky: pod vodou dosáhne rychlosti až 36 km/h",
         "en": "It is the fastest underwater swimmer of all penguins, reaching speeds of up to 36 km/h"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Gentoo_penguin",
       "images": [
         {
           "kind": "bird",
@@ -16043,6 +16225,7 @@
         "cs": "Odchov jednoho mláděte mu trvá 14–16 měsíců. Pár proto obvykle úspěšně vyvede mládě jen jednou za dva roky",
         "en": "Raising one chick takes 14–16 months, so a pair usually succeeds in breeding only one year in two"
       },
+      "factSource": "https://en.wikipedia.org/wiki/King_penguin",
       "images": [
         {
           "kind": "bird",
@@ -16125,6 +16308,7 @@
         "cs": "Někteří albatrosi obletí Jižní oceán kolem Antarktidy třikrát za jediný rok a urazí přes 120 000 km",
         "en": "Some birds circle the Southern Ocean three times in a single year, covering more than 120,000 km"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Snowy_albatross",
       "images": [
         {
           "kind": "bird",
@@ -16213,6 +16397,7 @@
         "cs": "Je jedním z pouhých tří ptáků, které kdy lidé viděli na zeměpisném jižním pólu. Hnízdí také jižněji než kterýkoli jiný pták",
         "en": "It is one of only three birds ever seen at the geographic South Pole, and it breeds farther south than any other bird"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Snow_petrel",
       "images": [
         {
           "kind": "bird",
@@ -16293,6 +16478,7 @@
         "cs": "Ryby často krade jiným ptákům, rackům, rybákům i terejům. Tomuto pirátství se věnuje po celý rok",
         "en": "It often steals fish from other birds, including gulls, terns and even gannets, and keeps up this piracy all year round"
       },
+      "factSource": "https://en.wikipedia.org/wiki/South_polar_skua",
       "images": [
         {
           "kind": "bird",
@@ -16383,6 +16569,7 @@
         "cs": "V žaludku si tvoří energeticky bohatý olej. Slouží mu jako zásoba na dlouhé lety i jako potrava pro mláďata a při ohrožení ho umí vystříknout na útočníka",
         "en": "It makes an energy-rich stomach oil that fuels long flights and feeds its chicks, and it can spray it at predators in defence"
       },
+      "factSource": "https://en.wikipedia.org/wiki/Southern_giant_petrel",
       "images": [
         {
           "kind": "bird",

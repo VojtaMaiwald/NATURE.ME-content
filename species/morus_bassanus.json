@@ -38,6 +38,7 @@
     "cs": "Do moře se vrhá rychlostí až 100 km/h a rybu obvykle spolkne ještě pod vodou, než se vynoří.",
     "en": "It hits the water at up to 100 km/h and swallows its fish underwater before surfacing."
   },
+  "factSource": "https://en.wikipedia.org/wiki/Northern_gannet",
   "images": [
     {
       "kind": "bird",

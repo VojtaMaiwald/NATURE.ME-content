@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "packs": [
     {
       "id": "trees-europe",
-      "version": 2,
+      "version": 3,
       "category": "tree",
       "region": "europe",
       "title": {
@@ -13,9 +13,9 @@
       },
       "speciesCount": 89,
       "imageCount": 689,
-      "sizeBytes": 73982594,
-      "sha256": "f98ed33577ee8d35496d8a66848e884d4a147165f709fdc4983c36bdd4f0c65f",
-      "file": "packs/trees-europe-2.zip",
+      "sizeBytes": 73988708,
+      "sha256": "7fbaabc3c7eec7a879cccdae14db4f7ed2edeb59bc35bb8446f44d870fce9794",
+      "file": "packs/trees-europe-3.zip",
       "cover": "packs/covers/trees-europe.webp",
       "coverCredit": {
         "author": "ZarlokX",
@@ -26,7 +26,7 @@
     },
     {
       "id": "trees-asia-broadleaf",
-      "version": 2,
+      "version": 3,
       "category": "tree",
       "region": "asia",
       "leafType": "broadleaf",
@@ -36,9 +36,9 @@
       },
       "speciesCount": 107,
       "imageCount": 818,
-      "sizeBytes": 89665564,
-      "sha256": "e534242e2f7f1384bd4556edb00cfa2886edd253c78a56e7b8437e32dede2119",
-      "file": "packs/trees-asia-broadleaf-2.zip",
+      "sizeBytes": 89672936,
+      "sha256": "57f91ae41d1e9168a73af644dd9045d61f60afbc038ed9d109726bf3496e9363",
+      "file": "packs/trees-asia-broadleaf-3.zip",
       "cover": "packs/covers/trees-asia-broadleaf.webp",
       "coverCredit": {
         "author": "Ginkgotree (derivative of work by Cayambe)",
@@ -49,7 +49,7 @@
     },
     {
       "id": "trees-asia-conifer",
-      "version": 2,
+      "version": 3,
       "category": "tree",
       "region": "asia",
       "leafType": "conifer",
@@ -59,9 +59,9 @@
       },
       "speciesCount": 23,
       "imageCount": 168,
-      "sizeBytes": 19153916,
-      "sha256": "8c3ac719017f934ad6daffcf38efaa6e5ec6a10d18b449ef33cbdfb594bce108",
-      "file": "packs/trees-asia-conifer-2.zip",
+      "sizeBytes": 19155540,
+      "sha256": "0fdeebf46449e75259fbce4b2f96b518813b3664d08eded8f07e759e23ec0e22",
+      "file": "packs/trees-asia-conifer-3.zip",
       "cover": "packs/covers/trees-asia-conifer.webp",
       "coverCredit": {
         "author": "Beyond My Ken",
@@ -72,7 +72,7 @@
     },
     {
       "id": "trees-africa",
-      "version": 2,
+      "version": 3,
       "category": "tree",
       "region": "africa",
       "title": {
@@ -81,9 +81,9 @@
       },
       "speciesCount": 50,
       "imageCount": 373,
-      "sizeBytes": 40434402,
-      "sha256": "1f465189913c0778d4ff4b42d7a98132e12361352b6e3d166a9fbf6cfa3fcec5",
-      "file": "packs/trees-africa-2.zip",
+      "sizeBytes": 40437800,
+      "sha256": "fa7f8da606d36ddfa19a57637fae96365e4e01d4caf6d39863038543970b919f",
+      "file": "packs/trees-africa-3.zip",
       "cover": "packs/covers/trees-africa.webp",
       "coverCredit": {
         "author": "H. Zell",
@@ -94,7 +94,7 @@
     },
     {
       "id": "trees-north_america",
-      "version": 2,
+      "version": 3,
       "category": "tree",
       "region": "north_america",
       "title": {
@@ -103,9 +103,9 @@
       },
       "speciesCount": 79,
       "imageCount": 592,
-      "sizeBytes": 69311234,
-      "sha256": "79f7229a921232ed853a19f3c3238c7cac7c8a80cc26e634f26e74358a1da34b",
-      "file": "packs/trees-north_america-2.zip",
+      "sizeBytes": 69316785,
+      "sha256": "be35bb1a33c5a27eec0725094cc9f9da6a395d18fac49707220267e3d2317c20",
+      "file": "packs/trees-north_america-3.zip",
       "cover": "packs/covers/trees-north_america.webp",
       "coverCredit": {
         "author": "Bruce Kirchoff from Greensboro, NC, USA",
@@ -116,7 +116,7 @@
     },
     {
       "id": "trees-south_america",
-      "version": 2,
+      "version": 3,
       "category": "tree",
       "region": "south_america",
       "title": {
@@ -125,9 +125,9 @@
       },
       "speciesCount": 19,
       "imageCount": 138,
-      "sizeBytes": 14222074,
-      "sha256": "6c052abaf43a7eae51c2885b7291d2f12a1408f50754c9004ec3345f1c667bb4",
-      "file": "packs/trees-south_america-2.zip",
+      "sizeBytes": 14223378,
+      "sha256": "cc211c35d3787b5967602294a29b5066bafc3cb512c48b1777a4d900a4a6ba35",
+      "file": "packs/trees-south_america-3.zip",
       "cover": "packs/covers/trees-south_america.webp",
       "coverCredit": {
         "author": "taken by SteffenMP ( de:Benutzer:SteffenMP )",
@@ -138,7 +138,7 @@
     },
     {
       "id": "trees-oceania",
-      "version": 2,
+      "version": 3,
       "category": "tree",
       "region": "oceania",
       "title": {
@@ -147,9 +147,9 @@
       },
       "speciesCount": 26,
       "imageCount": 182,
-      "sizeBytes": 19315697,
-      "sha256": "95206f666a702ee272af22f1f179c0cfb752197c616f8deb5719e0c662e47920",
-      "file": "packs/trees-oceania-2.zip",
+      "sizeBytes": 19317564,
+      "sha256": "886e9058b53cfaeb5c68b798e34ad3188c36c7d64c1e71d72fef7fced23f8bca",
+      "file": "packs/trees-oceania-3.zip",
       "cover": "packs/covers/trees-oceania.webp",
       "coverCredit": {
         "author": "Jakob (TheLoyalOrder)",
@@ -160,7 +160,7 @@
     },
     {
       "id": "birds-europe",
-      "version": 2,
+      "version": 3,
       "category": "bird",
       "region": "europe",
       "title": {
@@ -169,9 +169,9 @@
       },
       "speciesCount": 58,
       "imageCount": 280,
-      "sizeBytes": 14311175,
-      "sha256": "5b7be397551119e418d4d37d159622fe358bb5fb00cf2c7043369205371041be",
-      "file": "packs/birds-europe-2.zip",
+      "sizeBytes": 14315177,
+      "sha256": "dd232a30b7248f20a1b954a973d7d00c997a970433c15b28b3c6d0facd2957e3",
+      "file": "packs/birds-europe-3.zip",
       "cover": "packs/covers/birds-europe.webp",
       "coverCredit": {
         "author": "Stephan Sprinz",
@@ -182,7 +182,7 @@
     },
     {
       "id": "birds-asia",
-      "version": 2,
+      "version": 3,
       "category": "bird",
       "region": "asia",
       "title": {
@@ -191,9 +191,9 @@
       },
       "speciesCount": 80,
       "imageCount": 381,
-      "sizeBytes": 20390903,
-      "sha256": "7ff4e47d0e8d91a032f7a1dd65ec24d555e0886a0ffbf7ca05f024928154f285",
-      "file": "packs/birds-asia-2.zip",
+      "sizeBytes": 20396468,
+      "sha256": "00468494439526685ed0cbf852c6f6d1049705c4a8034f819f5509f4587fccdb",
+      "file": "packs/birds-asia-3.zip",
       "cover": "packs/covers/birds-asia.webp",
       "coverCredit": {
         "author": "Praveenp",
@@ -204,7 +204,7 @@
     },
     {
       "id": "birds-africa",
-      "version": 2,
+      "version": 3,
       "category": "bird",
       "region": "africa",
       "title": {
@@ -213,9 +213,9 @@
       },
       "speciesCount": 66,
       "imageCount": 311,
-      "sizeBytes": 16838420,
-      "sha256": "bf8fccf52bfe05f5fa29128e0a25d7ccf06ef1f145e1fc28194b0663764a6b21",
-      "file": "packs/birds-africa-2.zip",
+      "sizeBytes": 16843011,
+      "sha256": "15c840431abe7a0b83205d951129f5f13199c9d5ee73b7a5a75a30b95f2007e0",
+      "file": "packs/birds-africa-3.zip",
       "cover": "packs/covers/birds-africa.webp",
       "coverCredit": {
         "author": "Christoph Strässler",
@@ -226,7 +226,7 @@
     },
     {
       "id": "birds-north_america",
-      "version": 2,
+      "version": 3,
       "category": "bird",
       "region": "north_america",
       "title": {
@@ -235,9 +235,9 @@
       },
       "speciesCount": 40,
       "imageCount": 195,
-      "sizeBytes": 11304858,
-      "sha256": "f91952ee6e905c5ffb480d9211616591f98065688dbceffa065779389aa5d4e6",
-      "file": "packs/birds-north_america-2.zip",
+      "sizeBytes": 11307587,
+      "sha256": "5aa86695d6af2799ce3c0bb1dfa0f3be7c0c6d3a72bf70ddc1dcec0efb992f26",
+      "file": "packs/birds-north_america-3.zip",
       "cover": "packs/covers/birds-north_america.webp",
       "coverCredit": {
         "author": "Paul Danese",
@@ -248,7 +248,7 @@
     },
     {
       "id": "birds-south_america",
-      "version": 2,
+      "version": 3,
       "category": "bird",
       "region": "south_america",
       "title": {
@@ -257,9 +257,9 @@
       },
       "speciesCount": 28,
       "imageCount": 122,
-      "sizeBytes": 7325492,
-      "sha256": "76a9b72af0cc83bf0ec0cc96c27022b792fbde11585a9088a622ecf4486c24d5",
-      "file": "packs/birds-south_america-2.zip",
+      "sizeBytes": 7327409,
+      "sha256": "291186d3f90abc0c3c184e3aa137b131945f7dbd322dc9133635e93717435b1b",
+      "file": "packs/birds-south_america-3.zip",
       "cover": "packs/covers/birds-south_america.webp",
       "coverCredit": {
         "author": "Thomas Hartmann",
@@ -270,7 +270,7 @@
     },
     {
       "id": "birds-oceania",
-      "version": 2,
+      "version": 3,
       "category": "bird",
       "region": "oceania",
       "title": {
@@ -279,9 +279,9 @@
       },
       "speciesCount": 30,
       "imageCount": 124,
-      "sizeBytes": 8141251,
-      "sha256": "87ab01b5c6c090da386a221f15b9ebbd577092141fb01ad72adbf3fa8e93acb8",
-      "file": "packs/birds-oceania-2.zip",
+      "sizeBytes": 8143290,
+      "sha256": "9595fa209f8f2a885347428ff71e1b4fdd78589e71bcfb793bcf1e74f539b65b",
+      "file": "packs/birds-oceania-3.zip",
       "cover": "packs/covers/birds-oceania.webp",
       "coverCredit": {
         "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
@@ -292,7 +292,7 @@
     },
     {
       "id": "birds-antarctica",
-      "version": 2,
+      "version": 3,
       "category": "bird",
       "region": "antarctica",
       "title": {
@@ -301,9 +301,9 @@
       },
       "speciesCount": 9,
       "imageCount": 39,
-      "sizeBytes": 2201931,
-      "sha256": "3ddf75b3a4299301f4f579129dee14e8888d5f6f91eb90834004bfb12062c9b3",
-      "file": "packs/birds-antarctica-2.zip",
+      "sizeBytes": 2202553,
+      "sha256": "63b34d718fc5224b21da8b9ce6c47a20b957316313b5575ab1c6e93ccbcf72bd",
+      "file": "packs/birds-antarctica-3.zip",
       "cover": "packs/covers/birds-antarctica.webp",
       "coverCredit": {
         "author": "Pavan Nair",

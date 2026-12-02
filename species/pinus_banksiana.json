@@ -36,6 +36,7 @@
     "cs": "Šišky mnoha stromů zůstávají zavřené řadu let, dokud je neotevře lesní požár. Ten pak spálenou půdu znovu oseje.",
     "en": "Many trees keep their cones closed for years until a forest fire kills the old trees and opens the cones, reseeding the burnt ground."
   },
+  "factSource": "https://en.wikipedia.org/wiki/Jack_pine",
   "images": [
     {
       "kind": "tree",

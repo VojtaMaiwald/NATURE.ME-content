@@ -35,6 +35,7 @@
     "cs": "Běhá rychlostí až 32 km/h, výjimečně byla zaznamenána i 42 km/h. Je to nejrychlejší naměřený běh u ptáka schopného letu.",
     "en": "It runs at up to 32 km/h, with reports of 42 km/h. That is the fastest running speed clocked for a bird that can fly."
   },
+  "factSource": "https://en.wikipedia.org/wiki/Greater_roadrunner",
   "images": [
     {
       "kind": "bird",

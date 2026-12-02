@@ -37,6 +37,7 @@
     "cs": "Dokáže rozpoznat nejméně 100 různých lidí, a na ty, se kterými se spřátelí, při obraně hnízda útočí méně",
     "en": "It can recognise at least 100 different people and is less likely to swoop on those it has befriended"
   },
+  "factSource": "https://en.wikipedia.org/wiki/Australian_magpie",
   "images": [
     {
       "kind": "bird",

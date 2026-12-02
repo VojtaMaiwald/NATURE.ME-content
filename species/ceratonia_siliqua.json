@@ -38,6 +38,7 @@
     "cs": "Jednotka karát, kterou se váží drahokamy a udává ryzost zlata, má jméno přes arabštinu z řeckého názvu semene rohovníku.",
     "en": "The carat, the unit for weighing gemstones and measuring the purity of gold, takes its name via Arabic from the Greek word for the carob seed."
   },
+  "factSource": "https://en.wikipedia.org/wiki/Carob",
   "images": [
     {
       "kind": "tree",

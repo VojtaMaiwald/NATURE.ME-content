@@ -40,6 +40,7 @@
     "cs": "Nejstarším stromem Paříže je akát na náměstí René-Viviani, vysazený kolem roku 1601.",
     "en": "The oldest tree in Paris is a black locust in Square René-Viviani, planted around 1601."
   },
+  "factSource": "https://en.wikipedia.org/wiki/Robinia_pseudoacacia",
   "images": [
     {
       "kind": "tree",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-28",
+  "generated": "2026-12-02",
   "species": [
     {
       "id": "quercus_robur",
@@ -45,6 +45,7 @@
         "cs": "V Británii hostí víc druhů býložravého hmyzu než kterákoli jiná rostlina, nejméně 400 druhů.",
         "en": "In Britain it supports more species of plant-eating insects than any other plant, at least 400 of them."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Quercus_robur",
       "images": [
         {
           "kind": "tree",
@@ -175,6 +176,7 @@
         "cs": "Dub zimní je národním stromem Irska. Velšský dub Pontfadog měl obvod kmene přes 16 m a byl považován za nejstarší dub Spojeného království.",
         "en": "Sessile oak is the national tree of Ireland. The Pontfadog Oak in Wales had a girth of over 16 m and was considered the oldest oak in the UK."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Quercus_petraea",
       "images": [
         {
           "kind": "tree",
@@ -301,6 +303,7 @@
         "cs": "Žaludy mu dozrávají až za zhruba 18 měsíců po opylení, takže na stromě rostou dvě vegetační sezóny.",
         "en": "Its acorns take about 18 months to mature after pollination, spending two growing seasons on the tree."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Quercus_rubra",
       "images": [
         {
           "kind": "tree",
@@ -425,6 +428,7 @@
         "cs": "Buky se běžně dožívají asi 300 let. Jeden buk v lokalitě Valle Cervara měl přes 500 let a je nejstarším známým bukem severní polokoule.",
         "en": "Beeches usually live about 300 years. One tree at the Valle Cervara site was more than 500 years old, the oldest known in the Northern Hemisphere."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Fagus_sylvatica",
       "images": [
         {
           "kind": "tree",
@@ -552,6 +556,7 @@
         "cs": "Jediný strom, který přežil zkázu bitvy u Delville Wood v roce 1916, byl habr. Dodnes stojí u jihoafrického válečného památníku.",
         "en": "The only tree to survive the Battle of Delville Wood in 1916 was a hornbeam. It still stands at the South African National Memorial there."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Carpinus_betulus",
       "images": [
         {
           "kind": "tree",
@@ -681,6 +686,7 @@
         "cs": "Lípa srdčitá je národním stromem České republiky i Slovenska a jedním ze dvou národních stromů Lotyšska.",
         "en": "Small-leaved lime is the national tree of the Czech Republic and Slovakia, and one of the two national trees of Latvia."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tilia_cordata",
       "images": [
         {
           "kind": "tree",
@@ -808,6 +814,7 @@
         "cs": "U zámku Bojnice na Slovensku roste asi 700 let stará lípa velkolistá, známá jako Lípa krále Matyáše.",
         "en": "Next to Bojnice Castle in Slovakia grows a large-leaved lime about 700 years old, known as King Matthias's Linden."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tilia_platyphyllos",
       "images": [
         {
           "kind": "tree",
@@ -932,6 +939,7 @@
         "cs": "Do Severní Ameriky ho dovezli v letech 1750–1760 jako stínící strom. Dnes tam vytlačuje původní dřeviny a v některých státech je jeho prodej zakázán.",
         "en": "It was brought to North America between 1750 and 1760 as a shade tree. It now crowds out native plants there and is banned from sale in some states."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acer_platanoides",
       "images": [
         {
           "kind": "tree",
@@ -1058,6 +1066,7 @@
         "cs": "Jméno pseudoplatanus znamená „nepravý platan“, protože listy a borka připomínají platan. Oba rody jsou si však příbuzné jen vzdáleně.",
         "en": "The name pseudoplatanus means 'false plane', as its leaves and bark resemble those of plane trees, although the two are only distantly related."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acer_pseudoplatanus",
       "images": [
         {
           "kind": "tree",
@@ -1189,6 +1198,7 @@
         "cs": "Má bílé, tvrdé a pevné dřevo, ze kterého se vyrábí nábytek i hudební nástroje. Díky drobným listům je oblíbený také jako bonsaj.",
         "en": "Its white, hard and strong wood is used for furniture and musical instruments, and its small leaves make it popular for bonsai."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acer_campestre",
       "images": [
         {
           "kind": "tree",
@@ -1319,6 +1329,7 @@
         "cs": "Bříza bělokorá je národním stromem Finska. Z jarní mízy, která obsahuje asi 1 % cukru, lze svařit sirup nebo ji nechat zkvasit na „víno“.",
         "en": "Silver birch is Finland's national tree. Its spring sap holds about 1% sugar and can be boiled down into syrup or fermented into a 'wine'."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Betula_pendula",
       "images": [
         {
           "kind": "tree",
@@ -1447,6 +1458,7 @@
         "cs": "Jírovec rostl před oknem zadního domu v Amsterdamu, kde se skrývala Anne Franková, a ta se o něm zmiňuje ve svém deníku.",
         "en": "A horse chestnut grew outside the window of Anne Frank's secret annex in Amsterdam, and she mentioned it in her diary."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Aesculus_hippocastanum",
       "images": [
         {
           "kind": "tree",
@@ -1573,6 +1585,7 @@
         "cs": "Yggdrasil, obrovský strom nesoucí ve větvích a kořenech devět světů severské mytologie, byl jasan.",
         "en": "Yggdrasil, the vast tree of Norse mythology holding the nine worlds in its roots and branches, was an ash."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Fraxinus_excelsior",
       "images": [
         {
           "kind": "tree",
@@ -1704,6 +1717,7 @@
         "cs": "Olšové dřevo pod vodou nehnije. Z olše jsou piloty pod mostem Rialto v Benátkách i základy několika středověkých katedrál.",
         "en": "Alder wood lasts well under water: the piles beneath the Rialto in Venice and the foundations of several medieval cathedrals are made of alder."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Alnus_glutinosa",
       "images": [
         {
           "kind": "tree",
@@ -1833,6 +1847,7 @@
         "cs": "Z dřeva odrůdy 'Caerulea' se v Británii vyrábějí kriketové pálky, protože je pevné, lehké a netřepí se.",
         "en": "The 'Caerulea' variety is grown in Britain to make cricket bats, as its wood is tough, light and does not splinter easily."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Salix_alba",
       "images": [
         {
           "kind": "tree",
@@ -1964,6 +1979,7 @@
         "cs": "Díky zploštělému řapíku se listy chvějí i v nejslabším vánku. Odtud pochází vědecké jméno tremula, tedy „třesoucí se“.",
         "en": "Its flattened leaf stalks let the leaves tremble in the slightest breeze, which gave the tree its scientific name tremula, 'trembling'."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Populus_tremula",
       "images": [
         {
           "kind": "tree",
@@ -2094,6 +2110,7 @@
         "cs": "Podle severské Eddy se bůh Thor zachránil z dravé řeky tím, že se chytil jeřábu. Lidé pak věřili, že jeřáb chrání před zlými duchy a čarodějnicemi.",
         "en": "In the Norse Edda, the god Thor saved himself from a raging river by grabbing a rowan, and people long believed rowan kept away evil spirits and witches."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Sorbus_aucuparia",
       "images": [
         {
           "kind": "tree",
@@ -2223,6 +2240,7 @@
         "cs": "Pecky planých třešní se nacházejí v osadách z doby bronzové po celé Evropě, takže lidé jejich plody jedí už několik tisíc let.",
         "en": "Wild cherry stones turn up at Bronze Age settlements across Europe: people have been eating the fruit for several thousand years."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Prunus_avium",
       "images": [
         {
           "kind": "tree",
@@ -2350,6 +2368,7 @@
         "cs": "Anglické jméno wych elm pochází ze staroanglického slova wice, které znamenalo ohebný, pružný.",
         "en": "The 'wych' in its English name comes from the Old English wice, meaning pliant or supple."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ulmus_glabra",
       "images": [
         {
           "kind": "tree",
@@ -2478,6 +2497,7 @@
         "cs": "Je to kříženec platanu východního a platanu západního, který vznikl v 17. století. Dobře snáší znečištěné ovzduší, a proto lemuje ulice velkoměst.",
         "en": "It is a 17th-century hybrid of the oriental plane and the American sycamore. It copes well with polluted air, so it lines streets in many cities."
       },
+      "factSource": "https://en.wikipedia.org/wiki/London_plane",
       "images": [
         {
           "kind": "tree",
@@ -2606,6 +2626,7 @@
         "cs": "Nejstarším stromem Paříže je akát na náměstí René-Viviani, vysazený kolem roku 1601.",
         "en": "The oldest tree in Paris is a black locust in Square René-Viviani, planted around 1601."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Robinia_pseudoacacia",
       "images": [
         {
           "kind": "tree",
@@ -2735,6 +2756,7 @@
         "cs": "Slavný kaštanovník zvaný Sto koní na Sicílii měl podle historických záznamů kmen o průměru 18 m, nad zemí se však dělí na více kmenů.",
         "en": "The famous Hundred Horse Chestnut in Sicily was historically recorded at 18 m in diameter, although above ground it has split into several trunks."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Sweet_chestnut",
       "images": [
         {
           "kind": "tree",
@@ -2864,6 +2886,7 @@
         "cs": "Pod ořešákem roste jen málo rostlin. Opadané listy a slupky plodů obsahují juglon, látku, která působí jako přírodní herbicid.",
         "en": "Few plants grow under a walnut tree: its fallen leaves and husks contain juglone, a chemical that acts as a natural herbicide."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Juglans_regia",
       "images": [
         {
           "kind": "tree",
@@ -2989,6 +3012,7 @@
         "cs": "Šest jinanů vzdálených 1–2 km od výbuchu atomové bomby v Hirošimě v roce 1945 přežilo. Byly ohořelé, ale brzy se zotavily.",
         "en": "Six ginkgos growing 1–2 km from the 1945 atomic bomb blast in Hiroshima survived. Though charred, they were soon healthy again."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ginkgo_biloba",
       "images": [
         {
           "kind": "tree",
@@ -3116,6 +3140,7 @@
         "cs": "Smrk zvaný Old Tjikko vyrůstá z kořenového systému, jehož část je podle radiokarbonového datování stará asi 9 550 let.",
         "en": "The Norway spruce known as Old Tjikko grows from a root system, part of which carbon dating puts at about 9,550 years old."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Picea_abies",
       "images": [
         {
           "kind": "tree",
@@ -3241,6 +3266,7 @@
         "cs": "Borovice lesní je národním stromem Skotska. Nejstarší známé exempláře z finského Laponska mají přes 760 let.",
         "en": "Scots pine is the national tree of Scotland. The oldest recorded specimens, in Finnish Lapland, are over 760 years old."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_sylvestris",
       "images": [
         {
           "kind": "tree",
@@ -3354,6 +3380,7 @@
         "cs": "Jedle bělokorá byla vůbec prvním druhem stromu, který se zdobil o Vánocích. Později ji vytlačila jedle kavkazská a levnější smrk.",
         "en": "Silver fir was the first species used as a Christmas tree, later largely replaced by Nordmann fir and the cheaper Norway spruce."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Abies_alba",
       "images": [
         {
           "kind": "tree",
@@ -3467,6 +3494,7 @@
         "cs": "Nejvyšší památný modřín opadavý v Česku, Troják u Habrůvky, měří 47 metrů.",
         "en": "The tallest protected European larch in the Czech Republic, Troják near Habrůvka, is 47 metres tall."
       },
+      "factSource": "https://cs.wikipedia.org/wiki/Modřín_opadavý",
       "images": [
         {
           "kind": "tree",
@@ -3595,6 +3623,7 @@
         "cs": "Fortingallský tis ve Skotsku může být starý 2 000 let i více, a patří tak k nejstarším rostlinám Evropy.",
         "en": "The Fortingall Yew in Scotland may be 2,000 years old or more, placing it among the oldest plants in Europe."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Taxus_baccata",
       "images": [
         {
           "kind": "tree",
@@ -3720,6 +3749,7 @@
         "cs": "Douglaska je nejvyšším stromem čeledi borovicovitých. Kdyby dnes žily douglasky vyšší než 120 m, o kterých existují záznamy, byla by nejvyšším druhem stromu na Zemi.",
         "en": "Douglas fir is the tallest tree in the pine family. Recorded trees of over 120 m, if alive today, would make it the tallest tree species on Earth."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Douglas_fir",
       "images": [
         {
           "kind": "tree",
@@ -3832,6 +3862,7 @@
         "cs": "Některé žlabatky potřebují ke svému vývoji dub cer i dub letní. Když cer zdomácněl v severozápadní Evropě, přibyly tam i nové druhy žlabatek.",
         "en": "Some gall wasps need both Turkey oak and English oak to complete their life cycle, so when Turkey oak spread into north-western Europe, new gall wasps followed."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Quercus_cerris",
       "images": [
         {
           "kind": "tree",
@@ -3959,6 +3990,7 @@
         "cs": "Lidově se mu říká šípák. V Česku roste jen v nejteplejších oblastech, například v Českém krasu, Českém středohoří nebo na Pálavě.",
         "en": "Czechs also call it šípák. In the Czech Republic it grows only in the warmest areas, such as the Bohemian Karst, the Central Bohemian Uplands or the Pálava hills."
       },
+      "factSource": "https://cs.wikipedia.org/wiki/Dub_pýřitý",
       "images": [
         {
           "kind": "tree",
@@ -4085,6 +4117,7 @@
         "cs": "Patří mezi tři stromy nejčastěji vysazované v lanýžových sadech. Jeho žaludy se ve Španělsku a Portugalsku zkrmují prasaty chovanými na iberskou šunku.",
         "en": "It is one of the top three trees planted in truffle orchards, and in Spain and Portugal its acorns are fed to pigs raised for Iberian ham."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Quercus_ilex",
       "images": [
         {
           "kind": "tree",
@@ -4198,6 +4231,7 @@
         "cs": "Asi od 25 let věku se z něj každých 9–12 let sloupává korek, aniž by to strom vážně poškodilo. Jeden strom lze takto sklidit pětkrát až sedmnáctkrát.",
         "en": "From about 25 years of age its bark can be stripped for cork every 9–12 years without harming the tree, five to seventeen times in its life."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Quercus_suber",
       "images": [
         {
           "kind": "tree",
@@ -4313,6 +4347,7 @@
         "cs": "Navzdory anglickému jménu Hungarian oak je v dnešním Maďarsku velmi vzácný, protože nesnáší vápnité půdy. Jádro jeho areálu leží na Balkáně.",
         "en": "Despite its name, the Hungarian oak is very rare in modern Hungary, as it cannot stand lime-rich soils. Its range is centred on the Balkans."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Quercus_frainetto",
       "images": [
         {
           "kind": "tree",
@@ -4437,6 +4472,7 @@
         "cs": "Má velmi těžké a tvrdé dřevo, ze kterého se dříve vyráběly spodky hoblíků i dřevěná ozubená kola.",
         "en": "Its very heavy, hard wood was once used to make the soles of woodworking planes and wooden cogs and gears."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ostrya_carpinifolia",
       "images": [
         {
           "kind": "tree",
@@ -4560,6 +4596,7 @@
         "cs": "Oříšky chutnají jako lískové, ale mají skořápku silnou až 3 mm. Protože netvoří kořenové výmladky, roubují se na ni pěstované odrůdy lísky.",
         "en": "Its nuts taste like hazelnuts but have shells up to 3 mm thick. As it does not sucker, it is used as rootstock for grafting cultivated hazels."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Corylus_colurna",
       "images": [
         {
           "kind": "tree",
@@ -4686,6 +4723,7 @@
         "cs": "Pod kvetoucími lípami stříbrnými leží často omámené včely. Nejde o jedovatý nektar, jak se traduje, ale o hlad: ve městech koncem léta chybějí jiné zdroje nektaru.",
         "en": "Dazed bees are often found under flowering silver limes. Contrary to popular belief, the nectar is not toxic; the bees starve because late-summer cities offer little else."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tilia_tomentosa",
       "images": [
         {
           "kind": "tree",
@@ -4811,6 +4849,7 @@
         "cs": "Lípa u zámku Malmvik ve Stockholmu byla vysazena v roce 1618 a stála 381 let, než v roce 1999 padl při bouři její poslední zbytek.",
         "en": "The Malmvik lime in Stockholm was planted in 1618 and stood for 381 years, until its last remaining part fell in a storm in 1999."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tilia_×_europaea",
       "images": [
         {
           "kind": "tree",
@@ -4937,6 +4976,7 @@
         "cs": "Jméno dostal podle Tatarů z jižního Ruska. V angličtině se často chybně píše „Tartar maple“.",
         "en": "It is named after the Tatar peoples of southern Russia, and its English name is often misspelled 'Tartar maple'."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acer_tataricum",
       "images": [
         {
           "kind": "tree",
@@ -5051,6 +5091,7 @@
         "cs": "Od podobných javorů se nejsnáze odliší malými trojlaločnými listy. Ty na stromě drží dlouho a opadávají obvykle až v listopadu.",
         "en": "It is most easily told from similar maples by its small three-lobed leaves, which stay on the tree late and usually fall only in November."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acer_monspessulanum",
       "images": [
         {
           "kind": "tree",
@@ -5174,6 +5215,7 @@
         "cs": "Roste od úrovně moře až do nadmořské výšky 2 100 m, nejraději na vápencových půdách.",
         "en": "It grows from sea level up to 2,100 m, preferring limestone soils."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acer_opalus",
       "images": [
         {
           "kind": "tree",
@@ -5298,6 +5340,7 @@
         "cs": "Zasahuje dál na sever do Arktidy než kterýkoli jiný listnatý strom. Na Islandu je jediným původním stromem, který tvoří lesy.",
         "en": "It reaches further north into the Arctic than any other broadleaf tree, and is the only native tree that forms woodland in Iceland."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Betula_pubescens",
       "images": [
         {
           "kind": "tree",
@@ -5422,6 +5465,7 @@
         "cs": "Na kořenech hostí bakterie, které poutají vzdušný dusík. Proto obohacuje chudé půdy a vysazuje se při zalesňování neúrodných nebo podmáčených míst.",
         "en": "Bacteria in its root nodules fix nitrogen from the air, so it enriches poor soils and is planted to reforest infertile or wet ground."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Alnus_incana",
       "images": [
         {
           "kind": "tree",
@@ -5544,6 +5588,7 @@
         "cs": "Listy drží na stromě od dubna až do prosince a opadávají zelené, bez podzimního zbarvení.",
         "en": "It stays in leaf from April until December, and its leaves fall while still green, without changing colour."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Alnus_cordata",
       "images": [
         {
           "kind": "tree",
@@ -5647,6 +5692,7 @@
         "cs": "V Austrálii zplaňuje a vytlačuje původní rostliny. Proto tam ve 30. letech 20. století vyšlechtili neplodnou odrůdu 'Raywood'.",
         "en": "In Australia it has become a weed that crowds out native plants, which led to the breeding of the sterile 'Raywood' ash there in the 1930s."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Fraxinus_angustifolia",
       "images": [
         {
           "kind": "tree",
@@ -5773,6 +5819,7 @@
         "cs": "Z jeho kůry vytéká sladká míza, kterou lidé ve středověku přirovnávali k biblické maně. Odtud anglické jméno manna ash i název cukerného alkoholu manitolu.",
         "en": "Its bark yields a sugary sap that people in the late Middle Ages compared to biblical manna, hence the name manna ash and the sugar alcohol mannitol."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Fraxinus_ornus",
       "images": [
         {
           "kind": "tree",
@@ -5897,6 +5944,7 @@
         "cs": "Jilm v centru francouzského Biscarrosse byl údajně starší než 650 let. Až v létě 2010 podlehl grafióze, holandské nemoci jilmů.",
         "en": "An elm in the centre of Biscarrosse, France, was reputedly over 650 years old. It finally succumbed to Dutch elm disease in the summer of 2010."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ulmus_minor",
       "images": [
         {
           "kind": "tree",
@@ -6024,6 +6072,7 @@
         "cs": "Jeden ze dvou největších známých vazů Evropy roste v polském Komorówě a říká se mu Zaklínač. Jeho kmen měl v roce 2011 průměr 2,96 m.",
         "en": "One of the two largest European white elms grows at Komorów in Poland and is known as the Witcher. Its trunk measured 2.96 m across in 2011."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ulmus_laevis",
       "images": [
         {
           "kind": "tree",
@@ -6151,6 +6200,7 @@
         "cs": "Bývá pokládán za bájný lotos antických autorů, jehož sladké plody popisoval Hérodotos a o jehož pojídačích vypráví Homérova Odyssea.",
         "en": "It is thought to be the Lotus of the ancients, whose sweet fruit Herodotus described, and which the lotus-eaters of Homer's Odyssey enjoyed."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Celtis_australis",
       "images": [
         {
           "kind": "tree",
@@ -6276,6 +6326,7 @@
         "cs": "Podle řeckého mýtu se Hádés zamiloval do nymfy Leuké. Po její smrti z jejího těla v Elysiu nechal vyrůst bílý topol.",
         "en": "In Greek myth, Hades fell in love with the nymph Leuce. When she died, he made a white poplar grow from her body in the Elysian Fields."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Populus_alba",
       "images": [
         {
           "kind": "tree",
@@ -6402,6 +6453,7 @@
         "cs": "Štíhlý sloupovitý topol vlašský je odrůda topolu černého ('Italica'), kterou vybrali v 17. století v italské Lombardii.",
         "en": "The slender, columnar Lombardy poplar is a variety of black poplar ('Italica') selected in Lombardy, northern Italy, in the 17th century."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Populus_nigra",
       "images": [
         {
           "kind": "tree",
@@ -6532,6 +6584,7 @@
         "cs": "Vznikl ve Francii krátce po roce 1700 zkřížením topolu černého s americkým topolem bavlníkovým. Nejvyšší změřený strom u kláštera Weltenburg má 47 m.",
         "en": "It arose in France soon after 1700, when black poplar was crossed with the American eastern cottonwood. The tallest measured, near Weltenburg Abbey, is 47 m."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Populus_×_canadensis",
       "images": [
         {
           "kind": "tree",
@@ -6658,6 +6711,7 @@
         "cs": "Jméno caprea znamená „kozí“. Pochází pravděpodobně z první známé kresby druhu v herbáři Hieronyma Bocka z roku 1546, kde ji okusuje koza.",
         "en": "The name caprea means 'goat', probably from the first known picture of the species, in Hieronymus Bock's 1546 herbal, showing it browsed by a goat."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Salix_caprea",
       "images": [
         {
           "kind": "tree",
@@ -6781,6 +6835,7 @@
         "cs": "Jméno babylonica vzniklo omylem: Linné ji považoval za vrbu z biblického žalmu „U řek babylónských“. Tam však rostly topoly eufratské, ne vrby.",
         "en": "The name babylonica is a mistake: Linnaeus took it for the willow of Psalm 137, 'By the rivers of Babylon', but the trees there were Euphrates poplars."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Salix_babylonica",
       "images": [
         {
           "kind": "tree",
@@ -6893,6 +6948,7 @@
         "cs": "Jeho plody jsou jedlé, až když přezrají. Dají se také rozemlít na prášek, který se přidává do mouky na chléb a koláče.",
         "en": "Its berries are edible once overripe. They can also be ground into a powder and mixed with wheat flour to make bread and cakes."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Aria_edulis",
       "images": [
         {
           "kind": "tree",
@@ -7019,6 +7075,7 @@
         "cs": "Než se začal používat chmel, ochucovalo se jeho plody pivo. Anglické jméno service tree se odvozuje od latinského cervesa, tedy pivo.",
         "en": "Before hops came into use, its fruit was used to flavour beer, and the English name 'service tree' is thought to come from the Latin cervesa, beer."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Aria_torminalis",
       "images": [
         {
           "kind": "tree",
@@ -7144,6 +7201,7 @@
         "cs": "Jedna z největších a pravděpodobně nejstarších známých oskeruší v Evropě roste na naučné stezce u Strážnice na jižní Moravě.",
         "en": "One of the largest and probably oldest known service trees in Europe grows on an educational trail near the town of Strážnice in Moravia, Czech Republic."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cormus_domestica",
       "images": [
         {
           "kind": "tree",
@@ -7269,6 +7327,7 @@
         "cs": "Je to trojitý kříženec jeřábu ptačího, jeřábu břeku a jeřábu muku nebo jeho blízkého příbuzného. Semena tvoří bez opylení, takže se rozmnožuje beze změn.",
         "en": "It is a triple hybrid of rowan, wild service tree and common whitebeam or a close relative. It sets seed without fertilisation, so it breeds true."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Hedlundia_intermedia",
       "images": [
         {
           "kind": "tree",
@@ -7393,6 +7452,7 @@
         "cs": "V Rusku se ze sušených plodů mele hnědá mouka na tradiční střemchový koláč. Je hnědý, i když neobsahuje žádnou čokoládu.",
         "en": "In Russia the dried fruit is milled into flour for bird-cherry cake, which is brown even though it contains no chocolate."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Prunus_padus",
       "images": [
         {
           "kind": "tree",
@@ -7518,6 +7578,7 @@
         "cs": "Patří k vůbec prvním evropským stromům, které na jaře kvetou. Často kvete už od poloviny února, ještě před rašením listů.",
         "en": "It is one of the first European trees to flower in spring, often from mid-February, before its leaves open."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Prunus_cerasifera",
       "images": [
         {
           "kind": "tree",
@@ -7645,6 +7706,7 @@
         "cs": "Z jader jejích pecek se vyrábí koření mahleb s chutí hořkých mandlí. Přidává se do sladkého pečiva, například do řeckého tsoureki.",
         "en": "The kernels of its stones give mahleb, a spice tasting of bitter almonds, used in sweet breads such as Greek tsoureki."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Prunus_mahaleb",
       "images": [
         {
           "kind": "tree",
@@ -7757,6 +7819,7 @@
         "cs": "Dlouho byla považována za hlavního předka jabloně domácí. Tím je ale asijská jabloň Sieversova; jabloň lesní do genomu jabloní přispěla jako druhá nejvíc.",
         "en": "It was long thought to be the main ancestor of the cultivated apple, which in fact comes mostly from the Asian M. sieversii; the crab apple is the largest secondary contributor."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Malus_sylvestris",
       "images": [
         {
           "kind": "tree",
@@ -7881,6 +7944,7 @@
         "cs": "Spolu s hrušní kavkazskou je považována za předka pěstovaných hrušní. S nimi se volně kříží, takže je od nich někdy těžké ji odlišit.",
         "en": "Together with the Caucasian pear, it is thought to be an ancestor of the cultivated pear. It crosses freely with orchard pears, so the two can be hard to tell apart."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pyrus_pyraster",
       "images": [
         {
           "kind": "tree",
@@ -8005,6 +8069,7 @@
         "cs": "Téměř všechny hrušky v obchodech patří jen k asi 20–25 evropským odrůdám. Nejrozšířenější na světě je odrůda 'Williamsova' (Bartlett).",
         "en": "Only about 20–25 European cultivars make up virtually all the pears sold. 'Bartlett' (Williams) is the most common pear cultivar in the world."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pyrus_communis",
       "images": [
         {
           "kind": "tree",
@@ -8129,6 +8194,7 @@
         "cs": "Jabloň byla zdomestikována před 4 000–10 000 lety v horách Ťan-šan ve Střední Asii. Dnes existuje přes 7 500 odrůd jablek.",
         "en": "The apple was domesticated 4,000–10,000 years ago in the Tian Shan mountains of Central Asia. Today there are more than 7,500 apple cultivars."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Apple",
       "images": [
         {
           "kind": "tree",
@@ -8254,6 +8320,7 @@
         "cs": "V Čechách se hloh dával na práh chlévů jako ochrana proti čarodějnicím. Jižní Slované zase věřili, že upíra probodne kůl z hlohového dřeva.",
         "en": "In Bohemia, hawthorn was laid on the thresholds of cow houses to keep witches out, and South Slavs believed hawthorn stakes could impale vampires."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Crataegus_monogyna",
       "images": [
         {
           "kind": "tree",
@@ -8380,6 +8447,7 @@
         "cs": "Štědřenec inspiroval J. R. R. Tolkiena k Laurelin, jednomu ze dvou bájných stromů ze Silmarillionu.",
         "en": "Laburnum inspired J. R. R. Tolkien's Laurelin, one of the two mythological trees in The Silmarillion."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Laburnum_anagyroides",
       "images": [
         {
           "kind": "tree",
@@ -8492,6 +8560,7 @@
         "cs": "Je to kříženec jírovce maďalu a amerického jírovce pávie, vzniklý kolem roku 1818 v Německu. Díky zdvojeným chromozomům je plodný a ze semen vyrůstá stejný strom.",
         "en": "It is a hybrid of horse chestnut and the American red buckeye that arose in Germany around 1818. Its doubled chromosomes make it fertile, and its seeds breed true."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Aesculus_×_carnea",
       "images": [
         {
           "kind": "tree",
@@ -8605,6 +8674,7 @@
         "cs": "S Vánoci je cesmína spojena odedávna, předtím ji Římané používali o svátcích Saturnálií. Červené bobule nesou jen samičí rostliny.",
         "en": "Holly has long been linked with Christmas, and before that with the Roman festival of Saturnalia. Only female plants bear the red berries."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ilex_aquifolium",
       "images": [
         {
           "kind": "tree",
@@ -8730,6 +8800,7 @@
         "cs": "Vavřínový věnec byl ve starém Řecku symbolem nejvyšší pocty a cenou na Pýthijských hrách. Odtud pochází i slovo laureát.",
         "en": "In ancient Greece the laurel wreath was a symbol of highest status and the prize at the Pythian Games, which is where the words laureate and baccalaureate come from."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Laurus_nobilis",
       "images": [
         {
           "kind": "tree",
@@ -8834,6 +8905,7 @@
         "cs": "O některých olivovnících se tvrdí, že jsou staré několik tisíc let. Datování letokruhů a radiokarbonem ale ukazuje nejvýše 300–500 let, výjimečně kolem 700.",
         "en": "Several olive trees are reputed to be thousands of years old, but tree-ring and radiocarbon dating suggest maximum ages of 300–500 years, some up to 700."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Olive",
       "images": [
         {
           "kind": "tree",
@@ -8958,6 +9030,7 @@
         "cs": "Jednotka karát, kterou se váží drahokamy a udává ryzost zlata, má jméno přes arabštinu z řeckého názvu semene rohovníku.",
         "en": "The carat, the unit for weighing gemstones and measuring the purity of gold, takes its name via Arabic from the Greek word for the carob seed."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Carob",
       "images": [
         {
           "kind": "tree",
@@ -9070,6 +9143,7 @@
         "cs": "Ve vesnici Gilgal u Jericha se našly fíky z doby kolem 9400–9200 př. n. l. Možná jde o nejstarší doklad zemědělství, starší než pěstování pšenice a ječmene.",
         "en": "Figs dating to about 9400–9200 BC were found at Gilgal near Jericho. They may be the first known instance of agriculture, older than wheat and barley farming."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Fig",
       "images": [
         {
           "kind": "tree",
@@ -9193,6 +9267,7 @@
         "cs": "Planika je ve znaku Madridu spolu s medvědem. Socha medvěda, který pojídá její plody, stojí v centru města na náměstí Puerta del Sol.",
         "en": "The strawberry tree appears with a bear on the coat of arms of Madrid, and a statue of a bear eating its fruit stands at the Puerta del Sol in the city centre."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Arbutus_unedo",
       "images": [
         {
           "kind": "tree",
@@ -9306,6 +9381,7 @@
         "cs": "Hippokratův strom na ostrově Kós, pod nímž měl „otec medicíny“ učit své žáky, byl podle tradice platan východní.",
         "en": "The Tree of Hippocrates on Kos, under which the 'Father of Medicine' is said to have taught, is reputed to have been an oriental plane."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Platanus_orientalis",
       "images": [
         {
           "kind": "tree",
@@ -9430,6 +9506,7 @@
         "cs": "Podle pověsti se na něm oběsil Jidáš a bílé květy pak zrudly. Jméno nejspíš vzniklo omylem z francouzského arbre de Judée, tedy strom z Judeje.",
         "en": "Legend says Judas hanged himself from this tree and its white flowers turned red, but the name probably comes from a mistranslation of the French arbre de Judée, 'tree of Judea'."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cercis_siliquastrum",
       "images": [
         {
           "kind": "tree",
@@ -9553,6 +9630,7 @@
         "cs": "Bratislava je známá tím, že ho hojně vysazuje jako uliční strom. V kanadském Montrealu roste v ulicích přes 10 000 břestovců západních.",
         "en": "Bratislava is known for its many hackberry street trees, and the Canadian city of Montreal has over 10,000 of them along its streets."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Celtis_occidentalis",
       "images": [
         {
           "kind": "tree",
@@ -9676,6 +9754,7 @@
         "cs": "Anglické jméno pin oak dostal možná podle množství tenkých větviček. Může ale pocházet i z toho, že se z jeho tvrdého dřeva dříve vyráběly kolíky do dřevěných staveb.",
         "en": "The name 'pin oak' may come from its many slender twigs, or from the old use of its hard wood for pins in wooden buildings."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Quercus_palustris",
       "images": [
         {
           "kind": "tree",
@@ -9799,6 +9878,7 @@
         "cs": "Jeho dřevo nepropouští tekutiny, a proto se z něj vyrábějí sudy na víno a whisky. Bourbon musí podle amerických předpisů zrát v nových vypálených dubových sudech.",
         "en": "Its wood resists leaking, so it is used for wine and whiskey barrels; by US law, bourbon must be aged in new charred oak barrels, generally of American white oak."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Quercus_alba",
       "images": [
         {
           "kind": "tree",
@@ -9923,6 +10003,7 @@
         "cs": "Z jeho hustého dřeva je kostra americké válečné lodi USS Constitution. Odolala dělovým koulím, a tak loď dostala přezdívku Old Ironsides, „Staré železné boky“.",
         "en": "The frame of the warship USS Constitution was built from its dense wood, which let her survive cannon fire and earned her the nickname 'Old Ironsides'."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Quercus_virginiana",
       "images": [
         {
           "kind": "tree",
@@ -10035,6 +10116,7 @@
         "cs": "Má největší žaludy ze všech severoamerických dubů, odtud jméno macrocarpa, „velkoplodý“. Medvědi baribalové kvůli nim někdy strhávají celé větve.",
         "en": "It has the largest acorns of any North American oak, hence the name macrocarpa, 'large fruit'. Black bears sometimes tear off branches to reach them."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Quercus_macrocarpa",
       "images": [
         {
           "kind": "tree",
@@ -10158,6 +10240,7 @@
         "cs": "Bukvice patřily k hlavní potravě dnes vyhynulého holuba stěhovavého. Kácení bukových a dubových lesů mohlo přispět k jeho vyhynutí.",
         "en": "Beechnuts were one of the main foods of the now-extinct passenger pigeon, and clearing beech and oak forests may have helped drive the bird to extinction."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Fagus_grandifolia",
       "images": [
         {
           "kind": "tree",
@@ -10281,6 +10364,7 @@
         "cs": "Je hlavním zdrojem javorového sirupu: ze čtyřiceti dílů mízy se svaří jediný díl sirupu. Jeho stylizovaný list je na kanadské vlajce.",
         "en": "It is the main source of maple syrup: forty gallons of sap boil down to one gallon of syrup. A stylised sugar maple leaf appears on the flag of Canada."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acer_saccharum",
       "images": [
         {
           "kind": "tree",
@@ -10404,6 +10488,7 @@
         "cs": "Po druhé světové válce se hojně sázel v amerických městech místo jilmů zničených grafiózou. Jeho rychlý růst ale dává křehké dřevo, které často lámou bouře.",
         "en": "After World War II it was widely planted in American suburbs to replace the blighted American elm, but its fast growth makes brittle wood that storms often break."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acer_saccharinum",
       "images": [
         {
           "kind": "tree",
@@ -10527,6 +10612,7 @@
         "cs": "Květy, řapíky, větvičky i semena má v různé míře červené. Jeho listy, hlavně uschlé, jsou velmi jedovaté pro koně.",
         "en": "Its flowers, leaf stalks, twigs and seeds are all red to some degree, and its leaves, especially when wilted, are extremely toxic to horses."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acer_rubrum",
       "images": [
         {
           "kind": "tree",
@@ -10652,6 +10738,7 @@
         "cs": "Do Evropy se dostal jako parkový strom roku 1688. Dnes je invazní ve střední Evropě včetně Česka, hlavně v nížinách a podél řek.",
         "en": "Brought to Europe as a park tree in 1688, it is now invasive in parts of Central Europe, including the Czech Republic, especially in lowlands and along rivers."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acer_negundo",
       "images": [
         {
           "kind": "tree",
@@ -10765,6 +10852,7 @@
         "cs": "Neoficiálně největší javorový list na světě, nalezený kolem roku 1990 na ostrově Vancouver, měřil 63,4 cm na šířku a 52,3 cm na výšku.",
         "en": "The unofficial world's largest maple leaf, found around 1990 on Vancouver Island, measured 63.4 cm wide and 52.3 cm high."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acer_macrophyllum",
       "images": [
         {
           "kind": "tree",
@@ -10889,6 +10977,7 @@
         "cs": "Indiáni z jeho kmenů tak běžně dlabali kánoe, že mu první osadníci za Apalačskými horami říkali „kánoové dřevo“.",
         "en": "Native Americans so often made dugout canoes from its trunk that early settlers west of the Appalachians called it canoewood."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Liriodendron_tulipifera",
       "images": [
         {
           "kind": "tree",
@@ -11012,6 +11101,7 @@
         "cs": "Rodové jméno spojuje latinské liquidus (tekutý) a arabské ambar (jantar) podle vonné pryskyřice, která ze stromu vytéká.",
         "en": "Its genus name joins Latin liquidus ('fluid') and Arabic ambar ('amber'), after the fragrant resin that oozes from the tree."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Liquidambar_styraciflua",
       "images": [
         {
           "kind": "tree",
@@ -11135,6 +11225,7 @@
         "cs": "Je státním stromem Mississippi a státní květinou Louisiany. Nejvyšší exemplář v USA roste v Mississippi a měří 37 m.",
         "en": "It is the state tree of Mississippi and the state flower of Louisiana. The US champion, in Mississippi, stands 37 m tall."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Magnolia_grandiflora",
       "images": [
         {
           "kind": "tree",
@@ -11247,6 +11338,7 @@
         "cs": "Anglický název „okurkovník“ dostal podle nezralých plodů, které jsou zelené a často tvarem připomínají malou okurku.",
         "en": "The name cucumber tree comes from its unripe fruit, which is green and often shaped like a small cucumber."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Magnolia_acuminata",
       "images": [
         {
           "kind": "tree",
@@ -11359,6 +11451,7 @@
         "cs": "Kmeny starých stromů bývají duté. Roku 1744 žil jeden osadník se dvěma syny většinu roku v dutém platanu ve Virginii.",
         "en": "Old trunks are often hollow: in 1744 a settler and his two sons lived for most of the year inside a hollow sycamore in Virginia."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Platanus_occidentalis",
       "images": [
         {
           "kind": "tree",
@@ -11482,6 +11575,7 @@
         "cs": "Z kořenů a dalších částí uvolňuje látky, které mohou škodit jiným rostlinám. Zda je to pro něj hlavní výhoda v konkurenci, ale vědci jisté nemají.",
         "en": "It releases chemicals from its roots and other tissues that can harm other plants, though scientists do not agree that this is a major competitive advantage."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Juglans_nigra",
       "images": [
         {
           "kind": "tree",
@@ -11604,6 +11698,7 @@
         "cs": "Může žít přes 350 let a nejvyšší změřený exemplář v Tennessee má přes 46 m. Z jeho kůry se dochucuje sirup podobný javorovému.",
         "en": "It can live more than 350 years, and the tallest measured one, in Tennessee, is over 46 m. Its bark is used to flavour a maple-style syrup."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Carya_ovata",
       "images": [
         {
           "kind": "tree",
@@ -11716,6 +11811,7 @@
         "cs": "Slovo pekan pochází z algonkinských jazyků. Patří k nejpozději zdomácnělým velkým plodinám: v USA se komerčně pěstuje až od 80. let 19. století.",
         "en": "The word pecan comes from the Algonquian languages. It is one of the most recently domesticated major crops, grown commercially in the US only since the 1880s."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pecan",
       "images": [
         {
           "kind": "tree",
@@ -11841,6 +11937,7 @@
         "cs": "Ohrožuje ho krasec jasanový z Asie, jehož larvy zahubí přes 99 % napadených stromů. Jeho šíření pomohlo, že se tento jasan hojně sázel místo jilmů padlých grafióze.",
         "en": "It is threatened by the emerald ash borer from Asia, whose larvae kill over 99% of infested trees. Its spread was helped by planting green ash to replace elms lost to Dutch elm disease."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Fraxinus_pennsylvanica",
       "images": [
         {
           "kind": "tree",
@@ -11963,6 +12060,7 @@
         "cs": "Od 20. let 20. století jeho porosty ničí grafióza jilmů, houbová choroba šířená kůrovci. Je státním stromem Massachusetts a Severní Dakoty.",
         "en": "Since the 1920s Dutch elm disease, a fungus spread by bark beetles, has devastated the American elm. It is the state tree of Massachusetts and North Dakota."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ulmus_americana",
       "images": [
         {
           "kind": "tree",
@@ -12086,6 +12184,7 @@
         "cs": "Kůra je tak odolná vůči počasí, že po padlém kmeni často shnije dřevo a zůstane jen dutá trubka z kůry.",
         "en": "Its bark is so weather-resistant that the wood of a fallen tree often rots away, leaving the hollow bark intact."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Betula_papyrifera",
       "images": [
         {
           "kind": "tree",
@@ -12209,6 +12308,7 @@
         "cs": "Kolonie klonů zvaná Pando, propojená společnými kořeny, je považována za nejtěžší a nejstarší žijící organismus: zabírá 43 ha a váží šest milionů kilogramů.",
         "en": "Pando, a clonal colony sharing one root system, is considered the heaviest and oldest living organism on Earth: it covers 43 hectares and weighs six million kilograms."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Populus_tremuloides",
       "images": [
         {
           "kind": "tree",
@@ -12332,6 +12432,7 @@
         "cs": "Kansas ho roku 1937 vyhlásil státním stromem jako „průkopníka prérie“. Je i státním stromem Wyomingu a Nebrasky.",
         "en": "Calling it 'the pioneer of the prairie', Kansas made it the state tree in 1937. It is also the state tree of Wyoming and Nebraska."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Populus_deltoides",
       "images": [
         {
           "kind": "tree",
@@ -12445,6 +12546,7 @@
         "cs": "Její dřevo je snad nejceněnějším nábytkovým dřevem v USA a obchoduje se prostě jako „cherry“, třešeň.",
         "en": "Its timber is perhaps the premier cabinetry wood of the United States, traded simply as 'cherry'."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Prunus_serotina",
       "images": [
         {
           "kind": "tree",
@@ -12569,6 +12671,7 @@
         "cs": "Anglický název honey locust („medový akát“) dostal podle nasládlé dřeně v luscích, které připomínají lusky rohovníku.",
         "en": "The name honey locust comes from the sweet pulp in its pods, which resemble those of the carob or 'locust tree'."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Honey_locust",
       "images": [
         {
           "kind": "tree",
@@ -12694,6 +12797,7 @@
         "cs": "Listy vylučují nektar ze žlázek v paždí žilek. Když je okusují housenky, tvoří ho víc a lákají mravence, kteří strom chrání.",
         "en": "Its leaves secrete nectar from tiny glands where the veins meet; when caterpillars feed, they make more and attract ants that guard the tree."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Catalpa_bignonioides",
       "images": [
         {
           "kind": "tree",
@@ -12818,6 +12922,7 @@
         "cs": "Čtyři velké bílé „okvětní plátky“ jsou ve skutečnosti listeny. Pravé květy jsou drobné, zelenožluté a sedí uprostřed.",
         "en": "What look like four big white petals are actually bracts; the real flowers are tiny and greenish-yellow, clustered in the centre."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cornus_florida",
       "images": [
         {
           "kind": "tree",
@@ -12941,6 +13046,7 @@
         "cs": "Růžové květy rozkvétají před olistěním na větvích i přímo na kmeni. Květy i pražená semena jsou jedlé.",
         "en": "Its pink flowers open before the leaves, on the branches and even straight from the trunk. The flowers and roasted seeds are edible."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cercis_canadensis",
       "images": [
         {
           "kind": "tree",
@@ -13063,6 +13169,7 @@
         "cs": "Přezdívá se jí „lednicový strom“, protože její kůra obsahuje vodu a v létě zůstává chladná.",
         "en": "It is nicknamed the 'refrigerator tree' because its bark contains water and stays cool in summer."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Arbutus_menziesii",
       "images": [
         {
           "kind": "tree",
@@ -13164,6 +13271,7 @@
         "cs": "Ze sušených mletých listů je filé, koření a zahušťovadlo louisianského kreolského gumba. Patřil také do tradičního root beeru.",
         "en": "Its dried, ground leaves make filé powder, the spice and thickener in Louisiana Creole gumbo, and it was a key ingredient of traditional root beer."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Sassafras_albidum",
       "images": [
         {
           "kind": "tree",
@@ -13287,6 +13395,7 @@
         "cs": "Patří k nejdéle žijícím neklonálním kvetoucím rostlinám východu Severní Ameriky a může se dožít přes 650 let.",
         "en": "It is among the longest-living non-clonal flowering plants in eastern North America, capable of reaching ages of over 650 years."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Nyssa_sylvatica",
       "images": [
         {
           "kind": "tree",
@@ -13409,6 +13518,7 @@
         "cs": "Z jejího lýka se dříve pletly koše, provazy a rybářské sítě. Včely z jejích květů dělají vynikající, jemně kořeněný med.",
         "en": "Its inner bark was once used for baskets, rope and fishing nets, and bees make an excellent, mildly spicy honey from its flowers."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tilia_americana",
       "images": [
         {
           "kind": "tree",
@@ -13521,6 +13631,7 @@
         "cs": "Osadníci z ní sázeli husté trnité živé ploty proti volně se pasoucímu dobytku. Tento způsob skončil až s vynálezem ostnatého drátu roku 1874.",
         "en": "Settlers planted it as dense, thorny hedges to keep free-range livestock out, until barbed wire was invented in 1874."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Maclura_pomifera",
       "images": [
         {
           "kind": "tree",
@@ -13632,6 +13743,7 @@
         "cs": "Rodové jméno znamená řecky „holá větev“: strom shazuje listy brzy na podzim a až šest měsíců stojí holý.",
         "en": "Its Greek genus name means 'naked branch': it drops its leaves early in autumn and stands bare for up to six months."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Kentucky_coffeetree",
       "images": [
         {
           "kind": "tree",
@@ -13755,6 +13867,7 @@
         "cs": "Jméno Joshua tree jí prý dali mormonští osadníci v polovině 19. století, kterým připomínala Jozua při modlitbě. Přímý dobový doklad ale chybí.",
         "en": "The name Joshua tree is said to come from Mormon settlers in the mid-19th century who saw in it Joshua praying, though no contemporary record confirms this."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Yucca_brevifolia",
       "images": [
         {
           "kind": "tree",
@@ -13877,6 +13990,7 @@
         "cs": "Slovo avokádo pochází ze španělského aguacate, odvozeného z nahuatlského āhuacatl. Anglicky ho poprvé zapsal Hans Sloane roku 1696.",
         "en": "The word avocado comes from Spanish aguacate, from the Nahuatl āhuacatl. Hans Sloane first recorded it in English in 1696."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Avocado",
       "images": [
         {
           "kind": "tree",
@@ -13979,6 +14093,7 @@
         "cs": "Název frangipani pochází od italského rodu Frangipani, jehož markýz v 16. století vynalezl parfém s její vůní. V Nikaragui je národní květinou.",
         "en": "The name frangipani comes from the Italian Frangipani family, one of whom invented a plumeria-scented perfume in the 16th century. It is Nicaragua's national flower."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Plumeria_rubra",
       "images": [
         {
           "kind": "tree",
@@ -14104,6 +14219,7 @@
         "cs": "Je jedním ze tří druhů, které dávají pravé mahagonové dřevo. To je pevné a vyrábí se z něj nábytek, hudební nástroje i lodě.",
         "en": "It is one of three species that yield genuine mahogany, a strong wood used for furniture, musical instruments and ships."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Swietenia_macrophylla",
       "images": [
         {
           "kind": "tree",
@@ -14216,6 +14332,7 @@
         "cs": "Na Floridě se jí žertem říká „turistický strom“: její červená loupající se kůra připomíná spálenou kůži turistů.",
         "en": "In Florida it is jokingly called the tourist tree, because its red, peeling bark looks like the skin of sunburnt tourists."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Bursera_simaruba",
       "images": [
         {
           "kind": "tree",
@@ -14327,6 +14444,7 @@
         "cs": "Je jedinou palmou původní na jihozápadě USA. Tvoří háje kolem stálých pramenů v pouštích, například oázy v národním parku Joshua Tree.",
         "en": "It is the only palm native to the southwestern United States, forming groves around permanent water in the deserts, such as the oases of Joshua Tree National Park."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Washingtonia_filifera",
       "images": [
         {
           "kind": "tree",
@@ -14438,6 +14556,7 @@
         "cs": "Patří k nejčastěji pěstovaným subtropickým palmám světa. Pro svou výšku a štíhlost se jí anglicky přezdívá skyduster, „stírač oblohy“.",
         "en": "It is one of the most widely cultivated subtropical palms in the world, and its tall, slender trunk earned it the nickname skyduster."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Washingtonia_filifera_var._robusta",
       "images": [
         {
           "kind": "tree",
@@ -14549,6 +14668,7 @@
         "cs": "Anglický název „zelná palma“ dostala podle jedlého vrcholového pupenu s rašícími listy, který chutná podobně jako srdíčko zelí nebo artyčoku.",
         "en": "It is called the cabbage palm after its growing heart of new fronds, which is eaten as a vegetable and tastes like the heart of a cabbage or artichoke."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Sabal_palmetto",
       "images": [
         {
           "kind": "tree",
@@ -14660,6 +14780,7 @@
         "cs": "Je národním stromem Kuby. Má náboženskou roli v santeríi i v křesťanství, kde se používá při oslavách Květné neděle.",
         "en": "It is the national tree of Cuba and has a religious role in both Santería and Christianity, where it is used on Palm Sunday."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Roystonea_regia",
       "images": [
         {
           "kind": "tree",
@@ -14772,6 +14893,7 @@
         "cs": "Datle se pěstují tisíce let. Archeologické doklady jejich pěstování v Arábii sahají až do 6. tisíciletí před naším letopočtem.",
         "en": "Dates have been grown for thousands of years: there is archaeological evidence of date cultivation in Arabia since the 6th millennium BCE."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Date_palm",
       "images": [
         {
           "kind": "tree",
@@ -14894,6 +15016,7 @@
         "cs": "Spolu s kanárem je přírodním symbolem Kanárských ostrovů. Rekordní palma na Francouzské riviéře nesla najednou 443 zelených listů.",
         "en": "Together with the canary, it is the natural symbol of the Canary Islands. A record tree on the French Riviera bore 443 green leaves at once."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Phoenix_canariensis",
       "images": [
         {
           "kind": "tree",
@@ -15006,6 +15129,7 @@
         "cs": "Je jednou ze dvou palem původních v kontinentální Evropě; tou druhou je datlovník Theophrastův.",
         "en": "It is one of only two palms native to continental Europe, the other being the Cretan date palm, Phoenix theophrasti."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Chamaerops",
       "images": [
         {
           "kind": "tree",
@@ -15117,6 +15241,7 @@
         "cs": "Patří k nejodolnějším palmám: v horách jižní Číny roste až ve 2 400 m. Ve Švýcarsku na jihu zplaňuje a považuje se za invazní.",
         "en": "It is one of the hardiest palms, growing up to 2,400 m in the mountains of southern China. In southern Switzerland it has run wild and become invasive."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Trachycarpus_fortunei",
       "images": [
         {
           "kind": "tree",
@@ -15230,6 +15355,7 @@
         "cs": "Zdomácněly ho austronéské národy v ostrovní jihovýchodní Asii. Na svých plavbách ho rozšířily až na tichomořské ostrovy a na Madagaskar.",
         "en": "It was domesticated by Austronesian peoples in Island Southeast Asia, who carried it on their sea voyages as far as the Pacific Islands and Madagascar."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Coconut",
       "images": [
         {
           "kind": "tree",
@@ -15341,6 +15467,7 @@
         "cs": "Je hlavním zdrojem palmového oleje. Z jednoho hektaru dá asi devětkrát víc oleje než sója a 4,5krát víc než řepka.",
         "en": "It is the main source of palm oil, yielding about nine times more oil per hectare than soy and 4.5 times more than rapeseed."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Elaeis_guineensis",
       "images": [
         {
           "kind": "tree",
@@ -15452,6 +15579,7 @@
         "cs": "Z mízy se vyrábí palmový sirup a víno, ale na rozdíl od jiných palem se kvůli tomu musí celý strom pokácet. Dnes to omezuje zákonná ochrana.",
         "en": "Its sap makes palm wine and syrup, but unlike other palms the whole tree must be felled to get it, which is now restricted by law."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Jubaea",
       "images": [
         {
           "kind": "tree",
@@ -15563,6 +15691,7 @@
         "cs": "Druhové jméno palmatum mu dal Carl Peter Thunberg podle listů podobných dlani. Stará japonská jména kaede a momiji odkazují na ručky žab a miminek.",
         "en": "Carl Peter Thunberg named it palmatum after its hand-shaped leaves, like the old Japanese names kaede and momiji, which refer to the hands of frogs and babies."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acer_palmatum",
       "images": [
         {
           "kind": "tree",
@@ -15688,6 +15817,7 @@
         "cs": "Do Evropy ho roku 1901 přivezl sběratel rostlin Ernest Henry Wilson. Průsvitné plátky kůry často zůstávají viset na větvích, dokud se neodřou.",
         "en": "Plant hunter Ernest Henry Wilson brought it to Europe in 1901. Translucent flakes of its bark often stay attached to the branches until worn away."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acer_griseum",
       "images": [
         {
           "kind": "tree",
@@ -15811,6 +15941,7 @@
         "cs": "Její papírovitá kůra sloužila v Indii, hlavně v Kašmíru, jako psací materiál pro rukopisy sanskrtské literatury.",
         "en": "Its papery bark was used centuries ago in India, especially in Kashmir, as a writing surface for manuscripts of Sanskrit literature."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Betula_utilis",
       "images": [
         {
           "kind": "tree",
@@ -15923,6 +16054,7 @@
         "cs": "Na rozdíl od většiny jilmů se dokáže sám opylit. V Severní Americe se stal invazním druhem od středního Mexika až po kanadské Ontario.",
         "en": "Unlike most elms, it can pollinate itself. In North America it has become invasive from central Mexico all the way to Ontario."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ulmus_pumila",
       "images": [
         {
           "kind": "tree",
@@ -16046,6 +16178,7 @@
         "cs": "V Koreji je odpradávna symbolem ochrany vesnic. Mezi tamními stromy staršími 500 let jsou nejčastější právě zelkovy, přes deset je přírodní památkou.",
         "en": "In Korea it has long been a symbol of village protection; zelkovas make up the largest number of Korean trees over 500 years old."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Zelkova_serrata",
       "images": [
         {
           "kind": "tree",
@@ -16161,6 +16294,7 @@
         "cs": "Roste jen v Japonsku, kde často převládá v chladnějších listnatých lesích. Jméno crenata odkazuje na drobné oblé zuby na okraji listu.",
         "en": "It grows only in Japan, where it often dominates the cool-temperate deciduous forests. Its name crenata refers to the small rounded teeth of its leaves."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Fagus_crenata",
       "images": [
         {
           "kind": "tree",
@@ -16284,6 +16418,7 @@
         "cs": "Do Evropy se dostala roku 1784 do Francie a po roce 1800 do Británie. Její fosilie jsou známy z raného pliocénu v Turecku.",
         "en": "It reached France in 1784 and Great Britain after 1800. Fossils of the species are known from early Pliocene deposits in Turkey."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pterocarya_fraxinifolia",
       "images": [
         {
           "kind": "tree",
@@ -16407,6 +16542,7 @@
         "cs": "V japonském období Edo bylo zaznamenáno přes 200 odrůd ozdobných sakur, mezi nimi i dodnes známá 'Kanzan'.",
         "en": "In Japan's Edo period more than 200 cultivars of ornamental cherry were recorded, including 'Kanzan', which is still known today."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Prunus_serrulata",
       "images": [
         {
           "kind": "tree",
@@ -16531,6 +16667,7 @@
         "cs": "Plody dozrávají v červnu a červenci, v době východoasijských dešťů, kterým se proto říká meiyu, „švestkové deště“.",
         "en": "Its fruit ripens in June and July, during the East Asian rainy season, which is called meiyu, 'plum rain'."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Prunus_mume",
       "images": [
         {
           "kind": "tree",
@@ -16632,6 +16769,7 @@
         "cs": "Tyčinky jeho jehněd vystřelují pyl jako katapulty rychlostí asi 610 km/h, zhruba poloviční rychlostí zvuku. Je to nejrychlejší známý pohyb v rostlinné říši.",
         "en": "Its stamens fling out pollen like catapults at about 610 km/h, roughly half the speed of sound, the fastest known movement in the plant kingdom."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Morus_alba",
       "images": [
         {
           "kind": "tree",
@@ -16743,6 +16881,7 @@
         "cs": "Do Británie se v 17. století dovážel kvůli chovu bource morušového. Pokus se nezdařil, protože housenky dávají přednost morušovníku bílému.",
         "en": "It was brought to Britain in the 17th century in the hope of raising silkworms, but the venture failed because silkworms prefer the white mulberry."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Morus_nigra",
       "images": [
         {
           "kind": "tree",
@@ -16867,6 +17006,7 @@
         "cs": "Druhové jméno julibrissin je zkomolené perské gul-i abrisham, „hedvábný květ“. Listy se v noci a za deště zavírají, persky se jí proto říká „noční spáč“.",
         "en": "Its name julibrissin is a corruption of the Persian gul-i abrisham, 'silk flower'. Its leaves close at night and in rain, so in modern Persian it is called 'night sleeper'."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Albizia_julibrissin",
       "images": [
         {
           "kind": "tree",
@@ -16994,6 +17134,7 @@
         "cs": "Rod nese jméno Anny Pavlovny, ruské velkokněžny a nizozemské královny. Listy na výmladcích z pařezu mohou být až 98 cm široké.",
         "en": "The genus honours Anna Pavlovna of Russia, Queen of the Netherlands. Leaves on stump shoots can reach 98 cm across."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Paulownia_tomentosa",
       "images": [
         {
           "kind": "tree",
@@ -17116,6 +17257,7 @@
         "cs": "Bíle kvete až koncem léta, kdy většina ostatních stromů dávno odkvetla. Proto se oblíbeně sází v parcích Evropy, Severní Ameriky i Jižní Afriky.",
         "en": "It flowers white in late summer, long after most other trees have finished, which makes it a popular park tree in Europe, North America and South Africa."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Styphnolobium_japonicum",
       "images": [
         {
           "kind": "tree",
@@ -17238,6 +17380,7 @@
         "cs": "Vyšlechtil ho roku 1820 Étienne Soulange-Bodin, bývalý důstojník Napoleonovy jízdy, na zámku Fromont u Paříže. Poprvé vykvetl roku 1826.",
         "en": "It was bred in 1820 by Étienne Soulange-Bodin, a retired cavalry officer of Napoleon's army, at his château near Paris. It first flowered in 1826."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Magnolia_×_soulangeana",
       "images": [
         {
           "kind": "tree",
@@ -17350,6 +17493,7 @@
         "cs": "Podle zpráv tisku našel japonský vědec roku 1982 v pravěké vesnici semena odhadem 2 000 let stará. Po zasetí z nich vyrostly rostliny.",
         "en": "News outlets reported that in 1982 a Japanese researcher found seeds estimated to be 2,000 years old in an ancient village site, and they grew when planted."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Magnolia_kobus",
       "images": [
         {
           "kind": "tree",
@@ -17473,6 +17617,7 @@
         "cs": "V zahradách čínských buddhistických chrámů se pěstuje od roku 600. Za dynastie Tchang byly jeho květy symbolem čistoty a dnes jsou květinou Šanghaje.",
         "en": "It has been grown in Chinese Buddhist temple gardens since 600 AD. Under the Tang dynasty its flowers symbolised purity, and it is now the city flower of Shanghai."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Magnolia_denudata",
       "images": [
         {
           "kind": "tree",
@@ -17596,6 +17741,7 @@
         "cs": "Do Evropy se dostal ve 40. letech 18. století, když jezuita Pierre d'Incarville poslal semena z Pekingu přes Sibiř. Myslel si přitom, že jde o čínský lakovník.",
         "en": "It reached Europe in the 1740s, when the Jesuit Pierre d'Incarville sent seeds from Beijing via Siberia, believing them to be the Chinese varnish tree."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ailanthus_altissima",
       "images": [
         {
           "kind": "tree",
@@ -17718,6 +17864,7 @@
         "cs": "Pěstuje se od starověku. Za dynastie Čou patřil k pěti oficiálním pamětním stromům a sázel se u hrobů učenců.",
         "en": "It has been grown since ancient times; in the Zhou dynasty it was one of five official memorial trees, planted beside the tombs of scholars."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Koelreuteria_paniculata",
       "images": [
         {
           "kind": "tree",
@@ -17844,6 +17991,7 @@
         "cs": "Anglický název „ruská oliva“ dostala pro podobnost s olivovníkem, i když s ním není příbuzná. V USA je invazní, protože prospívá i na chudých půdách.",
         "en": "It is called Russian olive for its likeness to the olive, an unrelated tree. In the US it is invasive because it thrives on poor soil and outcompetes native plants."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Elaeagnus_angustifolia",
       "images": [
         {
           "kind": "tree",
@@ -17967,6 +18115,7 @@
         "cs": "Odrůdu 'Bradford' kdysi chválil The New York Times jako téměř ideální strom. Dnes se v USA stále víc považuje za invazní a její květy podle některých páchnou po hnijících rybách.",
         "en": "The New York Times once praised the 'Bradford' cultivar as close to the ideal tree. Today it is increasingly seen as invasive in the US, and some liken its flowers' smell to rotting fish."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pyrus_calleryana",
       "images": [
         {
           "kind": "tree",
@@ -18079,6 +18228,7 @@
         "cs": "Přezdívá se mu karamelový strom: jeho listy při podzimním opadu jemně voní karamelem.",
         "en": "It is sometimes called the caramel tree for the light caramel smell its leaves give off as they fall in autumn."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cercidiphyllum_japonicum",
       "images": [
         {
           "kind": "tree",
@@ -18204,6 +18354,7 @@
         "cs": "V květnu pod větvemi visí páry velkých bílých listenů, 12–25 cm dlouhých. Ve větru se třepetají jako holubice nebo kapesníky, odtud anglická jména dove tree a handkerchief tree.",
         "en": "In late spring pairs of large white bracts, 12–25 cm long, hang beneath the branches. Fluttering in the wind like doves or handkerchiefs, they give the tree its English names."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Davidia_involucrata",
       "images": [
         {
           "kind": "tree",
@@ -18327,6 +18478,7 @@
         "cs": "Žluté barvivo z kůry se ve východní Asii používalo k barvení papíru pro sútry, například Diamantovou sútru. Barvivo chránilo papír před hmyzem.",
         "en": "Yellow dye from the bark was used across East Asia to colour paper for sutras, including the Diamond Sutra. The dye protected the paper against insect damage."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Phellodendron_amurense",
       "images": [
         {
           "kind": "tree",
@@ -18451,6 +18603,7 @@
         "cs": "Plodenství velké asi 2 cm má sladkou jedlou dužninu, která se jí za syrova. Slupka se obvykle vyhazuje.",
         "en": "Its fruits, about 2 cm across, have a sweet pulp that is edible raw. The rind is usually discarded."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cornus_kousa",
       "images": [
         {
           "kind": "tree",
@@ -18575,6 +18728,7 @@
         "cs": "Plody dozrávají neobvykle pozdě, až když listy většinou opadají, obvykle v říjnu a listopadu. V Číně se tomel pěstuje přes 2000 let.",
         "en": "Unusually, the fruits ripen when the leaves have mostly fallen, typically in October and November. It has been cultivated in China for more than 2000 years."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Diospyros_kaki",
       "images": [
         {
           "kind": "tree",
@@ -18698,6 +18852,7 @@
         "cs": "Na rozdíl od většiny ovocných stromů kvete na podzim nebo začátkem zimy a plody dozrávají od časného jara do začátku léta.",
         "en": "Unlike most fruit trees, the loquat flowers in autumn or early winter, and its fruits ripen from early spring to early summer."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Loquat",
       "images": [
         {
           "kind": "tree",
@@ -18809,6 +18964,7 @@
         "cs": "Když plod dozraje, skořápka se náhle pootevře se slyšitelným lupnutím. Tuto vlastnost lidé záměrně vyšlechtili.",
         "en": "When the fruit ripens, the shell abruptly splits partly open with an audible pop. Humans selected this trait."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pistachio",
       "images": [
         {
           "kind": "tree",
@@ -18924,6 +19080,7 @@
         "cs": "Největším známým stromem světa podle plochy koruny je banyán Thimmamma Marrimanu v Indii. Jeho koruna pokrývá 19 107 m².",
         "en": "The largest known tree in the world by canopy area is the banyan Thimmamma Marrimanu in India. Its canopy covers 19,107 m²."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ficus_benghalensis",
       "images": [
         {
           "kind": "tree",
@@ -19037,6 +19194,7 @@
         "cs": "Pod tímto druhem fíkovníku dosáhl Buddha osvícení. Strom Jaya Sri Maha Bodhi na Srí Lance je podle odhadů starý přes 2250 let.",
         "en": "The Buddha attained enlightenment under a tree of this species. The Jaya Sri Maha Bodhi tree in Sri Lanka is estimated to be more than 2,250 years old."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ficus_religiosa",
       "images": [
         {
           "kind": "tree",
@@ -19150,6 +19308,7 @@
         "cs": "Jméno nese po tom, že se z něj kdysi získával kaučuk. Pro dnešní průmyslovou výrobu přírodního kaučuku se ale nepoužívá.",
         "en": "Its names reflect its historical use as a source of rubber, but it is not used in modern commercial production of natural rubber."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ficus_elastica",
       "images": [
         {
           "kind": "tree",
@@ -19264,6 +19423,7 @@
         "cs": "Pěstuje se i jako pokojová rostlina a bonsaj. V Kalifornii jeho silné kořeny zvedají chodníky, a mnohá města ho proto už nedoporučují sázet.",
         "en": "It is also grown as a houseplant and bonsai. In California its strong roots lift sidewalks, and many cities no longer recommend planting it."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ficus_microcarpa",
       "images": [
         {
           "kind": "tree",
@@ -19365,6 +19525,7 @@
         "cs": "Mango je národním ovocem Indie, Pákistánu a Filipín a mangovník je národním stromem Bangladéše.",
         "en": "The mango is the national fruit of India, Pakistan and the Philippines, and the national tree of Bangladesh."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Mangifera_indica",
       "images": [
         {
           "kind": "tree",
@@ -19476,6 +19637,7 @@
         "cs": "Čerstvě nařezané teakové dřevo voní jako kůže. Pro svou trvanlivost a odolnost vůči vodě se používá třeba na stavbu lodí.",
         "en": "Freshly milled teak wood has a leather-like smell. It is valued for its durability and water resistance and used for boat building."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tectona_grandis",
       "images": [
         {
           "kind": "tree",
@@ -19587,6 +19749,7 @@
         "cs": "Podle buddhistické tradice porodila královna Mája Buddhu, když se držela větve salu nebo stromu ašóka. Buddha prý také zemřel mezi dvěma saly.",
         "en": "Buddhist tradition holds that Queen Maya gave birth to the Buddha while grasping a branch of a sal or an Ashoka tree, and that he died lying between a pair of sal trees."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Shorea_robusta",
       "images": [
         {
           "kind": "tree",
@@ -19698,6 +19861,7 @@
         "cs": "Větvičky nimbu se v jižní Indii a na Blízkém východě tradičně používají k čištění zubů. Látka azadirachtin ze semen slouží jako přírodní insekticid.",
         "en": "In southern India and the Middle East, neem twigs are traditionally used as teeth-cleaning twigs. Azadirachtin from the seeds is used as a natural insecticide."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Azadirachta_indica",
       "images": [
         {
           "kind": "tree",
@@ -19809,6 +19973,7 @@
         "cs": "V Japonsku roste pět kafrovníků s obvodem kmene přes 20 m. Největší z nich, Kamó no Ókusu, měří 24,22 m.",
         "en": "In Japan five camphor trees have a trunk circumference above 20 m. The largest, Kamō no Ōkusu, reaches 24.22 m."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Camphora_officinarum",
       "images": [
         {
           "kind": "tree",
@@ -19920,6 +20085,7 @@
         "cs": "Drastickému zimnímu zkracování větví se v USA přezdívá „crape murder“, vražda pukolu. Profesionální arboristé ho nedoporučují.",
         "en": "Drastic winter lopping of its branches is known in the US as \"crape murder\". It is not recommended by many professional arboricultural organizations."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Lagerstroemia_indica",
       "images": [
         {
           "kind": "tree",
@@ -20045,6 +20211,7 @@
         "cs": "Uschlý lusk se na stromě stočí do vývrtky a nakonec s hlasitým cvaknutím pukne a rozmetá semena do okolí.",
         "en": "The dried seedpod twists into a corkscrew on the tree and finally bursts open with a very audible clack, scattering its seeds."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Bauhinia_variegata",
       "images": [
         {
           "kind": "tree",
@@ -20166,6 +20333,7 @@
         "cs": "Je národním stromem a květinou Thajska. Zlaté květy visí v hroznech dlouhých 20–40 cm.",
         "en": "It is the national tree and flower of Thailand. Its yellow flowers hang in clusters 20–40 cm long."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cassia_fistula",
       "images": [
         {
           "kind": "tree",
@@ -20282,6 +20450,7 @@
         "cs": "Při klíčení rozvine největší pár listovitých děloh ze všech rostlin, až 8,5 cm široký.",
         "en": "When the seed germinates, it unfolds the largest pair of leafy cotyledons of any plant, up to 8.5 cm wide."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Terminalia_catappa",
       "images": [
         {
           "kind": "tree",
@@ -20404,6 +20573,7 @@
         "cs": "Plodí největší plody ze všech stromů: až 90 cm dlouhé, 50 cm široké a těžké až 50 kg.",
         "en": "It bears the largest of all tree-borne fruits, up to 90 cm long, 50 cm wide and weighing up to 50 kg."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Jackfruit",
       "images": [
         {
           "kind": "tree",
@@ -20516,6 +20686,7 @@
         "cs": "Kvůli chlebovníku se plavila loď Bounty Williama Blighe. Po nezdaru vedl Bligh v roce 1791 druhou výpravu, která sazenice z Tahiti dovezla do Karibiku.",
         "en": "HMS Bounty sailed to collect breadfruit. After that failed voyage, William Bligh led a second expedition in 1791 that took seedless breadfruit from Tahiti to the Caribbean."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Breadfruit",
       "images": [
         {
           "kind": "tree",
@@ -20627,6 +20798,7 @@
         "cs": "Plody silně a vytrvale páchnou i přes neporušenou slupku. Proto je durian v některých hotelích a veřejné dopravě v jihovýchodní Asii zakázaný.",
         "en": "The fruit’s smell is strong and persistent even with the husk intact, which has led to its banishment from some hotels and public transport in Southeast Asia."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Durio_zibethinus",
       "images": [
         {
           "kind": "tree",
@@ -20739,6 +20911,7 @@
         "cs": "Tvrdá rýhovaná semena se dříve hojně používala jako korálky do růženců. Plody i listy jsou přitom silně jedovaté.",
         "en": "The tough, grooved seeds were once widely used as beads for rosaries. The leaves and fruits are highly poisonous."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Melia_azedarach",
       "images": [
         {
           "kind": "tree",
@@ -20864,6 +21037,7 @@
         "cs": "Anglicky se mu říká drumstick tree podle dlouhých tenkých lusků jako paličky na buben a horseradish tree, protože kořeny chutnají jako křen.",
         "en": "It is called drumstick tree after its long, slender pods and horseradish tree because its roots taste like horseradish."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Moringa_oleifera",
       "images": [
         {
           "kind": "tree",
@@ -20975,6 +21149,7 @@
         "cs": "Jméno dostal podle tmavě červené pryskyřice, které se říká dračí krev. Je národním stromem Jemenu.",
         "en": "It is named after its blood-red resin, known as dragon’s blood. It is also the national tree of Yemen."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Dracaena_cinnabari",
       "images": [
         {
           "kind": "tree",
@@ -21086,6 +21261,7 @@
         "cs": "Radiokarbonové datování ukázalo, že nejméně jeden baobab je starý 1275 let. Bez listů stojí asi osm měsíců v roce.",
         "en": "Radiocarbon dating has shown at least one African baobab to be 1,275 years old. The trees stay leafless for about eight months of the year."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Adansonia_digitata",
       "images": [
         {
           "kind": "tree",
@@ -21197,6 +21373,7 @@
         "cs": "Je to strom slavné Aleje baobabů na Madagaskaru. Místní mu říkají renala, „matka lesa“.",
         "en": "This is the tree of the famous Avenue of the Baobabs in Madagascar. Its local name renala means “mother of the forest”."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Adansonia_grandidieri",
       "images": [
         {
           "kind": "tree",
@@ -21299,6 +21476,7 @@
         "cs": "Jedlou gumu z tohoto stromu lze použít jako arabskou gumu. Lusky a listy jsou v poušti důležitým krmivem pro pasoucí se zvířata.",
         "en": "Gum from the tree is edible and can be used as gum arabic. The pods and foliage are fodder for desert grazing animals."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Vachellia_tortilis",
       "images": [
         {
           "kind": "tree",
@@ -21413,6 +21591,7 @@
         "cs": "Listy shazuje v období dešťů, takže nestíní plodinám. Proto se v Nigeru oblíbeně pěstuje přímo mezi plodinami na polích.",
         "en": "It drops its leaves during the rainy season, so it does not compete with crops for sunlight. This makes it popular for intercropping in parts of Niger."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Faidherbia",
       "images": [
         {
           "kind": "tree",
@@ -21524,6 +21703,7 @@
         "cs": "Mladý dračinec má jediný kmen. Teprve ve věku 10–15 let poprvé vykvete a začne se větvit; každá větev pak roste dalších 10–15 let.",
         "en": "A young dragon tree has a single stem. Only at about 10–15 years of age does it flower for the first time and start branching, with each branch growing for 10–15 years."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Dracaena_draco",
       "images": [
         {
           "kind": "tree",
@@ -21635,6 +21815,7 @@
         "cs": "Plody měří až 60 cm a váží 5–10 kg. Syrové jsou pro lidi jedovaté, v Keni se z nich ale vyrábí alkoholický nápoj.",
         "en": "Its fruits are up to 60 cm long and weigh 5–10 kg. They are poisonous to humans when raw, but tribes in Kenya make them into an alcoholic drink."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Kigelia",
       "images": [
         {
           "kind": "tree",
@@ -21756,6 +21937,7 @@
         "cs": "Je důležitou potravou housenek zvaných mopane worm. Tyto housenky jsou bohaté na bílkoviny a lidé v jižní Africe je jedí.",
         "en": "It is a major food source for the mopane worm, a moth caterpillar rich in protein that people eat."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Mopane",
       "images": [
         {
           "kind": "tree",
@@ -21879,6 +22061,7 @@
         "cs": "Plody hojně požírají sloni a semena roznášejí v trusu. V Jihoafrické republice se z plodů vyrábí krémový likér Amarula.",
         "en": "Elephants are major consumers of the fruit and spread the seeds in their dung. In South Africa the Amarula cream liqueur is made from the fruit."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Sclerocarya_birrea",
       "images": [
         {
           "kind": "tree",
@@ -22001,6 +22184,7 @@
         "cs": "Kozy šplhají vysoko do korun arganií, aby se dostaly k plodům. Ze semen se lisuje arganový olej.",
         "en": "Goats climb high into the branches of argan trees to reach the fruit. The seeds give argan oil."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Sideroxylon_spinosum",
       "images": [
         {
           "kind": "tree",
@@ -22113,6 +22297,7 @@
         "cs": "Pro staré Egypťany byl stromem života. Jeho plody, dřevo i větvičky se hojně nacházejí v hrobkách Staré, Střední i Nové říše.",
         "en": "It was the ancient Egyptian tree of life. Its fruit, timber and even twigs are richly represented in Egyptian tombs of the Early, Middle and Late Kingdoms."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ficus_sycomorus",
       "images": [
         {
           "kind": "tree",
@@ -22226,6 +22411,7 @@
         "cs": "Pěstuje se po staletí, ale jeho domovina dlouho nebyla známa. Teprve v roce 1932 byla divoká populace objevena na západním pobřeží Madagaskaru.",
         "en": "It was cultivated for centuries while its origin was unknown. Only in 1932 was a natural colony discovered on the west coast of Madagascar."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Delonix_regia",
       "images": [
         {
           "kind": "tree",
@@ -22337,6 +22523,7 @@
         "cs": "Sladkokyselá dužnina z lusků se používá v kuchyních po celém světě. Mladé listy se jedí v indické a filipínské kuchyni.",
         "en": "The sweet and tangy pulp of its pods is used in cuisines around the world. Its young leaves are used in Indian and Filipino cooking."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tamarind",
       "images": [
         {
           "kind": "tree",
@@ -22448,6 +22635,7 @@
         "cs": "Poupata mají tvar ampulky a jsou plná vody. Když se zmáčknou, voda z nich vystříkne, a tak si s nimi lidé rádi hrají.",
         "en": "Its flower buds are ampule-shaped and contain water. People sometimes play with them because they can squirt water."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Spathodea",
       "images": [
         {
           "kind": "tree",
@@ -22561,6 +22749,7 @@
         "cs": "Pro fialové květy se vysazuje po celém světě, ale v původním areálu v Jižní Americe je podle IUCN zranitelným druhem.",
         "en": "It is planted around the world for its violet flowers, yet in its native range in the wild it is listed as Vulnerable by the IUCN."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Jacaranda_mimosifolia",
       "images": [
         {
           "kind": "tree",
@@ -22672,6 +22861,7 @@
         "cs": "Je národním stromem Argentiny a jeho květ je národní květinou Argentiny i Uruguaye. Jméno crista-galli znamená latinsky „kohoutí hřebínek“.",
         "en": "It is the national tree of Argentina, and its flower is the national flower of Argentina and Uruguay. Crista-galli means “cock’s comb” in Latin."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Erythrina_crista-galli",
       "images": [
         {
           "kind": "tree",
@@ -22785,6 +22975,7 @@
         "cs": "Jeho plod připomíná křídlatou nažku jasanu a padá jako vrtulka. Agresivní kořeny dokážou snadno nadzvednout beton i asfalt.",
         "en": "Its winged pod resembles the samara of an ash and falls like a helicopter. Its aggressive roots can easily lift concrete and asphalt."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tipuana",
       "images": [
         {
           "kind": "tree",
@@ -22898,6 +23089,7 @@
         "cs": "Jeho růžové plody se prodávají jako „růžový pepř“, ačkoli s pravým pepřem nejsou příbuzné. Jméno molle pochází z kečuánského slova mulli.",
         "en": "Its pink fruits are often sold as “pink peppercorns”, although it is unrelated to black pepper. The name molle comes from mulli, the Quechua word for the tree."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Schinus_molle",
       "images": [
         {
           "kind": "tree",
@@ -23009,6 +23201,7 @@
         "cs": "Tvrdou tobolku umí prokousat hlodavec aguti. Část semen sní a část zahrabe do zásoby, z nezapomenutých pak vyrostou nové stromy.",
         "en": "Large rodents such as the agouti gnaw the hard capsule open. They eat some of the seeds and bury others for later, and some of these grow into new trees."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Brazil_nut",
       "images": [
         {
           "kind": "tree",
@@ -23124,6 +23317,7 @@
         "cs": "V mayské mytologii byl posvátným stromem. Dnes je národním symbolem Guatemaly, Portorika a Rovníkové Guineje.",
         "en": "It is a sacred symbol in Maya mythology and the national emblem of Guatemala, Puerto Rico and Equatorial Guinea."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ceiba_pentandra",
       "images": [
         {
           "kind": "tree",
@@ -23235,6 +23429,7 @@
         "cs": "Mladý kmen je zelený od chlorofylu, takže strom může fotosyntetizovat i bez listů. Španělsky se mu říká palo borracho, „opilá hůl“.",
         "en": "Its young trunk is green with chlorophyll, so it can photosynthesise even when leafless. In Spanish it is called palo borracho, “drunken stick”."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ceiba_speciosa",
       "images": [
         {
           "kind": "tree",
@@ -23358,6 +23553,7 @@
         "cs": "V roce 1875 propašoval Henry Wickham z Brazílie do Kew asi 70 000 semen. Vyklíčila jen asi čtyři procenta a sazenice pak putovaly na Cejlon.",
         "en": "In 1875 Henry Wickham smuggled some 70,000 seeds to Kew. About four percent germinated, and in 1876 around 2,000 seedlings were sent on to Ceylon."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Hevea_brasiliensis",
       "images": [
         {
           "kind": "tree",
@@ -23470,6 +23666,7 @@
         "cs": "Rodové jméno Theobroma znamená řecky „pokrm bohů“. Jeho drobné květy neopylují včely, ale malé mušky z rodu Forcipomyia.",
         "en": "The name Theobroma comes from the Greek for “food of the gods”. Its tiny flowers are pollinated not by bees but by tiny Forcipomyia midges."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Theobroma_cacao",
       "images": [
         {
           "kind": "tree",
@@ -23571,6 +23768,7 @@
         "cs": "Největší kešu strom na světě roste v Parnamirimu v Brazílii a jeho koruna pokrývá asi 7500 m².",
         "en": "The largest cashew tree in the world, in Parnamirim, Brazil, covers an area of around 7,500 m²."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cashew",
       "images": [
         {
           "kind": "tree",
@@ -23694,6 +23892,7 @@
         "cs": "Podle tohoto stromu dostala jméno Brazílie: Terra do Brasil znamená „země brazilského dřeva“. Z jeho dřeva se vyrábějí nejlepší smyčce pro housle.",
         "en": "Brazil is named after this tree: Terra do Brasil means “land of brazilwood”. Its wood is the premier choice for bows of stringed instruments."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Paubrasilia",
       "images": [
         {
           "kind": "tree",
@@ -23807,6 +24006,7 @@
         "cs": "Díky výskytu na ostrově Hoste byl dlouho považován za nejjižnější strom na Zemi. V roce 2019 se ale ukázalo, že pabuk N. betuloides roste ještě o kousek jižněji.",
         "en": "Its presence on Hoste Island once made it the southernmost tree on Earth, but in 2019 Nothofagus betuloides was found growing slightly further south."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Nothofagus_antarctica",
       "images": [
         {
           "kind": "tree",
@@ -23930,6 +24130,7 @@
         "cs": "Druhové jméno globulus znamená latinsky „kulička“ a odkazuje na tvar plodů. Od roku 1962 je tento blahovičník květinovým symbolem Tasmánie.",
         "en": "The name globulus is Latin for “little ball”, after the shape of the fruit. The Tasmanian blue gum has been the floral emblem of Tasmania since 1962."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Eucalyptus_globulus",
       "images": [
         {
           "kind": "tree",
@@ -24041,6 +24242,7 @@
         "cs": "Ačkoli roste podél australských řek, jméno camaldulensis má podle zahrady u kláštera Camaldoli v Neapoli, kde rostl exemplář, podle kterého byl druh popsán.",
         "en": "Although it lines Australian rivers, it is named after a garden near the Camaldoli monastery in Naples, where the type specimen was grown."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Eucalyptus_camaldulensis",
       "images": [
         {
           "kind": "tree",
@@ -24152,6 +24354,7 @@
         "cs": "Je nejvyšší kvetoucí rostlinou na světě. Nejvyšší změřený žijící exemplář jménem Centurion na Tasmánii měří 100 m.",
         "en": "It is the tallest of all flowering plants. The tallest measured living specimen, named Centurion, stands 100 m tall in Tasmania."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Eucalyptus_regnans",
       "images": [
         {
           "kind": "tree",
@@ -24254,6 +24457,7 @@
         "cs": "Je jedním z mála blahovičníků, které rostou v deštném pralese, a jeho areál zasahuje až na severní polokouli. Pěstuje se hlavně na papírovinu pro bílý papír.",
         "en": "It is one of very few eucalypts that grow in rainforest, with a range reaching into the Northern Hemisphere. It is grown mainly for pulpwood used to make white paper."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Eucalyptus_deglupta",
       "images": [
         {
           "kind": "tree",
@@ -24367,6 +24571,7 @@
         "cs": "Silice z listů tvoří asi z 80 % citronelal. Rafinovaná se používá v repelentech, hlavně proti komárům.",
         "en": "The essential oil of its leaves is about 80% citronellal. A refined form of the oil is used in insect repellents, especially against mosquitoes."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Corymbia_citriodora",
       "images": [
         {
           "kind": "tree",
@@ -24480,6 +24685,7 @@
         "cs": "Květináři ji prodávají pod jménem „mimóza“. V Itálii, Albánii, Rusku a Gruzii se jeho květy často dávají ženám na Mezinárodní den žen.",
         "en": "Florists sell it as “mimosa”. In Italy, Albania, Russia and Georgia its flowers are often given to women on International Women’s Day."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Acacia_dealbata",
       "images": [
         {
           "kind": "tree",
@@ -24594,6 +24800,7 @@
         "cs": "Na Novém Zélandu se mu říká vánoční strom, protože nejbohatěji kvete karmínově v polovině a koncem prosince. Poprvé tak byl nazván v tisku v roce 1857.",
         "en": "It is called the New Zealand Christmas tree because its crimson flowers peak in mid to late December. It was first referred to as a Christmas tree in print in 1857."
       },
+      "factSource": "https://en.wikipedia.org/wiki/P%C5%8Dhutukawa",
       "images": [
         {
           "kind": "tree",
@@ -24715,6 +24922,7 @@
         "cs": "Snadno roste na lávě a bývá první rostlinou na čerstvých lávových proudech. Havajské tradice ho spojují s bohyní sopek Pele.",
         "en": "It grows easily on lava and is usually the first plant to grow on new lava flows. Hawaiian traditions hold it sacred to Pele, the volcano goddess."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Metrosideros_polymorpha",
       "images": [
         {
           "kind": "tree",
@@ -24839,6 +25047,7 @@
         "cs": "Co vypadá jako jehlice, jsou zelené větévky. Skutečné listy jsou jen drobné šupinky 0,3–0,5 mm v přeslenech kolem větévek.",
         "en": "What look like needles are slender green twigs. The real leaves are reduced to tiny scale-like teeth 0.3–0.5 mm long, in whorls around the twigs."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Casuarina_equisetifolia",
       "images": [
         {
           "kind": "tree",
@@ -24940,6 +25149,7 @@
         "cs": "Než přišly hliníkové rámy, jeho dřevo se hojně používalo na venkovní okna, protože odolává hnilobě. Mladé rostliny se pěstují i jako pokojové rostliny.",
         "en": "Before aluminium, its timber was widely used for external window joinery because it resists rot. Young plants can be grown as houseplants."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Grevillea_robusta",
       "images": [
         {
           "kind": "tree",
@@ -25051,6 +25261,7 @@
         "cs": "Často kvete na holých větvích a celý strom se pokryje jasně červenými zvonky. Chloupky kolem semen při dotyku silně dráždí kůži.",
         "en": "It often flowers while leafless, when bright red bells cover the whole tree. The stiff hairs around its seeds are very irritating if touched."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Brachychiton_acerifolius",
       "images": [
         {
           "kind": "tree",
@@ -25172,6 +25383,7 @@
         "cs": "Jméno dostal podle baňatého kmene, který může mít v průměru až 3,5 m. Farmáři ho nechávají růst na vykácených pozemcích kvůli stínu a krmivu.",
         "en": "It is named for its bulbous trunk, up to 3.5 m across. Farmers often leave it standing on cleared land for shade, fodder and as a home for birds and animals."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Brachychiton_rupestris",
       "images": [
         {
           "kind": "tree",
@@ -25283,6 +25495,7 @@
         "cs": "Je to škrtič: semeno obvykle vyklíčí v koruně jiného stromu, kořeny sestoupí k zemi, hostitele obrostou a zadusí, a fíkovník pak stojí sám.",
         "en": "It is a strangler fig: the seed usually germinates in the canopy of a host tree, its roots grow down to the ground, and it eventually strangles the host and stands alone."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Ficus_macrophylla",
       "images": [
         {
           "kind": "tree",
@@ -25396,6 +25609,7 @@
         "cs": "Některé nejstarší a největší stromy dokážou v kmeni uchovat přes 100 000 litrů vody.",
         "en": "Some of the oldest and largest boabs can hold more than 100,000 litres of water in their trunks."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Adansonia_gregorii",
       "images": [
         {
           "kind": "tree",
@@ -25497,6 +25711,7 @@
         "cs": "Největší známý exemplář v Pākawau na Novém Zélandu byl starý odhadem 400 až 500 let, měřil 17 m a u země měl obvod 9 m.",
         "en": "The largest known tree, at Pākawau in New Zealand, was estimated to be 400 or 500 years old, 17 m tall and 9 m round at the base."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cordyline_australis",
       "images": [
         {
           "kind": "tree",
@@ -25612,6 +25827,7 @@
         "cs": "Nejstarší známá borovice černá roste v okrese Banaz v turecké provincii Uşak. Je stará odhadem 1000 let a obvod jejího kmene měří 9,6 m.",
         "en": "The world’s oldest black pine, in the Banaz district of Uşak, Turkey, is estimated to be 1,000 years old, with a trunk 9.6 m round."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_nigra",
       "images": [
         {
           "kind": "tree",
@@ -25737,6 +25953,7 @@
         "cs": "Roste hlavně nad horní hranicí lesa. U nás se přirozeně vyskytuje na Šumavě, v Jizerských horách a v Krkonoších.",
         "en": "It grows mainly above the tree line. In Czechia it is native to the Šumava, Jizera and Krkonoše mountains."
       },
+      "factSource": "https://cs.wikipedia.org/wiki/Borovice_kle%C4%8D",
       "images": [
         {
           "kind": "tree",
@@ -25861,6 +26078,7 @@
         "cs": "Roste velmi pomalu: dosáhnout výšky 1,3 m mu může trvat 30 let. Jeho semena téměř bez křídel roznášejí ořešníci kropenatí.",
         "en": "It grows very slowly and may take 30 years to reach 1.3 m. Its seeds have only a vestigial wing and are dispersed by spotted nutcrackers."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_cembra",
       "images": [
         {
           "kind": "tree",
@@ -25986,6 +26204,7 @@
         "cs": "Šišky pinie dozrávají 36 měsíců, déle než u kterékoli jiné borovice. Její semena, piniové oříšky, lidé sbírají už od pravěku.",
         "en": "Its cones take 36 months to mature, longer than any other pine. People have gathered its seeds, pine nuts, since prehistoric times."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_pinea",
       "images": [
         {
           "kind": "tree",
@@ -26109,6 +26328,7 @@
         "cs": "Pryskyřicí borovice halepské se ochucuje řecké víno retsina. Jméno nese po syrském Aleppu, kde botanik Philip Miller, který ji pojmenoval, nejspíš nikdy nebyl.",
         "en": "Its resin is used to flavour the Greek wine retsina. It is named after Aleppo, though the botanist who named it, Philip Miller, probably never went there."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_halepensis",
       "images": [
         {
           "kind": "tree",
@@ -26211,6 +26431,7 @@
         "cs": "Les Landes na jihozápadě Francie je největší uměle vysázený les borovice přímořské v Evropě.",
         "en": "The Landes forest in south-west France is the largest man-made maritime pine forest in Europe."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_pinaster",
       "images": [
         {
           "kind": "tree",
@@ -26322,6 +26543,7 @@
         "cs": "Snese mrazy nejméně do −45 °C a odolává rzi vejmutovkové, proto ji vědci využívají při šlechtění odolných amerických borovic.",
         "en": "It survives frosts down to at least −45 °C and resists white pine blister rust, so it is used in research to breed rust resistance into American pines."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_peuce",
       "images": [
         {
           "kind": "tree",
@@ -26445,6 +26667,7 @@
         "cs": "Ve volné přírodě roste jen na zhruba 60 hektarech v údolí Driny. Objevil ho roku 1875 srbský botanik Josif Pančić na hoře Tara.",
         "en": "In the wild it grows on only about 60 hectares in the Drina valley. Serbian botanist Josif Pančić discovered it on Mount Tara in 1875."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Picea_omorika",
       "images": [
         {
           "kind": "tree",
@@ -26568,6 +26791,7 @@
         "cs": "Druhové jméno odkazuje na Kefalonii, největší z Jónských ostrovů, kde tato jedle roste.",
         "en": "Its species name refers to Kefalonia, the largest of the Ionian Islands, which lies within its native range."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Abies_cephalonica",
       "images": [
         {
           "kind": "tree",
@@ -26692,6 +26916,7 @@
         "cs": "Divoce roste jen v několika pohořích jižního Španělska a v marockém Rífu. Jméno pinsapo pochází ze španělského lidového názvu.",
         "en": "It grows wild only in a few mountain ranges of southern Spain and in Morocco's Rif. The name pinsapo comes from its Spanish common name."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Abies_pinsapo",
       "images": [
         {
           "kind": "tree",
@@ -26817,6 +27042,7 @@
         "cs": "Má největší areál ze všech dřevin na světě. Jeho šištice dávají chuť ginu, jehož jméno pochází ze starofrancouzského slova pro jalovec.",
         "en": "It has the largest geographical range of any woody plant. Its berries flavour gin, a word derived from an Old French word for juniper."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Juniperus_communis",
       "images": [
         {
           "kind": "tree",
@@ -26930,6 +27156,7 @@
         "cs": "Druhové jméno thurifera pochází z latinského slova turifer, které znamená „nesoucí kadidlo“.",
         "en": "The name thurifera comes from the Latin turifer, meaning \"bearer of incense\"."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Juniperus_thurifera",
       "images": [
         {
           "kind": "tree",
@@ -27046,6 +27273,7 @@
         "cs": "Nejstarším žijícím cypřišem je možná Sarv-e-Abarkuh v Íránu. Jeho stáří se odhaduje zhruba na 4 000 let, přesně ale určeno není.",
         "en": "The oldest living cypress may be the Sarv-e-Abarkuh in Iran, estimated at about 4,000 years old, though its exact age has not been determined."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cupressus_sempervirens",
       "images": [
         {
           "kind": "tree",
@@ -27161,6 +27389,7 @@
         "cs": "Je národním stromem Malty. Jeho pryskyřice, sandarak, se používá na laky a fermeže, zvlášť ceněné při ochraně obrazů.",
         "en": "It is the national tree of Malta. Its resin, sandarac, is used to make varnish and lacquer and is especially valued for preserving paintings."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tetraclinis",
       "images": [
         {
           "kind": "tree",
@@ -27282,6 +27511,7 @@
         "cs": "Je národním symbolem Libanonu a najdeme ho na jeho vlajce i státním znaku. Už staří Féničané z jeho dřeva stavěli lodě.",
         "en": "It is the national emblem of Lebanon and appears on its flag and coat of arms. The ancient Phoenicians built ships from its wood."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cedrus_libani",
       "images": [
         {
           "kind": "tree",
@@ -27383,6 +27613,7 @@
         "cs": "Jméno deodar pochází ze sanskrtského devadáru, „dřevo bohů“, a hinduisté ho uctívají jako božský strom. Je národním stromem Pákistánu.",
         "en": "The name deodar comes from the Sanskrit devadāru, \"wood of the gods\", and Hindus worship it as a divine tree. It is the national tree of Pakistan."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cedrus_deodara",
       "images": [
         {
           "kind": "tree",
@@ -27506,6 +27737,7 @@
         "cs": "Obvykle dorůstá 30–40 m, výjimečné stromy však dosahují až 57 metrů. Divoce roste na Kavkaze a v přilehlém severovýchodním Turecku.",
         "en": "It usually grows 30–40 m tall, but exceptional trees reach 57 metres. It grows wild in the Caucasus and neighbouring north-eastern Turkey."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Picea_orientalis",
       "images": [
         {
           "kind": "tree",
@@ -27618,6 +27850,7 @@
         "cs": "Patří k nejoblíbenějším vánočním stromkům, protože její jehlice nepíchají a ani při vysychání snadno neopadávají.",
         "en": "It is one of the most important Christmas trees, because its needles are not sharp and do not drop readily when the tree dries out."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Abies_nordmanniana",
       "images": [
         {
           "kind": "tree",
@@ -27729,6 +27962,7 @@
         "cs": "Divoce roste jen ve vyšších horách Jižní Koreje včetně ostrova Čedžu, v nadmořské výšce 1 000–1 900 m.",
         "en": "In the wild it grows only in the higher mountains of South Korea, including Jeju Island, at 1,000–1,900 m."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Abies_koreana",
       "images": [
         {
           "kind": "tree",
@@ -27840,6 +28074,7 @@
         "cs": "Japonsky se mu říká karamatsu. Je oblíbeným materiálem pro bonsaje a vědecké jméno nese na počest Engelberta Kaempfera.",
         "en": "In Japanese it is called karamatsu. It is widely used for bonsai, and its scientific name honours Engelbert Kaempfer."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Larix_kaempferi",
       "images": [
         {
           "kind": "tree",
@@ -27964,6 +28199,7 @@
         "cs": "Roste v horských údolích Himálaje ve výškách 1 800–4 300 m, často na sutích a předpolích ledovců, a místy vystupuje až k horní hranici lesa.",
         "en": "It grows in Himalayan valleys at 1,800–4,300 m, often on screes and glacier forelands, and in places reaches the tree line."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_wallichiana",
       "images": [
         {
           "kind": "tree",
@@ -28086,6 +28322,7 @@
         "cs": "Japonsky se jmenuje kuromatsu. Je oblíbeným stromem japonských zahrad, kde se často tvaruje řezem jako niwaki.",
         "en": "In Japanese it is called kuromatsu. It is widely used as a garden tree in Japan, often trained by pruning as niwaki."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_thunbergii",
       "images": [
         {
           "kind": "tree",
@@ -28198,6 +28435,7 @@
         "cs": "Japonsky se jmenuje akamatsu, tedy „červená borovice“. V severovýchodní Číně na ní závisí houba matsutake.",
         "en": "Its Japanese name, akamatsu, means \"red pine\". In north-east China the matsutake mushroom relies on it."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_densiflora",
       "images": [
         {
           "kind": "tree",
@@ -28322,6 +28560,7 @@
         "cs": "Strom Džómon sugi na ostrově Jakušima je nejstarší a největší z tamních starých kryptomerií. Jeho stáří se odhaduje na 2 170 až 7 200 let.",
         "en": "Jōmon Sugi on the island of Yakushima is the oldest and largest of its old-growth cryptomerias, estimated to be 2,170 to 7,200 years old."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cryptomeria",
       "images": [
         {
           "kind": "tree",
@@ -28433,6 +28672,7 @@
         "cs": "Rod byl roku 1941 popsán podle zkamenělin jako vyhynulý. O pár let později se ve střední Číně našly živé stromy, proto je metasekvoje známou živoucí fosilií.",
         "en": "The genus was described from fossils in 1941 as extinct. A few years later living trees were found in central China, making it a famous living fossil."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Metasequoia_glyptostroboides",
       "images": [
         {
           "kind": "tree",
@@ -28556,6 +28796,7 @@
         "cs": "Z jeho dřeva se v Japonsku stavějí paláce, chrámy, svatyně i divadla nó. Stromy z oblasti Kiso pro svatyni Ise se nazývají „božské stromy“.",
         "en": "In Japan its wood is used to build palaces, temples, shrines and noh theatres. The Kiso trees used for Ise Shrine are called \"divine trees\"."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Chamaecyparis_obtusa",
       "images": [
         {
           "kind": "tree",
@@ -28659,6 +28900,7 @@
         "cs": "Ve své domovině je symbolem dlouhého života a vitality. Jeho dřevo se v buddhistických chrámech používá na stavby i jako kadidlo.",
         "en": "In its homeland it is associated with long life and vitality. Buddhist temples use its wood both for building and, chipped, as incense."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Platycladus",
       "images": [
         {
           "kind": "tree",
@@ -28769,6 +29011,7 @@
         "cs": "Je jediným žijícím zástupcem své čeledi. Podle některých studií mohl být hlavním zdrojem baltského jantaru jeho evropský příbuzný.",
         "en": "It is the only living member of its family. Some studies suggest a European relative may have been the main source of Baltic amber."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Sciadopitys_verticillata",
       "images": [
         {
           "kind": "tree",
@@ -28880,6 +29123,7 @@
         "cs": "Tvoří zhruba 30 % všech dřevařských plantáží v Číně. Jeho dřevo patří k hlavním materiálům pro výrobu tradiční citery guqin.",
         "en": "It makes up roughly 30 percent of all timber plantations in China, and its wood is one of the main woods used to make the guqin zither."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cunninghamia_lanceolata",
       "images": [
         {
           "kind": "tree",
@@ -29001,6 +29245,7 @@
         "cs": "Navzdory jménu není pravým modřínem, je bližším příbuzným jedlí a cedrů. Anglicky se mu podle zlatého podzimního zbarvení říká golden larch.",
         "en": "Despite its name it is not a true larch but a closer relative of firs and cedars. Its brilliant golden autumn colour gives it the name golden larch."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pseudolarix_amabilis",
       "images": [
         {
           "kind": "tree",
@@ -29123,6 +29368,7 @@
         "cs": "Některé zdroje ho považují jen za poddruh cedru libanonského, od něhož se těžko rozlišuje. Nejvíce ho dnes roste v Maroku.",
         "en": "Some sources treat it as a subspecies of the cedar of Lebanon, from which it is hard to tell apart. Morocco has the largest area of Atlas cedar today."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Cedrus_atlantica",
       "images": [
         {
           "kind": "tree",
@@ -29234,6 +29480,7 @@
         "cs": "Patří k jehličnanům nejodolnějším vůči požárům. Nejvyšší strom Kanárských ostrovů, Pino de las Dos Pernadas na Tenerife, měří 56,7 m.",
         "en": "It is one of the most fire-resistant conifers in the world. The tallest tree in the Canary Islands, Pino de las Dos Pernadas on Tenerife, is 56.7 m tall."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_canariensis",
       "images": [
         {
           "kind": "tree",
@@ -29346,6 +29593,7 @@
         "cs": "Patří k nejmohutnějším stromům na světě. Nejstarší známý exemplář je podle letokruhů starý 3 200–3 266 let.",
         "en": "Giant sequoias are the most massive individual trees in the world. The oldest known one is 3,200–3,266 years old, based on its tree rings."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Sequoiadendron_giganteum",
       "images": [
         {
           "kind": "tree",
@@ -29467,6 +29715,7 @@
         "cs": "Patří k ní nejvyšší žijící stromy na Zemi, vysoké až 116,22 m. Dožívá se až zhruba 2 000 let.",
         "en": "It includes the tallest living trees on Earth, up to 116.22 m high, and has reached ages of about 2,000 years."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Sequoia_sempervirens",
       "images": [
         {
           "kind": "tree",
@@ -29578,6 +29827,7 @@
         "cs": "Nejstarší známý žijící exemplář roste u řeky Black River v Severní Karolíně. Je starý nejméně 2 624 let, což z něj dělá nejstarší strom východu Severní Ameriky.",
         "en": "The oldest known living specimen, on the Black River in North Carolina, is at least 2,624 years old, the oldest living tree in eastern North America."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Taxodium_distichum",
       "images": [
         {
           "kind": "tree",
@@ -29703,6 +29953,7 @@
         "cs": "Strom Árbol del Tule v mexické Oaxace je s průměrem 11,42 m nejtlustším stromem světa. Od roku 1910 je tento druh národním stromem Mexika.",
         "en": "The Árbol del Tule in Oaxaca, Mexico, is the stoutest tree in the world, 11.42 m across. The species became Mexico's national tree in 1910."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Taxodium_mucronatum",
       "images": [
         {
           "kind": "tree",
@@ -29817,6 +30068,7 @@
         "cs": "Zeravy rostoucí na útesech jižního Ontaria jsou nejstarší stromy východní Severní Ameriky i celé Kanady, staré přes 1 653 let.",
         "en": "Trees growing on cliff faces in southern Ontario are the oldest in eastern North America and all of Canada, with ages over 1,653 years."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Thuja_occidentalis",
       "images": [
         {
           "kind": "tree",
@@ -29928,6 +30180,7 @@
         "cs": "Mnoho původních národů severozápadu Ameriky ho považuje za strom života. Z jeho dřeva stavěly kánoe, domy i totemy.",
         "en": "Many First Nations of the Pacific Northwest consider it the Tree of Life. Its wood has been used for canoes, houses and totem poles."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Thuja_plicata",
       "images": [
         {
           "kind": "tree",
@@ -30039,6 +30292,7 @@
         "cs": "Do pěstování se dostal roku 1854 díky sběračům edinburské školky Charlese Lawsona, po kterém nese jméno. Dnes má několik set kultivarů.",
         "en": "It was introduced into cultivation in 1854 by collectors for Charles Lawson's Edinburgh nursery, after whom it is named. Several hundred cultivars now exist."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Chamaecyparis_lawsoniana",
       "images": [
         {
           "kind": "tree",
@@ -30151,6 +30405,7 @@
         "cs": "Jeho měkké dřevo se snadno ořezává a netřepí se, proto bylo kdysi hlavním materiálem na dřevěné tužky.",
         "en": "Its soft wood sharpens easily without splintering, so it was once the main material for wooden pencils."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Calocedrus_decurrens",
       "images": [
         {
           "kind": "tree",
@@ -30262,6 +30517,7 @@
         "cs": "Divoce roste jen ve dvou malých reliktních porostech u Carmelu v Kalifornii. Stromy prý bývají až 2 000 let staré, doložený věk je však jen 284 let.",
         "en": "In the wild it survives only in two small relict groves near Carmel, California. Trees are said to be up to 2,000 years old, but the oldest proven is 284."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Hesperocyparis_macrocarpa",
       "images": [
         {
           "kind": "tree",
@@ -30373,6 +30629,7 @@
         "cs": "Podle načervenalých kůlů z jeho dřeva pojmenovali francouzští obchodníci město Baton Rouge, tedy „červená hůl“.",
         "en": "French traders named Baton Rouge, Louisiana, meaning \"red stick\", after the reddish colour of poles made from its wood."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Juniperus_virginiana",
       "images": [
         {
           "kind": "tree",
@@ -30497,6 +30754,7 @@
         "cs": "V Británii se jí říká Weymouth pine podle kapitána George Weymoutha, který roku 1605 přivezl její semena z Maine do Anglie.",
         "en": "In Britain it is called Weymouth pine, after Captain George Weymouth, who brought its seeds from Maine to England in 1605."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_strobus",
       "images": [
         {
           "kind": "tree",
@@ -30620,6 +30878,7 @@
         "cs": "Jméno ponderosa jí dal botanik David Douglas podle jejího těžkého dřeva. Je nejrozšířenější borovicí Severní Ameriky.",
         "en": "Botanist David Douglas coined the name ponderosa for its heavy wood. It is the most widely distributed pine in North America."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_ponderosa",
       "images": [
         {
           "kind": "tree",
@@ -30742,6 +31001,7 @@
         "cs": "Anglické jméno lodgepole pine vzniklo podle toho, že původní obyvatelé Skalistých hor stavěli z jejích rovných kmenů týpí.",
         "en": "The name lodgepole pine comes from Native Americans in the Rocky Mountains using its tall, straight trunks to build lodges (tepees)."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_contorta",
       "images": [
         {
           "kind": "tree",
@@ -30865,6 +31125,7 @@
         "cs": "Borovice Metuzalém v kalifornských White Mountains je stará 4 858 let a platí za nejstarší známý žijící neklonální organismus na Zemi.",
         "en": "Methuselah, a bristlecone pine in California's White Mountains, is 4,858 years old and is credited as the oldest known living non-clonal organism on Earth."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_longaeva",
       "images": [
         {
           "kind": "tree",
@@ -30986,6 +31247,7 @@
         "cs": "Šišky mnoha stromů zůstávají zavřené řadu let, dokud je neotevře lesní požár. Ten pak spálenou půdu znovu oseje.",
         "en": "Many trees keep their cones closed for years until a forest fire kills the old trees and opens the cones, reseeding the burnt ground."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Jack_pine",
       "images": [
         {
           "kind": "tree",
@@ -31098,6 +31360,7 @@
         "cs": "Mladé stromky stráví 5–12 let v takzvaném travním stadiu: rostou jako hustý trs jehlic, do výšky téměř nepřibývají a snesou slabé požáry.",
         "en": "Young trees spend 5–12 years in a \"grass stage\", a dense tuft of needles that barely grows upwards but resists low-intensity fires."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Longleaf_pine",
       "images": [
         {
           "kind": "tree",
@@ -31209,6 +31472,7 @@
         "cs": "Za rok vyroste až o 2 metry, proto se hojně pěstuje na plantážích. V Chile jí v roce 2021 patřilo 1,3 milionu z 2,3 milionu hektarů lesních plantáží.",
         "en": "It can grow up to 2 m in a year and is widely planted for timber. In 2021 it covered 1.3 million of Chile's 2.3 million hectares of forest plantations."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_radiata",
       "images": [
         {
           "kind": "tree",
@@ -31330,6 +31594,7 @@
         "cs": "Je nejvyšší borovicí světa, rekordní strom v Yosemitském národním parku měří 83,45 m. Anglické jméno sugar pine má podle sladké pryskyřice.",
         "en": "It is the tallest pine in the world; the record tree in Yosemite National Park is 83.45 m. It is named sugar pine for its sweet resin."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Pinus_lambertiana",
       "images": [
         {
           "kind": "tree",
@@ -31443,6 +31708,7 @@
         "cs": "Modré zbarvení způsobuje voskový povlak na jehlicích, který k létu bledne. Ve volné přírodě ho přitom má jen část stromů.",
         "en": "Its blue colour comes from a waxy coating on the needles that fades towards summer. In the wild, only part of the population has it."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Blue_spruce",
       "images": [
         {
           "kind": "tree",
@@ -31566,6 +31832,7 @@
         "cs": "Z jeho dřeva byl postaven letoun bratří Wrightů. Za druhé světové války nahrazovalo strategicky důležitý hliník třeba u britského letadla Mosquito.",
         "en": "The Wright brothers' Flyer was built from its wood, and in the Second World War aircraft such as the British Mosquito used it in place of aluminium."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Picea_sitchensis",
       "images": [
         {
           "kind": "tree",
@@ -31677,6 +31944,7 @@
         "cs": "V Japonsku se z jeho dřeva pod názvem šin-kaja vyrábějí desky na hru go jako náhrada vzácného dřeva kaja.",
         "en": "In Japan its wood, sold as \"shin-kaya\", is used to make go boards as a substitute for rare kaya wood."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Picea_glauca",
       "images": [
         {
           "kind": "tree",
@@ -31799,6 +32067,7 @@
         "cs": "Je oficiálním stromem kanadské provincie Newfoundland a Labrador, kde je také nejhojnějším stromem. Jméno mariana znamená „Panny Marie“.",
         "en": "It is the official tree of Newfoundland and Labrador and that province's most abundant tree. The name mariana means \"of the Virgin Mary\"."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Picea_mariana",
       "images": [
         {
           "kind": "tree",
@@ -31910,6 +32179,7 @@
         "cs": "Možná je nejvyšší jedlí na světě. V roce 2022 se ukázalo, že exemplář nedaleko Bergenu je s výškou 53,7 m nejvyšším stromem Norska.",
         "en": "It may be the tallest fir in the world. In 2022 a tree near Bergen, 53.7 m tall, was found to be Norway's tallest tree."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Abies_grandis",
       "images": [
         {
           "kind": "tree",
@@ -32011,6 +32281,7 @@
         "cs": "Druhové jméno concolor znamená „stejnobarevná“, protože jehlice jsou sivé z horní i ze spodní strany.",
         "en": "The name concolor means \"all one colour\" and refers to the needles being blue-grey on both sides."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Abies_concolor",
       "images": [
         {
           "kind": "tree",
@@ -32123,6 +32394,7 @@
         "cs": "Z její pryskyřice se vyrábí kanadský balzám, kterým se tradičně lepily části optických přístrojů a zalévaly mikroskopické preparáty.",
         "en": "Its resin is made into Canada balsam, traditionally used to glue optical instrument parts and to make permanent microscope slides."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Abies_balsamea",
       "images": [
         {
           "kind": "tree",
@@ -32245,6 +32517,7 @@
         "cs": "Objevil ji na počátku 19. století David Douglas a nazval ji noble fir, tedy vznešená jedle. Dnes je oblíbeným vánočním stromkem.",
         "en": "David Douglas discovered it in the early 19th century and called it the noble fir. Today it is a popular Christmas tree."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Abies_procera",
       "images": [
         {
           "kind": "tree",
@@ -32356,6 +32629,7 @@
         "cs": "Je státním stromem Pensylvánie. Nejstarší známý exemplář, nalezený v pensylvánské Tionestě, byl starý nejméně 554 let.",
         "en": "It is the state tree of Pennsylvania. The oldest recorded specimen, found in Tionesta, Pennsylvania, was at least 554 years old."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tsuga_canadensis",
       "images": [
         {
           "kind": "tree",
@@ -32478,6 +32752,7 @@
         "cs": "Je státním stromem Washingtonu. Nejvyšší známý exemplář v kalifornském parku Prairie Creek Redwoods měří 82,83 m.",
         "en": "It is the state tree of Washington. The tallest known specimen, in California's Prairie Creek Redwoods State Park, is 82.83 m tall."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Tsuga_heterophylla",
       "images": [
         {
           "kind": "tree",
@@ -32591,6 +32866,7 @@
         "cs": "Jeho dřevo dobře odolává hnilobě, proto se z kmínků stavěly povalové cesty a vyrábělo se z nich potrubí prvních vodovodů.",
         "en": "Its wood resists rot, so tamarack poles were used for corduroy roads and in early water distribution systems."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Larix_laricina",
       "images": [
         {
           "kind": "tree",
@@ -32716,6 +32992,7 @@
         "cs": "Je národním stromem Chile. Anglické jméno monkey puzzle vzniklo z poznámky, že vylézt na něj by byl hlavolam i pro opici.",
         "en": "It is the national tree of Chile. Its English name comes from a remark in Cornwall that \"it would puzzle a monkey to climb that\"."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Araucaria_araucana",
       "images": [
         {
           "kind": "tree",
@@ -32840,6 +33117,7 @@
         "cs": "Patří mezi kriticky ohrožené druhy. Jeho semena, zvaná pinhão, jsou důležitou potravou zvířat a roznáší je hlavně sojka azurová.",
         "en": "It is critically endangered. Its seeds, called pinhão, are an important food for wildlife and are dispersed mainly by the azure jay."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Araucaria_angustifolia",
       "images": [
         {
           "kind": "tree",
@@ -32963,6 +33241,7 @@
         "cs": "Exemplář Gran Abuelo v Chile je podle letokruhů starý 3 622 let. Jeho dřevo kdysi na souostroví Chiloé sloužilo dokonce jako platidlo.",
         "en": "A Chilean tree called Gran Abuelo was found to be 3,622 years old by ring count. Its wood was once even used as currency in the Chiloé Archipelago."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Fitzroya",
       "images": [
         {
           "kind": "tree",
@@ -33074,6 +33353,7 @@
         "cs": "V každém patře z kmene vyrůstá pět téměř vodorovných větví, které tvoří pravidelný pětiúhelník. Mladé stromky se pěstují jako pokojové rostliny.",
         "en": "Each tier of branches has five almost horizontal limbs forming a perfect pentagon. Young trees are often grown as houseplants."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Araucaria_heterophylla",
       "images": [
         {
           "kind": "tree",
@@ -33185,6 +33465,7 @@
         "cs": "Na sklizeň jeho semen se kdysi scházely tisíce domorodých Australanů ze vzdálených krajů. Šlo nejspíš o největší domorodou událost v Austrálii.",
         "en": "Thousands of Aboriginal people once travelled great distances to bunya nut harvest gatherings, probably Australia's largest Indigenous event."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Araucaria_bidwillii",
       "images": [
         {
           "kind": "tree",
@@ -33296,6 +33577,7 @@
         "cs": "Dožívá se až 450 let a dorůstá výšky 60 m. Jeho kvalitní dřevo je zvlášť důležité pro výrobu překližky.",
         "en": "It can live up to 450 years and grow 60 metres tall. Its high-quality timber is particularly important to the plywood industry."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Araucaria_cunninghamii",
       "images": [
         {
           "kind": "tree",
@@ -33409,6 +33691,7 @@
         "cs": "Objevili ji až roku 1994 v soutěskách národního parku Wollemi, 150 km od Sydney. Ve volné přírodě roste méně než 60 dospělých stromů.",
         "en": "It was discovered only in 1994, in gorges of Wollemi National Park 150 km from Sydney. Fewer than 60 adult trees grow in the wild."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Wollemia",
       "images": [
         {
           "kind": "tree",
@@ -33520,6 +33803,7 @@
         "cs": "Je objemem největším stromem Nového Zélandu, nejslavnější exemplář se jmenuje Tāne Mahuta. Jeho polozkamenělá pryskyřice se kdysi těžila na laky.",
         "en": "It is New Zealand's largest tree by volume; the most famous one is Tāne Mahuta. Its semi-fossilised resin, kauri gum, was once dug up for varnish."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Agathis_australis",
       "images": [
         {
           "kind": "tree",
@@ -33631,6 +33915,7 @@
         "cs": "Jeho dřevo bylo hlavním materiálem maorských řezbářů a stavitelů kánoí waka. Po smrti významné osobnosti Maorové říkají: „Padla mohutná totara v lese boha Tāneho.“",
         "en": "It was the main wood for Māori carving and waka canoes. When a prominent person dies, Māori often say \"A mighty tōtara has fallen in the forest of Tāne\"."
       },
+      "factSource": "https://en.wikipedia.org/wiki/Podocarpus_totara",
       "images": [
         {
           "kind": "tree",

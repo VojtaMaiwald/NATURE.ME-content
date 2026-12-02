@@ -39,6 +39,7 @@
     "cs": "Je jedním ze tří druhů, které dávají pravé mahagonové dřevo. To je pevné a vyrábí se z něj nábytek, hudební nástroje i lodě.",
     "en": "It is one of three species that yield genuine mahogany, a strong wood used for furniture, musical instruments and ships."
   },
+  "factSource": "https://en.wikipedia.org/wiki/Swietenia_macrophylla",
   "images": [
     {
       "kind": "tree",

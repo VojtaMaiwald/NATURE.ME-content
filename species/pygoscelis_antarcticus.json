@@ -37,6 +37,7 @@
     "cs": "Spí po kouskách: denně si zdřímne přes 10 000krát, pokaždé jen na 4 sekundy",
     "en": "It sleeps in tiny pieces, taking over 10,000 microsleeps a day, each lasting about 4 seconds"
   },
+  "factSource": "https://en.wikipedia.org/wiki/Chinstrap_penguin",
   "images": [
     {
       "kind": "bird",

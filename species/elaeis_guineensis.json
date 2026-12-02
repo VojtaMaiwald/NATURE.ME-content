@@ -36,6 +36,7 @@
     "cs": "Je hlavním zdrojem palmového oleje. Z jednoho hektaru dá asi devětkrát víc oleje než sója a 4,5krát víc než řepka.",
     "en": "It is the main source of palm oil, yielding about nine times more oil per hectare than soy and 4.5 times more than rapeseed."
   },
+  "factSource": "https://en.wikipedia.org/wiki/Elaeis_guineensis",
   "images": [
     {
       "kind": "tree",

@@ -37,6 +37,7 @@
     "cs": "Přestože nelétá, dokáže běžet rychlostí až 50 km/h a vyskočit téměř 2 m vysoko",
     "en": "Though flightless, it can run at up to 50 km/h and jump nearly 2 m straight up"
   },
+  "factSource": "https://en.wikipedia.org/wiki/Southern_cassowary",
   "images": [
     {
       "kind": "bird",

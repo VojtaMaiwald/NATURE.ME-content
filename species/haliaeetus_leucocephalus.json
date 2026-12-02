@@ -37,6 +37,7 @@
     "cs": "Staví největší hnízda ze všech ptáků Severní Ameriky. Jedno hnízdo používá léta a stále ho přistavuje, až může mít 4 m na hloubku, 2,5 m na šířku a vážit tunu.",
     "en": "It builds the largest nest of any North American bird. Reused and added to for years, a nest can reach 4 m deep, 2.5 m across and weigh a tonne."
   },
+  "factSource": "https://en.wikipedia.org/wiki/Bald_eagle",
   "images": [
     {
       "kind": "bird",

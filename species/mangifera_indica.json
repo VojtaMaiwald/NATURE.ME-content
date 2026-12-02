@@ -36,6 +36,7 @@
     "cs": "Mango je národním ovocem Indie, Pákistánu a Filipín a mangovník je národním stromem Bangladéše.",
     "en": "The mango is the national fruit of India, Pakistan and the Philippines, and the national tree of Bangladesh."
   },
+  "factSource": "https://en.wikipedia.org/wiki/Mangifera_indica",
   "images": [
     {
       "kind": "tree",
