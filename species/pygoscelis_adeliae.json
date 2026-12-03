@@ -70,6 +70,96 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/pygoscelis_adeliae/bird_4.webp",
+      "author": "Hannes Grobe 18:46, 29 September 2006 (UTC), Alfred Wegener Institute for Polar and Marine Research, Bremerhaven, Ger...",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pygoscelis_adeliae_hg.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_adeliae/bird_5.webp",
+      "author": "Kimberley Collins",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ad%C3%A9lie_Penguin_in_East_Antarctica.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_adeliae/bird_6.webp",
+      "author": "Grant.C",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adelie_on_an_iceberg_(24259795169).jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_adeliae/bird_7.webp",
+      "author": "Gregory \"Slobirdr\" Smith",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adelie_Penguin_(Pygoscelis_adeliae)_-_Flickr_-_Gregory_%22Slobirdr%22_Smith.jpg",
+      "width": 900,
+      "height": 671
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_adeliae/bird_8.webp",
+      "author": "Marinha do Brasil",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:092-antartica_4O7A9869_(32707031934).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_adeliae/bird_9.webp",
+      "author": "Christine2212",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adeliepinguin_in_der_Mauser_auf_Franklin_Island.jpg",
+      "width": 873,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_adeliae/bird_10.webp",
+      "author": "Stefan Brending ( 2eight )",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Pygoscelis_adeliae_-_Adeliepinguin_by_2eight_-_9SC4565.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_adeliae/bird_11.webp",
+      "author": "Jason Auch",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adelie_Penguins_on_iceberg.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_adeliae/bird_12.webp",
+      "author": "Gregory \"Slobirdr\" Smith",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adelie_Penguin_(Pygoscelis_adeliae)_Incubating_(31932853291).jpg",
+      "width": 900,
+      "height": 639
+    },
+    {
       "kind": "juvenile",
       "asset": "images/pygoscelis_adeliae/juvenile_1.webp",
       "author": "Murray Foubister",
@@ -78,6 +168,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afternoon_landing_(-5)_on_Gourdin_Island_just_of_the_N_tip_of_the_Antarctic_Peninsula_-_more_Aselie_Penguins_(Pygoscelis_adeliae)_nesting_with_young_-_(25906042651).jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/pygoscelis_adeliae/juvenile_2.webp",
+      "author": "TESSIER Ewan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adlie_et_son_poussin_2.jpg",
+      "width": 900,
+      "height": 505
     }
   ]
 }

@@ -70,12 +70,132 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_4.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_-_Maroparque_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_5.webp",
+      "author": "Clément Bardot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emeu,_Saint_Martin_la_Plaine.jpg",
+      "width": 900,
+      "height": 622
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_6.webp",
+      "author": "Trougnouf (Benoit Brummer)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emu_in_Li%C3%A8ge_(DSCF3616).jpg",
+      "width": 900,
+      "height": 811
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_7.webp",
+      "author": "Carlos Delgado",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_-_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_8.webp",
+      "author": "fry_theonly",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae,_Port_Campbell_National_Park_1.jpg",
+      "width": 900,
+      "height": 648
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_9.webp",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_(29619237017).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_10.webp",
+      "author": "JJ Harrison",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_1668.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_11.webp",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_(44557439651).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_12.webp",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_(43839081774).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_13.webp",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_(39990409301).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dromaius_novaehollandiae/bird_14.webp",
+      "author": "Garst, Warren, 1922-2016, photographer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emu_lying_in_grass_-_DPLA_-_9b1161d318d8a70384cf52e0c706ab8f.jpg",
+      "width": 900,
+      "height": 608
+    },
+    {
       "kind": "juvenile",
       "asset": "images/dromaius_novaehollandiae/juvenile_1.webp",
       "author": "Roger K Jolley",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunyeroo_Gorge_Emu_and_Chicks.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/dromaius_novaehollandiae/juvenile_2.webp",
+      "author": "Abigail Batchelder",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_-York%27s_Wild_Kingdom,_New_England,_USA_-four_chicks-8a.jpg",
       "width": 900,
       "height": 600
     }

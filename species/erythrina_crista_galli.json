@@ -59,6 +59,26 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/erythrina_crista_galli/tree_3.webp",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coral_tree_(Erythrina)_Anstey_Swamp,_Karnup,_July_2020_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/erythrina_crista_galli/tree_4.webp",
+      "author": "FidelIvanS",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erythrina_crista-galli_(Ceibo)_Tree.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/erythrina_crista_galli/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -79,6 +99,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/erythrina_crista_galli/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-060922-9115-Erythrina_crista_galli-leaves-Kahului_Airport-Maui_(24772239411).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/erythrina_crista_galli/leaf_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-060922-9114-Erythrina_crista_galli-leaves-Kahului_Airport-Maui_(24865659625).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/erythrina_crista_galli/bark_1.webp",
       "author": "KENPEI",
@@ -87,6 +127,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erythrina_crista-galli6.jpg",
       "width": 900,
       "height": 669
+    },
+    {
+      "kind": "bark",
+      "asset": "images/erythrina_crista_galli/bark_2.webp",
+      "author": "Milena Calvi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erythrina_crista-galli_L._-_Corteza.jpg",
+      "width": 600,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -99,6 +149,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/erythrina_crista_galli/fruit_2.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070221-4796_Erythrina_crista-galli.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/erythrina_crista_galli/flower_1.webp",
       "author": "Prenn",
@@ -107,6 +167,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erythrina_crista-galli_01.JPG",
       "width": 900,
       "height": 598
+    },
+    {
+      "kind": "flower",
+      "asset": "images/erythrina_crista_galli/flower_2.webp",
+      "author": "Rjcastillo",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erythrina_crista-galli_-_A740069.jpg",
+      "width": 890,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/erythrina_crista_galli/flower_3.webp",
+      "author": "FidelIvanS",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erythrina_crista-galli_(Ceibo)_Inflorescence.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/erythrina_crista_galli/flower_4.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erythrina_crista-galli_001.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/erythrina_crista_galli/flower_5.webp",
+      "author": "CéCédille",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89rythrine_cr%C3%AAte-de-coq.jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

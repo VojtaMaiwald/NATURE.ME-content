@@ -61,6 +61,66 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/schinus_molle/tree_3.webp",
+      "author": "Mattinbgn ( talk · contribs )",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tullibigeal_Pepper_Tree_001.JPG",
+      "width": 900,
+      "height": 577
+    },
+    {
+      "kind": "tree",
+      "asset": "images/schinus_molle/tree_4.webp",
+      "author": "Mattinbgn ( talk · contribs )",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tocumwal_Tree_of_Knowledge_2021.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/schinus_molle/tree_5.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peruvian_pepper_tree_in_Balboa_Park_3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/schinus_molle/tree_6.webp",
+      "author": "Mattinbgn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dimboola_Pepper_Tree.JPG",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/schinus_molle/tree_7.webp",
+      "author": "Guillermo Carlos Gómez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Molle_de_Apata_VE_05.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/schinus_molle/tree_8.webp",
+      "author": "Gabriel Donayres",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%81rbol_de_Molle_(Schinus_Molle)_del_Santuario_Arqueol%C3%B3gico_de_Wariwillka.jpg",
+      "width": 678,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/schinus_molle/leaf_1.webp",
       "author": "Forest & Kim Starr",
@@ -81,12 +141,52 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/schinus_molle/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110215-1274-Schinus_molle-leaves-KiHana_Nursery_Kihei-Maui_(24449127333).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/schinus_molle/leaf_4.webp",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schinus_molle_-_Jard%C3%ADn_Bot%C3%A1nico_de_Barcelona_-_Barcelona,_Spain_-_DSC09305.JPG",
+      "width": 716,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/schinus_molle/leaf_5.webp",
+      "author": "Charles Gadbois",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arequipa_-_Canyon_del_Colca_122_Schinus_molle_2.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/schinus_molle/bark_1.webp",
       "author": "Calbookaddict",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schinus_molle-tree_bark-San_Juan_Bautista.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/schinus_molle/bark_2.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070313-5617_Schinus_molle.jpg",
       "width": 675,
       "height": 900
     },
@@ -101,6 +201,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/schinus_molle/fruit_2.webp",
+      "author": "AlejandroLinaresGarcia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PirulTreeYagul.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/schinus_molle/flower_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -109,6 +219,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schinus_molle_Schinus_peruwia%C5%84ski_2024-01-18_Malaga_06.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/schinus_molle/flower_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schinus_molle_8zz.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

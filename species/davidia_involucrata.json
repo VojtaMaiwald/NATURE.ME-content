@@ -62,6 +62,58 @@
       "height": 601
     },
     {
+      "kind": "tree",
+      "asset": "images/davidia_involucrata/tree_3.webp",
+      "author": "Gerda Arendt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Handkerchief_tree,_Rombergpark.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/davidia_involucrata/tree_4.webp",
+      "author": "James Petts from London, England",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Handkerchief_tree_(overview)_(9055810131).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/davidia_involucrata/tree_5.webp",
+      "author": "Ryan Somma",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dove_Tree_-_5924936085.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/davidia_involucrata/tree_6.webp",
+      "season": "spring",
+      "author": "marsupium photography",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_Tree_Photography_Walk_(5696888269).jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "tree",
+      "asset": "images/davidia_involucrata/tree_7.webp",
+      "season": "spring",
+      "author": "James Petts from London, England",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woodpigeons_in_Dove_Tree_(9055925339).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/davidia_involucrata/leaf_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -93,12 +145,42 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/davidia_involucrata/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Davidia_involucrata_kz02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/davidia_involucrata/leaf_5.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Davidia_involucrata_Dawidia_chi%C5%84ska_2007-08-11_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/davidia_involucrata/bark_1.webp",
       "author": "David J. Stang",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Davidia_involucrata_0zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/davidia_involucrata/bark_2.webp",
+      "author": "Σ64",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Davidia_involucrata_06.jpg",
       "width": 900,
       "height": 600
     },
@@ -113,6 +195,17 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/davidia_involucrata/fruit_2.webp",
+      "season": "winter",
+      "author": "Michael Hirschka",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HCP_IMG_6110_Taschentuchbaum.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flower",
       "asset": "images/davidia_involucrata/flower_1.webp",
       "author": "Myrabella",
@@ -121,6 +214,38 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Davidia_involucrata_flowering_branch.jpg",
       "width": 900,
       "height": 506
+    },
+    {
+      "kind": "flower",
+      "asset": "images/davidia_involucrata/flower_2.webp",
+      "season": "spring",
+      "author": "Myrabella",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Davidia_involucrata_inflorescence_foliage_01.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/davidia_involucrata/flower_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Davidia_involucrata_var_vilmoriniana_2015-05-17_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/davidia_involucrata/flower_4.webp",
+      "season": "spring",
+      "author": "James Petts from London, England",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Handkerchief_tree_(9058066876).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

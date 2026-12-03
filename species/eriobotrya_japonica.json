@@ -59,6 +59,76 @@
       "height": 678
     },
     {
+      "kind": "tree",
+      "asset": "images/eriobotrya_japonica/tree_3.webp",
+      "author": "Infrogmation",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loquat_tree,_New_Orleans,_13_March_2026_-_1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eriobotrya_japonica/tree_4.webp",
+      "author": "George E. Koronaios",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loquat_tree_in_the_courtyard_of_the_Archbishopric_of_Athens_on_Agias_Filotheis_Street.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eriobotrya_japonica/tree_5.webp",
+      "author": "Habib M'henni",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eriobotrya_japonica_tree,_Tunisia_-_20101102.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eriobotrya_japonica/tree_6.webp",
+      "author": "Juan Emilio Prades Bel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Segorbe-Patrimonio._Parque_infantil_de_los_N%C3%ADsperos._Parque_de_la_Fuente_de_los_50_Ca%C3%B1os.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eriobotrya_japonica/tree_7.webp",
+      "author": "Joanbanjo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nesprer_i_albercoquer_a_Mauella.jpg",
+      "width": 900,
+      "height": 607
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eriobotrya_japonica/tree_8.webp",
+      "author": "Infrogmation",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loquat_tree,_New_Orleans,_13_March_2026_-_2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eriobotrya_japonica/tree_9.webp",
+      "author": "Joanbanjo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nesprer_pel_carrer_de_sant_Pau,_Altea.jpg",
+      "width": 900,
+      "height": 625
+    },
+    {
       "kind": "leaf",
       "asset": "images/eriobotrya_japonica/leaf_1.webp",
       "author": "Joanbanjo",
@@ -76,6 +146,26 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080326-3719-Eriobotrya_japonica-leaf_showing_veins-Olinda_Rd-Maui_(24788379212).jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/eriobotrya_japonica/leaf_3.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eriobotrya_japonica_in_Jardin_botanique_de_la_Charme.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/eriobotrya_japonica/leaf_4.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eriobotrya_japonica002.JPG",
+      "width": 600,
       "height": 900
     },
     {
@@ -99,6 +189,26 @@
       "height": 601
     },
     {
+      "kind": "fruit",
+      "asset": "images/eriobotrya_japonica/fruit_2.webp",
+      "author": "Keith Williamson from Bigastro, Spain",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N%C3%ADsperos_en_una_rama.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/eriobotrya_japonica/fruit_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eriobotrya_japonica_kz05.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/eriobotrya_japonica/flower_1.webp",
       "author": "SKas",
@@ -107,6 +217,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B2%D0%B5%D1%82%D1%83%D1%89%D0%B0%D1%8F_%D0%BC%D1%83%D1%88%D0%BC%D1%83%D0%BB%D0%B0.jpg",
       "width": 900,
       "height": 740
+    },
+    {
+      "kind": "flower",
+      "asset": "images/eriobotrya_japonica/flower_2.webp",
+      "author": "علي فلاح نسيمي",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Loquat_flower_-_panoramio_(1439).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/eriobotrya_japonica/flower_3.webp",
+      "author": "Yair Haklai",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hymenoptera_on_blooming_Eriobotrya_japonica.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

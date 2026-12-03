@@ -61,6 +61,76 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/ficus_religiosa/tree_3.webp",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flooded_building_and_tree_trunk_in_the_muddy_water_of_the_Mekong_in_Si_Phan_Don,_Laos,_September_2019.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_religiosa/tree_4.webp",
+      "author": "Rakshith M gowda",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peepal_tree_FV.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_religiosa/tree_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090519-7978-Ficus_religiosa-habit-Kula-Maui_(24929246046).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_religiosa/tree_6.webp",
+      "author": "Ken Wieland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodhi_Tree,_related_to_The_Bodhi_Tree,_Sarnath.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_religiosa/tree_7.webp",
+      "author": "Davide Mauro",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodhi_Tree,_Sarnath_04.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_religiosa/tree_8.webp",
+      "author": "संदेश हिवाळे",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maha_Bodhi_Tree_(Knowledge_Tree)_in_Deeksha_Bhoomi,_Nagpur,_Maharashtra.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_religiosa/tree_9.webp",
+      "author": "Kaushlendrapathe",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peepal_Tree_at_Satkar_Tiraha_Chhindwara.jpg",
+      "width": 678,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/ficus_religiosa/leaf_1.webp",
       "author": "Hari gurung77",
@@ -81,6 +151,36 @@
       "height": 598
     },
     {
+      "kind": "leaf",
+      "asset": "images/ficus_religiosa/leaf_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_religiosa_kz2.jpg",
+      "width": 900,
+      "height": 602
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_religiosa/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_religiosa_kz01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_religiosa/leaf_5.webp",
+      "author": "Burkhard Mücke",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_religiosa,_leaves.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
       "kind": "bark",
       "asset": "images/ficus_religiosa/bark_1.webp",
       "author": "Kritzolina",
@@ -88,6 +188,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heritage_tree_near_lake_Sukhna_04.jpg",
       "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ficus_religiosa/bark_2.webp",
+      "author": "P1898",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bo_tree_Philippines_Ficus_religiosa_04.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -109,6 +219,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A1_v%C3%A0_qu%E1%BA%A3_b%E1%BB%93_%C4%91%E1%BB%81.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_religiosa/fruit_3.webp",
+      "author": "Deepa Chandran2014",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_religiosa_1.JPG",
+      "width": 900,
+      "height": 600
     }
   ]
 }

@@ -59,6 +59,86 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/cordyline_australis/tree_3.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cordyline_australis_01.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cordyline_australis/tree_4.webp",
+      "author": "Kahuroa",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CordylineAustralis.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cordyline_australis/tree_5.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Single_Cabbage_Tree_crown.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cordyline_australis/tree_6.webp",
+      "author": "Kahuroa",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabbagetree0310.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cordyline_australis/tree_7.webp",
+      "author": "Jon Sullivan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabbage_trees_burned_in_the_2024_port_Hills_fire.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cordyline_australis/tree_8.webp",
+      "author": "Tomas Sobek",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabbage_tree_(16825529546).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cordyline_australis/tree_9.webp",
+      "author": "Gazamp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabbage_Tree_in_St_Ives,_Cornwall.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cordyline_australis/tree_10.webp",
+      "author": "Schwede66",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burnside_cabbage_tree_031.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/cordyline_australis/leaf_1.webp",
       "author": "Forest & Kim Starr",
@@ -79,6 +159,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/cordyline_australis/leaf_3.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070405-6738_Cordyline_australis.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cordyline_australis/leaf_4.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070405-6745_Cordyline_australis.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/cordyline_australis/bark_1.webp",
       "author": "Kahuroa",
@@ -86,6 +186,16 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabbagetreebark0310.jpg",
       "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cordyline_australis/bark_2.webp",
+      "author": "No machine-readable author provided. Alberto Salguero assumed (based on copyright claims)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cordyline_australis_textura_del_tronco.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -107,6 +217,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cordyline_australis_in_Abel_Tasman_NP_(2).jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cordyline_australis/flower_2.webp",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cordyline_australis_(22812202043).jpg",
+      "width": 900,
+      "height": 588
     }
   ]
 }

@@ -61,6 +61,46 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/ficus_elastica/tree_3.webp",
+      "author": "Andrew McMillan",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rubber_tree_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_elastica/tree_4.webp",
+      "author": "Yucalyptus",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rubber_fig_tree_in_Fairfield.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_elastica/tree_5.webp",
+      "author": "Anastasiya Lvova",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_tree_near_Necropolis_(Recoleta).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_elastica/tree_6.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090806-4025-Ficus_elastica-habit-Kahului-Maui_(24945461236).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/ficus_elastica/leaf_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -81,6 +121,46 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/ficus_elastica/leaf_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_elastica_Figowiec_spr%C4%99%C5%BCysty_2023-10-31_04.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_elastica/leaf_4.webp",
+      "author": "Karl Thomas Moore",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rubber_Fig.JPG",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_elastica/leaf_5.webp",
+      "author": "George E. Koronaios",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rubber_Fig_(Ficus_Elastica)_in_Athens_on_May_12,_2023.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_elastica/leaf_6.webp",
+      "author": "George E. Koronaios",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rubber_Fig_(Ficus_Elastica)_in_Athens_on_12_May_2023.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/ficus_elastica/bark_1.webp",
       "author": "Karim Haddad",
@@ -88,6 +168,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_elastica_58121100.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ficus_elastica/bark_2.webp",
+      "author": "Rohit",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_elastica_49476961.jpg",
+      "width": 598,
       "height": 900
     },
     {

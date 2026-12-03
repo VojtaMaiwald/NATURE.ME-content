@@ -71,6 +71,76 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/ficus_benghalensis/tree_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-200722-7937-Ficus_benghalensis-fruiting_habit_near_empty_during_Covid-Front_St_Lahaina-Maui_(50335564103).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_benghalensis/tree_5.webp",
+      "author": "Nkb 21",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bharathiyar_Park_Tree_1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_benghalensis/tree_6.webp",
+      "author": "Nkb 21",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bharathiyar_Park_Tree_4.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_benghalensis/tree_7.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-070727-7644-Ficus_benghalensis-habit_and_long_shadows-Ala_Moana_Beach_Park-Oahu_(24890126755).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_benghalensis/tree_8.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-070727-7641-Ficus_benghalensis-habit-Ala_Moana_Beach_Park-Oahu_(24522517809).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_benghalensis/tree_9.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-200722-7933-Ficus_benghalensis-fruiting_habit_empty_during_Covid-Front_St_Lahaina-Maui_(50335563453).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_benghalensis/tree_10.webp",
+      "author": "Ahoerstemeier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banyantree.jpg",
+      "width": 900,
+      "height": 635
+    },
+    {
       "kind": "leaf",
       "asset": "images/ficus_benghalensis/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -87,6 +157,36 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banyan_leaf_ventral.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_benghalensis/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080610-8080-Ficus_benghalensis-leaves-Cable_Company_buildings_Sand_Island-Midway_Atoll_(24290418844).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_benghalensis/leaf_4.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_080610-8184_Ficus_benghalensis.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_benghalensis/leaf_5.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_080610-8175_Ficus_benghalensis.jpg",
       "width": 675,
       "height": 900
     },
@@ -109,6 +209,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_benghalensis_Indian_banyan_with_fruits_JEG2976.jpg",
       "width": 900,
       "height": 596
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_benghalensis/fruit_2.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_benghalensis_leaves_and_fruits_at_Peravoor_(7).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

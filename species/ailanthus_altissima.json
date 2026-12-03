@@ -70,6 +70,81 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/ailanthus_altissima/tree_4.webp",
+      "season": "summer",
+      "author": "Payton Chung from DCA, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_of_heaven_(10031837326).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ailanthus_altissima/tree_5.webp",
+      "season": "summer",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-06-26_15_53_59_Large_Tree-of-Heaven_along_Virginia_State_Route_42_and_Virginia_State_Route_257_(Main_Street)_at_Green_Street_in_Bridgewater,_Rockingham_County,_Virginia.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ailanthus_altissima/tree_6.webp",
+      "season": "summer",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-06-26_15_53_34_Large_Tree-of-Heaven_along_Virginia_State_Route_42_and_Virginia_State_Route_257_(Main_Street)_at_Green_Street_in_Bridgewater,_Rockingham_County,_Virginia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ailanthus_altissima/tree_7.webp",
+      "author": "B137",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_of_Heaven_upstate_New_York_(Ailanthus_altissima).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ailanthus_altissima/tree_8.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harveng_AR3dJPG.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ailanthus_altissima/tree_9.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-11-02_13_09_20_Tree_of_Heaven_during_autumn_along_Lower_Ferry_Road_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 743
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ailanthus_altissima/tree_10.webp",
+      "season": "autumn",
+      "author": "Tabl-trai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faux_vernis_du_Japon_dans_le_parc_Napol%C3%A9on-III_(Vichy)_2025-11-08.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/ailanthus_altissima/leaf_1.webp",
       "author": "Wayne National Forest",
@@ -90,6 +165,27 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/ailanthus_altissima/leaf_3.webp",
+      "season": "summer",
+      "author": "Richard Avery",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_of_Heaven_in_London_Road_Cemetery,_Salisbury.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ailanthus_altissima/leaf_4.webp",
+      "author": "George E. Koronaios",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_of_Heaven_(Ailanthus_Altissima)_in_Athens_on_May_17,_2023.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/ailanthus_altissima/bark_1.webp",
       "author": "Димитър Найденов / Dimìtar Nàydenov",
@@ -98,6 +194,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B9%D0%BB%D0%B0%D0%BD%D1%82_-_%D0%BA%D0%BE%D1%80%D0%B0.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ailanthus_altissima/bark_2.webp",
+      "author": "Adrian Tync",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ailanthus_altissima_bark_Siemianowice.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "fruit",
@@ -110,6 +216,17 @@
       "height": 599
     },
     {
+      "kind": "fruit",
+      "asset": "images/ailanthus_altissima/fruit_2.webp",
+      "season": "autumn",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20121113Ailanthus_altissima2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/ailanthus_altissima/flower_1.webp",
       "author": "Димитър Найденов / Dimìtar Nàydenov",
@@ -118,6 +235,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B9%D0%BB%D0%B0%D0%BD%D1%82_-_%D1%86%D1%8A%D1%84%D1%82%D0%B5%D0%B6.JPG",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ailanthus_altissima/flower_2.webp",
+      "author": "Wendy Cutler from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ailanthus_altissima_flowers_(7601188730).jpg",
+      "width": 900,
+      "height": 631
     }
   ]
 }

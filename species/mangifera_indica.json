@@ -59,6 +59,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/mangifera_indica/tree_3.webp",
+      "author": "Philipola",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mango_tree_(Mangifera_indica).jpg",
+      "width": 900,
+      "height": 785
+    },
+    {
+      "kind": "tree",
+      "asset": "images/mangifera_indica/tree_4.webp",
+      "author": "Adityamadhav83",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_large_mango_tree_in_Kambalakonda_Wildlife_sanctuary.jpg",
+      "width": 689,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/mangifera_indica/tree_5.webp",
+      "author": "ABHIJEET",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mango_tree_at_Chinawal.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/mangifera_indica/tree_6.webp",
+      "author": "Sd Raihan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:110_years_ancient_mango_tree_of_Gopalganj,_Bangladesh.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/mangifera_indica/tree_7.webp",
+      "author": "Adityamadhav83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Mango_tree_in_Bhadrachalam.jpg",
+      "width": 900,
+      "height": 671
+    },
+    {
+      "kind": "tree",
+      "asset": "images/mangifera_indica/tree_8.webp",
+      "author": "Motiur Rahman Oni",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mango_tree_in_full_bloom_At_Southern_Agrabad_(01).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/mangifera_indica/tree_9.webp",
+      "author": "Grace789",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Large_mangifera_Indica_tree,_April_2023.jpg",
+      "width": 678,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/mangifera_indica/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -76,6 +146,36 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-100430-2652-Mangifera_indica-red_leaves-Iao-Maui_(24400402894).jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/mangifera_indica/leaf_3.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mangifera_indica_27zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/mangifera_indica/leaf_4.webp",
+      "author": "Billjones94",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaves_of_Mangifera_indica_(Indian_mango_tree).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/mangifera_indica/leaf_5.webp",
+      "author": "Kingshuk Mondal",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tender_leaves_of_Mango_(Mangifera_india)_from_India_02.jpg",
+      "width": 600,
       "height": 900
     },
     {
@@ -99,6 +199,26 @@
       "height": 600
     },
     {
+      "kind": "fruit",
+      "asset": "images/mangifera_indica/fruit_2.webp",
+      "author": "Bulaclac Paruparu",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mango_tree_with_fruit_in_Rinc%C3%B3n,_Puerto_Rico.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/mangifera_indica/fruit_3.webp",
+      "author": "Mateusbotanica2020",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manga_Tommy_Atkins.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flower",
       "asset": "images/mangifera_indica/flower_1.webp",
       "author": "Sm faysal",
@@ -107,6 +227,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mangifera_indica_flowers_from_Bangladesh.jpg",
       "width": 900,
       "height": 676
+    },
+    {
+      "kind": "flower",
+      "asset": "images/mangifera_indica/flower_2.webp",
+      "author": "Gihan Jayaweera",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mangifera_indica_inflorescence.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

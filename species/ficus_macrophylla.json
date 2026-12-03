@@ -59,6 +59,86 @@
       "height": 637
     },
     {
+      "kind": "tree",
+      "asset": "images/ficus_macrophylla/tree_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-050516-1360-Ficus_macrophylla-habit-Maunaloa-Molokai_(24736515746).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_macrophylla/tree_4.webp",
+      "author": "User DO'Neil on en.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moretonbayfigfrom1850.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_macrophylla/tree_5.webp",
+      "author": "Carpenter0",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moreton_Bay_fig_tree.jpg",
+      "width": 900,
+      "height": 592
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_macrophylla/tree_6.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moreton_Bay_Fig_Tree,_Glendora,_CA_-_June_2022.jpg",
+      "width": 900,
+      "height": 659
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_macrophylla/tree_7.webp",
+      "author": "Mattinbgn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BrokenHillSturtParkTree.JPG",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_macrophylla/tree_8.webp",
+      "author": "Varnolene",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Big_Tree%22_1880,_Ficus_Macrophylla_(Morton_Bay_Fig)-_Native_to_Eastern_Australia._Glendora,_California.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_macrophylla/tree_9.webp",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirkman_House_and_Moreton_Bay_Fig_Tree,_Royal_Perth_Hospital,_January_2021_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_macrophylla/tree_10.webp",
+      "author": "Superchilum",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alicante_big_tree_2.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/ficus_macrophylla/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -79,6 +159,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/ficus_macrophylla/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080608-7672-Ficus_macrophylla-leaves_unfurling-West_Beach_Sand_Island-Midway_Atoll_(24288704694).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_macrophylla/leaf_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080608-7410-Ficus_macrophylla-leaves-Water_plant_Sand_Island-Midway_Atoll_(24548533189).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_macrophylla/leaf_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-150401-0291-Ficus_macrophylla-leaves-West_Beach_Sand_Island-Midway_Atoll_(25272611075).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/ficus_macrophylla/bark_1.webp",
       "author": "Øyvind Holmstad",
@@ -86,6 +196,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jugend_tree_in_Cartagena_2.jpg",
       "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ficus_macrophylla/bark_2.webp",
+      "author": "John Robert McPherson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_macrophylla_in_Ficus_benjamina_trunk_axil,_North_Quay_2.jpg",
+      "width": 675,
       "height": 900
     },
     {

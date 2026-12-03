@@ -59,6 +59,66 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/cinnamomum_camphora/tree_3.webp",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamomum_camphora_in_Golden_Valley_Tree_Park,_May_2022_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cinnamomum_camphora/tree_4.webp",
+      "author": "Haaninjo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camphor_tree_at_Atsuta_Shrine,_Nagoya.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cinnamomum_camphora/tree_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120510-5679-Cinnamomum_camphora-habit_in_yard-Ka_Hale_Olinda-Maui_(24846742060).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cinnamomum_camphora/tree_6.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120510-5683-Cinnamomum_camphora-habit_in_yard-Ka_Hale_Olinda-Maui_(25024162852).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cinnamomum_camphora/tree_7.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-100331-4078-Cinnamomum_camphora-habit_large_tree-Ulupalakua-Maui_(25013558175).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cinnamomum_camphora/tree_8.webp",
+      "author": "Downtowngal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hancock_Park_trees_along_6th_St.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/cinnamomum_camphora/leaf_1.webp",
       "author": "John Tann from Sydney, Australia",
@@ -79,6 +139,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/cinnamomum_camphora/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180406-0770-Cinnamomum_camphora-leaves-DOFAW_Arboretum_Hilo-Hawaii_(39560058730).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cinnamomum_camphora/leaf_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110307-2166-Cinnamomum_camphora-leaves-Kula_Botanical_Garden-Maui_(25051380316).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cinnamomum_camphora/leaf_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-010515-0116-Cinnamomum_camphora-leaves-Makawao-Maui_(23904421664).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/cinnamomum_camphora/bark_1.webp",
       "author": "Biswarup Ganguly",
@@ -86,6 +176,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trunk_-_Cinnamomum_camphora_-_Santiniketan_2014-06-29_5398.JPG",
       "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cinnamomum_camphora/bark_2.webp",
+      "author": "HUAWSHI teauLung",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_SYP_%E8%A5%BF%E7%87%9F%E7%9B%A4_Sai_Ying_Pun_Water_Street_%E6%A8%9F%E6%A0%91_Champhor_tree_Cinnamomum_camphora_bark_trunk_LCSD_July_2026_N13P_03.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -99,12 +199,32 @@
       "height": 669
     },
     {
+      "kind": "fruit",
+      "asset": "images/cinnamomum_camphora/fruit_2.webp",
+      "author": "B.navez",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinamommum_camphora_fruit.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/cinnamomum_camphora/flower_1.webp",
       "author": "KENPEI",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamomum_camphora6.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cinnamomum_camphora/flower_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180406-0743-Cinnamomum_camphora-flowers_leaves-DOFAW_Arboretum_Hilo-Hawaii_(41326487082).jpg",
       "width": 900,
       "height": 675
     }

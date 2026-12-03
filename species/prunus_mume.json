@@ -59,6 +59,67 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/prunus_mume/tree_3.webp",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plum_trees_in_Dazaifu_Temman_Shrine_9.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mume/tree_4.webp",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plum_tree_in_Tochoji_Temple.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mume/tree_5.webp",
+      "author": "先従隗始",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dazaifu_Tenman-g%C5%AB_20230225_23.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mume/tree_6.webp",
+      "author": "Bariston",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inuyama_Oagata_Plum_Blossoms_Over_Shrine_Rooftops.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mume/tree_7.webp",
+      "author": "Gerda Arendt",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malbach_valley,_plum_trees,_Ehrenbach.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mume/tree_8.webp",
+      "season": "summer",
+      "author": "エヴァンズの秘書",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plum_tree_at_Senkoji_Temple_(KUrashikishi).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/prunus_mume/leaf_1.webp",
       "author": "Eric Polk",
@@ -89,6 +150,16 @@
       "height": 600
     },
     {
+      "kind": "fruit",
+      "asset": "images/prunus_mume/fruit_2.webp",
+      "author": "Manseok Kim",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mume_fruits.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flower",
       "asset": "images/prunus_mume/flower_1.webp",
       "author": "Kakidai",
@@ -97,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mume.JPG",
       "width": 674,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_mume/flower_2.webp",
+      "author": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belair_National_Park_on_27_September_2025_-_56.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_mume/flower_3.webp",
+      "author": "＋－ at Japanese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagaoka-tenjin_hakubai.jpg",
+      "width": 900,
+      "height": 686
     }
   ]
 }

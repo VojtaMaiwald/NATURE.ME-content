@@ -61,6 +61,46 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/bauhinia_variegata/tree_3.webp",
+      "author": "নয়ন জ্যোতি নাথ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanchan_ful2_white_orchid_flower.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/bauhinia_variegata/tree_4.webp",
+      "author": "Under the same moon",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orchid_tree_(Bauhinia_variegata)_(20208456543).jpg",
+      "width": 900,
+      "height": 665
+    },
+    {
+      "kind": "tree",
+      "asset": "images/bauhinia_variegata/tree_5.webp",
+      "author": "VinPrasad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blooming_flowers_of_Bauhinia_variegata_tree_2.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/bauhinia_variegata/tree_6.webp",
+      "author": "Dr. Raju Kasambe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanchan_tree_Bauhinia_variegata_by_Dr._Raju_Kasambe_DSCN0979_(7).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/bauhinia_variegata/leaf_1.webp",
       "author": "Krzysztof Golik",
@@ -81,12 +121,42 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/bauhinia_variegata/leaf_3.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_061223-2717_Bauhinia_sp..jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/bauhinia_variegata/leaf_4.webp",
+      "author": "Alejandro Bayer Tamayo from Armenia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_de_buey_(Bauhinia_variegata)_(14282914781).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/bauhinia_variegata/bark_1.webp",
       "author": "Ping an Chang",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%B4%8B%E7%B4%AB%E8%8D%8A_Bauhinia_variegata_20220314104047_15.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/bauhinia_variegata/bark_2.webp",
+      "author": "Ping an Chang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%B4%8B%E7%B4%AB%E8%8D%8A_Bauhinia_variegata_20220314104047_16.jpg",
       "width": 675,
       "height": 900
     },
@@ -99,6 +169,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_de_buey_-_Casco_de_vaca_(Bauhinia_variegata)_(14965185840).jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/bauhinia_variegata/fruit_2.webp",
+      "author": "Ping an Chang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%B4%8B%E7%B4%AB%E8%8D%8A_Bauhinia_variegata_20220314104047_12.jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "flower",
@@ -119,6 +199,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blooming_flowers_of_Bauhinia_variegata_tree_1.jpg",
       "width": 900,
       "height": 581
+    },
+    {
+      "kind": "flower",
+      "asset": "images/bauhinia_variegata/flower_3.webp",
+      "author": "Peter1968 at English Wikipedia",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bauhinia_variegata_flower.jpg",
+      "width": 900,
+      "height": 766
+    },
+    {
+      "kind": "flower",
+      "asset": "images/bauhinia_variegata/flower_4.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bauhinia_variegata_var._candida_5Dsr_1-0280.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

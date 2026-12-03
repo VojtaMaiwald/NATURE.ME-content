@@ -68,6 +68,76 @@
       "height": 605
     },
     {
+      "kind": "bird",
+      "asset": "images/macronectes_giganteus/bird_4.webp",
+      "author": "Gregory \"Slobirdr\" Smith",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_Petrel_-_Macronectes_giganteus.jpg",
+      "width": 900,
+      "height": 602
+    },
+    {
+      "kind": "bird",
+      "asset": "images/macronectes_giganteus/bird_5.webp",
+      "author": "Grant.C",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landing_petrel_(24601304026).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/macronectes_giganteus/bird_6.webp",
+      "author": "Rob Oo from NL",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domination_(31976180825).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/macronectes_giganteus/bird_7.webp",
+      "author": "Brocken Inaglory",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_petrel_with_chicks.jpg",
+      "width": 900,
+      "height": 615
+    },
+    {
+      "kind": "bird",
+      "asset": "images/macronectes_giganteus/bird_8.webp",
+      "author": "Stefan Brending ( 2eight )",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Macronectes_giganteus_-_Riesensturmvogel_-_by_2eight_-_9SC0046.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/macronectes_giganteus/bird_9.webp",
+      "author": "Stefan Brending ( 2eight )",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Macronectes_giganteus_-_Riesensturmvogel_-_by_2eight_-_9SC0813.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/macronectes_giganteus/bird_10.webp",
+      "author": "Ed Dunens",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_Petrel_(19969142615).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/macronectes_giganteus/flight_1.webp",
       "author": "Liam Quinn from Canada",
@@ -76,6 +146,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_Petrel_flying_over_the_South_Atlantic_(5543709335).jpg",
       "width": 900,
       "height": 610
+    },
+    {
+      "kind": "flight",
+      "asset": "images/macronectes_giganteus/flight_2.webp",
+      "author": "Liam Quinn from Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_Petrel_flying_over_the_South_Atlantic_(5544292354).jpg",
+      "width": 900,
+      "height": 577
+    },
+    {
+      "kind": "flight",
+      "asset": "images/macronectes_giganteus/flight_3.webp",
+      "author": "Liam Quinn from Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_Petrel_flying_over_the_South_Atlantic_(5544288686).jpg",
+      "width": 900,
+      "height": 900
     },
     {
       "kind": "juvenile",

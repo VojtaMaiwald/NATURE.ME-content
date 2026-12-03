@@ -70,6 +70,67 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/abies_cephalonica/tree_4.webp",
+      "season": "winter",
+      "author": "Tasos K",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DIRFYS-_DASOS_STENIS_-_DELFI_DIRFYS.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_cephalonica/tree_5.webp",
+      "author": "Awinch1001",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greek_Firs_on_Mount_Erymanthos.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_cephalonica/tree_6.webp",
+      "author": "Nicholand",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dirfis_Evia_2.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_cephalonica/tree_7.webp",
+      "author": "Michael Xanthakis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cephalonian_Fir.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_cephalonica/tree_8.webp",
+      "author": "Koliri",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elata_souli.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_cephalonica/tree_9.webp",
+      "author": "Koliri at en.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ascening_path,_Panachaiko_Mountains,_Greece.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/abies_cephalonica/leaf_1.webp",
       "author": "KATHERINE WAGNER-REISS",
@@ -86,6 +147,36 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_cephalonica_-_twigs.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_cephalonica/leaf_3.webp",
+      "author": "MrPanyGoff",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_cephalonica_-_Balchik.jpg",
+      "width": 900,
+      "height": 868
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_cephalonica/leaf_4.webp",
+      "author": "Humoyun Mehridinov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fir_foliage,_Tashkent_Botanical_Gardens.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_cephalonica/leaf_5.webp",
+      "author": "JFKCom",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_cephalonica_-_twigs2.jpg",
       "width": 900,
       "height": 675
     },
@@ -110,6 +201,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/abies_cephalonica/fruit_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_cephalonica_kz02.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
       "kind": "flower",
       "asset": "images/abies_cephalonica/flower_1.webp",
       "season": "spring",
@@ -119,6 +220,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%91%CE%9B%CE%9B%CE%99%CE%94%CE%A1%CE%9F%CE%9C%CE%9F_127.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/abies_cephalonica/flower_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_cephalonica_kz01.jpg",
+      "width": 900,
+      "height": 643
     }
   ]
 }

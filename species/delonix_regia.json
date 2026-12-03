@@ -61,6 +61,66 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/delonix_regia/tree_3.webp",
+      "author": "Robin Taylor from Bamako, Mali",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flame_tree_mali.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/delonix_regia/tree_4.webp",
+      "author": "דר' אבישי טייכר",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_50654_a_tree_in_tel_aviv.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/delonix_regia/tree_5.webp",
+      "author": "Janak Poudel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gulmohar_tree_88.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/delonix_regia/tree_6.webp",
+      "author": "Don Christie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delonix_regia_Flame_of_the_forest_tree_Singapore_1963.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "tree",
+      "asset": "images/delonix_regia/tree_7.webp",
+      "author": "சுபாஷ்குமார் ரகுபாரதி",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delonix_regia_-_Tree_of_Gulmohar.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/delonix_regia/tree_8.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delonix_regia_-_Gulmohar_Theppakadu_Junction_Mudumalai_Apr24_A7C_10871.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
       "kind": "leaf",
       "asset": "images/delonix_regia/leaf_1.webp",
       "author": "Yash raina",
@@ -77,6 +137,26 @@
       "license": "CC BY 3.0 US",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110330-3870-Delonix_regia-leaves-Garden_of_Eden_Keanae-Maui_(24713196639).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/delonix_regia/leaf_3.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delonix_regia_in_Jardin_des_Plantes_de_Toulouse_04.jpg",
+      "width": 900,
+      "height": 609
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/delonix_regia/leaf_4.webp",
+      "author": "Prateek Karandikar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delonix_regia_(Gulmohar)_leaves_closeup.jpg",
       "width": 900,
       "height": 675
     },
@@ -101,6 +181,26 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/delonix_regia/fruit_2.webp",
+      "author": "Meneerke bloem",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delonix_regia_fruits1.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/delonix_regia/fruit_3.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_061223-2731_Delonix_regia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/delonix_regia/flower_1.webp",
       "author": "बिप्लब आनन्द",
@@ -109,6 +209,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delonix_regia_-_Gulmohar_Flower_(2).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/delonix_regia/flower_2.webp",
+      "author": "बिप्लब आनन्द",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delonix_regia_-_Gulmohar_Flower_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/delonix_regia/flower_3.webp",
+      "author": "Challiyan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Poinciana_tree_in_Kerala.jpg",
+      "width": 900,
+      "height": 598
     }
   ]
 }

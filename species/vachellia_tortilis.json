@@ -60,6 +60,86 @@
       "height": 415
     },
     {
+      "kind": "tree",
+      "asset": "images/vachellia_tortilis/tree_3.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_(Vachellia_tortilis),_parque_nacional_Serengueti,_Tanzania,_2024-05-26,_DD_26.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/vachellia_tortilis/tree_4.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vachellia_tortilis_subsp._heteracantha_50D_2272.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/vachellia_tortilis/tree_5.webp",
+      "author": "Robur.q",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vachellia_(ex_Acacia)_tortilis.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/vachellia_tortilis/tree_6.webp",
+      "author": "Moongateclimber",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grassland_at_etosha.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/vachellia_tortilis/tree_7.webp",
+      "author": "Gruban / Patrick Gruban from Munich, Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoggar_Tamanghasset_Algeria.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/vachellia_tortilis/tree_8.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_tortilis_subsp._raddiana_kz08.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/vachellia_tortilis/tree_9.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_tortilis_kz05.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/vachellia_tortilis/tree_10.webp",
+      "author": "Florian Prischl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_tortilis_in_Sinai_desert.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
       "kind": "leaf",
       "asset": "images/vachellia_tortilis/leaf_1.webp",
       "author": "JMK",
@@ -78,6 +158,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_tortilis_subsp_heteracantha,_loof_en_peule,_Wonderboom_NR,_c.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/vachellia_tortilis/leaf_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_tortilis_subsp._tortilis_kz02.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/vachellia_tortilis/leaf_4.webp",
+      "author": "Knowledge and philosophy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vachellia_tortilis_July_2025.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/vachellia_tortilis/bark_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_tortilis_subsp._tortilis_kz03.jpg",
+      "width": 900,
+      "height": 643
     },
     {
       "kind": "fruit",

@@ -71,6 +71,76 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/sula_nebouxii/bird_4.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piquero_patiazul_(Sula_nebouxii),_isla_Lobos,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-25,_DD_35.JPG",
+      "width": 900,
+      "height": 671
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sula_nebouxii/bird_5.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piquero_patiazul_(Sula_nebouxii),_Punta_Pitt,_isla_de_San_Crist%C3%B3bal,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-24,_DD_42.JPG",
+      "width": 900,
+      "height": 635
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sula_nebouxii/bird_6.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piquero_patiazul_(Sula_nebouxii),_isla_Lobos,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-25,_DD_52.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sula_nebouxii/bird_7.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piquero_patiazul_(Sula_nebouxii),_isla_Lobos,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-25,_DD_42.JPG",
+      "width": 900,
+      "height": 546
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sula_nebouxii/bird_8.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piquero_patiazul_(Sula_nebouxii),_isla_Lobos,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-25,_DD_34.JPG",
+      "width": 900,
+      "height": 750
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sula_nebouxii/bird_9.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piquero_patiazul_(Sula_nebouxii),_Punta_Pitt,_isla_de_San_Crist%C3%B3bal,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-24,_DD_67.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sula_nebouxii/bird_10.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piquero_patiazul_(Sula_nebouxii),_Punta_Pitt,_isla_de_San_Crist%C3%B3bal,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-24,_DD_37.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/sula_nebouxii/flight_1.webp",
       "author": "Richard Ricciardi",
@@ -81,6 +151,36 @@
       "height": 602
     },
     {
+      "kind": "flight",
+      "asset": "images/sula_nebouxii/flight_2.webp",
+      "author": "Richard Ricciardi",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blaufu%C3%9Ft%C3%B6lpel_(Sula_nebouxii),_Beute_suchend_%C3%BCber_dem_Pazifischen_Ozean_(52949047672).jpg",
+      "width": 900,
+      "height": 529
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sula_nebouxii/flight_3.webp",
+      "author": "David Ceballos",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perfect_landing_(32592018408).jpg",
+      "width": 900,
+      "height": 654
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sula_nebouxii/flight_4.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue-footed_booby_in_flight_(47987623812).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "juvenile",
       "asset": "images/sula_nebouxii/juvenile_1.webp",
       "author": "Diego Delso",
@@ -89,6 +189,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piquero_patiazul_(Sula_nebouxii),_Punta_Pitt,_isla_de_San_Crist%C3%B3bal,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-24,_DD_49.JPG",
       "width": 900,
       "height": 728
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/sula_nebouxii/juvenile_2.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piquero_patiazul_(Sula_nebouxii),_Las_Bachas,_isla_Santa_Cruz,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-23,_DD_16.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

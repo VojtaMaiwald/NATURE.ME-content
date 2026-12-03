@@ -63,6 +63,56 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/ceiba_pentandra/tree_3.webp",
+      "author": "Burkhard Mücke",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_in_Cuba.jpg",
+      "width": 505,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceiba_pentandra/tree_4.webp",
+      "author": "Larry D. Moore",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kapok_Tree_Gumbalimba_Park_Honduras_2025.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceiba_pentandra/tree_5.webp",
+      "author": "Aghosh31",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kapok_tree_at_Florida_Botanical_Gardens.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceiba_pentandra/tree_6.webp",
+      "author": "Vihangm96",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Silk_Cotton_Tree_(Bangalore).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceiba_pentandra/tree_7.webp",
+      "author": "Dick Culbert from Gibsons, B.C., Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentranda_(17161121825).jpg",
+      "width": 900,
+      "height": 717
+    },
+    {
       "kind": "leaf",
       "asset": "images/ceiba_pentandra/leaf_1.webp",
       "author": "David J. Stang",
@@ -83,6 +133,36 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/ceiba_pentandra/leaf_3.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_23zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceiba_pentandra/leaf_4.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_42zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceiba_pentandra/leaf_5.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_040812-0036_Ceiba_pentandra.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/ceiba_pentandra/bark_1.webp",
       "author": "David J. Stang",
@@ -91,6 +171,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_35zz.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ceiba_pentandra/bark_2.webp",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Botanical_Gardens,_Akwapim_South_(P1090823).jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -103,12 +193,42 @@
       "height": 721
     },
     {
+      "kind": "fruit",
+      "asset": "images/ceiba_pentandra/fruit_2.webp",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kapok_on_a_branch_of_Ceiba_pentandra_(white_silk-cotton_tree).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ceiba_pentandra/fruit_3.webp",
+      "author": "Yercaud-elango",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra-3-hrs-yercaud-salem-India.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/ceiba_pentandra/flower_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_kz03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ceiba_pentandra/flower_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_pentandra_kz02.jpg",
       "width": 900,
       "height": 675
     }

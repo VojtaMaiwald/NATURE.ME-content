@@ -59,6 +59,66 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/azadirachta_indica/tree_3.webp",
+      "author": "Sathya Madhu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neem_Tree_of_Salem.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/azadirachta_indica/tree_4.webp",
+      "author": "Serieminou",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Margousier_arbre_de_neem.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/azadirachta_indica/tree_5.webp",
+      "author": "Hasslaebetch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_merge_of_neem_tree_and_sheanut_tree.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/azadirachta_indica/tree_6.webp",
+      "author": "Rakesh.5suthar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_neem_tree_in_rajasthan.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/azadirachta_indica/tree_7.webp",
+      "author": "Adbh266",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neem_Tree_3.jpg",
+      "width": 790,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/azadirachta_indica/tree_8.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090814-4319-Azadirachta_indica-habit-Industrial_area_Mokulele_Hwy-Maui_(24604622499).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/azadirachta_indica/leaf_1.webp",
       "author": "Vinayaraj",
@@ -77,6 +137,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120702-7877-Azadirachta_indica-leaves-USDA_Plant_Materials_Center-Molokai_(25159841406).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/azadirachta_indica/leaf_3.webp",
+      "author": "Thendral Muthusami at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neem_leaves_Neem_Leaves.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/azadirachta_indica/leaf_4.webp",
+      "author": "Prabhupuducherry",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neem_tree_leaves.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/azadirachta_indica/leaf_5.webp",
+      "author": "Sindugab",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_tender_neem_leaves_come_out_during_April_in_India.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/azadirachta_indica/leaf_6.webp",
+      "author": "Asbchoudhary9",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neem_Tree_-_Branch.jpg",
+      "width": 900,
+      "height": 850
     },
     {
       "kind": "bark",
@@ -99,12 +199,42 @@
       "height": 600
     },
     {
+      "kind": "fruit",
+      "asset": "images/azadirachta_indica/fruit_2.webp",
+      "author": "Kevinsooryan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azadirachta_indica,_leaves_%26_fruits.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/azadirachta_indica/fruit_3.webp",
+      "author": "Kwameghana(Bright Kwame Ayisi)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azadirachta_indica-Neem_tree.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flower",
       "asset": "images/azadirachta_indica/flower_1.webp",
       "author": "Forest and Kim Starr",
       "license": "CC BY 3.0 US",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090720-3110-Azadirachta_indica-flowers_and_leaves-Waiehu-Maui_(24343409923).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/azadirachta_indica/flower_2.webp",
+      "author": "Palash90",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neem_flowers_with_leaves.jpg",
       "width": 900,
       "height": 675
     }

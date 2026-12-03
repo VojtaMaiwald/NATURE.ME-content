@@ -70,6 +70,68 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/lagerstroemia_indica/tree_4.webp",
+      "season": "summer",
+      "author": "Gabriel Collares",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Extremosa_(Lagerstroemia_indica)_em_um_fim_de_tarde_em_Bag%C3%A9-RS.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/lagerstroemia_indica/tree_5.webp",
+      "season": "summer",
+      "author": "Nankou Oronain (as36…",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%86%92%E4%BA%95%E3%81%AB%E3%81%A6_%E7%99%BE%E6%97%A5%E7%B4%85%E3%81%AE%E8%8A%B1_A_crape_myrtle_tree_in_Samegai_2012.8.26_-_panoramio.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "tree",
+      "asset": "images/lagerstroemia_indica/tree_6.webp",
+      "author": "Arlington National Cemetery",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medal_of_Honor_Trees_at_Arlington_National_Cemetery,_Arlington,_Virginia,_June_18,_2024_-_3.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/lagerstroemia_indica/tree_7.webp",
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renkyo-ji_Nagoya_Crape_myrtle_ac_(2).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/lagerstroemia_indica/tree_8.webp",
+      "author": "Aibdescalzo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lagerstroemia_indica_tree.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/lagerstroemia_indica/tree_9.webp",
+      "author": "Ty19080914",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fumonji_Temple3,Rikuzentakata.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/lagerstroemia_indica/leaf_1.webp",
       "author": "Forest & Kim Starr",
@@ -90,12 +152,32 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/lagerstroemia_indica/leaf_3.webp",
+      "author": "Amada44",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lagerstroemia_indica_002.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "bark",
       "asset": "images/lagerstroemia_indica/bark_1.webp",
       "author": "John Robert McPherson",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lagerstroemia_indica_bark_Pfingst_Rd_Chermside_P1070982.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/lagerstroemia_indica/bark_2.webp",
+      "author": "John Robert McPherson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lagerstroemis_bark,_Pfingst_Rd_Chermside_DSCF6100.jpg",
       "width": 675,
       "height": 900
     },
@@ -117,6 +199,26 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_of_Shirlington_2020e.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/lagerstroemia_indica/flower_2.webp",
+      "author": "Syced",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_in_Sakurazaka_(Roppongi).jpg",
+      "width": 900,
+      "height": 678
+    },
+    {
+      "kind": "flower",
+      "asset": "images/lagerstroemia_indica/flower_3.webp",
+      "author": "Antony-22",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_of_Shirlington_2020d.jpg",
       "width": 900,
       "height": 675
     }

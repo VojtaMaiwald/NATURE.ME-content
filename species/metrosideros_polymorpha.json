@@ -69,6 +69,66 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/metrosideros_polymorpha/tree_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110104-9930-Metrosideros_polymorpha-habit-Ulupalakua-Maui_(24953438192).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_polymorpha/tree_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-060121-8691-Metrosideros_polymorpha-habit-Auwahi-Maui_(24560171720).jpg",
+      "width": 673,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_polymorpha/tree_6.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-060121-5927-Metrosideros_polymorpha-habit-Auwahi-Maui_(24855733745).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_polymorpha/tree_7.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180305-0921-Metrosideros_polymorpha-habit-Kahikinui-Maui_(40522632504).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_polymorpha/tree_8.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-051224-8635-Metrosideros_polymorpha-habit-Polipoli-Maui_(24222476324).jpg",
+      "width": 673,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_polymorpha/tree_9.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-051224-5855-Metrosideros_polymorpha-habit-Polipoli-Maui_(24732583562).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/metrosideros_polymorpha/leaf_1.webp",
       "author": "Forest & Kim Starr",
@@ -87,6 +147,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_061108-9676_Metrosideros_polymorpha.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/metrosideros_polymorpha/leaf_3.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_061108-9674_Metrosideros_polymorpha.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/metrosideros_polymorpha/leaf_4.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_061108-9669_Metrosideros_polymorpha.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/metrosideros_polymorpha/leaf_5.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_061108-9670_Metrosideros_polymorpha.jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "bark",
@@ -109,12 +199,32 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/metrosideros_polymorpha/fruit_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180212-0309-Metrosideros_polymorpha-flower_seed_capsules-Kahikinui-Maui_(26880725918).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/metrosideros_polymorpha/flower_1.webp",
       "author": "Forest and Kim Starr",
       "license": "CC BY 3.0 US",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120312-3622-Metrosideros_polymorpha-orangish_red_flowers-Enchanting_Floral_Gardens_of_Kula-Maui_(25019262022).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/metrosideros_polymorpha/flower_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-100331-4084-Metrosideros_polymorpha-salmon_flowers-Ulupalakua-Maui_(24920281441).jpg",
       "width": 900,
       "height": 675
     }

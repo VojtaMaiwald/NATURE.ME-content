@@ -61,6 +61,56 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/moringa_oleifera/tree_3.webp",
+      "author": "Bukky658",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_African_Moringa_tree.jpg",
+      "width": 671,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/moringa_oleifera/tree_4.webp",
+      "author": "Ee nn yy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dry_moringa_oleifera.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/moringa_oleifera/tree_5.webp",
+      "author": "Judgefloro",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2191Grasslands,_trees,_paddy_vegetable_fields_49.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/moringa_oleifera/tree_6.webp",
+      "author": "Judgefloro",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2191Grasslands,_trees,_paddy_vegetable_fields_48.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/moringa_oleifera/tree_7.webp",
+      "author": "Cottonseed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moringa_oleifera_Bangladesh.jpg",
+      "width": 676,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/moringa_oleifera/leaf_1.webp",
       "author": "Abin jv at Malayalam Wikipedia",
@@ -81,6 +131,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/moringa_oleifera/leaf_3.webp",
+      "author": "Salil Kumar Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moringa_leaves.jpg",
+      "width": 900,
+      "height": 823
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/moringa_oleifera/leaf_4.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_080609-7913_Moringa_oleifera.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/moringa_oleifera/leaf_5.webp",
+      "author": "Derk29",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malungay_Leaves.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/moringa_oleifera/bark_1.webp",
       "author": "Mateusbotanica2020",
@@ -93,12 +173,22 @@
     {
       "kind": "fruit",
       "asset": "images/moringa_oleifera/fruit_1.webp",
-      "author": "Wilfredor",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moringa_oleifera_in_Bosque_Alemao.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/moringa_oleifera/fruit_2.webp",
+      "author": "Dinesh Valke from Thane, India",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drumstick_tree_(537119926).jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "flower",
@@ -109,6 +199,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moringa_oleifera_kz01.jpg",
       "width": 643,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/moringa_oleifera/flower_2.webp",
+      "author": "Harvey McDaniel from Naalehu, HI",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moringa_flower_5.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/moringa_oleifera/flower_3.webp",
+      "author": "Mazhanilavu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%B4%AE%E0%B5%81%E0%B4%B0%E0%B4%BF%E0%B4%99%E0%B5%8D%E0%B4%99%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%82%E0%B4%B5%E0%B5%8D_-_Drumstick_tree_flower.jpg",
+      "width": 900,
+      "height": 794
+    },
+    {
+      "kind": "flower",
+      "asset": "images/moringa_oleifera/flower_4.webp",
+      "author": "Crops for the Future",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_of_Moringa_oleifera.jpg",
+      "width": 900,
+      "height": 599
     }
   ]
 }

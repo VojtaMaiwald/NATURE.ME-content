@@ -70,6 +70,86 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/casuarius_casuarius/bird_4.webp",
+      "author": "Benjamin Balázs from Hungary",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassowary_at_the_Budapest_zoo_(11623823905).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/casuarius_casuarius/bird_5.webp",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casuarius_casuarius_(6547872533).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/casuarius_casuarius/bird_6.webp",
+      "author": "Estpantz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peacockin_the_wild.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/casuarius_casuarius/bird_7.webp",
+      "author": "lwolfartist",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassowary_St._Augustine_Alligator_Farm_Zoological_Park_4.14.19_DSC_0604.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/casuarius_casuarius/bird_8.webp",
+      "author": "Mosista Pambudi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassowary_Head.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/casuarius_casuarius/bird_9.webp",
+      "author": "marsupium photography",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015,_meerkat_experience_at_the_zoo_(19804192394).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/casuarius_casuarius/bird_10.webp",
+      "author": "Sardaka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1)Southern_cassowary-1.jpg",
+      "width": 900,
+      "height": 784
+    },
+    {
+      "kind": "bird",
+      "asset": "images/casuarius_casuarius/bird_11.webp",
+      "author": "Jim Bendon from Karratha, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassowary_1_(14949771444).jpg",
+      "width": 900,
+      "height": 638
+    },
+    {
       "kind": "juvenile",
       "asset": "images/casuarius_casuarius/juvenile_1.webp",
       "author": "Dan Gordon",
@@ -78,6 +158,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casuarius_casuarius_-Emmagen_Creek,_Queensland,_Australia_-chick-8.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/casuarius_casuarius/juvenile_2.webp",
+      "author": "Arjan Haverkamp",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casuarius_casuarius-Artis_Zoo_-Netherlands_-male_and_chicks-8c.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/casuarius_casuarius/juvenile_3.webp",
+      "author": "Mark Gillow",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Immature_Casuarius_casuarius_I.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

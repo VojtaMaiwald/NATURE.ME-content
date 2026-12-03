@@ -59,6 +59,76 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/adansonia_digitata/tree_3.webp",
+      "author": "Marco Schmidt [1]",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adansonia_digitata_MS_10040.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_digitata/tree_4.webp",
+      "author": "Pavel Špindler",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strom_Baobab_tree_-_Kruger%C5%AFv_park_-_panoramio.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_digitata/tree_5.webp",
+      "author": "David Siu from Memphis, TN",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baobab_Tree_(5386925510).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_digitata/tree_6.webp",
+      "author": "Chris Eason from London",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Another_nice_tree_(213523862).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_digitata/tree_7.webp",
+      "author": "John D",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_-_Baobab_tree,_Zambia.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_digitata/tree_8.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baobab_(Adansonia_digitata),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_78.jpg",
+      "width": 900,
+      "height": 636
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_digitata/tree_9.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baobab_(Adansonia_digitata),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_84.jpg",
+      "width": 900,
+      "height": 669
+    },
+    {
       "kind": "leaf",
       "asset": "images/adansonia_digitata/leaf_1.webp",
       "author": "SAplants",
@@ -75,6 +145,36 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adansonia_digitata_1DS-II_4295.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/adansonia_digitata/leaf_3.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adansonia_digitata_1DS-II_2533.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/adansonia_digitata/leaf_4.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adansonia_digitata_in_Jardin_des_Plantes_de_Toulouse_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/adansonia_digitata/leaf_5.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adansonia_digitata_2456.jpg",
       "width": 900,
       "height": 600
     },
@@ -99,6 +199,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/adansonia_digitata/fruit_2.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_Leaves_Baobab_Fumba_Zanzibar_Nov26_A7CR_18037.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flower",
       "asset": "images/adansonia_digitata/flower_1.webp",
       "author": "Bernard DUPONT from FRANCE",
@@ -107,6 +217,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baobab_(Adansonia_digitata)_flower_(32875100870).jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/adansonia_digitata/flower_2.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flower_Baobab_Fumba_Zanzibar_Nov26_A7CR_18069.jpg",
+      "width": 900,
+      "height": 900
     }
   ]
 }

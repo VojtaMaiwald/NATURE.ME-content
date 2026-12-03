@@ -61,6 +61,56 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/tipuana_tipu/tree_3.webp",
+      "author": "Joanbanjo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tipuana_al_carrer_del_Calvari,_Senija.jpg",
+      "width": 900,
+      "height": 610
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tipuana_tipu/tree_4.webp",
+      "author": "FlyingCrimsonPig",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cais_do_Sodr%C3%A9,_Lisboa_(42696186412).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tipuana_tipu/tree_5.webp",
+      "author": "Mstyslav Chernov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streets_of_Funchal._Portugal,_Autonomous_Region_of_Madeira,_Southwestern_Europe-6.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tipuana_tipu/tree_6.webp",
+      "author": "Beatrice Murch",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tipa_Tree_lined_street_in_Palermo.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tipuana_tipu/tree_7.webp",
+      "author": "Joanbanjo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbres_del_carrer_del_Doctor_Manuel_Candela_de_Val%C3%A8ncia.JPG",
+      "width": 596,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/tipuana_tipu/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -81,12 +131,42 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/tipuana_tipu/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090623-1747-Tipuana_tipu-leaves-Hana-Maui_(24849294962).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tipuana_tipu/leaf_4.webp",
+      "author": "Joanbanjo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tipuana_al_parc_del_Raval,_Gata.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/tipuana_tipu/bark_1.webp",
       "author": "Philmarin",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:T.tipu-bark-1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/tipuana_tipu/bark_2.webp",
+      "author": "Philmarin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T.tipu-bark-2.jpg",
       "width": 675,
       "height": 900
     },
@@ -101,6 +181,26 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/tipuana_tipu/fruit_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090623-1748-Tipuana_tipu-leaves-Hana-Maui_(24340435823).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tipuana_tipu/fruit_3.webp",
+      "author": "Hatem Moushir",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tipuana_tipu_Giza_Zoo_by_Hatem_Moushir_2.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/tipuana_tipu/flower_1.webp",
       "author": "tree-species",
@@ -109,6 +209,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tipuana_tipu_Flowers_1.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tipuana_tipu/flower_2.webp",
+      "author": "Philmarin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T.tipu-fl-2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tipuana_tipu/flower_3.webp",
+      "author": "Jan Smith from Brisbane, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tipuana_tipu_Flowerts_2.jpg",
+      "width": 900,
+      "height": 872
     }
   ]
 }

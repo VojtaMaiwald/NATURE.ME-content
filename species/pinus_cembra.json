@@ -72,6 +72,78 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_cembra/tree_4.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resciesa_Mont_Dedite_y_Danter_la_Montes_Urtijei.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_cembra/tree_5.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furcela_Piza_y_Stevia_cun_l%C3%ABn_de_zirm.jpg",
+      "width": 685,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_cembra/tree_6.webp",
+      "author": "Tigerente at German Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zirbe01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_cembra/tree_7.webp",
+      "author": "Igor Balashov",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_cembra_tree_(25).jpeg",
+      "width": 676,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_cembra/tree_8.webp",
+      "season": "winter",
+      "author": "Rémih",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbre_foudroy%C3%A9_Chamrousse.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_cembra/tree_9.webp",
+      "author": "Milan Chytrý",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_cembra_tree_(07).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_cembra/tree_10.webp",
+      "season": "autumn",
+      "author": "Johann Jaritz",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albeck_Seebachern_Schafferalm_Zirbelkiefern_01112013_044.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_cembra/leaf_1.webp",
       "author": "Crusier",
@@ -89,6 +161,26 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_cembra_needles_(20).jpg",
       "width": 755,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_cembra/leaf_3.webp",
+      "author": "Jason Grant",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_cembra_needles_(29).jpeg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_cembra/leaf_4.webp",
+      "author": "Meneerke bloem",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_cembra_leaves.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -112,12 +204,32 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/pinus_cembra/fruit_2.webp",
+      "author": "de:Benutzer:Tigerente",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_cembra.jpg",
+      "width": 900,
+      "height": 678
+    },
+    {
       "kind": "flower",
       "asset": "images/pinus_cembra/flower_1.webp",
       "author": "Meneerke bloem",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_cembra_-_male_cones_RHu_2023_02.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_cembra/flower_2.webp",
+      "author": "Meneerke bloem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_cembra_-_male_cones_RHu_2023_01.JPG",
       "width": 675,
       "height": 900
     }

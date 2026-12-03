@@ -62,6 +62,76 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/ficus_microcarpa/tree_3.webp",
+      "author": "Outlookxp",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%87%8C%E5%80%92%E6%A0%BD%E6%A6%95(%E5%BE%80%E5%A4%A7%E9%87%8C%E6%9D%99%E7%A6%8F%E8%88%88%E5%AE%AE%E6%96%B9%E5%90%91).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_microcarpa/tree_4.webp",
+      "author": "Outlookxp",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E6%B3%B0%E5%A4%A7%E6%A6%95%E6%A8%B9%E4%B8%8B.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_microcarpa/tree_5.webp",
+      "author": "Outlookxp",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E6%B3%B0%E5%A4%A7%E6%A6%95%E6%A8%B9.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_microcarpa/tree_6.webp",
+      "author": "Ray_go",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hinpun_Gajumaru.jpg",
+      "width": 886,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_microcarpa/tree_7.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-091021-8446-Ficus_microcarpa-habit-Wells_Park_Wailuku-Maui_(24691111490).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_microcarpa/tree_8.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-091021-8453-Ficus_microcarpa-habit-Wells_Park_Wailuku-Maui_(24868650862).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_microcarpa/tree_9.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-091021-8445-Ficus_microcarpa-trunk-Wells_Park_Wailuku-Maui_(24960307666).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/ficus_microcarpa/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -82,6 +152,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/ficus_microcarpa/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080601-5190-Ficus_microcarpa-fruit_and_leaf-Commodore_Ave_across_from_barracks_Sand_Island-Midway_Atoll_(24793611272).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_microcarpa/leaf_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080608-7690-Ficus_microcarpa-leaves-West_Beach_Sand_Island-Midway_Atoll_(24288761354).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_microcarpa/leaf_5.webp",
+      "author": "Steve Fitzgerald",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus-microcarpa-SF24264-07.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/ficus_microcarpa/bark_1.webp",
       "author": "Forest & Kim Starr",
@@ -98,6 +198,26 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficusmicrocarpa40091720271_94c6305c2c_o.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_microcarpa/fruit_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-070906-8988-Ficus_deltoidea-leaves_and_fruit-Kula_Ace_Hardware_and_Nursery-Maui_(24892372595).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_microcarpa/fruit_3.webp",
+      "author": "Rohit Naniwadekar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_microcarpa_P1130327_12.jpg",
       "width": 900,
       "height": 675
     }

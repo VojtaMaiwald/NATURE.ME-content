@@ -60,6 +60,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/ficus_sycomorus/tree_3.webp",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sycomore_in_Ethiopia.jpg",
+      "width": 900,
+      "height": 629
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_sycomorus/tree_4.webp",
+      "author": "Rtevels",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Extension_11_Ongwediva.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_sycomorus/tree_5.webp",
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_of_Zacchaeus,_2019_(02).jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_sycomorus/tree_6.webp",
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valle_dei_sicomori,_il_grande_sicomoro_03.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_sycomorus/tree_7.webp",
+      "author": "Daniel Case",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_of_Zacchaeus,_Jericho,_West_Bank.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_sycomorus/tree_8.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sausage_Tree_(Kigelia_africana)_(16601395695).jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_sycomorus/tree_9.webp",
+      "author": "Daniel Case",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_of_Zacchaeus,_Jericho,_West_Bank,_wider_view.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/ficus_sycomorus/leaf_1.webp",
       "author": "Batsv",
@@ -80,6 +150,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/ficus_sycomorus/leaf_3.webp",
+      "author": "Alialb",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_%E2%80%93_Bl%C3%A4tter.jpg",
+      "width": 450,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_sycomorus/leaf_4.webp",
+      "author": "Craig Franklin",
+      "license": "CC BY-SA 3.0 AU",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BCBG_Ficus_Sycomorus_05.jpg",
+      "width": 900,
+      "height": 444
+    },
+    {
       "kind": "bark",
       "asset": "images/ficus_sycomorus/bark_1.webp",
       "author": "Ian Scott",
@@ -88,6 +178,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_sycomorus_Ashkalon_6.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ficus_sycomorus/bark_2.webp",
+      "author": "Mujaddara",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-_panoramio_(3435).jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -108,6 +208,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sycamore_fruits.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_sycomorus/fruit_3.webp",
+      "author": "udi Steinwell",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_20284_Plants_of_Israel.JPG",
+      "width": 900,
+      "height": 603
     }
   ]
 }

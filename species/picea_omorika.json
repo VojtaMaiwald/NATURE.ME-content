@@ -70,6 +70,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/picea_omorika/tree_4.webp",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosengarten_Forst,_Ginkgo_und_Serbische_Fichte_im_Wehrinselpark,_Sommer,_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_omorika/tree_5.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nadelbaum_HD_Juli_2012.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_omorika/tree_6.webp",
+      "author": "Fab5669",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2lons_-_petit_jard_(40).JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_omorika/tree_7.webp",
+      "author": "user:Dick Bos",
+      "license": "CC BY-SA 3.0 NL",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130112DenTreek_002x.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_omorika/tree_8.webp",
+      "author": "Konrad Lackerbeck",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serbische_Fichte_Passau.JPG",
+      "width": 706,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_omorika/tree_9.webp",
+      "author": "PANJAVISION",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tara_%D0%9D%D0%9F03_04.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_omorika/tree_10.webp",
+      "author": "PANJAVISION",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tara_%D0%9D%D0%9F03_02.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/picea_omorika/leaf_1.webp",
       "author": "thomas--",
@@ -89,6 +159,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Grenzstr._4,_Serbische_Fichte,_Zweigspitze,_Sp%C3%A4tfr%C3%BChling,_01.jpg",
       "width": 900,
       "height": 595
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_omorika/leaf_3.webp",
+      "author": "No machine-readable author provided. MPF assumed (based on copyright claims)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_omorika1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_omorika/leaf_4.webp",
+      "author": "Achird",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_omorika_needles_at_Alphems_Arboretum_2024-10-17_(0198).jpg",
+      "width": 900,
+      "height": 504
     },
     {
       "kind": "bark",
@@ -111,6 +201,16 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/picea_omorika/fruit_2.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juli_2012_Zapfen_Nadelbaum_HD.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/picea_omorika/flower_1.webp",
       "author": "Ivar Leidus",
@@ -118,6 +218,17 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_omorika_young_female_cone_-_Keila.jpg",
       "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/picea_omorika/flower_2.webp",
+      "season": "spring",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Grenzstr._4,_Serbische_Fichte,_Zweigspitze,_Sp%C3%A4tfr%C3%BChling,_04.jpg",
+      "width": 891,
       "height": 900
     }
   ]

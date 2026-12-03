@@ -61,6 +61,76 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/corymbia_citriodora/tree_3.webp",
+      "author": "Acma Lumowhu Deihao",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_%E9%8A%85%E9%91%BC%E7%81%A3_Causeway_Bay_%E5%91%8A%E5%A3%AB%E5%A8%81%E9%81%93_Causeway_Road_walkside_tree_white_November_2020_SS2_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/corymbia_citriodora/tree_4.webp",
+      "author": "WU Hung Ting miucu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_CWB_%E9%AB%98%E5%A3%AB%E5%A8%81%E9%81%93_Causeway_Bay_Road_%E7%B6%AD%E5%A4%9A%E5%88%A9%E4%BA%9E%E5%85%AC%E5%9C%92_Victoria_Park_tree_Sept_2017_IX1_%E6%AA%B8%E6%AA%AC%E6%A1%89_Corymbia_citriodora_04.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/corymbia_citriodora/tree_5.webp",
+      "author": "WU Hung Ting miucu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_CWB_%E9%AB%98%E5%A3%AB%E5%A8%81%E9%81%93_Causeway_Bay_Road_%E7%B6%AD%E5%A4%9A%E5%88%A9%E4%BA%9E%E5%85%AC%E5%9C%92_Victoria_Park_tree_Sept_2017_IX1_%E6%AA%B8%E6%AA%AC%E6%A1%89_Corymbia_citriodora_03.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/corymbia_citriodora/tree_6.webp",
+      "author": "Gnangarra",
+      "license": "CC BY 2.5 AU",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/au/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kings_park_gnangarra_23.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/corymbia_citriodora/tree_7.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-100503-5774-Corymbia_citriodora-habit-Haleakala_Ranch_Kula-Maui_(24669572109).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/corymbia_citriodora/tree_8.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-091117-1352-Corymbia_citriodora-habit-Haleakala_Ranch_HQ_Makawao-Maui_(24363438683).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/corymbia_citriodora/tree_9.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-091117-1348-Corymbia_citriodora-habit-Haleakala_Ranch_HQ_Makawao-Maui_(24872289412).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/corymbia_citriodora/leaf_1.webp",
       "author": "Geekstreet",
@@ -81,6 +151,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/corymbia_citriodora/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-100621-7264-Corymbia_citriodora-leaves-Honokowai-Maui_(24923190252).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/corymbia_citriodora/leaf_4.webp",
+      "author": "Geekstreet",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corymbia_citriodora_-_shedding_bark_5.jpg",
+      "width": 677,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/corymbia_citriodora/bark_1.webp",
       "author": "Tortie tude",
@@ -88,6 +178,16 @@
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corymbia_citriodora_bark.JPG",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/corymbia_citriodora/bark_2.webp",
+      "author": "Geekstreet",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lemon-scented_gum_-_trunk_bark.jpg",
+      "width": 674,
       "height": 900
     },
     {
@@ -101,6 +201,16 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/corymbia_citriodora/fruit_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-020203-0017-Corymbia_citriodora-round_urn_fruit-Hobdy_collection-Maui_(24438395632).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/corymbia_citriodora/flower_1.webp",
       "author": "Steffen Bauer ( www.saatpilot.de )",
@@ -109,6 +219,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corymbia_citriodora_(lemon-scented_gum),_flowers_(SaatPilot).jpg",
       "width": 900,
       "height": 659
+    },
+    {
+      "kind": "flower",
+      "asset": "images/corymbia_citriodora/flower_2.webp",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corymbia_citriodora_(lemon-scented_gum),_flowers,_view_2_(SaatPilot).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

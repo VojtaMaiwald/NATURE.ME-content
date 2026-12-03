@@ -70,6 +70,70 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/cornus_kousa/tree_4.webp",
+      "season": "summer",
+      "author": "Homoarborea",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornus_kousa_var_chinensis_habitus.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cornus_kousa/tree_5.webp",
+      "author": "Harvey Barrison from Massapequa, NY, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Longwood_2011_09_02_0242_(6160237597).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cornus_kousa/tree_6.webp",
+      "author": "Libraryisme",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kousa_dogwood_on_the_campus_of_Haverford_College,_Haverford,_PA,_USA.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cornus_kousa/tree_7.webp",
+      "season": "summer",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-05-25_07_26_17_Korean_Dogwood_blooming_along_Pingree_Avenue_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cornus_kousa/tree_8.webp",
+      "season": "autumn",
+      "author": "Harvey Barrison from Massapequa, NY, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Longwood_2012_10_20_1055_(8673883282).jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cornus_kousa/tree_9.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-12-02_10_11_45_A_Korean_Dogwood_(left)_and_green-leaved_Japanese_Maple_(right)_in_late_autumn_along_Pingree_Avenue_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/cornus_kousa/leaf_1.webp",
       "author": "Krzysztof Golik",
@@ -88,6 +152,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornus_kousa_Milky_Way_1zz.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cornus_kousa/leaf_3.webp",
+      "author": "Σ64",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornus_kousa_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cornus_kousa/leaf_4.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornus_kousa_(Chinese_dogwood)_(Newark,_Ohio,_USA)_3_(27128343034).jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "bark",
@@ -110,6 +194,26 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/cornus_kousa/fruit_2.webp",
+      "author": "Geolina163",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WLE_2017_Kurpark_Bad_Reichenhall_Asiatischer_Blumenhartriegel_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cornus_kousa/fruit_3.webp",
+      "author": "Wzwz",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wzwz_tree_01e.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/cornus_kousa/flower_1.webp",
       "author": "graph by Mike Peel ( www.mikepeel.net )",
@@ -118,6 +222,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:At_Shugborough_2024_021.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cornus_kousa/flower_2.webp",
+      "author": "Wzwz",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wzwz_tree_01c.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cornus_kousa/flower_3.webp",
+      "author": "Wzwz",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wzwz_tree_01d.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

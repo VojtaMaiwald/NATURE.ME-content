@@ -81,6 +81,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/hevea_brasiliensis/leaf_3.webp",
+      "author": "Nativeplants garden",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hevea_brasiliensis.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/hevea_brasiliensis/leaf_4.webp",
+      "author": "Roshan Gracious",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_colour_leaves.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "bark",
       "asset": "images/hevea_brasiliensis/bark_1.webp",
       "author": "Eric Bem dos Santos",
@@ -109,6 +129,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hevea_brasiliensis_Rubber_tree_flowers_at_Peravoor_(7).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/hevea_brasiliensis/flower_2.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hevea_brasiliensis_Rubber_tree_flowers_at_Peravoor_(9).jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

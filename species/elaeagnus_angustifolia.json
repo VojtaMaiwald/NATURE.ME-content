@@ -73,6 +73,56 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/elaeagnus_angustifolia/tree_4.webp",
+      "author": "Yuriy Kvach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adamivka,_Ivanivka_Hromada_07.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/elaeagnus_angustifolia/tree_5.webp",
+      "author": "Javier martin",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elaeagnus_angustifolia_Habitus_2010-10-26_ArboretoParqueElPilarCiudadReal.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/elaeagnus_angustifolia/tree_6.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140613Elaeagnus_angustifolia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/elaeagnus_angustifolia/tree_7.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140523Elaeagnus_angustifolia1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/elaeagnus_angustifolia/tree_8.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140622Elaeagnus_angustifolia2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/elaeagnus_angustifolia/leaf_1.webp",
       "author": "Joanna Boisse",
@@ -93,6 +143,37 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/elaeagnus_angustifolia/leaf_3.webp",
+      "author": "Joanna Boisse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Oliwnik_w%C4%85skolistny_7812_8414.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/elaeagnus_angustifolia/leaf_4.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140706Elaeagnus_angustifolia2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/elaeagnus_angustifolia/leaf_5.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150424Elaeagnus_angustifolia1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/elaeagnus_angustifolia/bark_1.webp",
       "author": "Димитър Найденов / Dimìtar Nàydenov",
@@ -100,6 +181,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%80%D0%B8%D0%B7%D0%BB%D0%B8%D0%B2%D0%B0_%D0%B2%D1%8A%D1%80%D0%B1%D0%B0_-_%D1%81%D1%82%D0%B2%D0%BE%D0%BB.JPG",
       "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/elaeagnus_angustifolia/bark_2.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elaeagnus_angustifolia_bark.jpg",
+      "width": 900,
       "height": 900
     },
     {
@@ -113,6 +204,16 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/elaeagnus_angustifolia/fruit_2.webp",
+      "author": "Joanna Boisse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Oliwnik_w%C4%85skolistny_7822_8414.jpg",
+      "width": 900,
+      "height": 595
+    },
+    {
       "kind": "flower",
       "asset": "images/elaeagnus_angustifolia/flower_1.webp",
       "season": "spring",
@@ -120,6 +221,27 @@
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140518Elaeagnus_angustifolia4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/elaeagnus_angustifolia/flower_2.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140515Elaeagnus_angustifolia5.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/elaeagnus_angustifolia/flower_3.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140523Elaeagnus_angustifolia3.jpg",
       "width": 900,
       "height": 675
     }

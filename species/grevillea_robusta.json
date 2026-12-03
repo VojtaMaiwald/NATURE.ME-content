@@ -59,6 +59,66 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/grevillea_robusta/tree_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-040514-0310-Grevillea_robusta-habit-Keokea-Maui_(24075764713).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/grevillea_robusta/tree_4.webp",
+      "author": "Bageense",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grevillea_robusta_em_pra%C3%A7a_de_Bag%C3%A9-RS_07.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/grevillea_robusta/tree_5.webp",
+      "author": "RickP 08:32, 14 April 2006 (UTC)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grevillea_robusta_flowering_in_Gan_Shmuel01.jpg",
+      "width": 515,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/grevillea_robusta/tree_6.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-100629-7854-Grevillea_robusta-habit-Ulupalakua_Ranch-Maui_(25016135736).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/grevillea_robusta/tree_7.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-040514-0309-Grevillea_robusta-habit-Keokea-Maui_(24702602205).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/grevillea_robusta/tree_8.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-031210-0238-Grevillea_robusta-habit-Keokea-Maui_(24309550889).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/grevillea_robusta/leaf_1.webp",
       "author": "Krzysztof Golik",
@@ -79,6 +139,36 @@
       "height": 603
     },
     {
+      "kind": "leaf",
+      "asset": "images/grevillea_robusta/leaf_3.webp",
+      "author": "User:MarioM",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grevillea_robusta_-_leaf_(edit).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/grevillea_robusta/leaf_4.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grevillea_robusta_in_Jardin_des_Plantes_de_Toulouse_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/grevillea_robusta/leaf_5.webp",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_silky_oak_(Grevillea_robusta)_dried_leaf,_Jardim_da_Pra%C3%A7a_de_Londres,_Lisbon,_Portugal_julesvernex2.jpg",
+      "width": 636,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/grevillea_robusta/bark_1.webp",
       "author": "No machine-readable author provided. Rickjpelleg assumed (based on copyright claims)",
@@ -86,6 +176,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grevillea_robusta_trunk_bark_01.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/grevillea_robusta/bark_2.webp",
+      "author": "No machine-readable author provided. Alberto Salguero assumed (based on copyright claims)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grevillea_robusta_textura_del_tronco.jpg",
+      "width": 735,
       "height": 900
     },
     {
@@ -99,6 +199,16 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/grevillea_robusta/fruit_2.webp",
+      "author": "MargaretRDonald",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grevillearobusta40181608300_6dbb4fe9b0_o.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/grevillea_robusta/flower_1.webp",
       "author": "Bidgee",
@@ -107,6 +217,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grevillea_robusta_leaves_and_flowers_4.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/grevillea_robusta/flower_2.webp",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grevilea_May_2010-1.jpg",
+      "width": 900,
+      "height": 589
     }
   ]
 }

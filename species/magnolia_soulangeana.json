@@ -60,6 +60,83 @@
       "height": 656
     },
     {
+      "kind": "tree",
+      "asset": "images/magnolia_soulangeana/tree_3.webp",
+      "season": "spring",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_tree_in_flower_near_main_path.jpg",
+      "width": 900,
+      "height": 648
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_soulangeana/tree_4.webp",
+      "season": "spring",
+      "author": "Yannick Trottier",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saucer_Magnolia_tree.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_soulangeana/tree_5.webp",
+      "season": "spring",
+      "author": "maz84",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_tree_Austria.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_soulangeana/tree_6.webp",
+      "season": "spring",
+      "author": "Marathon",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blossom_in_St_Nicholas_Gardens_-_geograph.org.uk_-_5316319.jpg",
+      "width": 900,
+      "height": 698
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_soulangeana/tree_7.webp",
+      "season": "spring",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_tree_in_bloom_over_a_camellia_hedge_and_a_lawn_carpeted_with_petals,_Portland,_Oregon.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_soulangeana/tree_8.webp",
+      "season": "summer",
+      "author": "Michael Rivera",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VSU_Quad_Tree_7.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_soulangeana/tree_9.webp",
+      "season": "spring",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_tree_in_flower_near_horseshoe_bend.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/magnolia_soulangeana/leaf_1.webp",
       "author": "Krzysztof Golik",
@@ -80,6 +157,26 @@
       "height": 566
     },
     {
+      "kind": "leaf",
+      "asset": "images/magnolia_soulangeana/leaf_3.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_x_soulangeana_01_by_Line1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_soulangeana/leaf_4.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_x_soulangeana_04_by_Line1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/magnolia_soulangeana/bark_1.webp",
       "author": "Krzysztof Golik",
@@ -88,6 +185,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_%C3%97_soulangeana_06.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/magnolia_soulangeana/bark_2.webp",
+      "author": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_x_soulangeana1.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "fruit",
@@ -100,6 +207,16 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/magnolia_soulangeana/fruit_2.webp",
+      "author": "Emilia Karbownik",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_soulangiana_fruit.JPG",
+      "width": 900,
+      "height": 603
+    },
+    {
       "kind": "flower",
       "asset": "images/magnolia_soulangeana/flower_1.webp",
       "author": "Sergei Kazantsev",
@@ -108,6 +225,27 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150330_Magnolie_Sochi.jpg",
       "width": 900,
       "height": 735
+    },
+    {
+      "kind": "flower",
+      "asset": "images/magnolia_soulangeana/flower_2.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150407Magnolia_x_soulangeana2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/magnolia_soulangeana/flower_3.webp",
+      "author": "James F",
+      "license": "CC BY 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_%C3%97_soulangeana_blossom.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

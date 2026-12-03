@@ -59,6 +59,26 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/persea_americana/tree_3.webp",
+      "author": "Nana Pearls",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avocado_tree_inside_a_perimeter_wall.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/persea_americana/tree_4.webp",
+      "author": "Afifa Afrin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persea_americana_(Avocado)_tree_in_RDA,_Bogra_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/persea_americana/leaf_1.webp",
       "author": "Red-back spider",
@@ -79,6 +99,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/persea_americana/leaf_3.webp",
+      "author": "CostaPPPR",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abacate-folha.jpg",
+      "width": 900,
+      "height": 619
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/persea_americana/leaf_4.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persea_americana_18zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/persea_americana/leaf_5.webp",
+      "author": "Dinesh Valke from Thane, India",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persea_americana_(5595624644).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "fruit",
       "asset": "images/persea_americana/fruit_1.webp",
       "author": "B.navez",
@@ -89,6 +139,26 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/persea_americana/fruit_2.webp",
+      "author": "Denis kasozi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ugandan_avocado_fruits_on_the_tree_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/persea_americana/fruit_3.webp",
+      "author": "marya",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avocado_tree_next_door.jpg",
+      "width": 900,
+      "height": 717
+    },
+    {
       "kind": "flower",
       "asset": "images/persea_americana/flower_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -97,6 +167,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persea_americana_kz02.jpg",
       "width": 900,
       "height": 643
+    },
+    {
+      "kind": "flower",
+      "asset": "images/persea_americana/flower_2.webp",
+      "author": "阿橋 HQ",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%B1%B7%E6%A2%A8(%E7%89%9B%E6%B2%B9%E6%9E%9C)_Persea_americana_-%E9%A6%99%E6%B8%AF%E8%8A%B1%E5%B1%95_Hong_Kong_Flower_Show-_(45773285394).jpg",
+      "width": 679,
+      "height": 900
     }
   ]
 }

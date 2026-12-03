@@ -70,6 +70,78 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/zelkova_serrata/tree_4.webp",
+      "author": "Asanagi",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakusan-jinja_zelkova_tree_2023-08-17.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/zelkova_serrata/tree_5.webp",
+      "author": "そらみみ (Soramimi)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zelkova_tree_in_Hakozaki_Campus,_Kyushu_University.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/zelkova_serrata/tree_6.webp",
+      "season": "autumn",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zelkova_serrata_in_Golden_Valley_Tree_Park,_May_2022_03.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/zelkova_serrata/tree_7.webp",
+      "author": "Resolution.2100",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Higashine_Ookeyaki.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/zelkova_serrata/tree_8.webp",
+      "author": "Yoshikazu TAKADA from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sky,_Trees_and_Big_Tree_(23418996916).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/zelkova_serrata/tree_9.webp",
+      "author": "Clementina",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zelkova_serrata,_Clementina.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/zelkova_serrata/tree_10.webp",
+      "season": "autumn",
+      "author": "Pmlydon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dangsan-namu-suhan-village-korea_PML9647.jpg",
+      "width": 900,
+      "height": 641
+    },
+    {
       "kind": "leaf",
       "asset": "images/zelkova_serrata/leaf_1.webp",
       "author": "Meneerke bloem",
@@ -101,6 +173,27 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/zelkova_serrata/leaf_4.webp",
+      "author": "Baummapper",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bergpark_Wilhelmsh%C3%B6he_-_Baum_209a_2020-07-11_b.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/zelkova_serrata/leaf_5.webp",
+      "season": "autumn",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zelkova_serrata_Village_Green_3zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/zelkova_serrata/bark_1.webp",
       "author": "Geographer",
@@ -109,6 +202,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_Zelkova_serrata.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/zelkova_serrata/bark_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zelkova_serrata_in_Eastwoodhill_Arboretum_(1).jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

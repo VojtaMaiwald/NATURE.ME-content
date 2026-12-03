@@ -71,6 +71,67 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/koelreuteria_paniculata/tree_4.webp",
+      "author": "Nightflyer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sachsen,_Dresden,_Strassenbaum_NIK_7064.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/koelreuteria_paniculata/tree_5.webp",
+      "author": "Michael Rivera",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drexel_Park_Golden_Raintrees.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/koelreuteria_paniculata/tree_6.webp",
+      "author": "jacilluch",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabonero_de_China_(17937379483).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/koelreuteria_paniculata/tree_7.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koelreuteria_paniculata_001.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/koelreuteria_paniculata/tree_8.webp",
+      "author": "Yuriy Kvach",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldenrain_tree_in_Odessa.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/koelreuteria_paniculata/tree_9.webp",
+      "season": "autumn",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koelreuteria_paniculata_JPG1H.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/koelreuteria_paniculata/leaf_1.webp",
       "author": "Syp",
@@ -89,6 +150,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koelreuteria_paniculata_Roztrzeplin_wiechowaty_2024-05-26_03.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/koelreuteria_paniculata/leaf_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koelreuteria_paniculata_Roztrzeplin_wiechowaty_2024-05-26_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/koelreuteria_paniculata/leaf_4.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koelreuteria_paniculata_6zz.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/koelreuteria_paniculata/leaf_5.webp",
+      "author": "Wouter Hagens",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koelreuteria_paniculata_A.jpg",
+      "width": 900,
+      "height": 598
     },
     {
       "kind": "bark",
@@ -111,6 +202,27 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/koelreuteria_paniculata/fruit_2.webp",
+      "author": "Yuriy Kvach",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldenrain_tree_fruits,_Odessa.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/koelreuteria_paniculata/fruit_3.webp",
+      "season": "winter",
+      "author": "Gerd Eichmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baden-Baden-Koelreuteria_paniculata-98-Blasen-Esche-Winter-Frucht-2013-gje.jpg",
+      "width": 900,
+      "height": 892
+    },
+    {
       "kind": "flower",
       "asset": "images/koelreuteria_paniculata/flower_1.webp",
       "author": "Meneerke bloem",
@@ -118,6 +230,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koelreuteria_paniculata_inflorescense_RHu_02.JPG",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/koelreuteria_paniculata/flower_2.webp",
+      "author": "Beko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koelreuteria_paniculata_fruits_in_Yerevan.jpg",
+      "width": 673,
       "height": 900
     }
   ]

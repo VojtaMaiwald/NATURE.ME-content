@@ -83,6 +83,78 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/nothofagus_antarctica/tree_5.webp",
+      "author": "Jan Reurink",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_Tierra_del_Fuego.jpg",
+      "width": 900,
+      "height": 577
+    },
+    {
+      "kind": "tree",
+      "asset": "images/nothofagus_antarctica/tree_6.webp",
+      "author": "Jan Reurink",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_Tierra_del_Fuego_1.jpg",
+      "width": 900,
+      "height": 581
+    },
+    {
+      "kind": "tree",
+      "asset": "images/nothofagus_antarctica/tree_7.webp",
+      "author": "Pavel Špindler",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laguna_Los_Patos_-_panoramio_(1).jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/nothofagus_antarctica/tree_8.webp",
+      "author": "John Spooner",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Windswept_tree_TdP.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/nothofagus_antarctica/tree_9.webp",
+      "author": "Lin linao",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_antarctica_en_Reserva_Nacional_Coyhaique.JPG",
+      "width": 900,
+      "height": 586
+    },
+    {
+      "kind": "tree",
+      "asset": "images/nothofagus_antarctica/tree_10.webp",
+      "season": "autumn",
+      "author": "Pato Novoa from Valparaíso, Chile",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_antarctica_-_Flickr_-_Pato_Novoa.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/nothofagus_antarctica/tree_11.webp",
+      "season": "autumn",
+      "author": "Pato Novoa from Valparaíso, Chile",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puesco,_oto%C3%B1o_2016_-_Flickr_-_Pato_Novoa.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/nothofagus_antarctica/leaf_1.webp",
       "author": "Meneerke bloem",
@@ -103,6 +175,26 @@
       "height": 644
     },
     {
+      "kind": "leaf",
+      "asset": "images/nothofagus_antarctica/leaf_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_antarctica_Notofagus_po%C5%82udniowy_2023-06-08_04.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/nothofagus_antarctica/leaf_4.webp",
+      "author": "NobbiP",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antarktische_Scheinbuche_Nothofagus_antarctica_4009.jpg",
+      "width": 900,
+      "height": 704
+    },
+    {
       "kind": "bark",
       "asset": "images/nothofagus_antarctica/bark_1.webp",
       "author": "NobbiP",
@@ -121,6 +213,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_antarctica_C.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/nothofagus_antarctica/flower_2.webp",
+      "author": "Wouter Hagens",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nothofagus_antarctica_B.jpg",
+      "width": 900,
+      "height": 579
     }
   ]
 }

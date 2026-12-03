@@ -59,6 +59,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/roystonea_regia/tree_3.webp",
+      "author": "Ángel M. Felicísimo from Mérida, España",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roystonea_regia,_Marab%C3%BA,_Cuba_(4190728838).jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "tree",
+      "asset": "images/roystonea_regia/tree_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110330-4113-Roystonea_regia-habit-Garden_of_Eden_Keanae-Maui_(24450580194).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/roystonea_regia/tree_5.webp",
+      "author": "ImagePerson",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palm_Roystonea_regia_with_Floral_Cluster_Ft_Lauderdale_3666.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/roystonea_regia/tree_6.webp",
+      "author": "Tzuhsun Hsu",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avenue_of_royal_palm_trees_at_the_entrance_to_Zhongxing_New_Village.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/roystonea_regia/tree_7.webp",
+      "author": "Wee Hong",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_palm_in_UPMKB.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/roystonea_regia/tree_8.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roystonea_regia_(royal_palms)_(Sanibel_Island,_Florida,_USA)_4_(27198810163).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/roystonea_regia/tree_9.webp",
+      "author": "SKsiddhartthan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palm_worm_view.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/roystonea_regia/leaf_1.webp",
       "author": "SOOATSIMC 223 Tsaueng TTPMRA",
@@ -79,6 +149,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/roystonea_regia/leaf_3.webp",
+      "author": "SOOATSIMC 223 Tsaueng TTPMRA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%AD%E7%92%B0_Central_%E6%B8%AF%E6%99%AF%E8%A1%97_Harbour_View_Street_%E4%BA%A4%E6%98%93%E5%BB%A3%E5%A0%B4_Exchange_Square_tree_Roystonea_regia_leaves_September_2022_Px3_03.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/roystonea_regia/leaf_4.webp",
+      "author": "SOOATSIMC 223 Tsaueng TTPMRA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_%E4%B8%AD%E7%92%B0_Central_%E6%B8%AF%E6%99%AF%E8%A1%97_Harbour_View_Street_%E4%BA%A4%E6%98%93%E5%BB%A3%E5%A0%B4_Exchange_Square_tree_Roystonea_regia_leaves_September_2022_Px3_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/roystonea_regia/bark_1.webp",
       "author": "Forest & Kim Starr",
@@ -89,12 +179,52 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/roystonea_regia/bark_2.webp",
+      "author": "Kumar83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Palm_Trunk.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/roystonea_regia/bark_3.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roystonea_regia_0zz.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "fruit",
       "asset": "images/roystonea_regia/fruit_1.webp",
       "author": "Forest and Kim Starr",
       "license": "CC BY 3.0 US",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120522-6189-Roystonea_regia-fruit-Iao_Tropical_Gardens_of_Maui-Maui_(25143298085).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/roystonea_regia/fruit_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110330-3798-Roystonea_regia-flowers_and_fruit-Garden_of_Eden_Keanae-Maui_(24987436731).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/roystonea_regia/fruit_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110330-3799-Roystonea_regia-green_fruit-Garden_of_Eden_Keanae-Maui_(25080750655).jpg",
       "width": 900,
       "height": 675
     },

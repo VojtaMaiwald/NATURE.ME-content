@@ -59,6 +59,86 @@
       "height": 716
     },
     {
+      "kind": "tree",
+      "asset": "images/sabal_palmetto/tree_3.webp",
+      "author": "Billy Hathorn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Carolina_palmetto_tree,_Columbia_IMG_4790.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sabal_palmetto/tree_4.webp",
+      "author": "Jeff Stark",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palm_trees_with_sun_behind_them_01439.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sabal_palmetto/tree_5.webp",
+      "author": "CoolGuySlate",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SabalPalmettoVirginiaBeachPlanting.jpg",
+      "width": 900,
+      "height": 827
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sabal_palmetto/tree_6.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabal_palmetto_(cabbage_palm_tree)_(Sanibel_Island,_Florida,_USA)_7_(25736894956).jpg",
+      "width": 900,
+      "height": 847
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sabal_palmetto/tree_7.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabal_palmetto_(cabbage_palm_tree)_(Sanibel_Island,_Florida,_USA)_2_(25004154963).jpg",
+      "width": 900,
+      "height": 824
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sabal_palmetto/tree_8.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabal_palmetto_(cabbage_palm_tree)_(Sanibel_Island,_Florida,_USA)_6_(25762970725).jpg",
+      "width": 630,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sabal_palmetto/tree_9.webp",
+      "author": "CoolGuySlate",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SabalPalm627363.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sabal_palmetto/tree_10.webp",
+      "author": "CoolGuySlate",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HurricaneCutPalmTree.jpg",
+      "width": 883,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/sabal_palmetto/leaf_1.webp",
       "author": "John Tann from Sydney, Australia",
@@ -79,12 +159,32 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/sabal_palmetto/leaf_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabal_palmetto_kz2.JPG",
+      "width": 637,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/sabal_palmetto/bark_1.webp",
       "author": "Mmcknight4",
       "license": "Public domain",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spalmettotrunk.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sabal_palmetto/bark_2.webp",
+      "author": "scott.zona",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Octoblepharum_albidum_%E2%80%94_Scott_Zona_003.jpg",
       "width": 675,
       "height": 900
     },

@@ -59,6 +59,36 @@
       "height": 506
     },
     {
+      "kind": "tree",
+      "asset": "images/elaeis_guineensis/tree_3.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elaeis_guineensis_16zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/elaeis_guineensis/tree_4.webp",
+      "author": "Marco Schmidt [1]",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elaeis_guineensis_MS_3467.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/elaeis_guineensis/tree_5.webp",
+      "author": "Kuuzy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Palm_fruit_harvester,_harvesting_palm_fruit.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/elaeis_guineensis/leaf_1.webp",
       "author": "David J. Stang",
@@ -99,12 +129,42 @@
       "height": 599
     },
     {
+      "kind": "fruit",
+      "asset": "images/elaeis_guineensis/fruit_2.webp",
+      "author": "Bongoman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elaeis_guineensis_fruits_on_tree.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/elaeis_guineensis/fruit_3.webp",
+      "author": "Noblevmy at Malayalam Wikipedia",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oilpalm3.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/elaeis_guineensis/flower_1.webp",
       "author": "Forest and Kim Starr",
       "license": "CC BY 3.0 US",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120702-7943-Elaeis_guineensis-flowers_and_fruit-USDA_Plant_Materials_Center-Molokai_(25159984986).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/elaeis_guineensis/flower_2.webp",
+      "author": "阿橋 HQ",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%B2%B9%E6%A3%95_Elaeis_guineensis_-%E9%A6%99%E6%B8%AF%E5%85%AC%E5%9C%92_Hong_Kong_Park-_(19362593940).jpg",
       "width": 675,
       "height": 900
     }

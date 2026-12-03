@@ -60,6 +60,76 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/eucalyptus_deglupta/tree_3.webp",
+      "author": "Janine Sprout",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow-eucalyptus-Keanae-Arboretum-Maui-Trailblazer.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_deglupta/tree_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-130214-1574-Eucalyptus_deglupta-habit-Waihee-Maui_(24838114019).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_deglupta/tree_5.webp",
+      "author": "Robert Linsdell from St. Andrews, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_Deglupta_Tree._Dole_Plantation,_Plantation_Rd,_Wahiawa_(503600)_(20401220045).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_deglupta/tree_6.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_deglupta_kz02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_deglupta/tree_7.webp",
+      "author": "Chamaemelum",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RAINBOWTREE.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_deglupta/tree_8.webp",
+      "author": "Bruceanthro",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EucalyptusDeglupta_TallTree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_deglupta/tree_9.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110307-2221-Eucalyptus_deglupta-habit-Kula_Botanical_Garden-Maui_(24984503371).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/eucalyptus_deglupta/leaf_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -80,6 +150,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/eucalyptus_deglupta/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-130214-1576-Eucalyptus_deglupta-leaves-Waihee-Maui_(24910170730).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/eucalyptus_deglupta/leaf_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090623-1556-Eucalyptus_deglupta-leaves-Hana_Hwy_Upper_Nahiku-Maui_(24940542536).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/eucalyptus_deglupta/bark_1.webp",
       "author": "Forest and Kim Starr",
@@ -88,6 +178,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_deglupta,_trunk,_Hawaii.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/eucalyptus_deglupta/bark_2.webp",
+      "author": "Paxson Woelber",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Eucalyptus_Maui.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "fruit",
@@ -100,12 +200,32 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/eucalyptus_deglupta/fruit_2.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_060703-8294_Eucalyptus_deglupta.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/eucalyptus_deglupta/flower_1.webp",
       "author": "Forest & Kim Starr",
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_060703-8292_Eucalyptus_deglupta.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/eucalyptus_deglupta/flower_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090618-1057-Eucalyptus_deglupta-leaves_and_flowers-Hana_Hwy-Maui_(24872168841).jpg",
       "width": 900,
       "height": 675
     }

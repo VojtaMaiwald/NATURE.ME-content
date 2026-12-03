@@ -72,6 +72,66 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/melia_azedarach/tree_4.webp",
+      "author": "Bijay Chaurasia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pond_of_Kuruwapari_Chaudharitol-_Inaruwa,_Kosi_Municipality-WLV-2252.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/melia_azedarach/tree_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090520-8203-Melia_azedarach-flowering_habit_view_Maalaea-Keokea-Maui_(24588391309).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/melia_azedarach/tree_6.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090601-8705-Melia_azedarach-fruiting_habit-Ulupalakua-Maui_(24593336329).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/melia_azedarach/tree_7.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_040514-0257_Melia_azedarach.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/melia_azedarach/tree_8.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_030628-0004_Melia_azedarach.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/melia_azedarach/tree_9.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090520-8211-Melia_azedarach-flowering_habit-Keokea-Maui_(24956013185).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/melia_azedarach/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -88,6 +148,36 @@
       "license": "CC BY 3.0 US",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090518-7891-Melia_azedarach-flowers_and_leaves-Omaopio-Maui_(24587757059).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/melia_azedarach/leaf_3.webp",
+      "author": "Suflomo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feuille_20140607_190250.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/melia_azedarach/leaf_4.webp",
+      "author": "François Delonnay",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hojas_de_Neem_(Melia_azedarach).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/melia_azedarach/leaf_5.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070830-8213_Melia_azedarach.jpg",
       "width": 675,
       "height": 900
     },
@@ -112,6 +202,16 @@
       "height": 600
     },
     {
+      "kind": "fruit",
+      "asset": "images/melia_azedarach/fruit_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090601-8706-Melia_azedarach-fruit-Ulupalakua-Maui_(24330361344).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/melia_azedarach/flower_1.webp",
       "author": "Forest and Kim Starr",
@@ -120,6 +220,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090518-7888-Melia_azedarach-flowers-Omaopio-Maui_(24955358495).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/melia_azedarach/flower_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090518-7887-Melia_azedarach-flowers-Omaopio-Maui_(24837404902).jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

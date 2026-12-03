@@ -59,6 +59,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/cassia_fistula/tree_3.webp",
+      "author": "PumpkinSky",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldenrain_Tree_in_Thailand.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cassia_fistula/tree_4.webp",
+      "author": "Banswalhemant",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_shower_tree.jpg",
+      "width": 721,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cassia_fistula/tree_5.webp",
+      "author": "Gayathri8843",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GOLDEN_SHOWER_TREE(cassia_fistula).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cassia_fistula/tree_6.webp",
+      "author": "Dcdinda",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flower_tree_1.jpg",
+      "width": 900,
+      "height": 888
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cassia_fistula/tree_7.webp",
+      "author": "Keshuseeker",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amaltaas_in_Summers.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cassia_fistula/tree_8.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090720-3030-Cassia_fistula-flowering_habit-Waiehu-Maui_(24970135425).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cassia_fistula/tree_9.webp",
+      "author": "Biswarup Ganguly",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sector-V_Saltlake_-_Kolkata_2011-04-29_2369.JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "leaf",
       "asset": "images/cassia_fistula/leaf_1.webp",
       "author": "JMK",
@@ -77,6 +147,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassia_fistula,_blare,_a,_Manie_van_der_Schijff_BT.jpg",
       "width": 900,
       "height": 785
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cassia_fistula/leaf_3.webp",
+      "author": "Shijan Kaakkara",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Laburnum_-_%E0%B4%95%E0%B4%A3%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%8A%E0%B4%A8%E0%B5%8D%E0%B4%A8_003.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cassia_fistula/leaf_4.webp",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassia_fistula_in_Dominica_BG_(3).jpg",
+      "width": 676,
+      "height": 900
     },
     {
       "kind": "bark",
@@ -99,6 +189,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/cassia_fistula/fruit_2.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_020630-0007_Cassia_fistula.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/cassia_fistula/flower_1.webp",
       "author": "Basile Morin",
@@ -107,6 +207,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassia_fistula_(Golden_rain_tree)_flowers.jpg",
       "width": 900,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cassia_fistula/flower_2.webp",
+      "author": "A. J. T. Johnsingh, WWF-India and NCF",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassia_fistula,_Golden_shower_tree,_is_one_of_the_few_native_trees_that_can_match_with_exotic_flowering_trees,_AJT_Johnsingh.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cassia_fistula/flower_3.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassia_fistula_-_Golden_shower_tree_flowers_at_Peravoor_2018_(21).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

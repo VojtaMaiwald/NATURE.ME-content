@@ -59,6 +59,66 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/brachychiton_acerifolius/tree_3.webp",
+      "author": "gérard from Nouméa, (Nouvelle-Calédonie)",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kurrajong_(Flame_Tree)_(23171522133).jpg",
+      "width": 900,
+      "height": 673
+    },
+    {
+      "kind": "tree",
+      "asset": "images/brachychiton_acerifolius/tree_4.webp",
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0 AU",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illawarra_Flame_Tree_(Brachychiton_acerifolius).jpg",
+      "width": 746,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/brachychiton_acerifolius/tree_5.webp",
+      "author": "IgnorantArmies",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illawarra_flame_tree,_East_Fremantle,_ii.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/brachychiton_acerifolius/tree_6.webp",
+      "author": "Sue Allen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilawarra_Flame_Tree,_coming_into_bloom_just_as_the_Jacarandas_are_finishing._-_panoramio.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/brachychiton_acerifolius/tree_7.webp",
+      "author": "Haudsum Tucakm",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SZ_Shenzhen_Futian_Fuqiang_Road_red_tree_May_2025_R12S_05.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/brachychiton_acerifolius/tree_8.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090702-2073-Brachychiton_acerifolius-flowering_habit-Hana-Maui_(24672933050).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/brachychiton_acerifolius/leaf_1.webp",
       "author": "tree-species",
@@ -79,12 +139,52 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/brachychiton_acerifolius/leaf_3.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070810-8021_Brachychiton_acerifolius.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/brachychiton_acerifolius/leaf_4.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachychiton_acerifolius_5zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/brachychiton_acerifolius/leaf_5.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachychiton_acerifolius_8zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/brachychiton_acerifolius/bark_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachychiton_acerifolius_Brachychiton_klonolistny_2023-02-24_09.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/brachychiton_acerifolius/bark_2.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_080715-9247_Brachychiton_acerifolius.jpg",
       "width": 675,
       "height": 900
     },
@@ -97,6 +197,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachychiton_acerifolius_Brachychiton_klonolistny_2023-02-24_08.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/brachychiton_acerifolius/fruit_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachychiton_acerifolius_Brachychiton_klonolistny_2023-02-24_05.jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "flower",

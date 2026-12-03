@@ -61,6 +61,86 @@
       "height": 563
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_halepensis/tree_3.webp",
+      "author": "Christian Ferrer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aleppo_Pines_grove,_Pinet,_H%C3%A9rault.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_halepensis/tree_4.webp",
+      "author": "Christian Ferrer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aleppo_Pine_in_front_of_the_Mediterranean_Sea.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_halepensis/tree_5.webp",
+      "author": "Rafa Velazquez",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pino_solitario_en_cala_Figuera,_Mallorca.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_halepensis/tree_6.webp",
+      "author": "spacebirdy (also known as geimfyglið (:> )=| made with Sternenlaus -spirit)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calanques_--_Calanque_de_Port_Pin_-_Pinus_halepensis.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_halepensis/tree_7.webp",
+      "author": "Someone35",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_tree_near_Stella_Maris_Monastery,_Haifa.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_halepensis/tree_8.webp",
+      "author": "צולם על ידי עמוס מרון",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_Trees_Jerusalem.jpg",
+      "width": 900,
+      "height": 797
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_halepensis/tree_9.webp",
+      "author": "Christian Ferrer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trail_and_Aleppo_Pines_grove,_Pinet,_H%C3%A9rault.jpg",
+      "width": 900,
+      "height": 597
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_halepensis/tree_10.webp",
+      "author": "Lothar Velling - Web…",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_tree_on_Formentera_-_panoramio.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_halepensis/leaf_1.webp",
       "author": "IM027",
@@ -81,12 +161,42 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/pinus_halepensis/leaf_3.webp",
+      "author": "Bidgee",
+      "license": "CC BY-SA 2.5 AU",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/au/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lone_Pine_leaves.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_halepensis/leaf_4.webp",
+      "author": "Balles2601",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_halepensis_2601.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/pinus_halepensis/bark_1.webp",
       "author": "Philmarin",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:P._halepensis-bark-4.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_halepensis/bark_2.webp",
+      "author": "Philmarin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P._halepensis-bark-3.jpg",
       "width": 675,
       "height": 900
     },
@@ -99,6 +209,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_halepensis_cone,_Vic-la-Gardiole_cf01.jpg",
       "width": 900,
       "height": 563
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_halepensis/fruit_2.webp",
+      "author": "Petar Milošević",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_pine_cone.jpg",
+      "width": 900,
+      "height": 586
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_halepensis/flower_1.webp",
+      "author": "Victor M. Vicente Selvas",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_halepensis_flor_masculina_1_de_maig_de_2009.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

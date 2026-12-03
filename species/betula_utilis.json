@@ -70,6 +70,77 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/betula_utilis/tree_4.webp",
+      "author": "FarceRéjeane",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:10_avril_2019_-_5_-_Visite_de_Keukenhof_-_Canon_-_216.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_utilis/tree_5.webp",
+      "author": "Fab5669",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2lons_-_petit_jard_(2).JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_utilis/tree_6.webp",
+      "author": "Liné1",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_utilis02_by_Line1.jpg",
+      "width": 717,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_utilis/tree_7.webp",
+      "author": "Guptaele",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vof_43.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_utilis/tree_8.webp",
+      "season": "winter",
+      "author": "Joe Mabel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J.A._Witt_Winter_Garden_03_-_northern_Chinese_red_birch_(Betula_albosinensis_var._septentrionalis).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_utilis/tree_9.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_utilis_-_Bhoj_Patra_Tree_on_way_from_Gangria_to_Valley_of_Flowers_National_Park_-_during_LGFC_-_VOF_2019_(3).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_utilis/tree_10.webp",
+      "author": "Bijaya2043",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mt.Annapurna_(29).JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/betula_utilis/leaf_1.webp",
       "author": "David J. Stang",
@@ -90,6 +161,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/betula_utilis/leaf_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_utilis_kz01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_utilis/leaf_4.webp",
+      "author": "Radomil",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_albosinensis_var_septentrionalis_RB4.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_utilis/leaf_5.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_utilis_-_Bhoj_Patra_Tree_on_way_from_Gangria_to_Hemkund_at_Valley_of_Flowers_National_Park_-_during_LGFC_-_VOF_2019_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/betula_utilis/bark_1.webp",
       "author": "Tony Hisgett from Birmingham, UK",
@@ -100,6 +201,26 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/betula_utilis/bark_2.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_utilis_-_Bhoj_Patra_Tree_on_way_from_Gangria_to_Hemkund_at_Valley_of_Flowers_National_Park_-_during_LGFC_-_VOF_2019_(4).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/betula_utilis/fruit_1.webp",
+      "author": "Sten Porse",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula-albosinensis-fruits.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
       "kind": "flower",
       "asset": "images/betula_utilis/flower_1.webp",
       "author": "Krzysztof Golik",
@@ -108,6 +229,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_utilis_in_Hackfalls_Arboretum_(3).jpg",
       "width": 900,
       "height": 790
+    },
+    {
+      "kind": "flower",
+      "asset": "images/betula_utilis/flower_2.webp",
+      "author": "Liné1",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_utilis01_by_Line1.jpg",
+      "width": 900,
+      "height": 767
     }
   ]
 }

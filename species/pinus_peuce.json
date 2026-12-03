@@ -70,6 +70,67 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_peuce/tree_4.webp",
+      "author": "Darkocv",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE_%D1%88%D1%83%D0%BC%D0%B0%D1%82%D0%B0_%D0%BD%D0%B0_%D0%91%D0%B0%D0%B1%D0%B0_2015.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_peuce/tree_5.webp",
+      "author": "Baummapper",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bergpark_Wilhelmsh%C3%B6he_-_Baum_343_2019-05-30.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_peuce/tree_6.webp",
+      "author": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_pine_at_Gibberd_Garden_Essex_England_01.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_peuce/tree_7.webp",
+      "season": "winter",
+      "author": "NachoMC on Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_peuce_Todorin.jpg",
+      "width": 757,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_peuce/tree_8.webp",
+      "author": "MPF Maliovica_bungaloes_IMG_1850.jpg : Deyan Vasilev ( User:Dido3 )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maliovica_Pinus_peuce1.jpg",
+      "width": 900,
+      "height": 678
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_peuce/tree_9.webp",
+      "author": "Krzysztof Popławski",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bursztywnoa_Dama_-_sosna_rumelijska_-_drzewo_pomnikowe_w_Parku_Dietla_w_Sosnowcu,_PL.ZIPOP.1393.PP.2475011.1798,_5_czerwca_2024_001.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_peuce/leaf_1.webp",
       "author": "Agnieszka Kwiecień ( Nova )",
@@ -90,6 +151,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/pinus_peuce/leaf_3.webp",
+      "author": "Agnieszka Kwiecień ( Nova )",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_peuce_Sosna_rumelijska_2006-05-03_01.jpg",
+      "width": 900,
+      "height": 673
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_peuce/leaf_4.webp",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_peuce_(Macedonian_Pine)_-_foliage_-_Flickr_-_S._Rae.jpg",
+      "width": 900,
+      "height": 714
+    },
+    {
       "kind": "bark",
       "asset": "images/pinus_peuce/bark_1.webp",
       "season": "spring",
@@ -101,6 +182,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/pinus_peuce/bark_2.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_peuce_a1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "fruit",
       "asset": "images/pinus_peuce/fruit_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -109,6 +200,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_peuce_kz04.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_peuce/fruit_2.webp",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_peuce_-_Stanley_M._Rowe_Arboretum_-_DSC03381.JPG",
+      "width": 631,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_peuce/fruit_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_peuce_Sosna_rumelijska_2022-05-22_02.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "flower",

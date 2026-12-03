@@ -71,6 +71,106 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/aptenodytes_patagonicus/bird_4.webp",
+      "author": "franek2",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vagues_et_manchots_%C3%A0_l%27assaut_de_la_plage.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_patagonicus/bird_5.webp",
+      "author": "Ben Tubby",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Falkland_Islands_Penguins_49.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_patagonicus/bird_6.webp",
+      "author": "User:Pismire",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colony_of_aptenodytes_patagonicus.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_patagonicus/bird_7.webp",
+      "author": "Godot13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SGI-2016-South_Georgia_(Salisbury_Plain)%E2%80%93King_penguin_(Aptenodytes_patagonicus)_02.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_patagonicus/bird_8.webp",
+      "author": "Liam Quinn from Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Penguins_on_Saunders_Island_(5586248389).jpg",
+      "width": 900,
+      "height": 717
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_patagonicus/bird_9.webp",
+      "author": "Liam Quinn from Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Penguins_grooming_(5848657283).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_patagonicus/bird_10.webp",
+      "author": "Benoit Gineste",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manchot_royal_sans_sa_couronne_Kerguelen.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_patagonicus/bird_11.webp",
+      "author": "Romain GOUYET",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parade_Royale.jpg",
+      "width": 676,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_patagonicus/bird_12.webp",
+      "author": "Liam Quinn from Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Penguin_grooming_(5848680649).jpg",
+      "width": 684,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_patagonicus/bird_13.webp",
+      "author": "Liam Quinn from Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Penguin_scratching_(5720104378).jpg",
+      "width": 900,
+      "height": 854
+    },
+    {
       "kind": "juvenile",
       "asset": "images/aptenodytes_patagonicus/juvenile_1.webp",
       "author": "Pismire",
@@ -79,6 +179,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_Aptenodytes_patagonicus.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/aptenodytes_patagonicus/juvenile_2.webp",
+      "author": "Ville Miettinen",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_penguin_chick.jpg",
+      "width": 900,
+      "height": 709
     }
   ]
 }

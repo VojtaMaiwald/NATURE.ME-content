@@ -62,6 +62,86 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_pinea/tree_3.webp",
+      "author": "Livioandronico2013",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_pinea_and_ruins_on_Palatine_Hill.jpg",
+      "width": 635,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_pinea/tree_4.webp",
+      "author": "Timothy A. Gonsalves",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umbrella_Pines_Vatican_Gardens_Rome_Sep19_D72_11717.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_pinea/tree_5.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umbrella_Pine_Palm_Roquebrune_Cap_Martin_France_Sep23_A7C_06565.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_pinea/tree_6.webp",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santander_-_trees.jpg",
+      "width": 900,
+      "height": 515
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_pinea/tree_7.webp",
+      "author": "Harald Hoyer from Schwerin, Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_One_Tree_(3653498454).jpg",
+      "width": 673,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_pinea/tree_8.webp",
+      "author": "Dubas from Oviedo, España",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_pinea_trees_Do%C3%B1ana.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_pinea/tree_9.webp",
+      "author": "b r e n t",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_on_UCLA_campus.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_pinea/tree_10.webp",
+      "author": "koci",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_borghese_Roma_(14758431290).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_pinea/leaf_1.webp",
       "author": "Lanntaron",
@@ -82,12 +162,42 @@
       "height": 759
     },
     {
+      "kind": "leaf",
+      "asset": "images/pinus_pinea/leaf_3.webp",
+      "author": "Rosendahl",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conifer_needle.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_pinea/leaf_4.webp",
+      "author": "Hans-Peter Balfanz 20:11, 26 November 2018 (UTC)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puntagorda_-_Kiefernadeln_im_Nebel_2018-11.jpg",
+      "width": 900,
+      "height": 508
+    },
+    {
       "kind": "bark",
       "asset": "images/pinus_pinea/bark_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_pinea_Sosna_pinia_2024-01-20_Malaga_07.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_pinea/bark_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_pinea_Sosna_pinia_2024-01-20_Malaga_08.jpg",
       "width": 675,
       "height": 900
     },

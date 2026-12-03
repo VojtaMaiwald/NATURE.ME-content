@@ -61,6 +61,67 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/albizia_julibrissin/tree_3.webp",
+      "season": "summer",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albizia_julibrissin_(silk_tree,_pink_siris),_tree_in_flower_(SaatPilot).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/albizia_julibrissin/tree_4.webp",
+      "author": "Cmapm",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albizzia_julibrissin_in_Sevastopol_1.jpg",
+      "width": 900,
+      "height": 792
+    },
+    {
+      "kind": "tree",
+      "asset": "images/albizia_julibrissin/tree_5.webp",
+      "author": "Nickispeaki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reni_%D0%BC%D1%96%D1%81%D1%82%D0%BE_10_%D0%B0%D0%BA%D0%B0%D1%86%D1%96%D1%8F.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/albizia_julibrissin/tree_6.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-06-24_09_47_31_View_up_into_the_canopy_of_a_mimosa-silk_tree_blooming_along_Salem_County_Route_641_(Penns_Grove-Auburn_Road)_in_Carneys_Point_Township,_Salem_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/albizia_julibrissin/tree_7.webp",
+      "author": "EgorovaSvetlana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albizia_julibrissin_Persian_silk_tree_pink_silk_tree_mimosa_tree_Arnold_Arboretum.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/albizia_julibrissin/tree_8.webp",
+      "author": "Beyond My Ken",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persian_silk_tree_in_flower_NYC.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/albizia_julibrissin/leaf_1.webp",
       "author": "Wasp32",
@@ -92,12 +153,42 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/albizia_julibrissin/leaf_4.webp",
+      "author": "Gareth Wyn Jones",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010-08-21_Mount_Auburn_Cemetery_09.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/albizia_julibrissin/leaf_5.webp",
+      "author": "Wasp32",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albj.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/albizia_julibrissin/bark_1.webp",
       "author": "Димитър Найденов / Dimìtar Nàydenov",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B1%D0%B8%D1%86%D0%B8%D1%8F_-_%D0%BA%D0%BE%D1%80%D0%B0.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/albizia_julibrissin/bark_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-03-10_15_54_01_Silk_Tree_(Mimosa)_bark_along_Parkway_Avenue_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
       "width": 675,
       "height": 900
     },
@@ -112,6 +203,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/albizia_julibrissin/fruit_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-30_11_54_22_Mimosa_seed_pods_along_Conway_Avenue_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/albizia_julibrissin/flower_1.webp",
       "season": "summer",
@@ -121,6 +222,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albizia_julibrissin_flower_closeup.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/albizia_julibrissin/flower_2.webp",
+      "author": "Gerardolagunes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_flores_rosadas_texas_pink_flower_tree_(9).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/albizia_julibrissin/flower_3.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-07-15_19_48_42_Mimosa_tree_flowers_with_leaves_folding_up_at_nightfall_along_Glen_Stewart_Drive_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

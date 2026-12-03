@@ -70,6 +70,96 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/pygoscelis_antarcticus/bird_4.webp",
+      "author": "GRDN711",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-03-03a_Vertical_-_Chinstrap_penguin_on_Barrientos_Island,_Antarctica.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_antarcticus/bird_5.webp",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2220_Pinguine.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_antarcticus/bird_6.webp",
+      "author": "Jerzy Strzelecki",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antarctic,_antarctic_penguin_(js)_46.jpg",
+      "width": 900,
+      "height": 595
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_antarcticus/bird_7.webp",
+      "author": "Graham",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pygoscelis_antarcticus_head.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_antarcticus/bird_8.webp",
+      "author": "Stefan Brending ( 2eight )",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Pygoscelis_antarctica_-_Zuegelpinguin_-_by_2eight_-_9SC4036.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_antarcticus/bird_9.webp",
+      "author": "Stefan Brending ( 2eight )",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Pygoscelis_antarctica_-_Zuegelpinguin_-_by_2eight_-_9SC3983.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_antarcticus/bird_10.webp",
+      "author": "Stefan Brending ( 2eight )",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Pygoscelis_antarctica_-_Zuegelpinguin_-_by_2eight_-_9SC2524.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_antarcticus/bird_11.webp",
+      "author": "Stefan Brending ( 2eight )",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Pygoscelis_antarctica_-_Zuegelpinguin_-_by_2eight_-_9SC2315.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pygoscelis_antarcticus/bird_12.webp",
+      "author": "Stefan Brending ( 2eight )",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Pygoscelis_antarctica_-_Zuegelpinguin_-_by_2eight_-_9SC2274.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "juvenile",
       "asset": "images/pygoscelis_antarcticus/juvenile_1.webp",
       "author": "Brocken Inaglory",
@@ -78,6 +168,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pygoscelis_antarctica_feeding_a_chick.jpg",
       "width": 900,
       "height": 800
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/pygoscelis_antarcticus/juvenile_2.webp",
+      "author": "23am.com",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pygoscelis_antarcticus_with_chick.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

@@ -70,6 +70,77 @@
       "height": 596
     },
     {
+      "kind": "tree",
+      "asset": "images/yucca_brevifolia/tree_4.webp",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_01.jpg",
+      "width": 652,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/yucca_brevifolia/tree_5.webp",
+      "author": "Keith Pomakis",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_in_Arizona.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/yucca_brevifolia/tree_6.webp",
+      "author": "Joshua Tree National Park",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cloudy_day_at_the_elmer_tree_(24666778851).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/yucca_brevifolia/tree_7.webp",
+      "author": "Joshua Tree National Park",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clouds_and_a_Joshua_tree_in_Lost_Horse_Valley_(50578345697).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/yucca_brevifolia/tree_8.webp",
+      "author": "Joshua Tree National Park",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_tree_at_sunset_in_Queen_Valley_(50601665443).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/yucca_brevifolia/tree_9.webp",
+      "author": "Jim Morefield from Nevada, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eastern_Joshua_tree,_Yucca_jaegeriana_(29975293436).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/yucca_brevifolia/tree_10.webp",
+      "season": "winter",
+      "author": "Joshua Tree National Park",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Joshua_tree,_Snow,_and_San_Jacinto_(51765780773).jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
       "kind": "leaf",
       "asset": "images/yucca_brevifolia/leaf_1.webp",
       "author": "Joshua Tree National Park",
@@ -88,6 +159,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NEVADA_(5672779146).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/yucca_brevifolia/leaf_3.webp",
+      "author": "Andrey Zharkikh from Salt Lake City, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016.04.25_12.33.25_DSC03818_-_Flickr_-_andrey_zharkikh.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/yucca_brevifolia/leaf_4.webp",
+      "author": "Thayne Tuason",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yucca_brevifolia-_leaf_tips.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/yucca_brevifolia/leaf_5.webp",
+      "author": "Jarek Tuszyński",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_National_Park_-_Joshua_Tree_-_01.JPG",
+      "width": 900,
+      "height": 603
     },
     {
       "kind": "bark",
@@ -110,6 +211,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/yucca_brevifolia/fruit_2.webp",
+      "author": "Robb Hannawacker, while working for Joshua Tree National Park",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_tree_(Yucca_brevifolia)_fruit;_Stubbe_Springs_Trail.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/yucca_brevifolia/flower_1.webp",
       "author": "Tentaculata",
@@ -118,6 +229,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yucca_brevifolia_flower_3.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/yucca_brevifolia/flower_2.webp",
+      "author": "Robb Hannawacker, while working for Joshua Tree National Park",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_tree_(Yucca_brevifolia)_blossoms;_Twentynine_Palms,_California.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

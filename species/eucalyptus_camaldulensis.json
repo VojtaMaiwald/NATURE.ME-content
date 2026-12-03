@@ -59,6 +59,76 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/eucalyptus_camaldulensis/tree_3.webp",
+      "author": "Bahudhara",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cazneaux_Tree.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_camaldulensis/tree_4.webp",
+      "author": "Pru.mitchell",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Tree_Guildford,_Victoria.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_camaldulensis/tree_5.webp",
+      "author": "Basal-area",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bilston_Tree_-_June_2024.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_camaldulensis/tree_6.webp",
+      "author": "Roo72",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orroroo,_Giant_tree.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_camaldulensis/tree_7.webp",
+      "author": "Sennekkah",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20081020_15_cazneaux_tree.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_camaldulensis/tree_8.webp",
+      "author": "Mattinbgn ( talk · contribs )",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paschendale_River_Red_Gum_001.JPG",
+      "width": 580,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_camaldulensis/tree_9.webp",
+      "author": "John Robert McPherson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_coolabah_and_Eucalyptus_camaldulensis_ssp_arida_Burke_River_Boulia_Queensland_P1030217.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/eucalyptus_camaldulensis/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -79,6 +149,36 @@
       "height": 496
     },
     {
+      "kind": "leaf",
+      "asset": "images/eucalyptus_camaldulensis/leaf_3.webp",
+      "author": "Javier martin",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_camaldulensis_Leaves_DehesaBoyaldePuertollano.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/eucalyptus_camaldulensis/leaf_4.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_camaldulensis_Eukaliptus_kamaldulski_2023-02-22_05.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/eucalyptus_camaldulensis/leaf_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-201227-8778-Eucalyptus_camaldulensis-leaves-Hawea_Pl_Olinda-Maui_(50859585163).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/eucalyptus_camaldulensis/bark_1.webp",
       "author": "Juan Carlos Fonseca Mata",
@@ -87,6 +187,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_camaldulensis_bark_1.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/eucalyptus_camaldulensis/bark_2.webp",
+      "author": "Benjamint444",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_Red_Gum_trunk_detail.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "fruit",
@@ -107,6 +217,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_camaldulensis_flowers.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/eucalyptus_camaldulensis/flower_2.webp",
+      "author": "Takver from Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:River_Red_Gum_(Eucalyptus_camaldulensis)_flower_at_Bababi_Djinanang_native_grassland_Fawkner_(6335174401).jpg",
+      "width": 900,
+      "height": 697
     }
   ]
 }

@@ -59,6 +59,56 @@
       "height": 678
     },
     {
+      "kind": "tree",
+      "asset": "images/ceiba_speciosa/tree_3.webp",
+      "author": "No machine-readable author provided. Pablo-flores assumed (based on copyright claims)",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_1.jpg",
+      "width": 900,
+      "height": 671
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceiba_speciosa/tree_4.webp",
+      "author": "Tanvir Rahat",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silk_floss_tree,_Rajshahi_University.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceiba_speciosa/tree_5.webp",
+      "author": "blmurch",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afternoon_in_the_park_(2658867434).jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceiba_speciosa/tree_6.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria_-_0.jpg",
+      "width": 698,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceiba_speciosa/tree_7.webp",
+      "author": "Jimmy Baikovicius from Montevideo, Uruguay",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosa_tree%3F.jpg",
+      "width": 900,
+      "height": 605
+    },
+    {
       "kind": "leaf",
       "asset": "images/ceiba_speciosa/leaf_1.webp",
       "author": "Forest & Kim Starr",
@@ -79,6 +129,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/ceiba_speciosa/leaf_3.webp",
+      "author": "小石川人晃",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_leaves_at_Mito_Botanical_Gardens_in_Ibaraki_Prefecture_01.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceiba_speciosa/leaf_4.webp",
+      "author": "JMK",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa,_loof,_Manie_van_der_Schijff_BT,_a.jpg",
+      "width": 900,
+      "height": 772
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceiba_speciosa/leaf_5.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_9zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/ceiba_speciosa/bark_1.webp",
       "author": "Krzysztof Golik",
@@ -87,6 +167,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_in_Jardin_botanique_de_la_Charme_02.jpg",
       "width": 747,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ceiba_speciosa/bark_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chorisia_speciosa_16zz.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "fruit",
@@ -109,6 +199,16 @@
       "height": 600
     },
     {
+      "kind": "fruit",
+      "asset": "images/ceiba_speciosa/fruit_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_Puchowiec_wspania%C5%82y_2023-02-24_17.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/ceiba_speciosa/flower_1.webp",
       "author": "H. Zell",
@@ -117,6 +217,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria_-_02.jpg",
       "width": 900,
       "height": 814
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ceiba_speciosa/flower_2.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceiba_speciosa_20D_4540.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

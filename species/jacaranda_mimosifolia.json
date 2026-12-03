@@ -61,6 +61,56 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/jacaranda_mimosifolia/tree_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-170505-8392-Jacaranda_mimosifolia-flowering_habit-Kula-Maui_(34418736333).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/jacaranda_mimosifolia/tree_4.webp",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda_Tree_-_Flickr_-_gailhampshire.jpg",
+      "width": 900,
+      "height": 621
+    },
+    {
+      "kind": "tree",
+      "asset": "images/jacaranda_mimosifolia/tree_5.webp",
+      "author": "Neil Parley",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda_purple_tree_-_panoramio.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "tree",
+      "asset": "images/jacaranda_mimosifolia/tree_6.webp",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda_tree_(Jacaranda_mimosifolia)_in_bloom,_Miguel_Bombarda_Avenue,_Lisbon,_Portugal_julesvernex2-4.jpg",
+      "width": 900,
+      "height": 851
+    },
+    {
+      "kind": "tree",
+      "asset": "images/jacaranda_mimosifolia/tree_7.webp",
+      "author": "NorbertNagel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda_(Jacaranda_mimosifolia)_-_Lisbon_-_Portugal.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/jacaranda_mimosifolia/leaf_1.webp",
       "author": "Crusier",
@@ -81,6 +131,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/jacaranda_mimosifolia/leaf_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda_mimosifolia_Jakaranda_mimozolistna_2024-01-19_Malaga_02.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/jacaranda_mimosifolia/leaf_4.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda_mimosifolia_PAN_leafs_(edit).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/jacaranda_mimosifolia/leaf_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-070906-8537-Jacaranda_mimosifolia-leaves-Kula_Ace_Hardware_and_Nursery-Maui_(24891552165).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/jacaranda_mimosifolia/bark_1.webp",
       "author": "Svnavare",
@@ -89,6 +169,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_jacaranda.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/jacaranda_mimosifolia/bark_2.webp",
+      "author": "Guillermo Carlos Gómez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tronco_de_jacaranda_patrimonial_de_Abancay_07.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "fruit",
@@ -109,6 +199,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda_mimosifolia_5334.jpg",
       "width": 900,
       "height": 715
+    },
+    {
+      "kind": "flower",
+      "asset": "images/jacaranda_mimosifolia/flower_2.webp",
+      "author": "Wicki",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kwiaty_i_li%C5%9Bcie_jakarandy.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/jacaranda_mimosifolia/flower_3.webp",
+      "author": "Anna Anichkova",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacaranda_mimosifolia_3994.jpg",
+      "width": 900,
+      "height": 584
+    },
+    {
+      "kind": "flower",
+      "asset": "images/jacaranda_mimosifolia/flower_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110307-2961-Jacaranda_mimosifolia-flowers-Kula_Botanical_Garden-Maui_(25079089365).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

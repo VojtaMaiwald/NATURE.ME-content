@@ -59,6 +59,76 @@
       "height": 825
     },
     {
+      "kind": "tree",
+      "asset": "images/trachycarpus_fortunei/tree_3.webp",
+      "author": "Jc1599",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Windmill_palm_tree_in_vancouver.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/trachycarpus_fortunei/tree_4.webp",
+      "author": "Riesengrey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PDX_palms.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/trachycarpus_fortunei/tree_5.webp",
+      "author": "APictche",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forest-Montiers,_Fr-80,_palmier.jpg",
+      "width": 559,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/trachycarpus_fortunei/tree_6.webp",
+      "author": "Kyu3a",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%B7%E3%83%A5%E3%83%AD%E3%81%AE%E6%9C%A8.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/trachycarpus_fortunei/tree_7.webp",
+      "author": "The original uploader was Tonio94 at French Wikipedia",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palmiers_-_Blagnac_-_2006.jpg",
+      "width": 845,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/trachycarpus_fortunei/tree_8.webp",
+      "author": "Sergei Prokudin-Gorskii",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gorskii_21528u.jpg",
+      "width": 900,
+      "height": 801
+    },
+    {
+      "kind": "tree",
+      "asset": "images/trachycarpus_fortunei/tree_9.webp",
+      "author": "Geert De Maerschalck at Dutch Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trachycarpus_fortunei_P1010099.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/trachycarpus_fortunei/leaf_1.webp",
       "author": "JLPC",
@@ -77,6 +147,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007-02-28_(57)_Palm_leaf,_Palmblatt.JPG",
       "width": 900,
       "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/trachycarpus_fortunei/leaf_3.webp",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:.00_4850_Chinesische_Hanfpalme_(Trachycarpus_fortunei).jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "bark",
@@ -99,6 +179,16 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/trachycarpus_fortunei/fruit_2.webp",
+      "author": "Père Igor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palmier_de_Chine_fruits_Bergerac_Mounet-Sully_(2).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/trachycarpus_fortunei/flower_1.webp",
       "season": "spring",
@@ -108,6 +198,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleurs_Trachycarpus_fortunei.jpg",
       "width": 900,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/trachycarpus_fortunei/flower_2.webp",
+      "author": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.0",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trachycarpus_fortunei_flower.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

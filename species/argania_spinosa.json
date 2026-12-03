@@ -59,6 +59,86 @@
       "height": 598
     },
     {
+      "kind": "tree",
+      "asset": "images/argania_spinosa/tree_3.webp",
+      "author": "ArnoldBetten",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arganb%C3%A4ume.JPG",
+      "width": 844,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/argania_spinosa/tree_4.webp",
+      "author": "F.Benotman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Large_Argan_Tree,_Tighrassen,_Tarsouat,_Amanouz,_Tafraout.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/argania_spinosa/tree_5.webp",
+      "author": "F.Benotman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argan_tree,_Tighrassen,_Tarsouat,_Amanouz,_Tafraout.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/argania_spinosa/tree_6.webp",
+      "author": "F.Benotman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Argan_tree_standing_alone_in_nowhere.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/argania_spinosa/tree_7.webp",
+      "author": "Barbara-Ingeborg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_goats_with_herder_in_Morocco.jpg",
+      "width": 900,
+      "height": 581
+    },
+    {
+      "kind": "tree",
+      "asset": "images/argania_spinosa/tree_8.webp",
+      "author": "Ahmed zagour",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argan_tree_2.jpg",
+      "width": 900,
+      "height": 540
+    },
+    {
+      "kind": "tree",
+      "asset": "images/argania_spinosa/tree_9.webp",
+      "author": "Ahmed zagour",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argan_tree_1.jpg",
+      "width": 900,
+      "height": 540
+    },
+    {
+      "kind": "tree",
+      "asset": "images/argania_spinosa/tree_10.webp",
+      "author": "Rachid annoub",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argana_Arbre_Nord_Afr.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/argania_spinosa/leaf_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -79,6 +159,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/argania_spinosa/leaf_3.webp",
+      "author": "Kritzolina",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:In_Jard%C3%AD_Bot%C3%A0nic_de_S%C3%B3ller_16.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/argania_spinosa/bark_1.webp",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Very_old_Argan_Tree_-_Flickr_-_gailhampshire.jpg",
+      "width": 900,
+      "height": 586
+    },
+    {
       "kind": "fruit",
       "asset": "images/argania_spinosa/fruit_1.webp",
       "author": "Steffen Bauer ( www.saatpilot.de )",
@@ -97,6 +197,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argania_spinosa_(argan_tree),_fruiting_branches_(SaatPilot).jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/argania_spinosa/fruit_3.webp",
+      "author": "Daniel*D",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Essaouira_arganier_fruit_(2)_1270.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/argania_spinosa/fruit_4.webp",
+      "author": "Daniel*D",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Essaouira_arganier_fruit_(1)_1266.JPG",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "flower",

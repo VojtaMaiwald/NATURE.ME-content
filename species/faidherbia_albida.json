@@ -62,6 +62,86 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/faidherbia_albida/tree_3.webp",
+      "author": "Geoff Gallice from Gainesville, FL, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Impala,_baboon_herd.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/faidherbia_albida/tree_4.webp",
+      "author": "Davidbena",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faidherbia_albida_growing_in_the_Elah_valley,_Israel.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/faidherbia_albida/tree_5.webp",
+      "author": "Davidbena",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sprawling_boughs_of_the_White_Acacia.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/faidherbia_albida/tree_6.webp",
+      "author": "Davidbena",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stand_of_White_Acacia_(Israel).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/faidherbia_albida/tree_7.webp",
+      "author": "NoahElhardt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faidherbia_albida_shade.jpg",
+      "width": 900,
+      "height": 618
+    },
+    {
+      "kind": "tree",
+      "asset": "images/faidherbia_albida/tree_8.webp",
+      "author": "Davidbena",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lone_White_Acacia_(Faidherbia_albida).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/faidherbia_albida/tree_9.webp",
+      "author": "Ji-Elle",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paysage_pr%C3%A8s_de_Homeb_(Namibie)_(7).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/faidherbia_albida/tree_10.webp",
+      "author": "Uncle Bash007",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faidherbia_Albida_tree.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/faidherbia_albida/leaf_1.webp",
       "author": "Davidbena",
@@ -82,6 +162,26 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/faidherbia_albida/leaf_3.webp",
+      "author": "Davidbena",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faidherbia_albida_in_early_summer.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/faidherbia_albida/leaf_4.webp",
+      "author": "Davidbena",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_foliage_of_the_White_Acacia_(Faidherbia_albida).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/faidherbia_albida/bark_1.webp",
       "author": "Uncle Bash007",
@@ -98,6 +198,26 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_Thorn_(Faidherbia_albida)_pods_(11887672376).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/faidherbia_albida/fruit_2.webp",
+      "author": "Ji-Elle",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homeb-Faidherbia_albida_(4).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/faidherbia_albida/fruit_3.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winter_Thorn_(Faidherbia_albida)_pods_(11886823095).jpg",
       "width": 900,
       "height": 675
     },

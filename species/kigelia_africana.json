@@ -59,6 +59,76 @@
       "height": 738
     },
     {
+      "kind": "tree",
+      "asset": "images/kigelia_africana/tree_3.webp",
+      "author": "Robur.q",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kigelia_africana_-_sausage_tree.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/kigelia_africana/tree_4.webp",
+      "author": "Wendy Cutler",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20101111_AlaMoanaPk_SausageTree_Cutler_P1070344.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/kigelia_africana/tree_5.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ringling_Museum_Pinnata_Kygelia_Sarasota_Florida.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/kigelia_africana/tree_6.webp",
+      "author": "ZSM",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sausage_tree_(Kigelia_africana),_Ghana.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/kigelia_africana/tree_7.webp",
+      "author": "Drew Avery",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sausage_Tree_(Kigelia_africana)_(3616599739).jpg",
+      "width": 900,
+      "height": 689
+    },
+    {
+      "kind": "tree",
+      "asset": "images/kigelia_africana/tree_8.webp",
+      "author": "shankar s. from Dubai, united arab emirates",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sausage_tree_(7512993816).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/kigelia_africana/tree_9.webp",
+      "author": "Peter Dowley from Dubai, United Arab Emirates",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_Sausage_Tree_(13983526326).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/kigelia_africana/leaf_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -77,6 +147,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_Central_%E6%84%9B%E4%B8%81%E5%A0%A1%E5%BB%A3%E5%A0%B4_Edinburgh_Place_%E9%A6%99%E6%B8%AF%E5%A4%A7%E6%9C%83%E5%A0%82%E7%B4%80%E5%BF%B5%E8%8A%B1%E5%9C%92_City_Hall_Memorial_Garden_green_tree_leaves_November_2020_SS2_05.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/kigelia_africana/leaf_3.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070525-7205_Kigelia_africana.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/kigelia_africana/leaf_4.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kigelia_africana_42zz.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "bark",
@@ -109,6 +199,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/kigelia_africana/fruit_3.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sausage_Tree_(Kigelia_africana)_fruit_(11493304814).jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
       "kind": "flower",
       "asset": "images/kigelia_africana/flower_1.webp",
       "author": "Forest and Kim Starr",
@@ -117,6 +217,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120522-6082-Kigelia_africana-flowers-Iao_Tropical_Gardens_of_Maui-Maui_(25049848201).jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/kigelia_africana/flower_2.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sausage_Tree_(Kigelia_africana)_flower_(11732994273).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

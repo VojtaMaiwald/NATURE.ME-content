@@ -61,6 +61,76 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/acacia_dealbata/tree_3.webp",
+      "author": "Natifuzz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata,_Aromo_en_Pehuen_C%C3%B3_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acacia_dealbata/tree_4.webp",
+      "author": "Javier Perez Montes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mimosa_-_Paseo_de_Fernan_Nunez_-_Parque_del_Retiro_-_Madrid_02.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acacia_dealbata/tree_5.webp",
+      "author": "Pierre Bona",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campitello-fontaine.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acacia_dealbata/tree_6.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata_kz15.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acacia_dealbata/tree_7.webp",
+      "author": "SWT666",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albero_di_mimosa_in_fiore.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acacia_dealbata/tree_8.webp",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata_(37540484220).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acacia_dealbata/tree_9.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata_kz16.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/acacia_dealbata/leaf_1.webp",
       "author": "JHenryW",
@@ -79,6 +149,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_Wattle_leaves_(6280794815).jpg",
       "width": 900,
       "height": 506
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acacia_dealbata/leaf_3.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-08-09_08_16_39_Silver_wattle_leaves_along_Bear_Creek_Road_in_Boulder_Creek,_Santa_Cruz_County,_California.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acacia_dealbata/leaf_4.webp",
+      "author": "Steve Fitzgerald",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia-dealbata-SF25073-01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acacia_dealbata/leaf_5.webp",
+      "author": "Dacnoh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata_leaves.JPG",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "bark",
@@ -108,6 +208,16 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata_Akacja_srebrzysta_Grenoble_2023-03-01_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acacia_dealbata/flower_3.webp",
+      "author": "Balles2601",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acacia_dealbata_2601.jpg",
       "width": 900,
       "height": 675
     }

@@ -59,6 +59,86 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/jubaea_chilensis/tree_3.webp",
+      "author": "Dan Lindsay / Edgy01 at en.wikipedia",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubaea_Chilensis_in_California_by_Dan_Lindsay.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/jubaea_chilensis/tree_4.webp",
+      "author": "XIIIfromTOKYO",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lorient_-_Jubea_chilensis_-_8Y4A7476.jpg",
+      "width": 648,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/jubaea_chilensis/tree_5.webp",
+      "author": "Mar del Sur",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Campana_palmar_de_Ocoa_01.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/jubaea_chilensis/tree_6.webp",
+      "author": "Mar del Sur",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Campana_palmar_de_Ocoa_02.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/jubaea_chilensis/tree_7.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubaea_chilensis_kz3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/jubaea_chilensis/tree_8.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubaea_chilensis_kz1.JPG",
+      "width": 743,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/jubaea_chilensis/tree_9.webp",
+      "author": "Jigsaww",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeune_Jubaea.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/jubaea_chilensis/tree_10.webp",
+      "author": "scott.zona from Miami, Florida, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubaea_chilensis_(scott.zona)_005.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/jubaea_chilensis/leaf_1.webp",
       "author": "Krzysztof Golik",
@@ -97,6 +177,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubaea_chilensis_(Fruit_and_nut)_nuytsia_pix.jpg",
       "width": 900,
       "height": 788
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/jubaea_chilensis/fruit_2.webp",
+      "author": "Mar del Sur",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jubaea_Chilensis_detalle_frutos_palma_chilena.JPG",
+      "width": 598,
+      "height": 900
     },
     {
       "kind": "flower",

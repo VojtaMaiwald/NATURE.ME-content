@@ -59,6 +59,36 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/shorea_robusta/tree_3.webp",
+      "author": "Biswarup Ganguly",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acharya_Jagadish_Chandra_Bose_Indian_Botanic_Garden_-_Howrah_2011-01-08_9797.JPG",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/shorea_robusta/tree_4.webp",
+      "author": "Anand.osuri",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Managed_Sal_forest_in_Dehradun.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/shorea_robusta/tree_5.webp",
+      "author": "Biswarup Ganguly",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shorea_robusta_-_Simurali_2011-10-05_050368.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/shorea_robusta/leaf_1.webp",
       "author": "M108t",
@@ -77,6 +107,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120301-3164-Shorea_robusta-leaves-Enchanting_Floral_Gardens_of_Kula-Maui_(25110465686).jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/shorea_robusta/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120301-3163-Shorea_robusta-leaves-Enchanting_Floral_Gardens_of_Kula-Maui_(24506115344).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/shorea_robusta/leaf_4.webp",
+      "author": "User:Amada44",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shorea_robusta_at_Queen_Sirikit_Botanic_Garden_-_Chiang_Mai_2013_2523.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "bark",
@@ -107,6 +157,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Top_view_of_Sal_flowers.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/shorea_robusta/flower_2.webp",
+      "author": "Delonix",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Side_view_of_Sal_flowers.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "flower",
+      "asset": "images/shorea_robusta/flower_3.webp",
+      "author": "Delonix",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shorea_robusta_flowers.jpg",
+      "width": 900,
+      "height": 551
     }
   ]
 }

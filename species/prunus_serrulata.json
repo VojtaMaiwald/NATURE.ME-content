@@ -81,6 +81,72 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/prunus_serrulata/tree_5.webp",
+      "season": "spring",
+      "author": "Tomwsulcer",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowering_tree_near_bridge_in_Nomahegan_Park_NJ.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serrulata/tree_6.webp",
+      "season": "spring",
+      "author": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Covid-19_pandemic_Downhills_Park_tree_blossom_Tottenham_London_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serrulata/tree_7.webp",
+      "season": "summer",
+      "author": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of th...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-2022-05-22_Cherry_tree,_Trimingham,_Norfolk..JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serrulata/tree_8.webp",
+      "season": "summer",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:0_Prunus_serrulata_-_Kalmthout_(2).JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serrulata/tree_9.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-11-18_13_10_14_Kanzan_Cherry_changing_color_in_autumn_near_West_89th_Street_within_Central_Park_in_Manhattan,_New_York_City,_New_York.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serrulata/tree_10.webp",
+      "season": "spring",
+      "author": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_tree_blossom_in_Haringey,_London_2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/prunus_serrulata/leaf_1.webp",
       "author": "Chhe at English Wikipedia",
@@ -101,12 +167,44 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/prunus_serrulata/leaf_3.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-10-30_09_53_20_Kanzan_Cherry_foliage_during_autumn_along_Terrace_Boulevard_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_serrulata/leaf_4.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-10-30_09_53_40_Kanzan_Cherry_foliage_during_autumn_along_Terrace_Boulevard_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/prunus_serrulata/bark_1.webp",
       "author": "AnRo0002",
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140410Prunus_serrulata3.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/prunus_serrulata/bark_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140319Prunus_serrulata6.jpg",
       "width": 675,
       "height": 900
     },
@@ -120,6 +218,28 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherry_blossoms_against_the_sky,_Virginia_Lynn_Cooper_memorial_tree,_Charlton_Town_Common_2026-05-02.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_serrulata/flower_2.webp",
+      "season": "spring",
+      "author": "Nandaro",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherry_blossoms_Lake_Balboa_(20140330-0364).JPG",
+      "width": 900,
+      "height": 616
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_serrulata/flower_3.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140210Prunus_serrulata2.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

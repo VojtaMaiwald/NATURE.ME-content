@@ -61,6 +61,86 @@
       "height": 776
     },
     {
+      "kind": "tree",
+      "asset": "images/metrosideros_excelsa/tree_3.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ejemplar_de_pohutukawa_(Metrosideros_excelsa),_Campo_de_San_Francisco,_Ponta_Delgada,_isla_de_San_Miguel,_Azores,_Portugal,_2020-07-28,_DD_09.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_excelsa/tree_4.webp",
+      "author": "Bjankuloski06",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C5%8Dhutukawa_tree,_Mathesons_Bay.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_excelsa/tree_5.webp",
+      "author": "Bjankuloski06",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C5%8Dhutukawa_trees_in_Kennedy_Park_overlooking_the_Hauraki_Gulf.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_excelsa/tree_6.webp",
+      "author": "Bjankuloski06",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C5%8Dhutukawa_tree_and_Rangitoto_Island,_Winstones_Cove.jpg",
+      "width": 900,
+      "height": 507
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_excelsa/tree_7.webp",
+      "author": "Simeykins",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pohutukawa-tree-666814_960_720(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_excelsa/tree_8.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metrosideros_excelsa_kz14.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_excelsa/tree_9.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metrosideros_excelsa_kz13.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metrosideros_excelsa/tree_10.webp",
+      "author": "Hugo Henrique",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arvore_historica_-_jardim_Palacio_Mafra.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/metrosideros_excelsa/leaf_1.webp",
       "author": "Jason Leduc",
@@ -87,6 +167,16 @@
       "license": "Public domain",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pohutu1213.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/metrosideros_excelsa/bark_2.webp",
+      "author": "Kahuroa",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pohutu1214.jpg",
       "width": 675,
       "height": 900
     },
@@ -119,6 +209,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:PohutukawaFlowers01.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/metrosideros_excelsa/flower_3.webp",
+      "author": "Kristina D.C. Hoeppner from Wellington, New Zealand",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pohutukawa_(3)_(5272260119).jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

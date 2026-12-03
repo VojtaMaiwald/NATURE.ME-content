@@ -43,7 +43,7 @@
     {
       "kind": "bird",
       "asset": "images/sarcoramphus_papa/bird_1.webp",
-      "author": "Wilfredor",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarcoramphus_papa_in_Jardim_Zool%C3%B3gico_de_Curitiba_2.jpg",
@@ -71,6 +71,86 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/sarcoramphus_papa/bird_4.webp",
+      "author": "Cyndy Sims Parr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarcoramphus_papa_-Brevard_Zoo,_Florida,_USA-8a_(1).jpg",
+      "width": 640,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sarcoramphus_papa/bird_5.webp",
+      "author": "Paolo Costa Baldi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venezuela_-_Caracas_-_Zamuro_rey_-_Sarcoramphus_papa.jpg",
+      "width": 900,
+      "height": 587
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sarcoramphus_papa/bird_6.webp",
+      "author": "Aerson Souza",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Estadual_da_Serra_da_Canastra_AersonSouza.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sarcoramphus_papa/bird_7.webp",
+      "author": "Rodrigo Mariaca",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_vulture_(Chalalan).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sarcoramphus_papa/bird_8.webp",
+      "author": "Anthony Batista",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarcoramphus_papa_441774686.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sarcoramphus_papa/bird_9.webp",
+      "author": "wang cai",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarcoramphus_papa_252472964.jpg",
+      "width": 900,
+      "height": 799
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sarcoramphus_papa/bird_10.webp",
+      "author": "Félix Uribe from Rionegro, Antioquia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarcoramphus_papa_Rey_de_los_gallinazos_King_Vulture_(7503785322).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sarcoramphus_papa/bird_11.webp",
+      "author": "(c) Kyle Van Houtan, some rights reserved (CC BY)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%B3ndor_de_la_selva_o_c%C3%B3ndor_real_(Sarcoramphus_papa)_en_Bahuaja-Sonene,_Tambopata,_Madre_de_Dios,_Per%C3%BA.jpg",
+      "width": 900,
+      "height": 646
+    },
+    {
       "kind": "flight",
       "asset": "images/sarcoramphus_papa/flight_1.webp",
       "author": "Renato Augusto Martins",
@@ -81,13 +161,43 @@
       "height": 598
     },
     {
+      "kind": "flight",
+      "asset": "images/sarcoramphus_papa/flight_2.webp",
+      "author": "Juniorgirotto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Urubu_Rei_voando.jpg",
+      "width": 900,
+      "height": 671
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sarcoramphus_papa/flight_3.webp",
+      "author": "Nortondefeis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Urubu-rei_(Sarcoramphus_papa)_no_Parque_Nacional_da_Serra_da_Canastra.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sarcoramphus_papa/flight_4.webp",
+      "author": "Randall Leonardo Ortega Chaves",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_Vulture_soaring_at_Pacifico_Lodge.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "juvenile",
       "asset": "images/sarcoramphus_papa/juvenile_1.webp",
-      "author": "Cyndy Sims Parr",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarcoramphus_papa_-Brevard_Zoo,_Florida,_USA-8a_(1).jpg",
-      "width": 640,
+      "author": "Chris Down",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_vultures.jpg",
+      "width": 778,
       "height": 900
     }
   ]

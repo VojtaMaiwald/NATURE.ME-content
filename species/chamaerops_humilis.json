@@ -60,6 +60,86 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/chamaerops_humilis/tree_3.webp",
+      "author": "CoolGuySlate",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ChamaeropsVirginiaBeach.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaerops_humilis/tree_4.webp",
+      "author": "Yair Haklai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaerops_humilis_in_Jackson_Square.jpg",
+      "width": 650,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaerops_humilis/tree_5.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaerops_humilis_02.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaerops_humilis/tree_6.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaerops_humilis_24zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaerops_humilis/tree_7.webp",
+      "author": "CoolGuySlate",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GroupEuropeanFanpalms.jpg",
+      "width": 900,
+      "height": 811
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaerops_humilis/tree_8.webp",
+      "author": "Pere López",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Margallons_de_la_pla%C3%A7a_Letamendi_P1470857.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaerops_humilis/tree_9.webp",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jerez_de_la_Frontera_(1981)_07.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaerops_humilis/tree_10.webp",
+      "author": "Pedro Servera († 2005)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palmito.JPEG",
+      "width": 832,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/chamaerops_humilis/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -78,6 +158,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120522-6404-Chamaerops_humilis-fronds-Iao_Tropical_Gardens_of_Maui-Maui_(24516804773).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/chamaerops_humilis/leaf_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaerops_humilis_Kar%C5%82atka_niska_2023-02-24_03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/chamaerops_humilis/leaf_4.webp",
+      "author": "ArthurFerna",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hojas_de_palmito.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/chamaerops_humilis/leaf_5.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaerops_humilis_in_Auckland_Botanic_Gardens_02.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "bark",
@@ -100,6 +210,16 @@
       "height": 643
     },
     {
+      "kind": "fruit",
+      "asset": "images/chamaerops_humilis/fruit_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaerops_humilis_Kar%C5%82atka_niska_2023-02-24_05.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/chamaerops_humilis/flower_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -108,6 +228,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaerops_humilis_kz27.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/chamaerops_humilis/flower_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaerops_humilis_kz21.jpg",
+      "width": 900,
+      "height": 643
     }
   ]
 }

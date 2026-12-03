@@ -72,6 +72,60 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/acer_palmatum/tree_4.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-04-19_12_08_27_Green-leaved_Japanese_Maple_flowering_in_spring_along_Pingree_Avenue_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_palmatum/tree_5.webp",
+      "author": "Dandarmkd",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_palmatum_-_%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D0%B3%D1%80%D0%B0%D0%B4%D0%B8%D0%BD%D0%B0_%D0%A1%D0%BA%D0%BE%D0%BF%D1%98%D0%B5_03.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_palmatum/tree_6.webp",
+      "season": "autumn",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WalkAmidMaples2.jpg",
+      "width": 900,
+      "height": 718
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_palmatum/tree_7.webp",
+      "season": "winter",
+      "author": "EgorovaSvetlana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Maple_Tree_Winter_Newton_Massachusetts.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_palmatum/tree_8.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-04-19_12_10_32_View_up_into_the_canopy_of_a_green-leaved_Japanese_Maple_flowering_in_spring_along_Pingree_Avenue_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/acer_palmatum/leaf_1.webp",
       "author": "Krzysztof Golik",
@@ -92,6 +146,47 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/acer_palmatum/leaf_3.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_palmatum_subsp._amoenum_in_Hackfalls_Arboretum_(6).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_palmatum/leaf_4.webp",
+      "season": "autumn",
+      "author": "Thegreenj",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_maple_leaves.jpg",
+      "width": 900,
+      "height": 545
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_palmatum/leaf_5.webp",
+      "author": "Syced",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_maple_tree_blooming.jpg",
+      "width": 900,
+      "height": 678
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_palmatum/leaf_6.webp",
+      "author": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_palmatum_Sango_kaku_Coral-bark_maple_City_of_London_Cemetery_.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/acer_palmatum/bark_1.webp",
       "author": "Baummapper",
@@ -102,6 +197,16 @@
       "height": 675
     },
     {
+      "kind": "bark",
+      "asset": "images/acer_palmatum/bark_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_palmatum_in_Eastwoodhill_Arboretum_(2).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "fruit",
       "asset": "images/acer_palmatum/fruit_1.webp",
       "author": "H. Zell",
@@ -110,6 +215,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_palmatum_003.JPG",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/acer_palmatum/fruit_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_palmatum_Klon_palmowy_2024-05-26_04.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "flower",

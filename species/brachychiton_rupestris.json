@@ -59,6 +59,96 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/brachychiton_rupestris/tree_3.webp",
+      "author": "Mattinbgn ( talk · contribs )",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bacchus_Marsh_Bottle_Trees.JPG",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/brachychiton_rupestris/tree_4.webp",
+      "author": "Mark Marathon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bottle_tree.jpg",
+      "width": 585,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/brachychiton_rupestris/tree_5.webp",
+      "author": "Kerry Raymond",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bottle_tree,_Woolthorpe_Road,_Lonesome_Creek,_2014.JPG",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/brachychiton_rupestris/tree_6.webp",
+      "author": "Raffi Kojian",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gardenology.org-IMG_9793_rbgm10dec.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/brachychiton_rupestris/tree_7.webp",
+      "author": "John Robert McPherson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachychiton_rupestris_and_trees,_New_Farm_Park_IMGP0076.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/brachychiton_rupestris/tree_8.webp",
+      "author": "Kgbo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachychiton_rupestris,_commonly_known_as_the_narrow-leaved_bottle_tree_at_Sherwood_Arboretum_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/brachychiton_rupestris/tree_9.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachychiton_rupestris_50D_4497.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/brachychiton_rupestris/tree_10.webp",
+      "author": "djpmapleferryman",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachychiton_rupestris.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/brachychiton_rupestris/tree_11.webp",
+      "author": "Mattinbgn ( talk · contribs )",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warren_Bottle_Tree.JPG",
+      "width": 598,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/brachychiton_rupestris/leaf_1.webp",
       "author": "Melburnian",
@@ -79,6 +169,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/brachychiton_rupestris/leaf_3.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachychiton_rupestris_in_Jardin_des_Plantes_de_Toulouse_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/brachychiton_rupestris/leaf_4.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachychiton_rupestris_Brachychiton_skalny_2023-02-24_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/brachychiton_rupestris/bark_1.webp",
       "author": "John Robert McPherson",
@@ -97,6 +207,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachyciton_rupestre_fruits.jpg",
       "width": 740,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/brachychiton_rupestris/fruit_2.webp",
+      "author": "MargaretRDonald",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brachychiton_rupestrisIMG_20180507_112326.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "flower",

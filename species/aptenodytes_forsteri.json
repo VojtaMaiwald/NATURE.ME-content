@@ -70,6 +70,96 @@
       "height": 598
     },
     {
+      "kind": "bird",
+      "asset": "images/aptenodytes_forsteri/bird_4.webp",
+      "author": "Dafna Ben nun",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_penguins_in_Antarctica.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_forsteri/bird_5.webp",
+      "author": "Denis Luyten",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Snow-Hill-Island_Luyten-De-Hauwere-Emperor-Penguin-64.jpg",
+      "width": 900,
+      "height": 797
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_forsteri/bird_6.webp",
+      "author": "Denis Luyten",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Snow-Hill-Island_Luyten-De-Hauwere-Emperor-Penguin-56.jpg",
+      "width": 900,
+      "height": 478
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_forsteri/bird_7.webp",
+      "author": "Denis Luyten",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Snow-Hill-Island_Luyten-De-Hauwere-Emperor-Penguin-02.jpg",
+      "width": 900,
+      "height": 470
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_forsteri/bird_8.webp",
+      "author": "Denis Luyten",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Snow-Hill-Island_Luyten-De-Hauwere-Emperor-Penguin-84.jpg",
+      "width": 900,
+      "height": 525
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_forsteri/bird_9.webp",
+      "author": "Ian Duffy from UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Antarctica_-swimming-8.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_forsteri/bird_10.webp",
+      "author": "Christopher Michel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_Penguins_(15885611526).jpg",
+      "width": 682,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_forsteri/bird_11.webp",
+      "author": "Denis Luyten",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Snow-Hill-Island_Luyten-De-Hauwere-Emperor-Penguin-104.jpg",
+      "width": 838,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aptenodytes_forsteri/bird_12.webp",
+      "author": "Denis Luyten",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Snow-Hill-Island_Luyten-De-Hauwere-Emperor-Penguin-59.jpg",
+      "width": 586,
+      "height": 900
+    },
+    {
       "kind": "juvenile",
       "asset": "images/aptenodytes_forsteri/juvenile_1.webp",
       "author": "Christopher Michel",
@@ -78,6 +168,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Expecting_to_fly_(14796841412).jpg",
       "width": 701,
       "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/aptenodytes_forsteri/juvenile_2.webp",
+      "author": "Struthious Bandersnatch",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_penguin_chicks_at_Sea_World.png",
+      "width": 900,
+      "height": 593
     }
   ]
 }

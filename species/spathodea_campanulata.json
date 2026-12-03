@@ -59,6 +59,46 @@
       "height": 629
     },
     {
+      "kind": "tree",
+      "asset": "images/spathodea_campanulata/tree_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090623-1343-Spathodea_campanulata-flowering_habit-Hana_Hwy-Maui_(24872971781).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/spathodea_campanulata/tree_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-131117-2514-Spathodea_campanulata-flowering_habit-Paia-Maui_(24932153240).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/spathodea_campanulata/tree_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-040713-0125-Spathodea_campanulata-flowering_habit-Kopiliula-Maui_(24714530585).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/spathodea_campanulata/tree_6.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110307-1932-Spathodea_campanulata-habit-Kula_Botanical_Garden-Maui_(24781663680).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/spathodea_campanulata/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -77,6 +117,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_Spathodea_Leaf.jpg",
       "width": 900,
       "height": 720
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/spathodea_campanulata/leaf_3.webp",
+      "author": "Renjusplace",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spathodea_companulata,_African_tulip_tree,_Fountaintree,_-%E0%B4%AB%E0%B5%97%E0%B4%A3%E0%B5%8D%E0%B4%9F%E0%B4%A8%E0%B5%8D%E2%80%8D%E0%B4%AE%E0%B4%B0%E0%B4%82._Leaf_.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/spathodea_campanulata/leaf_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090506-7450-Spathodea_campanulata-flowers_and_leaves-YMCA_Keanae-Maui_(24323363664).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/spathodea_campanulata/leaf_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080610-8387-Spathodea_campanulata-leaves-Enlisted_woods_Sand_Island-Midway_Atoll_(24893394726).jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "bark",
@@ -107,6 +177,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spathodea_campanulata_001.JPG",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/spathodea_campanulata/flower_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarlet-chested_sunbird_(Chalcomitra_senegalensis_gutturalis)_female_on_African_tulip_tree_Matsapha_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/spathodea_campanulata/flower_3.webp",
+      "author": "mauroguanandi",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fire-tree_flower_oppening,_Tulipa_africana,_bisnagueira_(Spathodea_campanulata)._Ceret_park_S%C3%A3o_Paulo_Brasil._African_native.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/spathodea_campanulata/flower_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090618-1148-Spathodea_campanulata-flowers_and_leaves-Keanae-Maui_(24965773285).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/spathodea_campanulata/flower_5.webp",
+      "author": "Steven Haw",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spathodea_campanulata_3.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

@@ -66,6 +66,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Gal%C3%A1pagos_medium_ground_finch.jpg",
       "width": 900,
       "height": 809
+    },
+    {
+      "kind": "female",
+      "asset": "images/geospiza_fortis/female_2.webp",
+      "author": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medium_Ground_Finch.jpeg",
+      "width": 900,
+      "height": 594
+    },
+    {
+      "kind": "female",
+      "asset": "images/geospiza_fortis/female_3.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ground_Finch_(46897207425).jpg",
+      "width": 900,
+      "height": 734
     }
   ]
 }

@@ -74,6 +74,81 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/paulownia_tomentosa/tree_4.webp",
+      "season": "spring",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulownia_tomentosa_(princess_tree,_foxglove_tree)_(SaatPilot).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/paulownia_tomentosa/tree_5.webp",
+      "season": "spring",
+      "author": "JD554",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alcazabar_blue_tree.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/paulownia_tomentosa/tree_6.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-04-17_13_05_41_Royal_Empress_Tree_starting_to_bloom_along_Town_Center_Drive_in_Middletown_Township,_Bucks_County,_Pennsylvania.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/paulownia_tomentosa/tree_7.webp",
+      "author": "John Leszczynski from Washington, DC, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulownia_tomentosa_tree_blooming_(26750018246).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/paulownia_tomentosa/tree_8.webp",
+      "season": "winter",
+      "author": "Meneerke bloem",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulownia_tomentosa_winter1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/paulownia_tomentosa/tree_9.webp",
+      "season": "summer",
+      "author": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capel_Manor_Gardens_-_Paulownia_tomentosa_-_Princess_tree_-_Empress_tree.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/paulownia_tomentosa/tree_10.webp",
+      "author": "Magnus Manske",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulownia_tomentosa_%22Foxglove_tree%22_(Paulowniaceae)_(tree).JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/paulownia_tomentosa/leaf_1.webp",
       "author": "Jean-Pol GRANDMONT",
@@ -91,6 +166,36 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:PaulowniaTomentosaLeaf.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/paulownia_tomentosa/leaf_3.webp",
+      "author": "Marija Gajić",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulownia_tomentosa_(6).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/paulownia_tomentosa/leaf_4.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulownia_tomentosa_JPG.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/paulownia_tomentosa/leaf_5.webp",
+      "author": "Hladac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Paulownia_tomentosa_8.jpg",
+      "width": 900,
       "height": 900
     },
     {
@@ -114,6 +219,17 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/paulownia_tomentosa/fruit_2.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-11-11_12_38_30_Royal_Empress_Tree_fruit_and_autumn_leaves_along_Town_Center_Drive_in_Middletown_Township,_Bucks_County,_Pennsylvania.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/paulownia_tomentosa/flower_1.webp",
       "author": "Екатерина Борисова",
@@ -122,6 +238,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82._%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%BD%D0%B8%D1%8F_%D0%B2%D0%BE%D0%B9%D0%BB%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_10.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/paulownia_tomentosa/flower_2.webp",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paulownia_tomentosa_(princess_tree,_foxglove_tree),_flowers_(SaatPilot).jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

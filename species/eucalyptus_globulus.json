@@ -59,6 +59,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/eucalyptus_globulus/tree_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-031214-0075-Eucalyptus_globulus-habit-Crater_Road-Maui_(24049197834).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_globulus/tree_4.webp",
+      "author": "Ymblanter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Budderoo_NP_Eucalyptus_globulus_at_Jamberoo_Lookout.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_globulus/tree_5.webp",
+      "author": "Alexkom000",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-09-15_Tasmanian_blue_gum_in_Carre%C3%A7o,_Viana_do_Castelo.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_globulus/tree_6.webp",
+      "author": "McGhiever",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carmel_Valley_Road%E2%80%93Boronda_Road_Eucalyptus_Tree_Row.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_globulus/tree_7.webp",
+      "author": "Alexkom000",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-11-01_River_Lima_in_Viana_do_Castelo_24.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_globulus/tree_8.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-051123-5422-Eucalyptus_globulus-habit-Haleakala_Ranch-Maui_(24756255641).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_globulus/tree_9.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-031002-0027-Eucalyptus_globulus-habit-Piiholo-Maui_(24579357571).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/eucalyptus_globulus/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -79,6 +149,16 @@
       "height": 506
     },
     {
+      "kind": "leaf",
+      "asset": "images/eucalyptus_globulus/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120329-4019-Eucalyptus_globulus-leaves-Hosmers_Grove_HNP-Maui_(24507535144).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/eucalyptus_globulus/bark_1.webp",
       "author": "Niranjan Arminius",
@@ -86,6 +166,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:OAK_Shedding_Eucalyptus_Tree_20150924.jpg",
       "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/eucalyptus_globulus/bark_2.webp",
+      "author": "Luis Miguel Bugallo Sánchez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tronco_da_%C3%A1rbore_dos_Namorados._Santiago_de_Compostela_2025.jpg",
+      "width": 600,
       "height": 900
     },
     {
@@ -99,12 +189,32 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/eucalyptus_globulus/fruit_2.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_050818-4120_Eucalyptus_globulus.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/eucalyptus_globulus/flower_1.webp",
       "author": "Forest and Kim Starr",
       "license": "CC BY 3.0 US",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090317-5078-Eucalyptus_globulus-flower-Haleakala_Ranch_Olinda-Maui_(24318011034).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/eucalyptus_globulus/flower_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090317-5079-Eucalyptus_globulus-flower-Haleakala_Ranch_Olinda-Maui_(24321762913).jpg",
       "width": 900,
       "height": 675
     }

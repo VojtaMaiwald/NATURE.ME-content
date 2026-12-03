@@ -71,6 +71,77 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/colophospermum_mopane/tree_4.webp",
+      "author": "dune_ninja",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mopane_imported_from_iNaturalist_photo_279356580_on_28_February_2024.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/colophospermum_mopane/tree_5.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colophospermum_mopane_20D_3975.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/colophospermum_mopane/tree_6.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colophospermum_mopane_20D_3970.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/colophospermum_mopane/tree_7.webp",
+      "author": "Ji-Elle",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Damaraland-Ch%C3%A8vres_et_mopanes.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/colophospermum_mopane/tree_8.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mopane_(Colophospermum_mopane)_with_young_leaves_and_Lucky_Bean_Creeper_(Abrus_precatorius)_(11587248693).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/colophospermum_mopane/tree_9.webp",
+      "season": "autumn",
+      "author": "Joggie van Staden00",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colophospermum_mopane00.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "tree",
+      "asset": "images/colophospermum_mopane/tree_10.webp",
+      "author": "no rights reserved",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mopane_imported_from_iNaturalist_photo_223970058_on_28_February_2024.jpg",
+      "width": 855,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/colophospermum_mopane/leaf_1.webp",
       "author": "Bernard DUPONT from FRANCE",
@@ -89,6 +160,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mopane_(Colophospermum_mopane)_leaves_(11684225176).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/colophospermum_mopane/leaf_3.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Day_50_Mopane_(Colophospermum_mopane)_butterfly-shaped_leaf_..._(53317024052).jpg",
+      "width": 700,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/colophospermum_mopane/leaf_4.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mopane_(Colophospermum_mopane)_leaves_(11683653383).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/colophospermum_mopane/leaf_5.webp",
+      "author": "Heribert Bechen, 5 million visits - many thanks!",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC09441_-_NAMIBIA_2013_(32510527676).jpg",
+      "width": 674,
+      "height": 900
     },
     {
       "kind": "bark",
@@ -117,6 +218,16 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colophospermum_mopane_2147.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/colophospermum_mopane/flower_2.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colophospermum_mopane_2122.jpg",
       "width": 900,
       "height": 600
     }

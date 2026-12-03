@@ -59,6 +59,56 @@
       "height": 599
     },
     {
+      "kind": "tree",
+      "asset": "images/tectona_grandis/tree_3.webp",
+      "author": "Kambai Akau",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_teak_trees_in_SK.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tectona_grandis/tree_4.webp",
+      "author": "Dadjosm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_teak_tree_(Tectona_grandis).jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tectona_grandis/tree_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090610-0459-Tectona_grandis-habit-Haiku-Maui_(24937277776).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tectona_grandis/tree_6.webp",
+      "author": "Sakthibalan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teak_tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tectona_grandis/tree_7.webp",
+      "author": "PJeganathan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannimara_Teak_in_Parambikulam_Tiger_Reserve_on_13-01-2011_P1120630.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/tectona_grandis/leaf_1.webp",
       "author": "Artsajith",
@@ -79,6 +129,46 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/tectona_grandis/leaf_3.webp",
+      "author": "Sengai Podhuvan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaves_Teak_tree.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tectona_grandis/leaf_4.webp",
+      "author": "Ping an Chang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9F%9A%E6%9C%A8_Tectona_grandis_20200922091141_05.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tectona_grandis/leaf_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110330-4130-Tectona_grandis-leaves-Garden_of_Eden_Keanae-Maui_(24713613049).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tectona_grandis/leaf_6.webp",
+      "author": "Steve Fitzgerald",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tectona_grandis_SF25339-05.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/tectona_grandis/bark_1.webp",
       "author": "PJeganathan",
@@ -87,6 +177,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannimara_Teak_in_Parambikulam_Tiger_Reserve_on_13-01-2011_P1120625.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/tectona_grandis/bark_2.webp",
+      "author": "PJeganathan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kannimara_Teak_in_Parambikulam_Tiger_Reserve_on_13-01-2011_P1120624.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "fruit",
@@ -99,6 +199,16 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/tectona_grandis/fruit_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-010304-0483-Tectona_grandis-fruits-Kihei-Maui_(24164238839).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/tectona_grandis/flower_1.webp",
       "author": "Ajai A",
@@ -107,6 +217,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teak_Tree_Flower.JPG",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tectona_grandis/flower_2.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070123-3757_Tectona_grandis.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tectona_grandis/flower_3.webp",
+      "author": "Awinsongyababa",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Teak_Tree.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

@@ -83,6 +83,69 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/fagus_crenata/tree_5.webp",
+      "author": "Jun K from Sakata, Yamagata, Japan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agarikodai%C5%8D_(9058889986).jpg",
+      "width": 674,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_crenata/tree_6.webp",
+      "author": "8-Forest",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agariko-daiou_002.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_crenata/tree_7.webp",
+      "season": "autumn",
+      "author": "Σ64",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inubuna-ouyou.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_crenata/tree_8.webp",
+      "season": "spring",
+      "author": "Nihongo1234",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bijinbayashi_means_beautiful_forest.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_crenata/tree_9.webp",
+      "season": "winter",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_crenata_s2.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_crenata/tree_10.webp",
+      "author": "Dokudami",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oozareyama02.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
       "kind": "leaf",
       "asset": "images/fagus_crenata/leaf_1.webp",
       "author": "Alpsdake",
@@ -103,12 +166,43 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/fagus_crenata/leaf_3.webp",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_crenata_in_BG_Goettingen_(4).jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fagus_crenata/leaf_4.webp",
+      "season": "spring",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_crenata_leaves_front.JPG",
+      "width": 900,
+      "height": 802
+    },
+    {
       "kind": "bark",
       "asset": "images/fagus_crenata/bark_1.webp",
       "author": "Alpsdake",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_crenata_trunk.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/fagus_crenata/bark_2.webp",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_crenata_in_BG_Goettingen_(1).jpg",
       "width": 600,
       "height": 900
     },
@@ -121,6 +215,27 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gofukuji_fagus_nuts.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/fagus_crenata/fruit_2.webp",
+      "season": "summer",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_crenata_fruits.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/fagus_crenata/fruit_3.webp",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_crenata_in_Mount_Ryozen_2011-06-04.jpg",
+      "width": 900,
+      "height": 899
     }
   ]
 }

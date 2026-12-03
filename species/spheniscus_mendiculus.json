@@ -68,6 +68,126 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_Penguin_Swimming.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gal%C3%A1pagos_penguin_(Spheniscus_mendiculus)_male.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_5.webp",
+      "author": "M M from Switzerland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gal%C3%A1pagos_Inseln,_Ecuador_(13899347022).jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_6.webp",
+      "author": "M M from Switzerland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gal%C3%A1pagos_Inseln,_Ecuador_(13899226651).jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_7.webp",
+      "author": "Enoch Leung from Canada",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_penguin_2025-09-02_(54872135677).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_8.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_Penguin_(47776956091).jpg",
+      "width": 900,
+      "height": 586
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_9.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_Penguin_(47725915092).jpg",
+      "width": 900,
+      "height": 610
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_10.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_Penguin_(46860487615).jpg",
+      "width": 900,
+      "height": 831
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_11.webp",
+      "author": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:189_365_Galapagos_Penguin_-_Spheniscus_mendiculus,_Fernandina_Island,_Galapagos,_Ecuador,_July_8,_2021_(51329133046).jpg",
+      "width": 900,
+      "height": 615
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_12.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_Penguin_(32833351717).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_13.webp",
+      "author": "Gregory \"Slobirdr\" Smith",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_Penguin_(Spheniscus_mendiculus)_(16224588607).jpg",
+      "width": 900,
+      "height": 637
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_14.webp",
+      "author": "Pedro Szekely from Los Angeles, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_(45849480415).jpg",
+      "width": 816,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_mendiculus/bird_15.webp",
+      "author": "Pete",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_Penguin_(Spheniscus_mendiculus)_-3_on_rock_by_sea.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

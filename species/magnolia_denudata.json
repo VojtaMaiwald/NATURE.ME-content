@@ -60,6 +60,61 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/magnolia_denudata/tree_3.webp",
+      "season": "spring",
+      "author": "Nori Norisa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_denudata_and_City_Towers_Toyosu_the_Twin_-_Mar_13,_2025_(2).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_denudata/tree_4.webp",
+      "season": "spring",
+      "author": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_denudata1.jpg",
+      "width": 669,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_denudata/tree_5.webp",
+      "season": "spring",
+      "author": "Kyu3a",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_denudata_flowers_around_the_pond_-_1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_denudata/tree_6.webp",
+      "season": "summer",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_denudata_13zz.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_denudata/tree_7.webp",
+      "season": "summer",
+      "author": "Ivan Ruggiero I'd appreciate if you could mail me (ivanrugg+credit@gmail.com) if you want to use this picture out of...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alberi_Vercelli_2.jpg",
+      "width": 900,
+      "height": 710
+    },
+    {
       "kind": "leaf",
       "asset": "images/magnolia_denudata/leaf_1.webp",
       "author": "Harlock81",
@@ -91,6 +146,16 @@
       "height": 598
     },
     {
+      "kind": "leaf",
+      "asset": "images/magnolia_denudata/leaf_4.webp",
+      "author": "Harlock81",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_denudata_-_leaves_-_Orto_e_Museo_Botanico_di_Pisa_-_2024-09-30_17-00-34_002.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/magnolia_denudata/bark_1.webp",
       "author": "Harlock81",
@@ -99,6 +164,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_denudata_-_trunk_-_Orto_e_Museo_Botanico_di_Pisa_-_2024-09-30_17-00-34_004.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/magnolia_denudata/bark_2.webp",
+      "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yulan_Magnolia_Magnolia_denudata_Bark_Horizontal.JPG",
+      "width": 900,
+      "height": 596
     },
     {
       "kind": "fruit",
@@ -118,6 +193,49 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolie_im_botanische_Garten_M%C3%BCnchen-Nymphenburg_01.jpg",
       "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/magnolia_denudata/flower_2.webp",
+      "season": "spring",
+      "author": "Chihiro H",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_Heptapeta_%E3%83%8F%E3%82%AF%E3%83%A2%E3%82%AF%E3%83%AC%E3%83%B3_(144094675).jpeg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/magnolia_denudata/flower_3.webp",
+      "season": "spring",
+      "author": "Angie from Sawara, Chiba-ken, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blossoms_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/magnolia_denudata/flower_4.webp",
+      "season": "spring",
+      "author": "Kyu3a",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_denudata_flowers_around_the_pond_-_3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/magnolia_denudata/flower_5.webp",
+      "author": "Harlock81",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_denudata_-_Orto_botanico_di_Pisa_-_fiore_-_feb_2025_(06).jpg",
+      "width": 675,
       "height": 900
     }
   ]

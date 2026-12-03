@@ -69,6 +69,78 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/morus_alba/tree_4.webp",
+      "author": "Alena Hroncová",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Mulberry_tree_in_Senica_SK.jpg",
+      "width": 900,
+      "height": 632
+    },
+    {
+      "kind": "tree",
+      "asset": "images/morus_alba/tree_5.webp",
+      "author": "こやまひろ",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shimogo_no_O-kuwa.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/morus_alba/tree_6.webp",
+      "author": "Dr. Avishai Teicher",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_42680_Old_mulberry_tree_in_Kibbutz_Hanita.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/morus_alba/tree_7.webp",
+      "season": "winter",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mulberry_tree,_Sar%C4%B1%C3%A7am.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/morus_alba/tree_8.webp",
+      "author": "Naturpuur",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maulbeerbaum_Ebenthal,_Bezirk_Klagenfurt_Land.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/morus_alba/tree_9.webp",
+      "season": "autumn",
+      "author": "Panek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morwa_bia%C5%82a_koniec_pa%C5%BAdziernika.jpg",
+      "width": 697,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/morus_alba/tree_10.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-150326-0764-Morus_alba-habit_anchor_and_Laysan_Albatrosses-Town_Sand_Island-Midway_Atoll_(24636203974).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/morus_alba/leaf_1.webp",
       "author": "takami torao ( Koiroha 11:13, 21 June 2009 (UTC))",
@@ -89,6 +161,36 @@
       "height": 635
     },
     {
+      "kind": "leaf",
+      "asset": "images/morus_alba/leaf_3.webp",
+      "author": "Jaknouse",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morus_alba-leaves.jpg",
+      "width": 753,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/morus_alba/leaf_4.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_080103-1429_Morus_alba.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/morus_alba/leaf_5.webp",
+      "author": "Loadmaster (David R. Tribble) This image was made by Loadmaster (David R. Tribble) . Email the author: David R. Tribb...",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaf-Mulberry-3755.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/morus_alba/bark_1.webp",
       "author": "NobbiP",
@@ -99,6 +201,16 @@
       "height": 600
     },
     {
+      "kind": "bark",
+      "asset": "images/morus_alba/bark_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%BD%D0%B8%D1%86%D0%B0_%E2%80%93_%D0%BA%D0%BE%D1%80%D0%B0.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "fruit",
       "asset": "images/morus_alba/fruit_1.webp",
       "author": "GerardM",
@@ -107,6 +219,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morus-alba.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/morus_alba/fruit_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-130201-1624-Morus_alba-fruit-Hawea_Pl_Olinda-Maui_(24578411913).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/morus_alba/flower_1.webp",
+      "author": "Suyash Dwivedi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morus_alba_flowers_in_India.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

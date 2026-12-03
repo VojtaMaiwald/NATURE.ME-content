@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "packs": [
     {
       "id": "trees-europe",
@@ -160,7 +160,7 @@
     },
     {
       "id": "birds-europe",
-      "version": 3,
+      "version": 4,
       "category": "bird",
       "region": "europe",
       "title": {
@@ -168,10 +168,10 @@
         "en": "Birds of Europe"
       },
       "speciesCount": 58,
-      "imageCount": 280,
-      "sizeBytes": 14315177,
-      "sha256": "dd232a30b7248f20a1b954a973d7d00c997a970433c15b28b3c6d0facd2957e3",
-      "file": "packs/birds-europe-3.zip",
+      "imageCount": 909,
+      "sizeBytes": 44962402,
+      "sha256": "4c7a5c9c7c4acc75c710eb15a76c6b577fc8e5ef90e3be1913470cb2909033a6",
+      "file": "packs/birds-europe-4.zip",
       "cover": "packs/covers/birds-europe.webp",
       "coverCredit": {
         "author": "Stephan Sprinz",
@@ -182,7 +182,7 @@
     },
     {
       "id": "birds-asia",
-      "version": 3,
+      "version": 4,
       "category": "bird",
       "region": "asia",
       "title": {
@@ -190,10 +190,10 @@
         "en": "Birds of Asia"
       },
       "speciesCount": 80,
-      "imageCount": 381,
-      "sizeBytes": 20396468,
-      "sha256": "00468494439526685ed0cbf852c6f6d1049705c4a8034f819f5509f4587fccdb",
-      "file": "packs/birds-asia-3.zip",
+      "imageCount": 1212,
+      "sizeBytes": 62983966,
+      "sha256": "e2acc74f652092a127903f7047e7c55dffaf9b201699dadbfb912aa9d0d4f06c",
+      "file": "packs/birds-asia-4.zip",
       "cover": "packs/covers/birds-asia.webp",
       "coverCredit": {
         "author": "Praveenp",
@@ -204,7 +204,7 @@
     },
     {
       "id": "birds-africa",
-      "version": 3,
+      "version": 4,
       "category": "bird",
       "region": "africa",
       "title": {
@@ -212,10 +212,10 @@
         "en": "Birds of Africa"
       },
       "speciesCount": 66,
-      "imageCount": 311,
-      "sizeBytes": 16843011,
-      "sha256": "15c840431abe7a0b83205d951129f5f13199c9d5ee73b7a5a75a30b95f2007e0",
-      "file": "packs/birds-africa-3.zip",
+      "imageCount": 1011,
+      "sizeBytes": 54566936,
+      "sha256": "42c98ac37c80c47e8e521a435aea24997eba68d7013700d7b251042e1a69a5d6",
+      "file": "packs/birds-africa-4.zip",
       "cover": "packs/covers/birds-africa.webp",
       "coverCredit": {
         "author": "Christoph Strässler",
@@ -226,7 +226,7 @@
     },
     {
       "id": "birds-north_america",
-      "version": 3,
+      "version": 4,
       "category": "bird",
       "region": "north_america",
       "title": {
@@ -234,10 +234,10 @@
         "en": "Birds of North America"
       },
       "speciesCount": 40,
-      "imageCount": 195,
-      "sizeBytes": 11307587,
-      "sha256": "5aa86695d6af2799ce3c0bb1dfa0f3be7c0c6d3a72bf70ddc1dcec0efb992f26",
-      "file": "packs/birds-north_america-3.zip",
+      "imageCount": 614,
+      "sizeBytes": 32055402,
+      "sha256": "225f1386c32d8b60d4b1fe66a9ad01492f5dd90e7aafb336f441da0b3221350f",
+      "file": "packs/birds-north_america-4.zip",
       "cover": "packs/covers/birds-north_america.webp",
       "coverCredit": {
         "author": "Paul Danese",
@@ -248,7 +248,7 @@
     },
     {
       "id": "birds-south_america",
-      "version": 3,
+      "version": 4,
       "category": "bird",
       "region": "south_america",
       "title": {
@@ -256,10 +256,10 @@
         "en": "Birds of South America"
       },
       "speciesCount": 28,
-      "imageCount": 122,
-      "sizeBytes": 7327409,
-      "sha256": "291186d3f90abc0c3c184e3aa137b131945f7dbd322dc9133635e93717435b1b",
-      "file": "packs/birds-south_america-3.zip",
+      "imageCount": 403,
+      "sizeBytes": 23571696,
+      "sha256": "c6d532f2b84123ed2b7f61b5a95f845d0d60a9c5e49c191d5c364c43b023aac7",
+      "file": "packs/birds-south_america-4.zip",
       "cover": "packs/covers/birds-south_america.webp",
       "coverCredit": {
         "author": "Thomas Hartmann",
@@ -270,7 +270,7 @@
     },
     {
       "id": "birds-oceania",
-      "version": 3,
+      "version": 4,
       "category": "bird",
       "region": "oceania",
       "title": {
@@ -278,10 +278,10 @@
         "en": "Birds of Australia & Oceania"
       },
       "speciesCount": 30,
-      "imageCount": 124,
-      "sizeBytes": 8143290,
-      "sha256": "9595fa209f8f2a885347428ff71e1b4fdd78589e71bcfb793bcf1e74f539b65b",
-      "file": "packs/birds-oceania-3.zip",
+      "imageCount": 397,
+      "sizeBytes": 26440103,
+      "sha256": "81b49eacefe5f9f6b86a0238607f3490c00fddd33fce18fbc42fd5d270da38a8",
+      "file": "packs/birds-oceania-4.zip",
       "cover": "packs/covers/birds-oceania.webp",
       "coverCredit": {
         "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
@@ -292,7 +292,7 @@
     },
     {
       "id": "birds-antarctica",
-      "version": 3,
+      "version": 4,
       "category": "bird",
       "region": "antarctica",
       "title": {
@@ -300,10 +300,10 @@
         "en": "Birds of Antarctica"
       },
       "speciesCount": 9,
-      "imageCount": 39,
-      "sizeBytes": 2202553,
-      "sha256": "63b34d718fc5224b21da8b9ce6c47a20b957316313b5575ab1c6e93ccbcf72bd",
-      "file": "packs/birds-antarctica-3.zip",
+      "imageCount": 119,
+      "sizeBytes": 6392843,
+      "sha256": "c4f1d00be1fa3e439bcbc57ba1b0dfd503ef8fab3e52b3e844747c2844376c7d",
+      "file": "packs/birds-antarctica-4.zip",
       "cover": "packs/covers/birds-antarctica.webp",
       "coverCredit": {
         "author": "Pavan Nair",

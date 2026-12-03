@@ -70,6 +70,76 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/diomedea_exulans/bird_4.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_-_SE_Tasmania.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/diomedea_exulans/bird_5.webp",
+      "author": "Ed Dunens",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wandering_Albatross_(21429021020).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/diomedea_exulans/bird_6.webp",
+      "author": "Alain RICCI",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poussin_grand_Albatros_Crozet_02.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "bird",
+      "asset": "images/diomedea_exulans/bird_7.webp",
+      "author": "Godot13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SGI-2016-South_Georgia_(Prion_Island)%E2%80%93Wandering_albatross_(Diomedea_exulans)_08_(cropped).jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "bird",
+      "asset": "images/diomedea_exulans/bird_8.webp",
+      "author": "Sébastien Motreuil",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Couple_d%27albatros.jpg",
+      "width": 900,
+      "height": 615
+    },
+    {
+      "kind": "bird",
+      "asset": "images/diomedea_exulans/bird_9.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_2_-_SE_Tasmania.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/diomedea_exulans/bird_10.webp",
+      "author": "Nweider",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans,_%C3%AEle_de_la_Possession_(Crozet).jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
       "kind": "flight",
       "asset": "images/diomedea_exulans/flight_1.webp",
       "author": "JJ Harrison",
@@ -78,6 +148,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy_Albatross_0A2A8292.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/diomedea_exulans/flight_2.webp",
+      "author": "JJ Harrison ( https://tiny.jjharrison.com.au/t/fCEqOJC1cJUcoIOa )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_in_flight_-_SE_Tasmania.jpg",
+      "width": 900,
+      "height": 549
+    },
+    {
+      "kind": "flight",
+      "asset": "images/diomedea_exulans/flight_3.webp",
+      "author": "Lieutenant Elizabeth Crapo, NOAA Corps: NOAA Photo Library",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_-Southern_Ocean,_Drakes_Passage_-flying-8.jpg",
+      "width": 900,
+      "height": 601
     },
     {
       "kind": "juvenile",

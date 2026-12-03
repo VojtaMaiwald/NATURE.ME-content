@@ -59,6 +59,116 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/dracaena_cinnabari/tree_3.webp",
+      "author": "Rod Waddington from Kergunyah, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dragons_Blood_Tree,_Socotra_Island_(10941931846).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/dracaena_cinnabari/tree_4.webp",
+      "author": "Rod Waddington from Kergunyah, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dragon_Tree,_Socotra_Is,_Yemen_(9855361935).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/dracaena_cinnabari/tree_5.webp",
+      "author": "Gerry & Bonni",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dragon_blood_tree_(6407167783).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/dracaena_cinnabari/tree_6.webp",
+      "author": "Gerry & Bonni",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dragon_blood_trees_(6407197151).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/dracaena_cinnabari/tree_7.webp",
+      "author": "Rod Waddington from Kergunyah, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dracaena_cinnabari_(34924435216).jpg",
+      "width": 900,
+      "height": 695
+    },
+    {
+      "kind": "tree",
+      "asset": "images/dracaena_cinnabari/tree_8.webp",
+      "author": "Rod Waddington from Kergunyah, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dracaena_cinnabari_(38819024712).jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "tree",
+      "asset": "images/dracaena_cinnabari/tree_9.webp",
+      "author": "Rod Waddington from Kergunyah, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dracaena_cinnabari_(51892509843).jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "tree",
+      "asset": "images/dracaena_cinnabari/tree_10.webp",
+      "author": "Rod Waddington from Kergunyah, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dracaena_cinnabari_(50938380282).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/dracaena_cinnabari/tree_11.webp",
+      "author": "Rod Waddington from Kergunyah, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dracaena_cinnabari_(49862143573).jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "tree",
+      "asset": "images/dracaena_cinnabari/tree_12.webp",
+      "author": "Rod Waddington from Kergunyah, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dracaena_cinnabari_(49208402337).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/dracaena_cinnabari/tree_13.webp",
+      "author": "Manuel Schwarz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dracaena_cinnabari_111803110.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/dracaena_cinnabari/leaf_1.webp",
       "author": "Daderot",
@@ -106,6 +216,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%B4%A2%E7%A7%91%E7%89%B9%E6%8B%89%E9%BE%8D%E8%A1%80%E6%A8%B9_-%E6%B2%96%E7%B9%A9%E6%9D%B1%E5%8D%97%E6%A4%8D%E7%89%A9%E6%A8%82%E5%9C%92_Southeast_Botanical_Gardens,_Okinawa-_(9583308930).jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/dracaena_cinnabari/flower_2.webp",
+      "author": "Hardscarf",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Socotra_-_dracaena_cinnabari_fruits.jpg",
+      "width": 600,
       "height": 900
     }
   ]

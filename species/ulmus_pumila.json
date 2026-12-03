@@ -70,6 +70,77 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/ulmus_pumila/tree_4.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-03-16_14_12_22_Large_Siberian_Elm_at_the_Main_City_Park_in_Elko,_Nevada.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_pumila/tree_5.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-03-16_14_12_37_Large_Siberian_Elm_at_the_Northeastern_Nevada_Museum_in_Elko,_Nevada.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_pumila/tree_6.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-05-02_14_02_30_Playground_in_the_Elko_City_Park.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_pumila/tree_7.webp",
+      "author": "Bogomolov.PL",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_pumila_2.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_pumila/tree_8.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-05-21_13_27_58_Untended_Siberian_Elm_and_buildings_in_Schellbourne,_Nevada.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_pumila/tree_9.webp",
+      "season": "winter",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-04-08_07_51_31_A_wet_spring_snow_on_a_Siberian_Elm_at_the_Main_City_Park_along_Idaho_Street_(Interstate_80_Business)_in_Elko,_Nevada.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_pumila/tree_10.webp",
+      "author": "Thayne Tuason",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_pumila_along_the_banks_of_the_Columbia_River_with_green_fruit.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "leaf",
       "asset": "images/ulmus_pumila/leaf_1.webp",
       "author": "Melburnian",
@@ -101,6 +172,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/ulmus_pumila/leaf_4.webp",
+      "author": "Ronnie Nijboer",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RN_Ulmus_pumila_leaves.JPG",
+      "width": 900,
+      "height": 813
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ulmus_pumila/leaf_5.webp",
+      "author": "Philmarin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:U._pumila-leave-2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ulmus_pumila/leaf_6.webp",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_pumila_in_botanical_garden_of_UKW_Bydgoszcz_(2).jpg",
+      "width": 900,
+      "height": 754
+    },
+    {
       "kind": "bark",
       "asset": "images/ulmus_pumila/bark_1.webp",
       "author": "MONGO",
@@ -109,6 +210,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siberian_Elm_(Ulmus_pumila)_bark_detail.jpg",
       "width": 900,
       "height": 754
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ulmus_pumila/bark_2.webp",
+      "author": "Dalgial",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EB%B9%84%EC%88%A0%EB%82%98%EB%AC%B4_%EC%A4%84%EA%B8%B0.JPG",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "fruit",

@@ -59,6 +59,56 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/tamarindus_indica/tree_3.webp",
+      "author": "Kaushlendrapathe",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarind_(Tamarindus_indica)_%E0%A4%87%E0%A4%AE%E0%A4%B2%E0%A5%80_Tree.jpg",
+      "width": 678,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tamarindus_indica/tree_4.webp",
+      "author": "ABHIJEET",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarind_tree_Chinawal.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tamarindus_indica/tree_5.webp",
+      "author": "Ginelly.Q",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarind_tree_in_Rancho,_Oranjestad_Aruba_(Tamarindus_indica).jpg",
+      "width": 676,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tamarindus_indica/tree_6.webp",
+      "author": "Harsha099",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarind_Tree_at_Suryapet.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tamarindus_indica/tree_7.webp",
+      "author": "Joao Paulo Zanatta",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%81rvore_Penteada_Piau%C3%AD.jpg",
+      "width": 900,
+      "height": 899
+    },
+    {
       "kind": "leaf",
       "asset": "images/tamarindus_indica/leaf_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -79,6 +129,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/tamarindus_indica/leaf_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarindus_indica_kz2.jpg",
+      "width": 900,
+      "height": 621
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tamarindus_indica/leaf_4.webp",
+      "author": "Forestowlet",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarindus_indica06.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tamarindus_indica/leaf_5.webp",
+      "author": "Vengolis",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarindus_indica34.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/tamarindus_indica/bark_1.webp",
       "author": "Flocci Nivis",
@@ -87,6 +167,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260317_Tamarindus_indica_01.jpg",
       "width": 900,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/tamarindus_indica/bark_2.webp",
+      "author": "Forestowlet",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarindus_indica02.JPG",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "fruit",
@@ -99,12 +189,42 @@
       "height": 600
     },
     {
+      "kind": "fruit",
+      "asset": "images/tamarindus_indica/fruit_2.webp",
+      "author": "Dr.jayan.d",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VaaLan_PuLi.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tamarindus_indica/fruit_3.webp",
+      "author": "Tauʻolunga",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarindus_indica,_leaves,_pod.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/tamarindus_indica/flower_1.webp",
       "author": "Forest and Kim Starr",
       "license": "CC BY 3.0 US",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090720-2976-Tamarindus_indica-flowers_and_leaves-Waiehu-Maui_(24343152863).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tamarindus_indica/flower_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090720-2975-Tamarindus_indica-flowers_and_leaves-Waiehu-Maui_(24852011382).jpg",
       "width": 900,
       "height": 675
     }

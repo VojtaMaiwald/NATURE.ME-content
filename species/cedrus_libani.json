@@ -59,6 +59,76 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/cedrus_libani/tree_3.webp",
+      "author": "RudolfSimon",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Libanon_Cedar_in_Weinheim.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_libani/tree_4.webp",
+      "author": "Andrew Abbott",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedar_of_Lebanon_-_geograph.org.uk_-_6482098.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_libani/tree_5.webp",
+      "author": "Immanuel Giel 07:04, 23 May 2008 (UTC)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weinheim_27.JPG",
+      "width": 864,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_libani/tree_6.webp",
+      "author": "Christine Matthews",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedar_of_Lebanon,_Trent_Park,_Cockfosters_-_geograph.org.uk_-_5010924.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_libani/tree_7.webp",
+      "author": "Christine Matthews",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedar_of_Lebanon,_Forty_Hall,_Enfield_-_geograph.org.uk_-_3334032.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_libani/tree_8.webp",
+      "author": "David SOUNY",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A8dre_du_Ch%C3%A2teau_de_Gassies_(2021).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_libani/tree_9.webp",
+      "author": "Christine Matthews",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedar_of_Lebanon,_Forty_Hall,_Enfield_-_geograph.org.uk_-_3334026.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/cedrus_libani/leaf_1.webp",
       "author": "MPF",
@@ -79,6 +149,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/cedrus_libani/leaf_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_libani_subsp._libani_Cedr_liba%C5%84ski_2019-08-03_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cedrus_libani/leaf_4.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_libani_subsp._libani_Cedr_liba%C5%84ski_2019-08-03_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cedrus_libani/leaf_5.webp",
+      "author": "Dr Mary Gillham Archive Project",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_cedar_(Cedrus_%3F)_Leaves_%26_cone._Middle_Atlas_(37497613140).jpg",
+      "width": 900,
+      "height": 569
+    },
+    {
       "kind": "bark",
       "asset": "images/cedrus_libani/bark_1.webp",
       "author": "Krzysztof Golik",
@@ -87,6 +187,37 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_Cedrus_libani.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cedrus_libani/bark_2.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trunk_of_Lebanon_cedar_02.jpg",
+      "width": 900,
+      "height": 647
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cedrus_libani/fruit_1.webp",
+      "season": "winter",
+      "author": "stevevoght",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Lake_cedar_cones_covered_in_snow_2008.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cedrus_libani/fruit_2.webp",
+      "author": "GoloNeumeyer",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_male_cones_of_Cedrus_atlantica,_before_and_after_shedding_pollen.jpg",
+      "width": 900,
+      "height": 825
     },
     {
       "kind": "flower",

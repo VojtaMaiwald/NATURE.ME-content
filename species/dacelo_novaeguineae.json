@@ -70,6 +70,86 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/dacelo_novaeguineae/bird_4.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dacelo_novaeguineae_-_head_01.jpg",
+      "width": 900,
+      "height": 763
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dacelo_novaeguineae/bird_5.webp",
+      "author": "Toby Hudson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laughing_Kookaburra_Gravestone.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dacelo_novaeguineae/bird_6.webp",
+      "author": "Diliff",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kookaburra_portrait.jpg",
+      "width": 834,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dacelo_novaeguineae/bird_7.webp",
+      "author": "Lordtatting",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kookaburra_in_the_gum_tree.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dacelo_novaeguineae/bird_8.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dacelo_novaeguineae_-_Knocklofty.jpg",
+      "width": 687,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dacelo_novaeguineae/bird_9.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dacelo_novaeguineae_PMR.jpg",
+      "width": 897,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dacelo_novaeguineae/bird_10.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dacelo_novaeguineae_8zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dacelo_novaeguineae/bird_11.webp",
+      "author": "BenAveling",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wet_kookaburra_6674_Crop_Edit.jpg",
+      "width": 900,
+      "height": 765
+    },
+    {
       "kind": "flight",
       "asset": "images/dacelo_novaeguineae/flight_1.webp",
       "author": "Jim Bendon from Karratha, Australia",
@@ -78,6 +158,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kookaburra_flight_(21692753614).jpg",
       "width": 900,
       "height": 648
+    },
+    {
+      "kind": "flight",
+      "asset": "images/dacelo_novaeguineae/flight_2.webp",
+      "author": "Leehoss",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kookaburra_in_flight.JPG",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "flight",
+      "asset": "images/dacelo_novaeguineae/flight_3.webp",
+      "author": "Jim Bendon from Karratha, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kookaburra_dinner_1_(22308438341).jpg",
+      "width": 899,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/dacelo_novaeguineae/flight_4.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(44745080305).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

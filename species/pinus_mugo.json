@@ -61,6 +61,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_mugo/tree_3.webp",
+      "author": "Marek Hrušovský",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_tree_(12).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_mugo/tree_4.webp",
+      "author": "Marios Thoma",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_tree_(29).jpg",
+      "width": 900,
+      "height": 678
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_mugo/tree_5.webp",
+      "author": "Joss Carr",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_tree_(53).jpeg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_mugo/tree_6.webp",
+      "author": "Nick Kleinschmidt",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_tree_(67).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_mugo/tree_7.webp",
+      "author": "Nick Kleinschmidt",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_tree_(65).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_mugo/tree_8.webp",
+      "author": "monkeyjodey",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_tree_(56).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_mugo/tree_9.webp",
+      "author": "Peter Gabler",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_tree_(49).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_mugo/leaf_1.webp",
       "author": "Daniel Mietchen",
@@ -92,6 +162,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/pinus_mugo/leaf_4.webp",
+      "author": "Kahvilokki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cones_and_Needles_02.png",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_mugo/leaf_5.webp",
+      "author": "Joss Carr",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_needles_(19).jpeg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/pinus_mugo/bark_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -112,6 +202,16 @@
       "height": 674
     },
     {
+      "kind": "fruit",
+      "asset": "images/pinus_mugo/fruit_2.webp",
+      "author": "Georgi Kunev",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_cone_Bulgaria.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/pinus_mugo/flower_1.webp",
       "author": "JDavid",
@@ -120,6 +220,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrzezyno_Pinus_mugo_male_flower_yellow_2010-05.jpg",
       "width": 900,
       "height": 854
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_mugo/flower_2.webp",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hortus_Haren_18-05-2019._(d.j.b).03.jpg",
+      "width": 900,
+      "height": 900
     }
   ]
 }

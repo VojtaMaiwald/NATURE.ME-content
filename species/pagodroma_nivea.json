@@ -66,6 +66,26 @@
       "height": 600
     },
     {
+      "kind": "flight",
+      "asset": "images/pagodroma_nivea/flight_2.webp",
+      "author": "Brocken Inaglory",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pagodroma_nivea_in_Ross_Sea_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pagodroma_nivea/flight_3.webp",
+      "author": "Stefan Brending ( 2eight )",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Pagodroma_nivea_-_Schneesturmvogel_-_by_2eight_-_9SC6654.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "juvenile",
       "asset": "images/pagodroma_nivea/juvenile_1.webp",
       "author": "This illustration is part of Matthieu Weber 's travels . If you see a media on his website that you're eager to see o...",

@@ -68,6 +68,76 @@
       "height": 608
     },
     {
+      "kind": "bird",
+      "asset": "images/chauna_torquata/bird_4.webp",
+      "author": "Emőke Dénes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ma_-_Chauna_torquata_-_4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chauna_torquata/bird_5.webp",
+      "author": "Phillip Capper from Wellington, New Zealand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esteros_Del_Ibera,_Corrientes,_Argentina,_3rd._Jan._2011_-_Flickr_-_PhillipC_(3).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chauna_torquata/bird_6.webp",
+      "author": "Enrique Manuel González González",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ejemplar_de_Chaj%C3%A1_(Chauna_torquata),_en_su_h%C3%A1bitat_pampeano._Uruguay,_2020.jpg",
+      "width": 804,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chauna_torquata/bird_7.webp",
+      "author": "Bernard DUPONT",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Screamer_(Chauna_torquata),_Pocon%C3%A9,_Mato_Grosso.jpg",
+      "width": 772,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chauna_torquata/bird_8.webp",
+      "author": "Emőke Dénes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ma_-_Chauna_torquata_-_5.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chauna_torquata/bird_9.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Screamer_(Chauna_torquata)_(31638871092).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chauna_torquata/bird_10.webp",
+      "author": "Papa Pic from Eldorado, Argentina",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC3831_(26697326730).jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
       "kind": "flight",
       "asset": "images/chauna_torquata/flight_1.webp",
       "author": "Charles J. Sharp",
@@ -76,6 +146,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_screamer_(Chauna_torquata)_in_flight.JPG",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/chauna_torquata/flight_2.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:088_Southern_screamer_in_flight_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/chauna_torquata/flight_3.webp",
+      "author": "Norbertoturista",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CHAJA_VOLANDO.JPG",
+      "width": 900,
+      "height": 657
+    },
+    {
+      "kind": "flight",
+      "asset": "images/chauna_torquata/flight_4.webp",
+      "author": "Itslula",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chauna_torquata-Palmar_de_las_islas.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "juvenile",

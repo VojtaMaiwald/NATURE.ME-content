@@ -59,6 +59,83 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/magnolia_kobus/tree_3.webp",
+      "season": "spring",
+      "author": "京浜にけ",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goka_Magnolia_Kobus_Huge_Tree_3.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_kobus/tree_4.webp",
+      "season": "spring",
+      "author": "京浜にけ",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goka_Magnolia_Kobus_Huge_Tree_1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_kobus/tree_5.webp",
+      "season": "spring",
+      "author": "Knuckle modoki",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_pseudokobus_Abe_et_Akasawa_Kobushimodoki.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_kobus/tree_6.webp",
+      "season": "spring",
+      "author": "TR15336300101",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kobushi_in_Ikenokouchi.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_kobus/tree_7.webp",
+      "season": "spring",
+      "author": "インターネット川崎ガイド",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%94%9F%E7%94%B0%E5%B0%8F%E3%83%BB%E3%81%93%E3%81%B6%E3%81%97%EF%BC%88%E5%B7%9D%E5%B4%8E%E5%B8%82%E3%81%BE%E3%81%A1%E3%81%AE%E6%A8%B950%E9%81%B8%EF%BC%89_-_panoramio.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_kobus/tree_8.webp",
+      "season": "spring",
+      "author": "インターネット川崎ガイド",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%8F%85%E9%A6%AC%E5%A0%B4%EF%BC%93%E4%B8%81%E7%9B%AE%E3%83%BB%E3%81%93%E3%81%B6%E3%81%97%E9%80%9A%E3%82%8A_-_panoramio.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_kobus/tree_9.webp",
+      "season": "spring",
+      "author": "Christian Pirkl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ID_265429_294A8178_Magnolia_kobus.jpg",
+      "width": 900,
+      "height": 673
+    },
+    {
       "kind": "leaf",
       "asset": "images/magnolia_kobus/leaf_1.webp",
       "author": "David J. Stang",
@@ -90,6 +167,16 @@
       "height": 643
     },
     {
+      "kind": "leaf",
+      "asset": "images/magnolia_kobus/leaf_4.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_kobus_6zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/magnolia_kobus/bark_1.webp",
       "author": "David J. Stang",
@@ -100,12 +187,32 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/magnolia_kobus/bark_2.webp",
+      "author": "小石川人晃",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trunk_of_kobushi_magnolia(at_Itako,_Ibaraki,_Japan).jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
       "kind": "fruit",
       "asset": "images/magnolia_kobus/fruit_1.webp",
       "author": "Vojtěch Zavadil",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:3609-Magnolia_kobus-Arb.Brno-9.12.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/magnolia_kobus/fruit_2.webp",
+      "author": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_kobus4.jpg",
       "width": 900,
       "height": 675
     },
@@ -119,6 +226,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_kobus_var._borealis_kz02.jpg",
       "width": 900,
       "height": 643
+    },
+    {
+      "kind": "flower",
+      "asset": "images/magnolia_kobus/flower_2.webp",
+      "author": "Knuckle modoki",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kobushimodoki_Flower.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/magnolia_kobus/flower_3.webp",
+      "author": "Susanne Nilsson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnarp_(Sweden)_-_White_blossom_(18573164739).jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

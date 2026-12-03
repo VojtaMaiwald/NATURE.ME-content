@@ -73,6 +73,72 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/diospyros_kaki/tree_4.webp",
+      "season": "autumn",
+      "author": "Joanbanjo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caquis_madurs_penjant_del_caquier_a_Senija,_Pa%C3%ADs_Valenci%C3%A0.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/diospyros_kaki/tree_5.webp",
+      "season": "autumn",
+      "author": "Geomr",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persimmons_yamagata_2005-10.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/diospyros_kaki/tree_6.webp",
+      "season": "autumn",
+      "author": "최옥석",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EA%B0%90%EB%82%98%EB%AC%B4.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/diospyros_kaki/tree_7.webp",
+      "season": "autumn",
+      "author": "Amadalvarez",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palosantos-4747r.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/diospyros_kaki/tree_8.webp",
+      "season": "summer",
+      "author": "Luis Fernández García",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diospyros-kaki-20081025.jpg",
+      "width": 658,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/diospyros_kaki/tree_9.webp",
+      "season": "autumn",
+      "author": "Chris.urs-o",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caqui.nov.2017.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/diospyros_kaki/leaf_1.webp",
       "author": "F ASTILY",
@@ -91,6 +157,37 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Folha(s)_de_caquizeiro_(Diospyros_kaki).jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/diospyros_kaki/leaf_3.webp",
+      "author": "Benjamín Núñez González",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diospyros_kaki,_leave,_sun,_Seville,_Spain,_2015.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/diospyros_kaki/leaf_4.webp",
+      "author": "F ASTILY",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diospyros_kaki_2_2017-06-08.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/diospyros_kaki/leaf_5.webp",
+      "season": "autumn",
+      "author": "yamatsu",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%AB%E3%82%AD%E3%83%8E%E3%82%AD(%E6%9F%BF%E3%81%AE%E6%9C%A8)(Diospyros_kaki_Thunb.)-%E8%91%8901_(5845082684).jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "bark",
@@ -113,6 +210,27 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/diospyros_kaki/fruit_2.webp",
+      "author": "Salvador Escriva",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caquis_en_el_%C3%A1rbol.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/diospyros_kaki/fruit_3.webp",
+      "season": "autumn",
+      "author": "Minja Klarić",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Persimmon_fruit_in_Dabrica,_Bosnia_and_Herzegovina_(2022)-bs.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/diospyros_kaki/flower_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -121,6 +239,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diospyros_kaki_kz3.jpg",
       "width": 900,
       "height": 741
+    },
+    {
+      "kind": "flower",
+      "asset": "images/diospyros_kaki/flower_2.webp",
+      "author": "Wouter Hagens",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diospyros_kaki_B.jpg",
+      "width": 900,
+      "height": 726
     }
   ]
 }

@@ -51,12 +51,92 @@
     {
       "kind": "tree",
       "asset": "images/phoenix_canariensis/tree_2.webp",
-      "author": "Wilfredor",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_canariensis_-_Rome,_Italy.jpg",
       "width": 900,
       "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/phoenix_canariensis/tree_3.webp",
+      "author": "Jebulon",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evening,_palm_tree,_Chalkida_Greece.jpg",
+      "width": 757,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/phoenix_canariensis/tree_4.webp",
+      "author": "Killarnee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palm_tree_in_mallorca_1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/phoenix_canariensis/tree_5.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Date_tree_-_Hurma_a%C4%9Fac%C4%B1.jpg",
+      "width": 623,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/phoenix_canariensis/tree_6.webp",
+      "author": "Robert Ashworth from Bellingham, WA., USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larger_palm_trees_starting_to_appear_around_Brookings,_OR._(21943259411).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/phoenix_canariensis/tree_7.webp",
+      "author": "Simon Burchell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capela_de_San_Roque_de_Melide_03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/phoenix_canariensis/tree_8.webp",
+      "author": "Chris.sherlock2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palm_Trees_(Phoenix_Canariensis)_04.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/phoenix_canariensis/tree_9.webp",
+      "author": "Chris.sherlock2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palm_Trees_(Phoenix_Canariensis)_09.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/phoenix_canariensis/tree_10.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_canariensis_kz11.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "leaf",
@@ -89,6 +169,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/phoenix_canariensis/bark_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_canariensis_13zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "fruit",
       "asset": "images/phoenix_canariensis/fruit_1.webp",
       "author": "Quartl",
@@ -97,6 +187,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_canariensis_qtl1.jpg",
       "width": 900,
       "height": 598
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/phoenix_canariensis/fruit_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenix_canariensis_16zz.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "flower",

@@ -59,6 +59,86 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/eucalyptus_regnans/tree_3.webp",
+      "author": "division, CSIRO",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_75_Mountain_Ash_Eucalyptus_regnans_Magdena_Tasmania.jpg",
+      "width": 900,
+      "height": 617
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_regnans/tree_4.webp",
+      "author": "Rexness",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tall_Trees_(4782570338).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_regnans/tree_5.webp",
+      "author": "Bob Beale",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MountainAshWithCars.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_regnans/tree_6.webp",
+      "author": "Geoff Bartlett",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monda_Trail_-_Yarra_Valley_National_Park_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_regnans/tree_7.webp",
+      "author": "Pimlico27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blahovi%C4%8Dn%C3%ADk_kr%C3%A1lovsk%C3%BD_(Eucalyptus_regnans).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_regnans/tree_8.webp",
+      "author": "Tirin (www.takver.com)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kalatha_tree_(Eucalyptus_regnans)_looking_skywards.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_regnans/tree_9.webp",
+      "author": "Melissaaubrey1981",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_regnans.JPG",
+      "width": 596,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/eucalyptus_regnans/tree_10.webp",
+      "author": "Charles76",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eucalyptus_regnans_et_Dicksonia_antarctica_en_Tasmanie.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/eucalyptus_regnans/leaf_1.webp",
       "author": "Charles76",
@@ -87,6 +167,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arve_Big_circonf%C3%A9rence_de_17,2_m%C3%A8tres_mort_en_2019_Eucalyptus_regnans.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/eucalyptus_regnans/bark_2.webp",
+      "author": "Tirin (www.takver.com)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mountain_Ash_(Eucalyptus_regnans)_reach_for_the_sky_on_Kalatha_Walk.JPG",
+      "width": 600,
+      "height": 900
     },
     {
       "kind": "fruit",

@@ -70,6 +70,67 @@
       "height": 737
     },
     {
+      "kind": "tree",
+      "asset": "images/styphnolobium_japonicum/tree_4.webp",
+      "author": "Hzh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Pagoda_Tree_in_University_Parks,_Oxford.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/styphnolobium_japonicum/tree_5.webp",
+      "author": "Ajznponar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pagoda_tree_(Sophora_japonica)_at_Sentjur_train_station.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/styphnolobium_japonicum/tree_6.webp",
+      "season": "autumn",
+      "author": "Yuriy Kvach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Izmail_Fortress_05.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/styphnolobium_japonicum/tree_7.webp",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badachu_Wishing_Tree_(20250427094936).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/styphnolobium_japonicum/tree_8.webp",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shopping_street_in_Huangzhou,_Huanggang,_Hubei_2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/styphnolobium_japonicum/tree_9.webp",
+      "author": "Doyle of London",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pagoda_Tree,_Kew_Gardens_(02).jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
       "kind": "leaf",
       "asset": "images/styphnolobium_japonicum/leaf_1.webp",
       "author": "David J. Stang",
@@ -90,6 +151,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/styphnolobium_japonicum/leaf_3.webp",
+      "author": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Styphnolobium_japonicum2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/styphnolobium_japonicum/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sophora_japonica_kz1.jpg",
+      "width": 657,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/styphnolobium_japonicum/leaf_5.webp",
+      "author": "Warkoche",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quelle_est_cette_plante%3F._02.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/styphnolobium_japonicum/bark_1.webp",
       "author": "Famartin",
@@ -98,6 +189,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-01-27_14_58_42_Pagoda_tree_bark_on_the_grounds_of_the_Mountain_View_Golf_Course_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/styphnolobium_japonicum/bark_2.webp",
+      "author": "MONGO",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Pagodatree_(Sophora_japonica)_bark_detail.jpg",
+      "width": 900,
+      "height": 743
     },
     {
       "kind": "fruit",
@@ -110,12 +211,32 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/styphnolobium_japonicum/fruit_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-01-27_14_57_46_Pagoda_tree_fruit_on_the_grounds_of_the_Mountain_View_Golf_Course_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/styphnolobium_japonicum/flower_1.webp",
       "author": "SAplants",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Styphnolobium_japonicum_5Dsr_1968.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/styphnolobium_japonicum/flower_2.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Styphnolobium_japonicum_1DS-II_4-4334.jpg",
       "width": 900,
       "height": 600
     }

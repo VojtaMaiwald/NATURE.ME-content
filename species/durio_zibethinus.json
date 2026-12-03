@@ -59,6 +59,56 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/durio_zibethinus/tree_3.webp",
+      "author": "Sakurai Midori",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durian_Lai_Mas_(Durio_zibethinus).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/durio_zibethinus/tree_4.webp",
+      "author": "Sakurai Midori",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durian_Kamarung_(Durio_zibethinus).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/durio_zibethinus/tree_5.webp",
+      "author": "Sakurai Midori",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durian_Jarian_(Durio_zibethinus).JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/durio_zibethinus/tree_6.webp",
+      "author": "Christian Advs Sltg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ripe_Durian_Tree_in_Samosir_Island_01.JPG",
+      "width": 696,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/durio_zibethinus/tree_7.webp",
+      "author": "Christian Advs Sltg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ripe_Durian_Tree_in_Samosir_Island_06.JPG",
+      "width": 899,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/durio_zibethinus/leaf_1.webp",
       "author": "DXLINH at Vietnamese Wikipedia",
@@ -99,6 +149,36 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/durio_zibethinus/fruit_2.webp",
+      "author": "Yun Huang Yong from Harbord, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durians_on_a_tree.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/durio_zibethinus/fruit_3.webp",
+      "author": "Brücke-Osteuropa",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_fruit_on_tree_2.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/durio_zibethinus/fruit_4.webp",
+      "author": "Christian Advs Sltg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ripe_Durian_Tree_in_Samosir_Island_02.JPG",
+      "width": 761,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/durio_zibethinus/flower_1.webp",
       "author": "DXLINH at Vietnamese Wikipedia",
@@ -107,6 +187,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durian_flowers.jpg",
       "width": 900,
       "height": 695
+    },
+    {
+      "kind": "flower",
+      "asset": "images/durio_zibethinus/flower_2.webp",
+      "author": "Mokkie",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durian_flowers_9.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "flower",
+      "asset": "images/durio_zibethinus/flower_3.webp",
+      "author": "Mokkie",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durian_flowers_8.jpg",
+      "width": 900,
+      "height": 506
     }
   ]
 }

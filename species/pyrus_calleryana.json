@@ -60,6 +60,83 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/pyrus_calleryana/tree_3.webp",
+      "season": "spring",
+      "author": "Michael Rivera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bradford_pear_tree,_Reidsville.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pyrus_calleryana/tree_4.webp",
+      "season": "spring",
+      "author": "Serge Melki from Indianapolis, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blooming_Tree,_American_Legion_Mall,_Indianapolis.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pyrus_calleryana/tree_5.webp",
+      "season": "spring",
+      "author": "C. E. Price",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Callery_pear_tree_pyrus_calleryana.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pyrus_calleryana/tree_6.webp",
+      "season": "spring",
+      "author": "Nyttend",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wheeler-Stokely_Mansion,_flowering_trees.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pyrus_calleryana/tree_7.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-11-10_15_14_41_Bradford_Pear_in_late_autumn_at_the_Oak_Hill_Elementary_School_along_Kinross_Circle_in_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pyrus_calleryana/tree_8.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-11-02_14_11_35_Bradford_Pear_during_autumn_along_Hunters_Ridge_Drive_in_Hopewell_Township,_New_Jersey.jpg",
+      "width": 900,
+      "height": 888
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pyrus_calleryana/tree_9.webp",
+      "season": "summer",
+      "author": "MOHAMMED HAMZA",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A5-1-Pyrus_calleryana_(Callery_Pear).JPG",
+      "width": 672,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pyrus_calleryana/leaf_1.webp",
       "author": "Alpsdake",
@@ -78,6 +155,37 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyrus_calleryana_leaf_s5.jpg",
       "width": 900,
       "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pyrus_calleryana/leaf_3.webp",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyrus_calleryana_leaf.jpg",
+      "width": 900,
+      "height": 710
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pyrus_calleryana/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyrus_calleryana_kz03.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pyrus_calleryana/leaf_5.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-11-03_13_59_02_Callery_Pear_foliage_during_autumn_along_Chilton_Circle_in_Elko,_Nevada.JPG",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "bark",
@@ -100,6 +208,16 @@
       "height": 600
     },
     {
+      "kind": "fruit",
+      "asset": "images/pyrus_calleryana/fruit_2.webp",
+      "author": "Alpsdake",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyrus_calleryana_(fruits_s5).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/pyrus_calleryana/flower_1.webp",
       "author": "Lothar Spurzem",
@@ -108,6 +226,17 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zierbirne_%3D_Pyrus_calleryana_Chanticleer_(2020-03-22_Sp).JPG",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pyrus_calleryana/flower_2.webp",
+      "season": "spring",
+      "author": "C. E. Price",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bradford_pear_tree_blossoms.jpg",
+      "width": 900,
+      "height": 720
     }
   ]
 }

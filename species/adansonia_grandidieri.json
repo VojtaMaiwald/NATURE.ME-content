@@ -59,6 +59,116 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/adansonia_grandidieri/tree_3.webp",
+      "author": "Hiroki Ogawa",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_Brothers_Baobab_Andombiry_Morombe_Madagascar_-_panoramio.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_grandidieri/tree_4.webp",
+      "author": "ino paap",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baobabs.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_grandidieri/tree_5.webp",
+      "author": "PassionPhoto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baobabs_silhouette_at_sunset,Madagascar.png",
+      "width": 900,
+      "height": 611
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_grandidieri/tree_6.webp",
+      "author": "Frank Vassen",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:All%C3%A9e_des_Baobabs_near_Morondava,_Madagascar_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_grandidieri/tree_7.webp",
+      "author": "Frank Vassen from Brussels, Belgium",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:All%C3%A9e_des_Baobabs_near_Morondava,_Madagascar_(4315987006).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_grandidieri/tree_8.webp",
+      "author": "Heinonlein",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allee_des_Baobabs_16.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_grandidieri/tree_9.webp",
+      "author": "Heinonlein",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allee_des_Baobabs_14.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_grandidieri/tree_10.webp",
+      "author": "Heinonlein",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allee_des_Baobabs_10.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_grandidieri/tree_11.webp",
+      "author": "Heinonlein",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allee_des_Baobabs_07.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_grandidieri/tree_12.webp",
+      "author": "Rafael Medina",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adansonia_grandidieri_2039894.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/adansonia_grandidieri/tree_13.webp",
+      "author": "Donald Davesne",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adansonia_grandidieri_172072404.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/adansonia_grandidieri/leaf_1.webp",
       "author": "Allthingsnative",
@@ -77,6 +187,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22_Baobab_sacr%C3%A9_%22_(Adansonia_grandidieri)_(9569904007).jpg",
       "width": 900,
       "height": 591
+    },
+    {
+      "kind": "bark",
+      "asset": "images/adansonia_grandidieri/bark_2.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean_NICOLAS_et_le_%22_Baobab_Sacr%C3%A9_%22_(Adansonia_grandidieri)_(9579997182).jpg",
+      "width": 587,
+      "height": 900
     },
     {
       "kind": "fruit",

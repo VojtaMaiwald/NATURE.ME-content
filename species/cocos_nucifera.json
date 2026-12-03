@@ -60,6 +60,86 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/cocos_nucifera/tree_3.webp",
+      "author": "Barry haynes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coconut_Tree_On_Beach_in_Barbados.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cocos_nucifera/tree_4.webp",
+      "author": "Vasilii Martynov",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Typically_view_of_Seychelles_beach_(islands_of_Mahe).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cocos_nucifera/tree_5.webp",
+      "author": "Fred Hsu ( Wikipedia:User:Fredhsu on en.wikipedia )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coconut_tree_with_weird_shape_at_Atlantis.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cocos_nucifera/tree_6.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-060422-7874-Cocos_nucifera-habit-Waianapanapa-Maui_(24862021225).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cocos_nucifera/tree_7.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-050517-1514-Cocos_nucifera-habit-Waialua-Molokai_(24669596241).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cocos_nucifera/tree_8.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-050419-0429-Cocos_nucifera-habit-Mokolii-Oahu_(24377769179).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cocos_nucifera/tree_9.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-060306-6623-Cocos_nucifera-habit-Keanae-Maui_(24231414903).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cocos_nucifera/tree_10.webp",
+      "author": "Awinsongyababa",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_coconut_tree_in_Ghana.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/cocos_nucifera/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -80,6 +160,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/cocos_nucifera/leaf_3.webp",
+      "author": "BerlinRussel",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coconut_leaf.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cocos_nucifera/leaf_4.webp",
+      "author": "Challiyan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coconut_tree_leaf_yellowed.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cocos_nucifera/leaf_5.webp",
+      "author": "Srichakra Pranav",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coconut_Leaves_at_Madhurawada.JPG",
+      "width": 900,
+      "height": 506
+    },
+    {
       "kind": "bark",
       "asset": "images/cocos_nucifera/bark_1.webp",
       "author": "Salil Kumar Mukherjee",
@@ -88,6 +198,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coconut_trunk.jpg",
       "width": 708,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cocos_nucifera/bark_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-091026-8587-Cocos_nucifera-trunk-Waihee-Maui_(24360061003).jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "fruit",
@@ -106,6 +226,16 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inflorescence(Cocotier).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cocos_nucifera/flower_2.webp",
+      "author": "P Jeganathan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocos_nucifera_(flowers)_from_Puducherry_Paradise_Beach_IMG_20180609_180418984_HDR.jpg",
       "width": 675,
       "height": 900
     }
