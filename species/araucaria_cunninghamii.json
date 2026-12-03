@@ -59,6 +59,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/araucaria_cunninghamii/tree_3.webp",
+      "author": "Shillings1005",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoop_pine_tree_in_the_wind.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_cunninghamii/tree_4.webp",
+      "author": "Duca696",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pormenor_do_Jardim_Bot%C3%A2nico_da_Ajuda_(16).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_cunninghamii/tree_5.webp",
+      "author": "patrick janicek from Courbevoie, France",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ARAUCARIA_CUNNINGHAMII_(48989678356).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_cunninghamii/tree_6.webp",
+      "author": "John Robert McPherson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_cunninghamii_emergent_from_Araucarian_microphyll_vine_forest_Enoggera_Creek_The_Gap_P1170076.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_cunninghamii/tree_7.webp",
+      "author": "Rob and Stephanie Levy from Townsville, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_cunninghamii_Cape_Hillsborough_NP_Queensland.jpg",
+      "width": 638,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_cunninghamii/tree_8.webp",
+      "author": "Poyt448, Peter Woodard",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoop_Pines_at_Mallanganee_National_Park.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_cunninghamii/tree_9.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-100430-5558-Araucaria_cunninghamii-needles-Iao-Maui_(24737255340).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/araucaria_cunninghamii/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -79,6 +149,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/araucaria_cunninghamii/leaf_3.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070404-6666_Araucaria_cunninghamii.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_cunninghamii/leaf_4.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070404-6663_Araucaria_cunninghamii.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_cunninghamii/leaf_5.webp",
+      "author": "Raffi Kojian",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gardenology.org-IMG_2276_rbgs11jan.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/araucaria_cunninghamii/bark_1.webp",
       "author": "Bärbel Miemietz",
@@ -87,6 +187,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-08-04_Araucaria_cunninghamii_1230767.JPG",
       "width": 601,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/araucaria_cunninghamii/bark_2.webp",
+      "author": "Honymand",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AraucariaCunninghamiiBark.JPG",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "fruit",
@@ -107,6 +217,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070404-6665_Araucaria_cunninghamii.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/araucaria_cunninghamii/fruit_3.webp",
+      "author": "Tatters at Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_cunninghamii_cones.jpg",
+      "width": 900,
+      "height": 677
     }
   ]
 }

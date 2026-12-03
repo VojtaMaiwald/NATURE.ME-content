@@ -72,6 +72,77 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/araucaria_araucana/tree_4.webp",
+      "author": "Rjcastillo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_-_DSC0033.jpg",
+      "width": 900,
+      "height": 819
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_araucana/tree_5.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_kz35.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_araucana/tree_6.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_kz33.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_araucana/tree_7.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_kz25.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_araucana/tree_8.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_kz26.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_araucana/tree_9.webp",
+      "author": "Vicente Fernández Rioja",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_en_Parque_Nacional_Conguillio.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_araucana/tree_10.webp",
+      "season": "winter",
+      "author": "Natalia Reyes Escobar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucarias_Reserva_Nacional_Malalcahuello-Nalcas_03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/araucaria_araucana/leaf_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -92,6 +163,36 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/araucaria_araucana/leaf_3.webp",
+      "author": "Roman Bonnefoy ( Romanceor [parlons-en] )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana-detail.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_araucana/leaf_4.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_6zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_araucana/leaf_5.webp",
+      "author": "MdE",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_ArboretumMT_Zweig.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/araucaria_araucana/bark_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -102,12 +203,32 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/araucaria_araucana/bark_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_kz04.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "fruit",
       "asset": "images/araucaria_araucana/fruit_1.webp",
       "author": "Tangopaso",
       "license": "Public domain",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_(La_Mer_de_sable)_cone.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/araucaria_araucana/fruit_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_araucana_kz10.jpg",
       "width": 900,
       "height": 675
     },

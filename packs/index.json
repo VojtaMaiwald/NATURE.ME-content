@@ -3,20 +3,21 @@
   "generated": "2026-12-03",
   "packs": [
     {
-      "id": "trees-europe",
-      "version": 3,
+      "id": "trees-europe-broadleaf-1",
+      "version": 4,
       "category": "tree",
       "region": "europe",
+      "leafType": "broadleaf",
       "title": {
-        "cs": "Stromy Evropy",
-        "en": "Trees of Europe"
+        "cs": "Listnáče Evropy – 1. část",
+        "en": "Broadleaf trees of Europe, part 1"
       },
-      "speciesCount": 89,
-      "imageCount": 689,
-      "sizeBytes": 73988708,
-      "sha256": "7fbaabc3c7eec7a879cccdae14db4f7ed2edeb59bc35bb8446f44d870fce9794",
-      "file": "packs/trees-europe-3.zip",
-      "cover": "packs/covers/trees-europe.webp",
+      "speciesCount": 34,
+      "imageCount": 670,
+      "sizeBytes": 72872799,
+      "sha256": "3a2613f2f1a7261bbca603191b0c1d24c4005d0f6e10efe23ba422112191ca3c",
+      "file": "packs/trees-europe-broadleaf-1-4.zip",
+      "cover": "packs/covers/trees-europe-broadleaf-1.webp",
       "coverCredit": {
         "author": "ZarlokX",
         "license": "CC BY-SA 4.0",
@@ -25,21 +26,67 @@
       }
     },
     {
-      "id": "trees-asia-broadleaf",
-      "version": 3,
+      "id": "trees-europe-broadleaf-2",
+      "version": 4,
+      "category": "tree",
+      "region": "europe",
+      "leafType": "broadleaf",
+      "title": {
+        "cs": "Listnáče Evropy – 2. část",
+        "en": "Broadleaf trees of Europe, part 2"
+      },
+      "speciesCount": 35,
+      "imageCount": 646,
+      "sizeBytes": 72391181,
+      "sha256": "8e42bbf1fe301c624faad5f9f276e7394549f81c8d3e2a81aafa91ec75f149ac",
+      "file": "packs/trees-europe-broadleaf-2-4.zip",
+      "cover": "packs/covers/trees-europe-broadleaf-2.webp",
+      "coverCredit": {
+        "author": "Nikanos",
+        "license": "CC BY-SA 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_incana_001.jpg",
+        "species": "alnus_incana"
+      }
+    },
+    {
+      "id": "trees-europe-conifer",
+      "version": 4,
+      "category": "tree",
+      "region": "europe",
+      "leafType": "conifer",
+      "title": {
+        "cs": "Jehličnany Evropy",
+        "en": "Conifers of Europe"
+      },
+      "speciesCount": 20,
+      "imageCount": 385,
+      "sizeBytes": 44547430,
+      "sha256": "0627b064b72685fcdf786b19d5469473ce8bc03e6127ef0c3d2b3739ec0f1c6b",
+      "file": "packs/trees-europe-conifer-4.zip",
+      "cover": "packs/covers/trees-europe-conifer.webp",
+      "coverCredit": {
+        "author": "Ivar Leidus",
+        "license": "CC BY-SA 3.0 EE",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuusk_Keila-Paldiski_rdt_%C3%A4%C3%A4res.jpg",
+        "species": "picea_abies"
+      }
+    },
+    {
+      "id": "trees-asia-broadleaf-1",
+      "version": 4,
       "category": "tree",
       "region": "asia",
       "leafType": "broadleaf",
       "title": {
-        "cs": "Listnáče Asie",
-        "en": "Broadleaf trees of Asia"
+        "cs": "Listnáče Asie – 1. část",
+        "en": "Broadleaf trees of Asia, part 1"
       },
-      "speciesCount": 107,
-      "imageCount": 818,
-      "sizeBytes": 89672936,
-      "sha256": "57f91ae41d1e9168a73af644dd9045d61f60afbc038ed9d109726bf3496e9363",
-      "file": "packs/trees-asia-broadleaf-3.zip",
-      "cover": "packs/covers/trees-asia-broadleaf.webp",
+      "speciesCount": 35,
+      "imageCount": 671,
+      "sizeBytes": 78284854,
+      "sha256": "5f45dd98352aaf59d75878a49036d84633231d1e874494d66ddc635210bbaffc",
+      "file": "packs/trees-asia-broadleaf-1-4.zip",
+      "cover": "packs/covers/trees-asia-broadleaf-1.webp",
       "coverCredit": {
         "author": "Ginkgotree (derivative of work by Cayambe)",
         "license": "CC BY-SA 3.0",
@@ -48,8 +95,54 @@
       }
     },
     {
+      "id": "trees-asia-broadleaf-2",
+      "version": 4,
+      "category": "tree",
+      "region": "asia",
+      "leafType": "broadleaf",
+      "title": {
+        "cs": "Listnáče Asie – 2. část",
+        "en": "Broadleaf trees of Asia, part 2"
+      },
+      "speciesCount": 36,
+      "imageCount": 692,
+      "sizeBytes": 76681921,
+      "sha256": "1991e045fff08a47aa34efda95f35353ab306c0db17bd270a4fa9f9692735997",
+      "file": "packs/trees-asia-broadleaf-2-4.zip",
+      "cover": "packs/covers/trees-asia-broadleaf-2.webp",
+      "coverCredit": {
+        "author": "H. Zell",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_microcarpa_-_La_Gomera_01.jpg",
+        "species": "ficus_microcarpa"
+      }
+    },
+    {
+      "id": "trees-asia-broadleaf-3",
+      "version": 4,
+      "category": "tree",
+      "region": "asia",
+      "leafType": "broadleaf",
+      "title": {
+        "cs": "Listnáče Asie – 3. část",
+        "en": "Broadleaf trees of Asia, part 3"
+      },
+      "speciesCount": 36,
+      "imageCount": 693,
+      "sizeBytes": 78074184,
+      "sha256": "1c3d89b57f2ec433c548faaa68132180cc449a15be22afbe5c2f6f9100fe5804",
+      "file": "packs/trees-asia-broadleaf-3-4.zip",
+      "cover": "packs/covers/trees-asia-broadleaf-3.webp",
+      "coverCredit": {
+        "author": "Stephan van Helden",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:ND-07291_Alte_Berg-Ulme_an_der_Salinenpromenade_8.jpg",
+        "species": "ulmus_glabra"
+      }
+    },
+    {
       "id": "trees-asia-conifer",
-      "version": 3,
+      "version": 4,
       "category": "tree",
       "region": "asia",
       "leafType": "conifer",
@@ -58,10 +151,10 @@
         "en": "Conifers of Asia"
       },
       "speciesCount": 23,
-      "imageCount": 168,
-      "sizeBytes": 19155540,
-      "sha256": "0fdeebf46449e75259fbce4b2f96b518813b3664d08eded8f07e759e23ec0e22",
-      "file": "packs/trees-asia-conifer-3.zip",
+      "imageCount": 428,
+      "sizeBytes": 49922193,
+      "sha256": "335cff231da2541e526b9a345e48abaf1d9457984c29f4b538680e003a7ff49f",
+      "file": "packs/trees-asia-conifer-4.zip",
       "cover": "packs/covers/trees-asia-conifer.webp",
       "coverCredit": {
         "author": "Beyond My Ken",
@@ -71,20 +164,21 @@
       }
     },
     {
-      "id": "trees-africa",
-      "version": 3,
+      "id": "trees-africa-broadleaf-1",
+      "version": 4,
       "category": "tree",
       "region": "africa",
+      "leafType": "broadleaf",
       "title": {
-        "cs": "Stromy Afriky",
-        "en": "Trees of Africa"
+        "cs": "Listnáče Afriky – 1. část",
+        "en": "Broadleaf trees of Africa, part 1"
       },
-      "speciesCount": 50,
-      "imageCount": 373,
-      "sizeBytes": 40437800,
-      "sha256": "fa7f8da606d36ddfa19a57637fae96365e4e01d4caf6d39863038543970b919f",
-      "file": "packs/trees-africa-3.zip",
-      "cover": "packs/covers/trees-africa.webp",
+      "speciesCount": 20,
+      "imageCount": 376,
+      "sizeBytes": 39904700,
+      "sha256": "1a426a97594f50a984ef94604862af39119e67a5533dd99eaf4f741612fa31e2",
+      "file": "packs/trees-africa-broadleaf-1-4.zip",
+      "cover": "packs/covers/trees-africa-broadleaf-1.webp",
       "coverCredit": {
         "author": "H. Zell",
         "license": "CC BY-SA 3.0",
@@ -93,20 +187,67 @@
       }
     },
     {
-      "id": "trees-north_america",
-      "version": 3,
+      "id": "trees-africa-broadleaf-2",
+      "version": 4,
+      "category": "tree",
+      "region": "africa",
+      "leafType": "broadleaf",
+      "title": {
+        "cs": "Listnáče Afriky – 2. část",
+        "en": "Broadleaf trees of Africa, part 2"
+      },
+      "speciesCount": 19,
+      "imageCount": 364,
+      "sizeBytes": 40965637,
+      "sha256": "88ca7e251992f4931e78bdec925cd7a2422c32b0a675ee79b3b664cf9c2e4eb2",
+      "file": "packs/trees-africa-broadleaf-2-4.zip",
+      "cover": "packs/covers/trees-africa-broadleaf-2.webp",
+      "coverCredit": {
+        "author": "Luis Fernández García",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraxinus-angustifolia-20190413a.jpg",
+        "species": "fraxinus_angustifolia"
+      }
+    },
+    {
+      "id": "trees-africa-conifer",
+      "version": 4,
+      "category": "tree",
+      "region": "africa",
+      "leafType": "conifer",
+      "title": {
+        "cs": "Jehličnany Afriky",
+        "en": "Conifers of Africa"
+      },
+      "speciesCount": 11,
+      "imageCount": 210,
+      "sizeBytes": 24797051,
+      "sha256": "0223b596c66a2984fc0200c1676eb000eb0433b01506c8eddc6d165175d09839",
+      "file": "packs/trees-africa-conifer-4.zip",
+      "cover": "packs/covers/trees-africa-conifer.webp",
+      "coverCredit": {
+        "author": "Nikos D. Karabelas",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moroccan_Atlantic_cedar.jpg",
+        "species": "cedrus_atlantica"
+      }
+    },
+    {
+      "id": "trees-north_america-broadleaf-1",
+      "version": 4,
       "category": "tree",
       "region": "north_america",
+      "leafType": "broadleaf",
       "title": {
-        "cs": "Stromy Severní Ameriky",
-        "en": "Trees of North America"
+        "cs": "Listnáče Severní Ameriky – 1. část",
+        "en": "Broadleaf trees of North America, part 1"
       },
-      "speciesCount": 79,
-      "imageCount": 592,
-      "sizeBytes": 69316785,
-      "sha256": "be35bb1a33c5a27eec0725094cc9f9da6a395d18fac49707220267e3d2317c20",
-      "file": "packs/trees-north_america-3.zip",
-      "cover": "packs/covers/trees-north_america.webp",
+      "speciesCount": 23,
+      "imageCount": 438,
+      "sizeBytes": 53905125,
+      "sha256": "221ccdd30010791ad40abb7f301184923c940eb1e822e9f507f9e6a54096f14e",
+      "file": "packs/trees-north_america-broadleaf-1-4.zip",
+      "cover": "packs/covers/trees-north_america-broadleaf-1.webp",
       "coverCredit": {
         "author": "Bruce Kirchoff from Greensboro, NC, USA",
         "license": "CC BY 2.0",
@@ -115,8 +256,54 @@
       }
     },
     {
+      "id": "trees-north_america-broadleaf-2",
+      "version": 4,
+      "category": "tree",
+      "region": "north_america",
+      "leafType": "broadleaf",
+      "title": {
+        "cs": "Listnáče Severní Ameriky – 2. část",
+        "en": "Broadleaf trees of North America, part 2"
+      },
+      "speciesCount": 25,
+      "imageCount": 464,
+      "sizeBytes": 55493993,
+      "sha256": "ed6355cbe49fcfde478d0689fc5b7488eb923903102262e850cd127d345096ab",
+      "file": "packs/trees-north_america-broadleaf-2-4.zip",
+      "cover": "packs/covers/trees-north_america-broadleaf-2.webp",
+      "coverCredit": {
+        "author": "Wilhelm Zimmerling PAR",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Ortrander_Str._9d,_Sp%C3%A4tbl%C3%BChende_Traubenkirsche_auf_dem_Wohnhof_Ortrander_Str._8-9,_Fr%C3%BChling,_01.jpg",
+        "species": "prunus_serotina"
+      }
+    },
+    {
+      "id": "trees-north_america-conifer",
+      "version": 4,
+      "category": "tree",
+      "region": "north_america",
+      "leafType": "conifer",
+      "title": {
+        "cs": "Jehličnany Severní Ameriky",
+        "en": "Conifers of North America"
+      },
+      "speciesCount": 31,
+      "imageCount": 580,
+      "sizeBytes": 69806427,
+      "sha256": "442f0ec2a9091378c52c06514889a86cf4d236d20aac8b18c35aedcd8dfd55e8",
+      "file": "packs/trees-north_america-conifer-4.zip",
+      "cover": "packs/covers/trees-north_america-conifer.webp",
+      "coverCredit": {
+        "author": "Roc0ast3r",
+        "license": "CC0 1.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clark_Lake_Park_in_Kent,_Washington_-_32.jpg",
+        "species": "pseudotsuga_menziesii"
+      }
+    },
+    {
       "id": "trees-south_america",
-      "version": 3,
+      "version": 4,
       "category": "tree",
       "region": "south_america",
       "title": {
@@ -124,10 +311,10 @@
         "en": "Trees of South America"
       },
       "speciesCount": 19,
-      "imageCount": 138,
-      "sizeBytes": 14223378,
-      "sha256": "cc211c35d3787b5967602294a29b5066bafc3cb512c48b1777a4d900a4a6ba35",
-      "file": "packs/trees-south_america-3.zip",
+      "imageCount": 334,
+      "sizeBytes": 36578105,
+      "sha256": "51495fac014679206d11682cf818470151cf7efb8968fbf481dd7846793a8d16",
+      "file": "packs/trees-south_america-4.zip",
       "cover": "packs/covers/trees-south_america.webp",
       "coverCredit": {
         "author": "taken by SteffenMP ( de:Benutzer:SteffenMP )",
@@ -138,7 +325,7 @@
     },
     {
       "id": "trees-oceania",
-      "version": 3,
+      "version": 4,
       "category": "tree",
       "region": "oceania",
       "title": {
@@ -146,10 +333,10 @@
         "en": "Trees of Australia & Oceania"
       },
       "speciesCount": 26,
-      "imageCount": 182,
-      "sizeBytes": 19317564,
-      "sha256": "886e9058b53cfaeb5c68b798e34ad3188c36c7d64c1e71d72fef7fced23f8bca",
-      "file": "packs/trees-oceania-3.zip",
+      "imageCount": 482,
+      "sizeBytes": 55364868,
+      "sha256": "dc8caab72424072037fc045233f62d4d99a105501b209f74f256ea71df249071",
+      "file": "packs/trees-oceania-4.zip",
       "cover": "packs/covers/trees-oceania.webp",
       "coverCredit": {
         "author": "Jakob (TheLoyalOrder)",

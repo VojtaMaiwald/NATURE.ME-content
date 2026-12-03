@@ -59,6 +59,86 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/araucaria_bidwillii/tree_3.webp",
+      "author": "Hectonichus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:02_20111116nervi-45_(cropped).jpg",
+      "width": 723,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_bidwillii/tree_4.webp",
+      "author": "Hectonichus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucariaceae_-_Araucaria_bidwillii.jpg",
+      "width": 676,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_bidwillii/tree_5.webp",
+      "author": "Sabas88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pino_del_Queensland_(Parchi_di_Nervi).jpg",
+      "width": 745,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_bidwillii/tree_6.webp",
+      "author": "ZaqqyJam",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bunya_(Araucaria_bidwillii)_in_habitat,_Bunya_Mountains_NP,_Queensland_2.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_bidwillii/tree_7.webp",
+      "author": "Jellicatx3",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Closeup_of_Bunya_Bunya_Tree.jpg",
+      "width": 693,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_bidwillii/tree_8.webp",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mature_araucaria_tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_bidwillii/tree_9.webp",
+      "author": "CamaraDeLobos",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_bidwillii_Monte_Palace_Tropical_Garden_03_branch.jpg",
+      "width": 507,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_bidwillii/tree_10.webp",
+      "author": "Jellicatx3",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_of_Bunya_Bunya_Tree.jpg",
+      "width": 694,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/araucaria_bidwillii/leaf_1.webp",
       "author": "Liné1",
@@ -79,6 +159,36 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/araucaria_bidwillii/leaf_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_bidwillii_kz5.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_bidwillii/leaf_4.webp",
+      "author": "Dinkum",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_bidwillii_Montjuic.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_bidwillii/leaf_5.webp",
+      "author": "John Robert McPherson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_bidwillii_foliage_in_silhouette_Musgrave_Park_South_Brisbane_P1380334.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/araucaria_bidwillii/bark_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -87,6 +197,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_bidwillii_kz14.jpg",
       "width": 642,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/araucaria_bidwillii/bark_2.webp",
+      "author": "Hectonichus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:02_20111116nervi-54.jpg",
+      "width": 900,
+      "height": 676
     },
     {
       "kind": "fruit",

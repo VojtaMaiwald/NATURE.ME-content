@@ -59,6 +59,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_lawsoniana/tree_3.webp",
+      "author": "This photo has been taken by Matthieu Sontag (User:Mirgolth) and released under the licenses stated below. You are fr...",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_lawsoniana_tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_lawsoniana/tree_4.webp",
+      "author": "Rudolphous",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinetum_Blijdenstein_28_-_Californische_Cipres_(Chamaecyparis_lawsoniana).jpg",
+      "width": 678,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_lawsoniana/tree_5.webp",
+      "author": "Pieter Delicaat",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bedburg-Hau_Uedemer_Str._23_Hotel_Berg_und_Tal_PM240818_03.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_lawsoniana/tree_6.webp",
+      "author": "Rémih",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_lawsoniana_@_D%C3%A9sert_de_Retz_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_lawsoniana/tree_7.webp",
+      "author": "Père Igor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gu%C3%A9ret_jardin_Villard_Chamaecyparis_lawsoniana_(3).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_lawsoniana/tree_8.webp",
+      "author": "Cayambe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Attert,_all%C3%A9e_de_cypr%C3%A8s_de_Lawson,_2019.jpg",
+      "width": 900,
+      "height": 520
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_lawsoniana/tree_9.webp",
+      "author": "Père Igor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gu%C3%A9ret_jardin_Villard_Chamaecyparis_lawsoniana_(2).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/chamaecyparis_lawsoniana/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -79,6 +149,36 @@
       "height": 563
     },
     {
+      "kind": "leaf",
+      "asset": "images/chamaecyparis_lawsoniana/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-131202-2574-Chamaecyparis_lawsoniana-leaves_showing_white_xs-Waikamoi_Flume_Rd-Maui_(25134910361).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/chamaecyparis_lawsoniana/leaf_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-131202-2573-Chamaecyparis_lawsoniana-leaves_showing_white_xs-Waikamoi_Flume_Rd-Maui_(24597452214).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/chamaecyparis_lawsoniana/leaf_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-131202-2565-Chamaecyparis_lawsoniana-leaves_showing_white_xs-Waikamoi_Flume_Rd-Maui_(24860413079).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/chamaecyparis_lawsoniana/bark_1.webp",
       "author": "JOE BLOWE from Bountiful, Utah, Iran",
@@ -97,6 +197,37 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_lawsoniana_002.JPG",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/chamaecyparis_lawsoniana/fruit_2.webp",
+      "author": "Eric Hunt",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_lawsoniana.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/chamaecyparis_lawsoniana/fruit_3.webp",
+      "author": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cipreskegels_van_een_Chamaecyparis_lawsoniana)._02-09-2025._(actm.)_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/chamaecyparis_lawsoniana/fruit_4.webp",
+      "season": "autumn",
+      "author": "Bärbel Miemietz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-09-14_Chamaecyparis_lawsoniana_Zapfen,_Hannover.jpg",
+      "width": 900,
+      "height": 602
     },
     {
       "kind": "flower",

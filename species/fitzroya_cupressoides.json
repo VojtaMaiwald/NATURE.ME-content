@@ -61,6 +61,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/fitzroya_cupressoides/tree_3.webp",
+      "author": "Natalia Reyes Escobar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alerces_Parque_Nacional_Hornopir%C3%A9n_03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fitzroya_cupressoides/tree_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitzroya_cupressoides_kz16.jpg",
+      "width": 611,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fitzroya_cupressoides/tree_5.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitzroya_cupressoides_kz15.jpg",
+      "width": 638,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fitzroya_cupressoides/tree_6.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitzroya_cupressoides_kz10.jpg",
+      "width": 605,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fitzroya_cupressoides/tree_7.webp",
+      "author": "Silvio Rossi",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitzroya_cupressoides_(da_Silvio_Rossi).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fitzroya_cupressoides/tree_8.webp",
+      "author": "Rachyr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alerce_del_parque_nacional_Alerce_Andino_en_primavera_01.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fitzroya_cupressoides/tree_9.webp",
+      "author": "Joshua Stone",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alerce_Tree_in_Alerce_Andino_National_Park.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/fitzroya_cupressoides/leaf_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -79,6 +149,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitzroya_cupressoides_kz02.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fitzroya_cupressoides/leaf_3.webp",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitzroya_cupressoides_(Alerce)_-_Flickr_-_S._Rae.jpg",
+      "width": 900,
+      "height": 819
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fitzroya_cupressoides/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitzroya_cupressoides_kz14.jpg",
+      "width": 626,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fitzroya_cupressoides/leaf_5.webp",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitzroya_cupressoides_detail_-_San_Francisco_Botanical_Garden.jpg",
+      "width": 900,
+      "height": 506
     },
     {
       "kind": "bark",
@@ -109,6 +209,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitzroya.conesandfoliage.jpg",
       "width": 900,
       "height": 714
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/fitzroya_cupressoides/fruit_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fitzroya_cupressoides_kz13.jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

@@ -59,6 +59,66 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/thuja_plicata/tree_3.webp",
+      "author": "Steven Pavlov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duncan_Memorial_Big_Cedar_Tree.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/thuja_plicata/tree_4.webp",
+      "author": "Marrstree",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duncan_Memorial_Western_Redcedar.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/thuja_plicata/tree_5.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Cedar_3447.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/thuja_plicata/tree_6.webp",
+      "author": "rachel_thecat",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kalaloch_Cedar_%5E_an_architect_-_Flickr_-_rachel_thecat.jpg",
+      "width": 900,
+      "height": 731
+    },
+    {
+      "kind": "tree",
+      "asset": "images/thuja_plicata/tree_7.webp",
+      "author": "ryan harvey",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lone_Fir_Cemetery,_Portland,_Oregon_-_spread_redcedar.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/thuja_plicata/tree_8.webp",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_plicata,_Cmentarz_Br%C3%B3dnowski,_Warszawa,_tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/thuja_plicata/leaf_1.webp",
       "author": "anemoneprojectors",
@@ -79,6 +139,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/thuja_plicata/leaf_3.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_cedar_(Thuja_plicata)_6673.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/thuja_plicata/leaf_4.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_plicata_foliage_underside.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/thuja_plicata/leaf_5.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foliage_3422.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/thuja_plicata/bark_1.webp",
       "author": "Chris Light",
@@ -87,6 +177,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_plicata_bark,_West_Hylebos,_Washington_5160.jpg",
       "width": 600,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/thuja_plicata/bark_2.webp",
+      "author": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hortus_Haren_(Groningen)_13-12-2025._(actm.)_12.jpg",
+      "width": 900,
+      "height": 720
     },
     {
       "kind": "fruit",

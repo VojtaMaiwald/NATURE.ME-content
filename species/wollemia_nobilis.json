@@ -61,6 +61,46 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/wollemia_nobilis/tree_3.webp",
+      "author": "Raffi Kojian",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gardenology.org-IMG_8544_rbgc10dec.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/wollemia_nobilis/tree_4.webp",
+      "author": "s of Japan",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wollemia_nobilis_at_Mizunomori_Water_Botanical_Garden.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/wollemia_nobilis/tree_5.webp",
+      "author": "Fab5669",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint-Jacut-les-Pins_-_Tropical_Parc_(70).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/wollemia_nobilis/tree_6.webp",
+      "author": "deror_avi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Wollemi_Pine_P1170605.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/wollemia_nobilis/leaf_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -81,6 +121,36 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/wollemia_nobilis/leaf_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wollemia_nobilis_Wolemia_szlachetna_2019-07-20_03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/wollemia_nobilis/leaf_4.webp",
+      "author": "John Dalton <john.dalton@bigfoot.com>",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wollemia_nobilis_leaf_detail_1.jpg",
+      "width": 860,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/wollemia_nobilis/leaf_5.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wollemia_nobilis_kz5.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/wollemia_nobilis/bark_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -88,6 +158,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wollemia_nobilis_kz02.jpg",
       "width": 643,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/wollemia_nobilis/bark_2.webp",
+      "author": "Till Niermann",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wollemia_nobilis,_bark,_Flora,_Cologne.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -101,12 +181,42 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/wollemia_nobilis/fruit_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wollemia_nobilis_kz3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/wollemia_nobilis/fruit_3.webp",
+      "author": "Adrian198cm",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wollemia_nobilis_M1.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/wollemia_nobilis/flower_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wollemia_nobilis_Wolemia_szlachetna_2019-07-20_06.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/wollemia_nobilis/flower_2.webp",
+      "author": "Adrian198cm",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wollemia_nobilis_M2.JPG",
       "width": 675,
       "height": 900
     }

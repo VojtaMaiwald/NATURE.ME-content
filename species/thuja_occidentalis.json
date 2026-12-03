@@ -61,6 +61,67 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/thuja_occidentalis/tree_3.webp",
+      "author": "Xerxes2004",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Witch_Tree,_Grand_Portage,_Minnesota.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/thuja_occidentalis/tree_4.webp",
+      "season": "winter",
+      "author": "Herzi Pinki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_at_park,_Millstatt.jpg",
+      "width": 596,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/thuja_occidentalis/tree_5.webp",
+      "author": "Muck",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heppenheim,_Lebensbaum_im_Arboretum.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/thuja_occidentalis/tree_6.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-30_13_09_45_Arborvitae_along_Pennington_Road_(New_Jersey_Route_31)_in_Ewing,_New_Jersey.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/thuja_occidentalis/tree_7.webp",
+      "author": "Visem",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_tree_pr._Peremohy_125_(May_2019)_3.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/thuja_occidentalis/tree_8.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis_(eastern_arbor_vitae_tree)_(Natural_Bridge_State_Park,_Virginia,_USA)_4_(27804926835).jpg",
+      "width": 890,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/thuja_occidentalis/leaf_1.webp",
       "author": "Joshua Mayer from Madison, WI, USA",
@@ -81,6 +142,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/thuja_occidentalis/leaf_3.webp",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_leaf_2.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/thuja_occidentalis/leaf_4.webp",
+      "author": "MPF (derivative of work by Nomadluap)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis_foliage.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/thuja_occidentalis/leaf_5.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis_foliage_3.JPG",
+      "width": 900,
+      "height": 508
+    },
+    {
       "kind": "bark",
       "asset": "images/thuja_occidentalis/bark_1.webp",
       "author": "H. Zell",
@@ -89,6 +180,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis_002.JPG",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/thuja_occidentalis/bark_2.webp",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_an_eastern_white_cedar,_Quebec_City.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "fruit",
@@ -109,6 +210,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis_qtl1.jpg",
       "width": 900,
       "height": 624
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/thuja_occidentalis/fruit_3.webp",
+      "author": "NPS",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_Whitecedar_with_cones,_Pictured_Rocks_Lakeshore,_Michigan_(10932fc3-174d-41a1-9a03-f2a5aee0aa42).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

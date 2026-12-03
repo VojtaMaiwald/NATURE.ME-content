@@ -59,6 +59,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/podocarpus_totara/tree_3.webp",
+      "author": "Kahuroa",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PodocarpusTotara2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/podocarpus_totara/tree_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podocarpus_totara_kz7.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/podocarpus_totara/tree_5.webp",
+      "author": "Prosperosity",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podocarpus_totara_street_tree_20250716_123114_12.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/podocarpus_totara/tree_6.webp",
+      "author": "Mike Dickison",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montgomery_Park_MRD_21.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/podocarpus_totara/tree_7.webp",
+      "author": "Mike Dickison",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montgomery_Park_MRD_20.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/podocarpus_totara/tree_8.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podocarpus_totara_kz5.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/podocarpus_totara/tree_9.webp",
+      "author": "Mike Dickison (@adzebill)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prouse_Bush_Totara.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/podocarpus_totara/leaf_1.webp",
       "author": "Prosperosity",
@@ -79,12 +149,52 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/podocarpus_totara/leaf_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podocarpus_totara_kz2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/podocarpus_totara/leaf_4.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podocarpus_totara_in_Eastwoodhill_Arboretum_(9).jpg",
+      "width": 900,
+      "height": 707
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/podocarpus_totara/leaf_5.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podocarpus_totara_in_Eastwoodhill_Arboretum_(8).jpg",
+      "width": 900,
+      "height": 863
+    },
+    {
       "kind": "bark",
       "asset": "images/podocarpus_totara/bark_1.webp",
       "author": "Krzysztof Golik",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podocarpus_totara_in_Eastwoodhill_Arboretum_(1).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/podocarpus_totara/bark_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podocarpus_totara_01.jpg",
       "width": 900,
       "height": 600
     },

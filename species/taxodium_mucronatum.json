@@ -72,6 +72,66 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/taxodium_mucronatum/tree_4.webp",
+      "author": "0+000",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_mucronatum_La_Turbina_2.jpg",
+      "width": 900,
+      "height": 700
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_mucronatum/tree_5.webp",
+      "author": "Thelmadatter",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TuleTreeJr.JPG",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_mucronatum/tree_6.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_mucronatum_01_by_Line1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_mucronatum/tree_7.webp",
+      "author": "Gonzalo De La Rosa",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahuehuete_a_la_orilla_del_canal.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_mucronatum/tree_8.webp",
+      "author": "Holamanueldiaz2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ARBOL_DE_TULE_TULE_TREE.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_mucronatum/tree_9.webp",
+      "author": "Victorcinco523",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbol_Parque.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/taxodium_mucronatum/leaf_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -92,6 +152,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/taxodium_mucronatum/leaf_3.webp",
+      "author": "Juan Carlos López Almansa",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_mucronatum_-_Parque_del_Retiro_(Madrid)_(8).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/taxodium_mucronatum/leaf_4.webp",
+      "author": "Juan Carlos López Almansa",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_mucronatum_-_Parque_del_Retiro_(Madrid)_(6).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/taxodium_mucronatum/bark_1.webp",
       "author": "Daderot",
@@ -100,6 +180,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_mucronatum_-_Huntington_Botanical_Gardens_-_San_Marino,_CA_-_DSC01383.jpg",
       "width": 600,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/taxodium_mucronatum/bark_2.webp",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xochimilco,_El_Sabino_03.jpg",
+      "width": 900,
+      "height": 598
     },
     {
       "kind": "flower",

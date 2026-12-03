@@ -59,6 +59,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/tsuga_heterophylla/tree_3.webp",
+      "author": "abdallahh from Montréal, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuga_heterophylla_Stanley_Park_Vancouver.jpg",
+      "width": 555,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tsuga_heterophylla/tree_4.webp",
+      "author": "ChrisStubbs",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GrouseMountainBC.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tsuga_heterophylla/tree_5.webp",
+      "author": "Pfly",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BaringMountain.jpg",
+      "width": 900,
+      "height": 683
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tsuga_heterophylla/tree_6.webp",
+      "author": "Goldom",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoh_rain_forest_trees.jpg",
+      "width": 900,
+      "height": 678
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tsuga_heterophylla/tree_7.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuga_heterophylla_foliage_2.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tsuga_heterophylla/tree_8.webp",
+      "author": "Doug Kerr from Albany, NY, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoh_Rainforest_-_Olympic_National_Park_-_Washington_State_(9780126084).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tsuga_heterophylla/tree_9.webp",
+      "author": "Trougnouf",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Seymour_Provincial_Park,_BC_(DSCF8557).jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
       "kind": "leaf",
       "asset": "images/tsuga_heterophylla/leaf_1.webp",
       "author": "Kollibri1969",
@@ -75,6 +145,36 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuga_heterophylla_foliage_cones_Change_Creek.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tsuga_heterophylla/leaf_3.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuga_heterophylla_foliage.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tsuga_heterophylla/leaf_4.webp",
+      "author": "Walter Siegmund",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WesternHemlock_7522.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tsuga_heterophylla/leaf_5.webp",
+      "author": "Ebustad",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hemlock_foliage_and_cone.jpg",
       "width": 900,
       "height": 675
     },
@@ -105,6 +205,26 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuga_heterophylla_kz09.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tsuga_heterophylla/fruit_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuga_heterophylla_kz08.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tsuga_heterophylla/flower_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuga_heterophylla_kz07.jpg",
       "width": 900,
       "height": 643
     }

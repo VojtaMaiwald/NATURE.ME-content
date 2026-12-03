@@ -83,6 +83,57 @@
       "height": 506
     },
     {
+      "kind": "tree",
+      "asset": "images/larix_laricina/tree_5.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-08-20_17_13_43_Tamarack_in_a_sphagnum_bog_adjacent_to_Taborton_Road_(Rensselaer_County_Route_42)_in_Sand_Lake,_New_York.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_laricina/tree_6.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-07-16_11_52_57_Eastern_Larch_and_Black_Spruce_forest_within_the_Tannersville_Cranberry_Bog_in_Pocono_Township,_Monroe_County,_Pennsylvania,_with_the_foreground_vegetation_having_been_cleared_to_promote_rare_plant_regeneration.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_laricina/tree_7.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-07-16_11_38_08_Eastern_Larch_and_Black_Spruce_forest_within_the_Tannersville_Cranberry_Bog_in_Pocono_Township,_Monroe_County,_Pennsylvania,_with_the_foreground_vegetation_having_been_cleared_to_promote_rare_plant_regeneration.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_laricina/tree_8.webp",
+      "author": "Nicholas A. Tonelli from Northeast Pennsylvania, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarack_(9348957338).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_laricina/tree_9.webp",
+      "season": "autumn",
+      "author": "Lorie Shaull",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tamarack_trees_and_fog_in_Aitkin_County,_Minnesota.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/larix_laricina/leaf_1.webp",
       "author": "Joshua Mayer",
@@ -103,12 +154,53 @@
       "height": 596
     },
     {
+      "kind": "leaf",
+      "asset": "images/larix_laricina/leaf_3.webp",
+      "author": "Douglas Goldman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LarixLaricina3.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/larix_laricina/leaf_4.webp",
+      "author": "Superior National Forest",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_laricina_3-eheep_(5098079620).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/larix_laricina/leaf_5.webp",
+      "season": "autumn",
+      "author": "James Mann from Moncton, New Brunswick, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autumn_Tamarak_Tree_Needles_(22047898903).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/larix_laricina/bark_1.webp",
       "author": "Famartin",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-06-12_11_32_11_Tamarack-American_Larch_bark_within_the_Fritz_Run_Bog_in_Coolbaugh_Township,_Monroe_County,_Pennsylvania.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/larix_laricina/bark_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-06-02_11_29_49_Bark_on_a_large_Tamarack-American_Larch_within_the_Mountain_Lake_Bog_in_White_Township,_Warren_County,_New_Jersey.jpg",
       "width": 675,
       "height": 900
     },
@@ -121,6 +213,37 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_laricina_kz02.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/larix_laricina/fruit_2.webp",
+      "author": "Gattou/Lucie/ Mostly there on weekend on Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_laricina_cones_close-up.jpg",
+      "width": 900,
+      "height": 634
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/larix_laricina/fruit_3.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-10-17_12_37_38_American_Larch-Tamarack_cone_and_needles_changing_color_in_autumn_in_a_bog_near_Rensselaer_County_Route_42_(Taborton_Road)_in_Sand_Lake,_Rensselaer_County,_New_York.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/larix_laricina/flower_1.webp",
+      "author": "Steven Katovich, USDA Forest Service",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_laricina_youngcones.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

@@ -61,6 +61,86 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/araucaria_angustifolia/tree_3.webp",
+      "author": "Heris Luiz Cordeiro Rocha",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arauc%C3%A1rias_ao_fundo_Parque_Nacional_da_Serra_da_Bocaina_-_denoise.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_angustifolia/tree_4.webp",
+      "author": "Gabrielribeirov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pico_do_Garraf%C3%A3o_(3).jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_angustifolia/tree_5.webp",
+      "author": "Tumpatumcla~commonswiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arauc%C3%A1ria_na_beira_da_estrada.JPG",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_angustifolia/tree_6.webp",
+      "author": "Nbendersky",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_en_Paso_Mamuil_Malal,_lado_chileno.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_angustifolia/tree_7.webp",
+      "author": "Jorge Bernardo Silva",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Floresta_Nacional_de_S%C3%A3o_Francisco_de_Paula_RS_Jorge_Bernardo_Silva_(01).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_angustifolia/tree_8.webp",
+      "author": "Arabsalam",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Jose_de_Puembo_Ecuador_1147.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_angustifolia/tree_9.webp",
+      "author": "Alextan63",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucarias_on_the_road.JPG",
+      "width": 900,
+      "height": 548
+    },
+    {
+      "kind": "tree",
+      "asset": "images/araucaria_angustifolia/tree_10.webp",
+      "author": "Paulo rsmenezes",
+      "license": "CC BY-SA 3.0 BR",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/br/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%81rvores_em_Morro_Reuter_005.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/araucaria_angustifolia/leaf_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -81,6 +161,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/araucaria_angustifolia/leaf_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_angustifolia_kz03.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_angustifolia/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_angustifolia_kz01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/araucaria_angustifolia/leaf_5.webp",
+      "author": "Mateus Hidalgo",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaf_of_araucaria_angustifolia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/araucaria_angustifolia/bark_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -89,6 +199,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_angustifolia_kz1.jpg",
       "width": 600,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/araucaria_angustifolia/bark_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Araucaria_angustifolia_kz3.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "fruit",

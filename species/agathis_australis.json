@@ -59,6 +59,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/agathis_australis/tree_3.webp",
+      "author": "Szilas",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parry_Kauri_Park_-_McKinney_kauri_tree-2.jpg",
+      "width": 587,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/agathis_australis/tree_4.webp",
+      "author": "Szilas",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parry_Kauri_Park_-_McKinney_kauri_tree-4.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/agathis_australis/tree_5.webp",
+      "author": "David Broad",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldest_Kauri_tree,_Waipoua_Forest,_North_Island,_New_Zealand_-_panoramio.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/agathis_australis/tree_6.webp",
+      "author": "Prosperosity",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kauri_tree_20241222_110057.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/agathis_australis/tree_7.webp",
+      "author": "Szilas",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waipoua_Forest,_group_of_kauri_trees_(Four_Sisters).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/agathis_australis/tree_8.webp",
+      "author": "Szilas",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parry_Kauri_Park_-_Simpson_kauri_tree-2.jpg",
+      "width": 500,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/agathis_australis/tree_9.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yakas_kauri_tree_trunk_1.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/agathis_australis/leaf_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -79,6 +149,26 @@
       "height": 509
     },
     {
+      "kind": "leaf",
+      "asset": "images/agathis_australis/leaf_3.webp",
+      "author": "Bgabel",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agathis_australis,_Matakohe,_New_Zealand.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/agathis_australis/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agathis_australis_kz1.JPG",
+      "width": 900,
+      "height": 797
+    },
+    {
       "kind": "bark",
       "asset": "images/agathis_australis/bark_1.webp",
       "author": "MurielBendel",
@@ -87,6 +177,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agathis_australis_bark_Waiau_Kauri_Grove_Coromandel.JPG",
       "width": 672,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/agathis_australis/bark_2.webp",
+      "author": "Tatters ✾ from Brisbane, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kauri_bark_(older_tree).jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "fruit",
@@ -107,6 +207,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kauri_tree_with_cones.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/agathis_australis/fruit_3.webp",
+      "author": "Tatiana Gerus from Brisbane, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agathis_australis_foliage_and_cones.jpg",
+      "width": 900,
+      "height": 560
     }
   ]
 }

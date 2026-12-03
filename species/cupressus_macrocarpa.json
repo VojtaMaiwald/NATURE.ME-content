@@ -59,6 +59,86 @@
       "height": 609
     },
     {
+      "kind": "tree",
+      "asset": "images/cupressus_macrocarpa/tree_3.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monterey_Cypress_Tree_in_Point_Lobos_State_Natural_Reserve,_CA_(July_2023).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_macrocarpa/tree_4.webp",
+      "author": "Sharon Mollerus",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monterey_Pine_%26_Cypress_trees,_Point_Lobos_State_Natural_Preserve_1_18_19_(46082314034).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_macrocarpa/tree_5.webp",
+      "author": "Sharon Mollerus",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cypress_Tree,_Point_Lobos_State_Natural_Reserve_1_18_19_(46785268762).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_macrocarpa/tree_6.webp",
+      "author": "Margaret Anne Clarke",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Windswept_tree_South_England.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_macrocarpa/tree_7.webp",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sur%C3%A1frica,_Pen%C3%ADnsula_del_Cabo_09.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_macrocarpa/tree_8.webp",
+      "author": "Adam Carr",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monterey_Cypresses_(Cupressus_macrocarpa).jpg",
+      "width": 900,
+      "height": 496
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_macrocarpa/tree_9.webp",
+      "author": "jimg944 on Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cupressus_macrocarpa_Pinus_radiata2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_macrocarpa/tree_10.webp",
+      "author": "Vadim Manuylov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Point_Lobos._2010_04_17_-_panoramio_-_Vadim_Manuylov_(7).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/cupressus_macrocarpa/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -75,6 +155,16 @@
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hesperocyparis_macrocarpa_Berkeley_Aquatic_park_needle_detail_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cupressus_macrocarpa/leaf_3.webp",
+      "author": "AlankiA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Going_with_the_flow.jpg",
       "width": 900,
       "height": 675
     },
@@ -97,6 +187,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monterey_Cypress_(Cupressus_macrocarpa),_seed_cone_(20047294145).jpg",
       "width": 900,
       "height": 674
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cupressus_macrocarpa/fruit_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-150317-0329-Cupressus_macrocarpa-seed_and_pollen_cones-Waipoli_Rd-Maui_(24634684124).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cupressus_macrocarpa/fruit_3.webp",
+      "author": "Awinch1001",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hesperocyparis_macrocarpa_Berkeley_Aquatic_park_green_cone_detail.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "flower",
