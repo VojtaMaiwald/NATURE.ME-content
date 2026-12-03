@@ -70,6 +70,76 @@
       "height": 674
     },
     {
+      "kind": "bird",
+      "asset": "images/rhipidura_leucophrys/bird_4.webp",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhipidura_leucophrys_(43941932944).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhipidura_leucophrys/bird_5.webp",
+      "author": "Paul Balfe",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keeping_a_lookout_(32418567574).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhipidura_leucophrys/bird_6.webp",
+      "author": "Jan Smith from Brisbane, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhipidura_leucophrys_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhipidura_leucophrys/bird_7.webp",
+      "author": "John Manger, CSIRO",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3529_Williewagtail.jpg",
+      "width": 900,
+      "height": 605
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhipidura_leucophrys/bird_8.webp",
+      "author": "Justin Otto from London, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhipidura_leucophrys_(5664143004).jpg",
+      "width": 900,
+      "height": 636
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhipidura_leucophrys/bird_9.webp",
+      "author": "Jakeofjakeness",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inquisitive_Friend.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhipidura_leucophrys/bird_10.webp",
+      "author": "Donald Hobern from Canberra, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhipidura_leucophrys_-Merimbula,_New_South_Wales,_Australia-8.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/rhipidura_leucophrys/flight_1.webp",
       "author": "Jim Bendon from Karratha, Australia",
@@ -78,6 +148,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wagtail7_(6951300168).jpg",
       "width": 900,
       "height": 655
+    },
+    {
+      "kind": "flight",
+      "asset": "images/rhipidura_leucophrys/flight_2.webp",
+      "author": "Sardaka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willy_Wagtail_003.jpg",
+      "width": 900,
+      "height": 515
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/rhipidura_leucophrys/juvenile_1.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Willie_wagtail_(Rhipidura_leucophrys_leucophrys)_juvenile_Atherton.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/rhipidura_leucophrys/juvenile_2.webp",
+      "author": "Christopher Watson ( http://www.comebirdwatching.blogspot.com/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhipidura_leucophrys_juvenile_-_Christopher_Watson.jpg",
+      "width": 900,
+      "height": 832
     }
   ]
 }

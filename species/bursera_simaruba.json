@@ -60,6 +60,46 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/bursera_simaruba/tree_3.webp",
+      "author": "Fredlyfish4",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bursera_simaruba_in_De_Soto_National_Memorial.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/bursera_simaruba/tree_4.webp",
+      "author": "Wicki",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palo_mulato5136.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/bursera_simaruba/tree_5.webp",
+      "author": "Patrice78500",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bursera_simaruba_-_Anse_Noire.jpg",
+      "width": 450,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/bursera_simaruba/tree_6.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bursera_simaruba_kz03.jpg",
+      "width": 678,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/bursera_simaruba/leaf_1.webp",
       "author": "David J. Stang",
@@ -80,6 +120,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/bursera_simaruba/leaf_3.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bursera_simaruba_2zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/bursera_simaruba/leaf_4.webp",
+      "author": "DouglasGoldman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BurseraSimaruba28.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
       "kind": "bark",
       "asset": "images/bursera_simaruba/bark_1.webp",
       "author": "Forest and Kim Starr",
@@ -90,6 +150,26 @@
       "height": 675
     },
     {
+      "kind": "bark",
+      "asset": "images/bursera_simaruba/bark_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180406-0732-Bursera_simaruba-trunk_and_peeling_bark-DOFAW_Arboretum_Hilo-Hawaii_(26498092057).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/bursera_simaruba/bark_3.webp",
+      "author": "KATHERINE WAGNER-REISS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bursera_simaruba_bark_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "fruit",
       "asset": "images/bursera_simaruba/fruit_1.webp",
       "author": "DouglasGoldman",
@@ -97,6 +177,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:BurseraSimaruba23.jpg",
       "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/bursera_simaruba/fruit_2.webp",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bursera_simaruba_in_Les_Saintes_Islands_(5).jpg",
+      "width": 675,
       "height": 900
     },
     {

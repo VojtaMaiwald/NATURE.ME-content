@@ -68,6 +68,86 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/eudocimus_ruber/bird_4.webp",
+      "author": "Gzen92",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibis_rouge_(Eudocimus_ruber)_(1).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudocimus_ruber/bird_5.webp",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eudocimus_ruber_(portrait).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudocimus_ruber/bird_6.webp",
+      "author": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-05-11_Zoo_Dresden_STP_3603.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudocimus_ruber/bird_7.webp",
+      "author": "Clément Bardot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibis_rouge_(Eudocimus_ruber).jpg",
+      "width": 900,
+      "height": 513
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudocimus_ruber/bird_8.webp",
+      "author": "Jaime Spaniol",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eudocimus_ruber_no_Brasil.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudocimus_ruber/bird_9.webp",
+      "author": "Chensiyuan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_scarlet_ibis_bird_paradise_2025.jpg",
+      "width": 900,
+      "height": 737
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudocimus_ruber/bird_10.webp",
+      "author": "Cesar Augusto Chirosa Horie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESEC_de_Guaraque%C3%A7aba_Cesar_Augusto_Chirosa_Horie_(04).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudocimus_ruber/bird_11.webp",
+      "author": "LadyFa",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibis_rouge_au_parc_de_Cl%C3%A8res.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/eudocimus_ruber/flight_1.webp",
       "author": "Mike's Birds",
@@ -78,6 +158,26 @@
       "height": 644
     },
     {
+      "kind": "flight",
+      "asset": "images/eudocimus_ruber/flight_2.webp",
+      "author": "Fernando Flores from Caracas, Venezuela",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarlet_Ibis_-_Corocoro_Colorado_(Eudocimus_ruber)_(12471114643).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/eudocimus_ruber/flight_3.webp",
+      "author": "MTur Destinos",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ChicoRasta_RevoadaDosGuaras_DeltaDoParnaiba_Parnaiba_PI_(40155257904).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "juvenile",
       "asset": "images/eudocimus_ruber/juvenile_1.webp",
       "author": "H. Zell",
@@ -86,6 +186,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eudocimus_ruber_-_Loro_Parque_01.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/eudocimus_ruber/juvenile_2.webp",
+      "author": "Pedro Ballesteros Behne",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guar%C3%A1_no_mangue.jpg",
+      "width": 900,
+      "height": 561
     }
   ]
 }
