@@ -72,6 +72,76 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/fringilla_coelebs/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaffinch_(Fringilla_coelebs)_male.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fringilla_coelebs/bird_5.webp",
+      "author": "MichaelMaggs – Edited (sharpened, down-sampled, contrast corrected, noise removed) by: Arad",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_chaffinch_male_edit2.jpg",
+      "width": 637,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fringilla_coelebs/bird_6.webp",
+      "author": "Gilles San Martin from Namur, Belgium",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_(5577610542).jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fringilla_coelebs/bird_7.webp",
+      "author": "Gidget Tinker Warrior",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Chaffinch,_species_introduced_to_New_Zealand_in_the_1860%27s.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fringilla_coelebs/bird_8.webp",
+      "author": "Максат79",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%97%D1%8F%D0%B1%D0%BB%D0%B8%D0%BA_%D0%BD%D0%B0_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B2%D0%BA%D0%B5._%D0%9C%D0%B0%D0%BD%D0%B3%D0%B8%D1%81%D1%82%D0%B0%D1%83.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fringilla_coelebs/bird_9.webp",
+      "author": "Martin Kunz",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_on_branch.jpg",
+      "width": 900,
+      "height": 602
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fringilla_coelebs/bird_10.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_chaffinch.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "female",
       "asset": "images/fringilla_coelebs/female_1.webp",
       "author": "caroline legg",
@@ -82,6 +152,26 @@
       "height": 643
     },
     {
+      "kind": "female",
+      "asset": "images/fringilla_coelebs/female_2.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulda_Buchfinkweibchen_Juni_2012.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "female",
+      "asset": "images/fringilla_coelebs/female_3.webp",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaffinch_Fringilla_coelebs,_female,_Arran_(39428848651).jpg",
+      "width": 900,
+      "height": 655
+    },
+    {
       "kind": "flight",
       "asset": "images/fringilla_coelebs/flight_1.webp",
       "author": "Oringus",
@@ -90,6 +180,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaffinch_in_flight.jpg",
       "width": 900,
       "height": 703
+    },
+    {
+      "kind": "flight",
+      "asset": "images/fringilla_coelebs/flight_2.webp",
+      "author": "caroline legg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaffinch_-_(M)_-_Fringilla_coelebs_(52647991232).jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "juvenile",

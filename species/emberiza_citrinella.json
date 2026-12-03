@@ -71,6 +71,96 @@
       "height": 778
     },
     {
+      "kind": "bird",
+      "asset": "images/emberiza_citrinella/bird_4.webp",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Yellowhammer._Emberiza_citrinella_(35685006441).jpg",
+      "width": 900,
+      "height": 712
+    },
+    {
+      "kind": "bird",
+      "asset": "images/emberiza_citrinella/bird_5.webp",
+      "author": "Eichler, Andreas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018.07.21.-04-Kirn--Goldammer-M%C3%A4nnchen.jpg",
+      "width": 832,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/emberiza_citrinella/bird_6.webp",
+      "author": "Matti Virtala",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emberiza_citrinella_Oulu_Finland_2020-09-14.jpg",
+      "width": 900,
+      "height": 581
+    },
+    {
+      "kind": "bird",
+      "asset": "images/emberiza_citrinella/bird_7.webp",
+      "author": "5snake5",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emberiza_citrinella_-_Goldammer.jpg",
+      "width": 794,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/emberiza_citrinella/bird_8.webp",
+      "author": "Brian Ralphs from Berkhamsted, Hertfordshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_7748_(9408242464).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/emberiza_citrinella/bird_9.webp",
+      "author": "xulescu_g",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emberiza_citrinella_(13965388407).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/emberiza_citrinella/bird_10.webp",
+      "author": "Jan Czeczotka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ein_Gr%C3%BCnfink_beim_Besuch_im_Winter_in_der_Vogelstation_Moosm%C3%BChle_im_FFH-Gebiet_Loisach-Kochelsee-Moore.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/emberiza_citrinella/bird_11.webp",
+      "author": "Eichler, Andreas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018.07.21.-01-Kirn--Goldammer-M%C3%A4nnchen.jpg",
+      "width": 841,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/emberiza_citrinella/bird_12.webp",
+      "author": "F.branswyck",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bruant_jaune_Xavier_Corteel.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "female",
       "asset": "images/emberiza_citrinella/female_1.webp",
       "author": "Estormiz",
@@ -79,6 +169,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emberiza_Citrinella_Oulu_20120303.JPG",
       "width": 900,
       "height": 736
+    },
+    {
+      "kind": "female",
+      "asset": "images/emberiza_citrinella/female_2.webp",
+      "author": "Аимаина хикари",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emberiza_citrinella_Kiev_obl2.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/emberiza_citrinella/female_3.webp",
+      "author": "Eichler, Andreas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018.07.21.-07-Kirn--Goldammer-M%C3%A4nnchen.jpg",
+      "width": 900,
+      "height": 888
     }
   ]
 }

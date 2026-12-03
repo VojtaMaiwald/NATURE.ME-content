@@ -70,6 +70,130 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_4.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agapornis_roseicollis_-_Vogelburg_Weilrod_01.jpg",
+      "width": 796,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_5.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:087_Rosy-faced_lovebird_couple_cuddling_in_Damaraland_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_6.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:164_Rosy-faced_lovebird_couple_taking_off_in_Damaraland_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_7.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:163_Rosy-faced_lovebird_couple_in_Damaraland_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_8.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosy-faced_lovebird_(Agapornis_roseicollis_roseicollis)_flock.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_9.webp",
+      "author": "Dan Vickers",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agapornis_roseicollis_462791295.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_10.webp",
+      "author": "Tia Offner",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agapornis_roseicollis_443425098.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_11.webp",
+      "author": "Tia Offner",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agapornis_roseicollis_roseicollis_443425036.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_12.webp",
+      "focus": [
+        0.4,
+        0.55
+      ],
+      "author": "Ryan F. Mandelbaum",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agapornis_roseicollis_548941193.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_13.webp",
+      "author": "P Holroyd",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agapornis_roseicollis_470909999.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_14.webp",
+      "author": "Greg Schechter from San Francisco, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosy-faced_lovebird_-_Flickr_-_GregTheBusker.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agapornis_roseicollis/bird_15.webp",
+      "author": "Matt Mets",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peach-faced_Lovebird_-eating_seeds_from_tree.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/agapornis_roseicollis/flight_1.webp",
       "author": "Giles Laurent",

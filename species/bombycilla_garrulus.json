@@ -72,6 +72,96 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/bombycilla_garrulus/bird_4.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bombycilla_garrulus_CT2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bombycilla_garrulus/bird_5.webp",
+      "author": "Tatiana Bulyonkova from Novosibirsk, Russia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bombycilla_garrulus,_Novosibirsk_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bombycilla_garrulus/bird_6.webp",
+      "author": "USFWSAlaska",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bohemian_waxwing_(50828730883).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bombycilla_garrulus/bird_7.webp",
+      "author": "USFWSAlaska",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bohemian_waxwing_(50695570456).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bombycilla_garrulus/bird_8.webp",
+      "author": "Andrey Gulivanov",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bohemian_waxwing_(49822014067).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bombycilla_garrulus/bird_9.webp",
+      "author": "USFWSAlaska",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bohemian_Waxwing_(50734792911).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bombycilla_garrulus/bird_10.webp",
+      "author": "Bengt Nyman from Vaxholm, Sweden",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A7R04325_(51796673753).jpg",
+      "width": 900,
+      "height": 644
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bombycilla_garrulus/bird_11.webp",
+      "author": "Bengt Nyman from Vaxholm, Sweden",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A7R04272_(51796552871).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bombycilla_garrulus/bird_12.webp",
+      "author": "Bengt Nyman from Vaxholm, Sweden",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A7R04298_(51797281870).jpg",
+      "width": 900,
+      "height": 698
+    },
+    {
       "kind": "flight",
       "asset": "images/bombycilla_garrulus/flight_1.webp",
       "author": "YellowstoneNPS",
@@ -80,6 +170,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bohemian_Waxwing_(55094303998).jpg",
       "width": 900,
       "height": 709
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bombycilla_garrulus/flight_2.webp",
+      "author": "USFWS Mountain-Prairie",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snack_on_the_Fly_(8589354747).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bombycilla_garrulus/flight_3.webp",
+      "author": "USFWSAlaska",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bohemian_Waxwing_(50734062893).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bombycilla_garrulus/flight_4.webp",
+      "author": "Bengt Nyman from Vaxholm, Sweden",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bombycilla_garrulus_9625_(30316741372).jpg",
+      "width": 900,
+      "height": 537
     }
   ]
 }

@@ -72,6 +72,36 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/acer_monspessulanum/tree_4.webp",
+      "author": "jacilluch",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Arce_de_la_Silla_de_Felipe_II_-_San_Lorenzo_de_El_Escorial,_Madrid_(14683941999).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_monspessulanum/tree_5.webp",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum_in_Aveyron_(9).jpg",
+      "width": 713,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_monspessulanum/tree_6.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum_kz07.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/acer_monspessulanum/leaf_1.webp",
       "author": "Krzysztof Golik",
@@ -92,6 +122,46 @@
       "height": 598
     },
     {
+      "kind": "leaf",
+      "asset": "images/acer_monspessulanum/leaf_3.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum_ad_and_ab_side_of_leaf.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_monspessulanum/leaf_4.webp",
+      "author": "Pancrat",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum-cherves_Charente.jpg",
+      "width": 900,
+      "height": 721
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_monspessulanum/leaf_5.webp",
+      "author": "Schurdl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum_171015_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_monspessulanum/leaf_6.webp",
+      "author": "PurpleHz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum_(leaf).jpg",
+      "width": 900,
+      "height": 844
+    },
+    {
       "kind": "bark",
       "asset": "images/acer_monspessulanum/bark_1.webp",
       "author": "Gmihail at Serbian Wikipedia",
@@ -100,6 +170,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum_bark.jpg",
       "width": 900,
       "height": 899
+    },
+    {
+      "kind": "bark",
+      "asset": "images/acer_monspessulanum/bark_2.webp",
+      "author": "PiPi",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum_subsp_turcomanicum_bark.jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -112,6 +192,26 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/acer_monspessulanum/fruit_2.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum_seeds_01_by_Line1.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/acer_monspessulanum/fruit_3.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum_(6).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/acer_monspessulanum/flower_1.webp",
       "author": "Robert Flogaus-Faust",
@@ -120,6 +220,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum_4_RF.jpg",
       "width": 900,
       "height": 692
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acer_monspessulanum/flower_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_monspessulanum_kz12.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

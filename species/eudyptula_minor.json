@@ -70,6 +70,96 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/eudyptula_minor/bird_4.webp",
+      "author": "Mikeybear",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20091121_Little_Penguin_on_rock_at_St_Kilda_Breakwater_(left_side_view).jpg",
+      "width": 900,
+      "height": 735
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudyptula_minor/bird_5.webp",
+      "author": "Duncan Wright",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Penguin_Kapiti.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudyptula_minor/bird_6.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Blue_Penguin_standing_on_rock_slope,_looking_(Stewart_Island).jpg",
+      "width": 900,
+      "height": 759
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudyptula_minor/bird_7.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Blue_Penguin_standing_on_a_rock_with_outstretched_flippers_(Stewart_Island).jpg",
+      "width": 900,
+      "height": 810
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudyptula_minor/bird_8.webp",
+      "author": "Jolaus",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eudyptula_minor.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudyptula_minor/bird_9.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Blue_Penguin_standing_on_rock_slope_(Stewart_Island).jpg",
+      "width": 900,
+      "height": 800
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudyptula_minor/bird_10.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_Blue_Penguin_standing_on_a_rock_at_the_water%27s_edge_(Stewart_Island).jpg",
+      "width": 900,
+      "height": 667
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudyptula_minor/bird_11.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eudyptula_minor_Bruny_2.jpg",
+      "width": 657,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudyptula_minor/bird_12.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Four_Little_Blue_Penguins_swimming_in_the_water_(Halfmoon_Bay).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
       "kind": "juvenile",
       "asset": "images/eudyptula_minor/juvenile_1.webp",
       "author": "Magnus Kjaergaard",
@@ -78,6 +168,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eudyptula_minor_molting.JPG",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/eudyptula_minor/juvenile_2.webp",
+      "author": "Remigan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zwergpinguin,_Jungtier.jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

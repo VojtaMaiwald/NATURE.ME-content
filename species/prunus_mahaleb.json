@@ -63,6 +63,79 @@
       "height": 643
     },
     {
+      "kind": "tree",
+      "asset": "images/prunus_mahaleb/tree_3.webp",
+      "season": "spring",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mahaleb_sl26.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mahaleb/tree_4.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mahaleb_sl29.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mahaleb/tree_5.webp",
+      "author": "Kor!An (Андрей Корзун)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padus_mahaleb_blossom_02.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mahaleb/tree_6.webp",
+      "season": "spring",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mahaleb_sl16.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mahaleb/tree_7.webp",
+      "season": "spring",
+      "author": "Katrin Schneider / korina.info",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korina_2018-04-23_Prunus_mahaleb_3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mahaleb/tree_8.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mahaleb_sl24.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_mahaleb/tree_9.webp",
+      "author": "Kristof Zyskowski & Yulia Bereshpolova",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosaceae-_Prunus_mahaleb_(wild_cherry)_1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/prunus_mahaleb/leaf_1.webp",
       "author": "No machine-readable author provided. Victor M. Vicente Selvas assumed (based on copyright claims)",
@@ -83,6 +156,26 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/prunus_mahaleb/leaf_3.webp",
+      "author": "Douglas Goldman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PrunusMahaleb12.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_mahaleb/leaf_4.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mahaleb_sl19.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/prunus_mahaleb/bark_1.webp",
       "author": "Adrian Tync",
@@ -90,6 +183,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mahaleb_bark_Zabrze.jpg",
       "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/prunus_mahaleb/bark_2.webp",
+      "author": "Rasbak",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weichselboom_stam_(Prunus_mahaleb_fruits).jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -111,6 +214,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mahaleb_ssp._simonkaii_-_more_blossoms.jpg",
       "width": 776,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_mahaleb/flower_2.webp",
+      "author": "MurielBendel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_mahaleb_flower1.JPG",
+      "width": 900,
+      "height": 675
     }
   ]
 }

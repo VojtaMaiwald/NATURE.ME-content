@@ -70,6 +70,86 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/anodorhynchus_hyacinthinus/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyacinth_macaw_(Anodorhynchus_hyacinthinus)_head.JPG",
+      "width": 805,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anodorhynchus_hyacinthinus/bird_5.webp",
+      "author": "Leonardo Ramos",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arara_Azul_no_Pantanal.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anodorhynchus_hyacinthinus/bird_6.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:007_Hyacinth_macaw_couple_under_Pink_Ip%C3%AA_tree_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anodorhynchus_hyacinthinus/bird_7.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:101_Hyacinth_macaw_couple_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anodorhynchus_hyacinthinus/bird_8.webp",
+      "author": "Aliceenrico",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arara_Azul_entre_arvores.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anodorhynchus_hyacinthinus/bird_9.webp",
+      "author": "Leonardo Ramos",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arara_Azul_em_Galho.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anodorhynchus_hyacinthinus/bird_10.webp",
+      "author": "Rodz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arara_Azul_Grande.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anodorhynchus_hyacinthinus/bird_11.webp",
+      "author": "Edmarjr",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arara_Azul_-_Gl%C3%B3ria_do_Oeste_-_MT_-_panoramio.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/anodorhynchus_hyacinthinus/flight_1.webp",
       "author": "Giles Laurent",
@@ -78,6 +158,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:017_Hyacinth_macaw_flying_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
       "width": 900,
       "height": 660
+    },
+    {
+      "kind": "flight",
+      "asset": "images/anodorhynchus_hyacinthinus/flight_2.webp",
+      "author": "Thomas Fuhrmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyacinth_Macaw_(Anodorhynchus_hyacinthinus),_Parque_Estadual_Encontro_das_%C3%81guas_Thomas-Fuhrmann_4.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/anodorhynchus_hyacinthinus/flight_3.webp",
+      "author": "Thomas Fuhrmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyacinth_Macaw_(Anodorhynchus_hyacinthinus),_Parque_Estadual_Encontro_das_%C3%81guas_Thomas-Fuhrmann_3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/anodorhynchus_hyacinthinus/flight_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyacinth_macaw_(Anodorhynchus_hyacinthinus)_in_flight.JPG",
+      "width": 900,
+      "height": 682
+    },
+    {
+      "kind": "flight",
+      "asset": "images/anodorhynchus_hyacinthinus/flight_5.webp",
+      "author": "Nori Almeida",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anodorhynchus_hyacinthinus_-Mato_Grosso_-Brazil-8.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

@@ -73,6 +73,68 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/salix_alba/tree_4.webp",
+      "season": "spring",
+      "author": "Achim Lammerts (Syntaxys)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-03-22_Alte_Silberweide_im_Auwald_bei_Neupotz_(D500-97300M)_by_Achim_Lammerts.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_alba/tree_5.webp",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20200508_Biela%C5%84sko-Tyniecki_Park_Krajobrazowy_1709_1667.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_alba/tree_6.webp",
+      "author": "Sven Teschke",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-05-08_B%C3%BCdingen_Naturdenkmal_440.221_Silber-Weide_-_0919.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_alba/tree_7.webp",
+      "author": "Globetrotter19",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teqball,_tree_and_lake,_2020_F%C3%B3t.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_alba/tree_8.webp",
+      "season": "spring",
+      "author": "Achim Lammerts (Syntaxys)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-03-22_Viscum_album_in_der_Rheinaue_(D500-97304M)_by_Achim_Lammerts.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_alba/tree_9.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salix_alba_Wierzba_bia%C5%82a_Viscum_album_2015-04-26_Wroc%C5%82aw_06.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/salix_alba/leaf_1.webp",
       "author": "AnRo0002",
@@ -93,12 +155,54 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/salix_alba/leaf_3.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20141108Salix_alba8.jpg",
+      "width": 900,
+      "height": 665
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/salix_alba/leaf_4.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160721Salix_alba2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/salix_alba/leaf_5.webp",
+      "season": "autumn",
+      "author": "Rosa-Maria Rinkl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bl%C3%A4tter_der_Silberweide.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/salix_alba/bark_1.webp",
       "author": "Andreas Plank",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salix_alba_bark_(Andreas_Plank).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/salix_alba/bark_2.webp",
+      "season": "winter",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8F%D0%BB%D0%B0_%D0%B2%D1%8A%D1%80%D0%B1%D0%B0_%E2%80%93_%D1%81%D1%82%D1%8A%D0%B1%D0%BB%D0%BE.jpg",
       "width": 675,
       "height": 900
     },
@@ -113,6 +217,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/salix_alba/fruit_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8F%D0%BB%D0%B0_%D0%B2%D1%8A%D1%80%D0%B1%D0%B0_%E2%80%93_%D0%BF%D0%BB%D0%BE%D0%B4%D0%BE%D0%B2%D0%B5.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/salix_alba/flower_1.webp",
       "season": "spring",
@@ -120,6 +234,17 @@
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150421Salix_alba2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/salix_alba/flower_2.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150423Salix_alba5.jpg",
       "width": 900,
       "height": 675
     }

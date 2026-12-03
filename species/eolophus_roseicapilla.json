@@ -70,6 +70,76 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/eolophus_roseicapilla/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galah_(Eolophus_roseicapilla_albiceps)_female_Scottsdale.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eolophus_roseicapilla/bird_5.webp",
+      "author": "Toby Hudson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eolophus_roseicapilla_takeoff.jpg",
+      "width": 900,
+      "height": 769
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eolophus_roseicapilla/bird_6.webp",
+      "author": "Willywilly13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_pink_and_grey_galah.jpg",
+      "width": 900,
+      "height": 875
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eolophus_roseicapilla/bird_7.webp",
+      "author": "Richard.Fisher",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eolophus_roseicapilla_-Yulara_-Northern_Territory-8.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eolophus_roseicapilla/bird_8.webp",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eolophus_roseicapilla_(9057989880).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eolophus_roseicapilla/bird_9.webp",
+      "author": "Chensiyuan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_bird_paradise_2025_galah_cockatoo.jpg",
+      "width": 900,
+      "height": 655
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eolophus_roseicapilla/bird_10.webp",
+      "author": "Nick-D",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galah_in_the_rain.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/eolophus_roseicapilla/flight_1.webp",
       "author": "Charles J. Sharp",
@@ -78,6 +148,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galah_(Eolophus_roseicapilla)_female_in_flight_Mount_Pleasant.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/eolophus_roseicapilla/flight_2.webp",
+      "author": "Jim Bendon from Karratha, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galahs_1_(14629548368).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "flight",
+      "asset": "images/eolophus_roseicapilla/flight_3.webp",
+      "author": "Jim Bendon",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eolophus_roseicapilla_-Karratha,_Pilbara,_Western_Australia,_Australia_-flying-8.jpg",
+      "width": 900,
+      "height": 603
     }
   ]
 }

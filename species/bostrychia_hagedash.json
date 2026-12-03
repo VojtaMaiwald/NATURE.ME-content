@@ -70,6 +70,96 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/bostrychia_hagedash/bird_4.webp",
+      "author": "Ad Meskens You are free to use this picture for any purpose as long as you credit its author, Ad Meskens . Example: ©...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_Elizabeth_Hadada_Ibis_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bostrychia_hagedash/bird_5.webp",
+      "author": "Rene Cortin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hadada_ibis_-_Rene_Cortin.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bostrychia_hagedash/bird_6.webp",
+      "author": "Eric Kilby from Somerville, MA, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gray-Green_Ibis_(21385305014).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bostrychia_hagedash/bird_7.webp",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bostrychia_hagedash.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bostrychia_hagedash/bird_8.webp",
+      "author": "Gareth Rasberry",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hadeda_Ibis75.JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bostrychia_hagedash/bird_9.webp",
+      "author": "Steve Roetz",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hadada_Ibis_Foraging.jpg",
+      "width": 900,
+      "height": 605
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bostrychia_hagedash/bird_10.webp",
+      "author": "Mark Jones00",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bostrychia_hagedash02.jpg",
+      "width": 900,
+      "height": 627
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bostrychia_hagedash/bird_11.webp",
+      "author": "Yinan Chen",
+      "license": "Public domain",
+      "licenseUrl": "https://web.archive.org/web/20230926203737/https://creativecommons.org/licenses/publicdomain/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gfp-a-big-bird.jpg",
+      "width": 900,
+      "height": 616
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bostrychia_hagedash/bird_12.webp",
+      "author": "JMK",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bostrychia_hagedash,_sonbaai_in_Manie_vd_Schiff_BT,_a.jpg",
+      "width": 900,
+      "height": 756
+    },
+    {
       "kind": "flight",
       "asset": "images/bostrychia_hagedash/flight_1.webp",
       "author": "Patty McGann",
@@ -78,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hadeda_Ibis_(Bostrychia_hagedash)_in_flight,_from_side.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bostrychia_hagedash/flight_2.webp",
+      "author": "Dellex",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ibis_im_Flug.jpg",
+      "width": 900,
+      "height": 554
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bostrychia_hagedash/flight_3.webp",
+      "author": "Amada44",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bostrychia_hagedash_-_landing.jpg",
+      "width": 900,
+      "height": 568
     }
   ]
 }

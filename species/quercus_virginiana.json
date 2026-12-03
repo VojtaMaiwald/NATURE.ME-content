@@ -59,6 +59,86 @@
       "height": 506
     },
     {
+      "kind": "tree",
+      "asset": "images/quercus_virginiana/tree_3.webp",
+      "author": "Shawn Lea from Jackson, MS, US",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oak_tree-SL.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_virginiana/tree_4.webp",
+      "author": "Larry D. Moore",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Tree_Texas_2024.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_virginiana/tree_5.webp",
+      "author": "Larry D. Moore",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_tree.jpg",
+      "width": 900,
+      "height": 652
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_virginiana/tree_6.webp",
+      "author": "Bruce Tuten from Savannah, Georgia, United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angle_Oak_Tree_-_Flickr_-_Bruce_Tuten.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_virginiana/tree_7.webp",
+      "author": "Woodlot 16:19, 4 July 2010 (UTC)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_virginiana_2010.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_virginiana/tree_8.webp",
+      "author": "Carly Lesser & Art Drauglis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Live_Oak_City_Park_Suicide_Tree..jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_virginiana/tree_9.webp",
+      "author": "Larry D. Moore",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Evergreen_Tree_Lee_County_Texas_2021.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_virginiana/tree_10.webp",
+      "author": "Frmorrison",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angel_Oak_Tree_2019.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/quercus_virginiana/leaf_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -79,6 +159,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/quercus_virginiana/leaf_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_virginiana_kz12.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_virginiana/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_virginiana_kz05.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/quercus_virginiana/bark_1.webp",
       "author": "PumpkinSky",
@@ -87,6 +187,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_virginiana_bark_2_LR.jpg",
       "width": 841,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/quercus_virginiana/bark_2.webp",
+      "author": "PumpkinSky",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_virginiana_bark_1_LR.jpg",
+      "width": 900,
+      "height": 890
     },
     {
       "kind": "fruit",

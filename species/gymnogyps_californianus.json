@@ -70,6 +70,76 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/gymnogyps_californianus/bird_4.webp",
+      "author": "Pacific Southwest Region USFWS from Sacramento, US",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_condor_-509._(36199712860).jpg",
+      "width": 643,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnogyps_californianus/bird_5.webp",
+      "author": "USFWS Pacific Southwest Region",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_condor_-374_(51126175174).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnogyps_californianus/bird_6.webp",
+      "author": "California Department of Fish and Wildlife from Sacramento, CA, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CA_Condor_on_rocks_(19752763555).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnogyps_californianus/bird_7.webp",
+      "author": "Zion National Park",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_Condor_(5205534268).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnogyps_californianus/bird_8.webp",
+      "author": "Pacific Southwest Region from Sacramento, US",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calfornia_condor_SF1868_11-2011_(8201069084).jpg",
+      "width": 900,
+      "height": 606
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnogyps_californianus/bird_9.webp",
+      "author": "USFWS Pacific Southwest Region",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_condor_-262_(40926075523).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnogyps_californianus/bird_10.webp",
+      "author": "BLMArizona",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_condor_(55331370415).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/gymnogyps_californianus/flight_1.webp",
       "author": "Bureau of Land Management",
@@ -78,6 +148,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Condors_on_the_Rise_(15357990491).jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gymnogyps_californianus/flight_2.webp",
+      "author": "Hansdevriesede",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Californische_condor_in_de_vlucht_(2).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gymnogyps_californianus/flight_3.webp",
+      "author": "U.S. Fish and Wildlife Service Headquarters",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_condor_(6867764146).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gymnogyps_californianus/flight_4.webp",
+      "author": "USFWS Pacific Southwest Region",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_condor_-374_(51126416681).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

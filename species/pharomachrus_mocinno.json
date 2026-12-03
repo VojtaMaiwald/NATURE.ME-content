@@ -68,6 +68,96 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/pharomachrus_mocinno/bird_4.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:058_Male_Resplendent_quetzal_in_Los_Quetzales_National_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pharomachrus_mocinno/bird_5.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:056_Male_Resplendent_quetzal_in_Los_Quetzales_National_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pharomachrus_mocinno/bird_6.webp",
+      "author": "Bernard Gagnon",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resplendent_quetzal_in_Costa_Rica_01.jpg",
+      "width": 643,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pharomachrus_mocinno/bird_7.webp",
+      "author": "ryanacandee",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Resplendent_Quetzal.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pharomachrus_mocinno/bird_8.webp",
+      "author": "lwolfartist",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resplendent_quetzal_san_gerardo_de_dota_3.30.24_san_gerardo_de_dota_3.30.24_DSC_0161-topaz-denoiseraw.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pharomachrus_mocinno/bird_9.webp",
+      "author": "lwolfartist",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resplendent_quetzal_san_gerardo_de_dota_3.30.24_DSC_9736-topaz-denoiseraw.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pharomachrus_mocinno/bird_10.webp",
+      "author": "lwolfartist",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resplendent_quetzal_san_gerardo_de_dota_3.30.24_DSC_9784-topaz-denoiseraw.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pharomachrus_mocinno/bird_11.webp",
+      "author": "ryanacandee",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Resplendent_Quetzal_-_16428886820.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pharomachrus_mocinno/bird_12.webp",
+      "author": "lwolfartist",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resplendent_quetzal_san_gerardo_de_dota_3.30.24_san_gerardo_de_dota_3.30.24_DSC_0175-topaz-denoiseraw.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "female",
       "asset": "images/pharomachrus_mocinno/female_1.webp",
       "author": "ryanacandee",
@@ -76,6 +166,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_resplendent_quetzal_eating_a_wild_avocado.jpg",
       "width": 720,
       "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/pharomachrus_mocinno/female_2.webp",
+      "author": "Dominic Sherony",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resplendent_Quetzal_(Pharomachrus_mocinno)_(5772516208).jpg",
+      "width": 900,
+      "height": 508
+    },
+    {
+      "kind": "female",
+      "asset": "images/pharomachrus_mocinno/female_3.webp",
+      "author": "Dominic Sherony",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pharomachrus_mocinno_-_Savegre_Costa_Rica.jpg",
+      "width": 900,
+      "height": 508
     }
   ]
 }

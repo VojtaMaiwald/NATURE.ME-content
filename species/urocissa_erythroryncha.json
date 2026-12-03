@@ -70,12 +70,122 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/urocissa_erythroryncha/bird_4.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Long_Tail_(12333291325).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/urocissa_erythroryncha/bird_5.webp",
+      "author": "DickDaniels ( http://theworldbirds.org/ )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-billed_Blue-Magpie_RWD4.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/urocissa_erythroryncha/bird_6.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feeding_(15940152117).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/urocissa_erythroryncha/bird_7.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calling_(11347649376).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/urocissa_erythroryncha/bird_8.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exploring_(13094141663).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/urocissa_erythroryncha/bird_9.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Long_Tail_(25945928074).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/urocissa_erythroryncha/bird_10.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Closer_Look_(9338350167).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/urocissa_erythroryncha/bird_11.webp",
+      "author": "Shiv's fotografia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-billed_Blue_Magpie_the_royal_ribbon_of_the_Himalayas_painted_in_shades_of_blue_and_fire_07.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/urocissa_erythroryncha/bird_12.webp",
+      "author": "Shiv's fotografia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-billed_Blue_Magpie_the_royal_ribbon_of_the_Himalayas_painted_in_shades_of_blue_and_fire_05.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/urocissa_erythroryncha/flight_1.webp",
       "author": "Charles Lam from Hong Kong, China",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(37383228335).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/urocissa_erythroryncha/flight_2.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(36571349213).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/urocissa_erythroryncha/flight_3.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(36571350563).jpg",
       "width": 900,
       "height": 675
     },

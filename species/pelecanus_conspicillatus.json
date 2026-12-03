@@ -68,6 +68,86 @@
       "height": 630
     },
     {
+      "kind": "bird",
+      "asset": "images/pelecanus_conspicillatus/bird_4.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pelecanus_conspicillatus_pair_swimming.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_conspicillatus/bird_5.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pelecanus_conspicillatus_-_Austins_Ferry_pouncing_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_conspicillatus/bird_6.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_pelicans_(Pelecanus_conspicillatus)_Blanchetown.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_conspicillatus/bird_7.webp",
+      "author": "Rikomardon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burung_pelikan_(Pelecanus_conspicilatus).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_conspicillatus/bird_8.webp",
+      "author": "Andrew Mercer (www.baldwhiteguy.co.nz)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Pelican_Feeding_-_AndrewMercer_-_DSC06022.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_conspicillatus/bird_9.webp",
+      "author": "User:benjamint444",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pelicanhead.jpg",
+      "width": 900,
+      "height": 605
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_conspicillatus/bird_10.webp",
+      "author": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_3804_Water_bird_pelican.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_conspicillatus/bird_11.webp",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Australian_pelican_(Pelecanus_conspicillatus)_(39786009121).jpg",
+      "width": 900,
+      "height": 567
+    },
+    {
       "kind": "flight",
       "asset": "images/pelecanus_conspicillatus/flight_1.webp",
       "author": "Charles J. Sharp",
@@ -76,6 +156,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_pelican_(Pelecanus_conspicillatus)_in_flight_Blanchetown.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pelecanus_conspicillatus/flight_2.webp",
+      "author": "Andrew Mercer (www.baldwhiteguy.co.nz)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Pelican_-_AndrewMercer_IMG21685.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pelecanus_conspicillatus/flight_3.webp",
+      "author": "Sheba_Also 43,000 photos",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clontarf_Pelican_in_Flight-2_(6048515367).jpg",
+      "width": 900,
+      "height": 605
     },
     {
       "kind": "juvenile",

@@ -70,6 +70,106 @@
       "height": 598
     },
     {
+      "kind": "bird",
+      "asset": "images/spheniscus_demersus/bird_4.webp",
+      "author": "Votpuske",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_penguins_mating.jpg",
+      "width": 900,
+      "height": 707
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_demersus/bird_5.webp",
+      "author": "SpesBona",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Verletzter_Brillenpinguin,_SANCCOB,_Port_Elizabeth.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_demersus/bird_6.webp",
+      "author": "Ruben Undheim from Trondheim, Norway",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spheniscus_demersus_(6486179759).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_demersus/bird_7.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping%C3%BCinos_de_El_Cabo_(Spheniscus_demersus),_Playa_de_Boulders,_Simon%27s_Town,_Sud%C3%A1frica,_2018-07-23,_DD_18.jpg",
+      "width": 900,
+      "height": 641
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_demersus/bird_8.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping%C3%BCinos_de_El_Cabo_(Spheniscus_demersus),_Playa_de_Boulders,_Simon%27s_Town,_Sud%C3%A1frica,_2018-07-23,_DD_14.jpg",
+      "width": 900,
+      "height": 610
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_demersus/bird_9.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping%C3%BCino_de_El_Cabo_(Spheniscus_demersus),_Playa_de_Boulders,_Simon%27s_Town,_Sud%C3%A1frica,_2018-07-23,_DD_46.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_demersus/bird_10.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping%C3%BCino_de_El_Cabo_(Spheniscus_demersus),_Playa_de_Boulders,_Simon%27s_Town,_Sud%C3%A1frica,_2018-07-23,_DD_45.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_demersus/bird_11.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping%C3%BCino_de_El_Cabo_(Spheniscus_demersus),_Playa_de_Boulders,_Simon%27s_Town,_Sud%C3%A1frica,_2018-07-23,_DD_34.jpg",
+      "width": 900,
+      "height": 661
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_demersus/bird_12.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping%C3%BCino_de_El_Cabo_(Spheniscus_demersus),_Playa_de_Boulders,_Simon%27s_Town,_Sud%C3%A1frica,_2018-07-23,_DD_12.jpg",
+      "width": 659,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_demersus/bird_13.webp",
+      "author": "lumoplank",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boulders_Beach_-_BouldersBeach4291.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "juvenile",
       "asset": "images/spheniscus_demersus/juvenile_1.webp",
       "author": "Diego Delso",
@@ -78,6 +178,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping%C3%BCinos_de_El_Cabo_(Spheniscus_demersus),_Playa_de_Boulders,_Simon%27s_Town,_Sud%C3%A1frica,_2018-07-23,_DD_17.jpg",
       "width": 900,
       "height": 814
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/spheniscus_demersus/juvenile_2.webp",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_penguin,_Cape_Town_(_1050598).jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

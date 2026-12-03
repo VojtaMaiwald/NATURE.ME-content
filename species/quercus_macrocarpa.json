@@ -60,6 +60,77 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/quercus_macrocarpa/tree_3.webp",
+      "author": "Larry D. Moore",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oak_Tree_Lake_Tawakoni_State_Park_Texas_2023.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_macrocarpa/tree_4.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-05-24_15_46_23_Large_Bur_Oak_growing_on_the_grounds_of_College_Hall_on_the_Douglass_College_campus_of_Rutgers_University_in_New_Brunswick,_Middlesex_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_macrocarpa/tree_5.webp",
+      "author": "NPS Photo",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:File-Quercus_macrocarpa_-_native;-Alternate_names-_Burr_oak,_mossycup_oak;-One_of_the_few_deciduous_trees_found_in_the_park._The_(9395f967-155d-4519-3e29-026eb0d16410).jpg",
+      "width": 900,
+      "height": 751
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_macrocarpa/tree_6.webp",
+      "author": "Loadmaster (David R. Tribble) This image was made by Loadmaster (David R. Tribble) . Email the author: David R. Tribb...",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree-8772.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_macrocarpa/tree_7.webp",
+      "author": "Loadmaster (David R. Tribble) This image was made by Loadmaster (David R. Tribble) . Email the author: David R. Tribb...",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree-8748.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_macrocarpa/tree_8.webp",
+      "author": "Heath Cajandig",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Burr_Oak_with_Super_Moon_(30896862241).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_macrocarpa/tree_9.webp",
+      "season": "winter",
+      "author": "Mason Brock ( Masebrock )",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bur_Oak_Winter_Form.jpg",
+      "width": 684,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/quercus_macrocarpa/leaf_1.webp",
       "author": "Daderot",
@@ -91,6 +162,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/quercus_macrocarpa/leaf_4.webp",
+      "author": "Bruce Kirchoff from Greensboro, NC, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_macrocarpa_(24119255396).jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_macrocarpa/leaf_5.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burr_Oak_2016-07-12_957.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/quercus_macrocarpa/bark_1.webp",
       "author": "Famartin",
@@ -101,6 +192,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/quercus_macrocarpa/bark_2.webp",
+      "author": "Baummapper",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bergpark_Wilhelmsh%C3%B6he_-_Baum_16_2020-06-29_c.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "fruit",
       "asset": "images/quercus_macrocarpa/fruit_1.webp",
       "author": "Bruce Kirchoff from Greensboro, NC, USA",
@@ -109,6 +210,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_macrocarpa-Acorn_R_51_g_edit_(24212435556).jpg",
       "width": 900,
       "height": 598
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/quercus_macrocarpa/fruit_2.webp",
+      "author": "Ryan Hodnett",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bur_Oak_(Quercus_macrocarpa)_-_Saskatoon,_Saskatchewan_2014-08-23.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "flower",

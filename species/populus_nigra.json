@@ -85,6 +85,70 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/populus_nigra/tree_5.webp",
+      "season": "summer",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_nigra_kz04.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_nigra/tree_6.webp",
+      "season": "summer",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_nigra_kz01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_nigra/tree_7.webp",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ken_%26_Marry_tree,_Sep._2011.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_nigra/tree_8.webp",
+      "season": "autumn",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_nigra_Topola_czarna_2021-10-16_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_nigra/tree_9.webp",
+      "author": "Reginamont",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chopo_cabecero_rambla_Anento.jpg",
+      "width": 678,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_nigra/tree_10.webp",
+      "season": "autumn",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poplars_Lisbon_November_2025-1.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/populus_nigra/leaf_1.webp",
       "season": "spring",
@@ -107,6 +171,39 @@
       "height": 598
     },
     {
+      "kind": "leaf",
+      "asset": "images/populus_nigra/leaf_3.webp",
+      "season": "summer",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%BD%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_-_%D0%BB%D0%B8%D1%81%D1%82.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_nigra/leaf_4.webp",
+      "season": "spring",
+      "author": "Rowanwindwhistler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PopulusNigra-ChopoNegro_5140220.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_nigra/leaf_5.webp",
+      "season": "summer",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_nigra_kz03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/populus_nigra/bark_1.webp",
       "author": "Димитър Найденов / Dimìtar Nàydenov",
@@ -117,6 +214,17 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/populus_nigra/bark_2.webp",
+      "season": "summer",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zwarte_populier_(Populus_nigra),_08-08-2025._(d.j.b.).jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
       "kind": "fruit",
       "asset": "images/populus_nigra/fruit_1.webp",
       "season": "spring",
@@ -124,6 +232,17 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pappelk%C3%A4tzchenfluffis.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/populus_nigra/flower_1.webp",
+      "season": "spring",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%BD%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%E2%80%93_%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%BE_%D1%81%D1%8A%D1%86%D0%B2%D0%B5%D1%82%D0%B8%D0%B5_7.jpg",
       "width": 675,
       "height": 900
     }

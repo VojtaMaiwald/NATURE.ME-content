@@ -70,6 +70,106 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/prosthemadera_novaeseelandiae/bird_4.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prosthemadera_novaeseelandiae_in_Cullen_Point_SR_02.jpg",
+      "width": 900,
+      "height": 748
+    },
+    {
+      "kind": "bird",
+      "asset": "images/prosthemadera_novaeseelandiae/bird_5.webp",
+      "author": "Geoff McKay from Palmerston North, New Zealand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taking_a_rest..._(50486237316).jpg",
+      "width": 900,
+      "height": 647
+    },
+    {
+      "kind": "bird",
+      "asset": "images/prosthemadera_novaeseelandiae/bird_6.webp",
+      "author": "Geoff McKay from Palmerston North, New Zealand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:I%27m_full!_(NZ_Tui_among_cherry_blossoms)_(50226862811).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/prosthemadera_novaeseelandiae/bird_7.webp",
+      "author": "Geoff McKay from Palmerston North, New Zealand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feeding_time!_(50270202107).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/prosthemadera_novaeseelandiae/bird_8.webp",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Tui.NZ_(15057168499).jpg",
+      "width": 900,
+      "height": 634
+    },
+    {
+      "kind": "bird",
+      "asset": "images/prosthemadera_novaeseelandiae/bird_9.webp",
+      "author": "Rosa Stewart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Tui_Peeking_Through_the_Kowhai_Flowers.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/prosthemadera_novaeseelandiae/bird_10.webp",
+      "author": "Tony Wills",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tui_05.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "bird",
+      "asset": "images/prosthemadera_novaeseelandiae/bird_11.webp",
+      "author": "Rosa Stewart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_New_Zealand_Tui.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/prosthemadera_novaeseelandiae/bird_12.webp",
+      "author": "Tony Wills",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tui_03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/prosthemadera_novaeseelandiae/bird_13.webp",
+      "author": "Sid Mosdell from New Zealand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tui_(8511530554).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
       "kind": "juvenile",
       "asset": "images/prosthemadera_novaeseelandiae/juvenile_1.webp",
       "author": "Pseudopanax at English Wikipedia",

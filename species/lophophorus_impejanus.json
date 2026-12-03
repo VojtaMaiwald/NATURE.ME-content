@@ -70,6 +70,76 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/lophophorus_impejanus/bird_4.webp",
+      "author": "H005",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lophophorus_impejanus_Zoo_DU_2.jpg",
+      "width": 900,
+      "height": 712
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lophophorus_impejanus/bird_5.webp",
+      "author": "Dr deepak rastogi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birds_of_hills_,uttarakhand.jpg",
+      "width": 739,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lophophorus_impejanus/bird_6.webp",
+      "author": "Mike Prince from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_Monal_(44796711564).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lophophorus_impejanus/bird_7.webp",
+      "author": "Mike Prince from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_Monal_(30580730147).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lophophorus_impejanus/bird_8.webp",
+      "author": "Shiv's fotografia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_Monal_the_Crowned_Prince_of_the_Himalayas_08.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lophophorus_impejanus/bird_9.webp",
+      "author": "Shiv's fotografia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_Monal_the_Crowned_Prince_of_the_Himalayas_09.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lophophorus_impejanus/bird_10.webp",
+      "author": "Jin Kemoole",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_monal,_Tenn%C5%8Dji_Zoo_(32552749134).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "female",
       "asset": "images/lophophorus_impejanus/female_1.webp",
       "author": "Koshy Koshy from Faridabad, Haryana, India",
@@ -80,6 +150,26 @@
       "height": 694
     },
     {
+      "kind": "female",
+      "asset": "images/lophophorus_impejanus/female_2.webp",
+      "author": "SurreyJohn",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_Monal_(f).JPG",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "female",
+      "asset": "images/lophophorus_impejanus/female_3.webp",
+      "author": "belgianchocolate from antwerpen, belgium , België , Belgique",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zoo_Antwerpen_glansfazant_(3321227962).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/lophophorus_impejanus/flight_1.webp",
       "author": "Mildeep",
@@ -88,6 +178,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMonal.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/lophophorus_impejanus/flight_2.webp",
+      "author": "Sangyam adventurer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Img.sgym.3.jpg",
+      "width": 900,
+      "height": 681
     }
   ]
 }

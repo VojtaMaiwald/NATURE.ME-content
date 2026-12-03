@@ -70,12 +70,112 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/leptoptilos_crumenifer/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marabou_stork_(Leptoptilos_crumenifer)_head.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/leptoptilos_crumenifer/bird_5.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leptoptilos_crumenifer_-_Vogelpark_Steinen_01.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/leptoptilos_crumenifer/bird_6.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leptoptilos_crumenifer_-_R%C3%A9serve_africaine_de_Sigean_01.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/leptoptilos_crumenifer/bird_7.webp",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marabou_stork_in_Chobe_National_Park_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/leptoptilos_crumenifer/bird_8.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marabou_stork_(Leptoptilos_crumenifer).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/leptoptilos_crumenifer/bird_9.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marabou_stork_(Leptoptilos_crumenifer)_spreading_wings.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/leptoptilos_crumenifer/bird_10.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marabou_stork_(Leptoptilos_crumenifer)_spreading_wings_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/leptoptilos_crumenifer/bird_11.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marabou_Stork_Standing_Lupande_Zambia_Jul23_A7R_06365.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/leptoptilos_crumenifer/flight_1.webp",
       "author": "Charles J. Sharp",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marabou_stork_(Leptoptilos_crumenifer)_in_flight.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/leptoptilos_crumenifer/flight_2.webp",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marabou_Stork,_Leptoptilos_crumeniferus,_at_the_aptly_named_Marabou_Pan,_Savuti,_Chobe_National_Park,_Botswana_(32406780960).jpg",
+      "width": 900,
+      "height": 545
+    },
+    {
+      "kind": "flight",
+      "asset": "images/leptoptilos_crumenifer/flight_3.webp",
+      "author": "Carlos Delgado",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leptoptilos_crumeniferus_-_03.jpg",
       "width": 900,
       "height": 600
     },

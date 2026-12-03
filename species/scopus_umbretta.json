@@ -70,6 +70,96 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/scopus_umbretta/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamerkop_(Scopus_umbretta_umbretta)_2.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/scopus_umbretta/bird_5.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avemartillo_(Scopus_umbretta),_parque_nacional_del_Lago_Mburo,_Uganda,_2024-02-01,_DD_03.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/scopus_umbretta/bird_6.webp",
+      "author": "Andy Morffew",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamerkop_eating_fish,_South_Africa_-_2023-1.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/scopus_umbretta/bird_7.webp",
+      "author": "KOUAGOU Damien",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:OISEAUX.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/scopus_umbretta/bird_8.webp",
+      "author": "Hobbyfotowiki",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamerkop_(Scopus_umbretta),_Kenya.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/scopus_umbretta/bird_9.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamerkop_(Scopus_umbretta)_Namibia.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/scopus_umbretta/bird_10.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamerkop_(Scopus_umbretta)_Botswana.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/scopus_umbretta/bird_11.webp",
+      "author": "Natnael Tadele",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_hamerkop_(Scopus_umbretta)_about_to_eat_a_fish.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/scopus_umbretta/bird_12.webp",
+      "author": "hyper7pro from Secunda, South Africa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scopus_umbretta_-Kruger_National_Park,_South_Africa-8a.jpg",
+      "width": 900,
+      "height": 659
+    },
+    {
       "kind": "flight",
       "asset": "images/scopus_umbretta/flight_1.webp",
       "author": "Hans Hillewaert",
@@ -78,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scopus_umbretta_(flying).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/scopus_umbretta/flight_2.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Day_25_Hamerkop_(Scopus_umbretta)_(53476768060).jpg",
+      "width": 900,
+      "height": 759
+    },
+    {
+      "kind": "flight",
+      "asset": "images/scopus_umbretta/flight_3.webp",
+      "author": "Xavi Talleda",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scopus_umbretta_-Gambia_-flying-8.jpg",
+      "width": 900,
+      "height": 598
     }
   ]
 }

@@ -59,6 +59,68 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/magnolia_acuminata/tree_3.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_acuminata_(cucumber_tree)_1.jpg",
+      "width": 900,
+      "height": 766
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_acuminata/tree_4.webp",
+      "author": "Homoarborea",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_acuminata_(1)_Meise_Nationale_Plantentuin.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_acuminata/tree_5.webp",
+      "season": "autumn",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_acuminata_Marki.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_acuminata/tree_6.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magniolia_acuminata_JPG1a.JPG",
+      "width": 584,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_acuminata/tree_7.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_acuminata_01_by_Line1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_acuminata/tree_8.webp",
+      "season": "autumn",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_in_Marki.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/magnolia_acuminata/leaf_1.webp",
       "author": "Liné1",
@@ -79,6 +141,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/magnolia_acuminata/leaf_3.webp",
+      "author": "Pleple2000",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Li%C5%9Bcie_magnolii_drzewiastej_w_Rudach.jpg",
+      "width": 900,
+      "height": 743
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_acuminata/leaf_4.webp",
+      "author": "User:JohnOyston",
+      "license": "CC BY-SA 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_acuminata_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_acuminata/leaf_5.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_acuminata_(cucumber_tree)_2.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "bark",
       "asset": "images/magnolia_acuminata/bark_1.webp",
       "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
@@ -86,6 +178,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cucumber_Magnolia_Magnolia_acuminata_Bark_Vertical.JPG",
       "width": 596,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/magnolia_acuminata/bark_2.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_acuminata_Rinde_2011.JPG",
+      "width": 675,
       "height": 900
     },
     {
@@ -99,6 +201,26 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/magnolia_acuminata/fruit_2.webp",
+      "author": "Huhulenik",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_acuminata_in_Bela_pod_Bezdezem_(6).jpg",
+      "width": 900,
+      "height": 636
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/magnolia_acuminata/fruit_3.webp",
+      "author": "William (Ned) Friedman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_acuminata_mature_fruit.jpg",
+      "width": 900,
+      "height": 875
+    },
+    {
       "kind": "flower",
       "asset": "images/magnolia_acuminata/flower_1.webp",
       "season": "spring",
@@ -108,6 +230,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_acuminata_-_opening_flower_(MBG,_Moscow).jpg",
       "width": 871,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/magnolia_acuminata/flower_2.webp",
+      "author": "Homoarborea",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_acuminata_(5)_Meise_Nationale_Plantentuin.jpg",
+      "width": 900,
+      "height": 598
     }
   ]
 }

@@ -84,6 +84,56 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/tilia_tomentosa/tree_5.webp",
+      "author": "YvoBentele",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-05-21_ND_71_4_Silberlinden_Essen-Bredeney.jpg",
+      "width": 900,
+      "height": 894
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_tomentosa/tree_6.webp",
+      "author": "WOKRIE",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wien-1151.jpg",
+      "width": 596,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_tomentosa/tree_7.webp",
+      "author": "WOKRIE",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wien-1152.jpg",
+      "width": 596,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_tomentosa/tree_8.webp",
+      "author": "Charlier, Georges",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Afspanning_-_lindeboom_(vrijheidsboom)_-_354526_-_onroerenderfgoed.jpg",
+      "width": 711,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_tomentosa/tree_9.webp",
+      "author": "Z thomas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silberlinde_koberg_L%C3%BCbeck_2021-08-20_1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/tilia_tomentosa/leaf_1.webp",
       "author": "Димитър Найденов / Dimìtar Nàydenov",
@@ -104,6 +154,47 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/tilia_tomentosa/leaf_3.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%80%D0%B5%D0%B1%D1%80%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0_%D0%BB%D0%B8%D0%BF%D0%B0_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82_4.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_tomentosa/leaf_4.webp",
+      "season": "spring",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%80%D0%B5%D0%B1%D1%80%D0%BE%D0%BB%D0%B8%D1%81%D1%82%D0%BD%D0%B0_%D0%BB%D0%B8%D0%BF%D0%B0_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82%D0%B0_5.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_tomentosa/leaf_5.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_tomentosa_Lipa_srebrzysta_2021-10-02_04.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_tomentosa/leaf_6.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_tomentosa_Lipa_srebrzysta_2021-10-02_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/tilia_tomentosa/bark_1.webp",
       "author": "Spiritia",
@@ -114,6 +205,26 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/tilia_tomentosa/bark_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_tomentosa_Lipa_srebrzysta_2024-05-10_05.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tilia_tomentosa/fruit_1.webp",
+      "author": "Joanna Boisse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Lipa_srebrzysta_7474_8090.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flower",
       "asset": "images/tilia_tomentosa/flower_1.webp",
       "author": "Mr. Zabej",
@@ -121,6 +232,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%96%D0%BF%D0%B0_%D1%81%D0%B5%D1%80%D0%B0%D0%B1%D1%80%D1%8B%D1%81%D1%82%D0%B0%D1%8F_Tilia_tomentosa.jpg",
       "width": 676,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/tilia_tomentosa/flower_2.webp",
+      "author": "Philmarin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T._platy3.jpg",
+      "width": 675,
       "height": 900
     }
   ]

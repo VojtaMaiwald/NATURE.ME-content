@@ -59,6 +59,76 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/arbutus_menziesii/tree_3.webp",
+      "author": "David Stanley from Nanaimo, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_Tree_(7743626674).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/arbutus_menziesii/tree_4.webp",
+      "author": "The original uploader was Anlace at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madronecalabazascreekshed.jpg",
+      "width": 900,
+      "height": 791
+    },
+    {
+      "kind": "tree",
+      "asset": "images/arbutus_menziesii/tree_5.webp",
+      "author": "brewbooks from near Seattle, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_healthy_Pacific_madrone_-_Flickr_-_brewbooks.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/arbutus_menziesii/tree_6.webp",
+      "author": "Gary Halvorson, Oregon State Archives",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Applegate_Lake_-_DPLA_-_12c357fcdec708bcfc983db1c956b3e1.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/arbutus_menziesii/tree_7.webp",
+      "author": "Awinch1001",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_menziesii_Mount_Tam_Blithedale_Ridge_Road_9.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/arbutus_menziesii/tree_8.webp",
+      "author": "brewbooks from near Seattle, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_brewbooks_-_Madrone_Tree_-_John_M%27s_Garden.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/arbutus_menziesii/tree_9.webp",
+      "author": "Patricia Bridewell",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madrone_refrigerator_tree.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/arbutus_menziesii/leaf_1.webp",
       "author": "Eugene Zelenko",
@@ -79,6 +149,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/arbutus_menziesii/leaf_3.webp",
+      "author": "Eugene Zelenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_menziesii-5.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/arbutus_menziesii/leaf_4.webp",
+      "author": "Eugene Zelenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_menziesii-3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/arbutus_menziesii/leaf_5.webp",
+      "author": "Eugene Zelenko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_menziesii-12.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/arbutus_menziesii/bark_1.webp",
       "author": "and (c)2007 Jina Lee",
@@ -89,12 +189,52 @@
       "height": 675
     },
     {
+      "kind": "bark",
+      "asset": "images/arbutus_menziesii/bark_2.webp",
+      "author": "and (c)2007 Jina Lee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pacific_Madrone_Arbutus_menziesii_Peeling_tree_bark2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/arbutus_menziesii/bark_3.webp",
+      "author": "Ruth Hartnup from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PeelingArbutusBark-SPPP.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "fruit",
       "asset": "images/arbutus_menziesii/fruit_1.webp",
       "author": "and (c)2007 Jina Lee",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_pea_like_berry_growth_on_tree_branch.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/arbutus_menziesii/fruit_2.webp",
+      "author": "Awinch1001",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_menziesii_Mount_Tam_Blithedale_Ridge_Road_7.jpg",
+      "width": 900,
+      "height": 757
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/arbutus_menziesii/fruit_3.webp",
+      "author": "Awinch1001",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_menziesii_Mount_Tam_Blithedale_Ridge_Road_8.jpg",
       "width": 900,
       "height": 675
     }

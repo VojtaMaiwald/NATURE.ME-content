@@ -71,6 +71,96 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/streptopelia_decaocto/bird_4.webp",
+      "author": "El Golli Mohamed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tourterelle_turque_Jbil.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/streptopelia_decaocto/bird_5.webp",
+      "author": "Juan Emilio from Las Palmas de Gran Canaria, España",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC2863ad_(5603690451).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/streptopelia_decaocto/bird_6.webp",
+      "author": "Jaskarn SH SD",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Effecting_Birds_life.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/streptopelia_decaocto/bird_7.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_colled_dove_2024_04_18.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/streptopelia_decaocto/bird_8.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_collared_dove_(Streptopelia_decaocto)_Rajasthan.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/streptopelia_decaocto/bird_9.webp",
+      "author": "Mildeep",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_Collared-Dove.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/streptopelia_decaocto/bird_10.webp",
+      "author": "Flocci Nivis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250706_Streptopelia.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/streptopelia_decaocto/bird_11.webp",
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sierp%C3%B3wka_zwyczajna_w_R%C5%BCuchowie_w_wojew%C3%B3dztwie_%C5%9Bwi%C4%99tokrzyskim,_20250525_1234_4289.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/streptopelia_decaocto/bird_12.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streptopelia_decaocto,_Mersin_2017-07-15_01-1.jpg",
+      "width": 900,
+      "height": 624
+    },
+    {
       "kind": "flight",
       "asset": "images/streptopelia_decaocto/flight_1.webp",
       "author": "Florian Pépellin",
@@ -79,6 +169,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tourterelle_turque_en_vol_pr%C3%A8s_de_Chamb%C3%A9ry_(avril_2020).JPG",
       "width": 900,
       "height": 677
+    },
+    {
+      "kind": "flight",
+      "asset": "images/streptopelia_decaocto/flight_2.webp",
+      "author": "Joefrei",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%BCrkentaube_im_Flug_beim_Nestbau.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/streptopelia_decaocto/flight_3.webp",
+      "author": "Transport Pixels from England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Touchdown_(pigeon).jpg",
+      "width": 900,
+      "height": 669
     },
     {
       "kind": "juvenile",

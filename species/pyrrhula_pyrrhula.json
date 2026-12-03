@@ -71,6 +71,66 @@
       "height": 643
     },
     {
+      "kind": "bird",
+      "asset": "images/pyrrhula_pyrrhula/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_bullfinch_(Pyrrhula_pyrrhula_europaea)_male_Drenthe.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhula_pyrrhula/bird_5.webp",
+      "author": "Francis C. Franklin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bullfinch_side-on.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhula_pyrrhula/bird_6.webp",
+      "author": "Egor Plenkin from Karelia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Well-fed_bullfinch_(51782217211).jpg",
+      "width": 900,
+      "height": 572
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhula_pyrrhula/bird_7.webp",
+      "author": "TRinaud",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_bullfinch_(Pyrrhula_pyrrhula)_2022.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhula_pyrrhula/bird_8.webp",
+      "author": "Andy Morffew",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bullfinch_-_Flickr_-_Andy_Morffew.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhula_pyrrhula/bird_9.webp",
+      "author": "Airwolfhound from Hertfordshire, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bullfinch_-_Rutland_Water_(23979512862).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "female",
       "asset": "images/pyrrhula_pyrrhula/female_1.webp",
       "author": "Francis C. Franklin",
@@ -81,6 +141,26 @@
       "height": 675
     },
     {
+      "kind": "female",
+      "asset": "images/pyrrhula_pyrrhula/female_2.webp",
+      "author": "Francis C. Franklin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyrrhula_pyrrhula_female_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/pyrrhula_pyrrhula/female_3.webp",
+      "author": "Andrey Gulivanov",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_bullfinch_(51905551351).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/pyrrhula_pyrrhula/flight_1.webp",
       "author": "Holger Uwe Schmitt",
@@ -89,6 +169,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:26_Gramm_Fluggewicht_erreicht_ein_Dompfaff._03.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pyrrhula_pyrrhula/flight_2.webp",
+      "author": "Holger Uwe Schmitt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:26_Gramm_Fluggewicht_erreicht_ein_Dompfaff._02.jpg",
+      "width": 900,
+      "height": 750
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pyrrhula_pyrrhula/flight_3.webp",
+      "author": "Holger Uwe Schmitt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:26_Gramm_Fluggewicht_erreicht_ein_Dompfaff._11.jpg",
+      "width": 900,
+      "height": 540
     },
     {
       "kind": "juvenile",

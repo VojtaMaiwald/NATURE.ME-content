@@ -72,12 +72,122 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/garrulus_glandarius/bird_4.webp",
+      "author": "Slim Alileche",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geai_des_ch%C3%AAnes_2024.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/garrulus_glandarius/bird_5.webp",
+      "author": "Hwbund",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eichelh%C3%A4her_mit_Eichel_im_Schnabel_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/garrulus_glandarius/bird_6.webp",
+      "author": "Sultanjenin2018",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%82%D9%8A%D9%82_%D8%A7%D9%84%D8%A7%D9%88%D8%B1%D8%A7%D8%B3%D9%8A_-_%D8%A7%D8%A8%D9%88%D8%B2%D8%B1%D9%8A%D9%82_Garrulus_glandarius.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/garrulus_glandarius/bird_7.webp",
+      "author": "Wilfredo Rodríguez ( Wilfredor ) (derivative of work by Pierre Dalous)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gargla_modified.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "bird",
+      "asset": "images/garrulus_glandarius/bird_8.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_jay_(00568).jpg",
+      "width": 900,
+      "height": 661
+    },
+    {
+      "kind": "bird",
+      "asset": "images/garrulus_glandarius/bird_9.webp",
+      "author": "Fischer.H",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eichelh%C3%A4her_IMG_5048.jpg",
+      "width": 900,
+      "height": 851
+    },
+    {
+      "kind": "bird",
+      "asset": "images/garrulus_glandarius/bird_10.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alakarga_-_Eurasian_Jay_-_Garrulus_glandarius_03.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "bird",
+      "asset": "images/garrulus_glandarius/bird_11.webp",
+      "author": "Jakub Hałun",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%B3jka_na_%C5%81%C4%85kach_Pychowickich_w_Krakowie,_20210421_1206_6369.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/garrulus_glandarius/bird_12.webp",
+      "author": "Shiv's fotografia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_Jay_A_whisper_of_color_in_the_silent_woods_08.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/garrulus_glandarius/flight_1.webp",
       "author": "Giles Laurent",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:076_Wild_Eurasian_jay_in_flight_with_sun_at_the_Parc_naturel_r%C3%A9gional_Jura_vaudois_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/garrulus_glandarius/flight_2.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:075_Wild_Eurasian_jay_in_flight_at_the_Parc_naturel_r%C3%A9gional_Jura_vaudois_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/garrulus_glandarius/flight_3.webp",
+      "author": "Herwig Winter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eichelh%C3%A4her_im_Flug_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald.jpg",
       "width": 900,
       "height": 600
     },

@@ -72,12 +72,112 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/ciconia_nigra/bird_4.webp",
+      "author": "Tim Strater from Rotterdam, Nederland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zwarte_Ooievaar.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ciconia_nigra/bird_5.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_stork_(Ciconia_nigra)_India.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ciconia_nigra/bird_6.webp",
+      "author": "Atul.rewild",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_stork.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ciconia_nigra/bird_7.webp",
+      "author": "Juan Lacruz",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BlackStork_2.png",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ciconia_nigra/bird_8.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:072_Black_stork_in_Ranthambore_National_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ciconia_nigra/bird_9.webp",
+      "author": "Quartl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciconia_nigra_qtl1.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ciconia_nigra/bird_10.webp",
+      "author": "J. Patrick Fischer",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciconia_nigra.jpg",
+      "width": 900,
+      "height": 569
+    },
+    {
       "kind": "flight",
       "asset": "images/ciconia_nigra/flight_1.webp",
       "author": "מינוזיג - MinoZig",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_stork_(Ciconia_nigra).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ciconia_nigra/flight_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_stork_(Ciconia_nigra)_in_flight_Danube_delta.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ciconia_nigra/flight_3.webp",
+      "author": "Andreas Eichler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014.07.10.-02-Eilenburg_Hainichen--Schwarzstorch_im_Flug.jpg",
+      "width": 900,
+      "height": 774
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ciconia_nigra/flight_4.webp",
+      "author": "Aditya Pal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_stork_flying_in_Koshi_Tappu_Wildlife_Reserve.jpg",
       "width": 900,
       "height": 600
     },
@@ -90,6 +190,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciconia_nigra,_juvenile.jpg",
       "width": 600,
       "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/ciconia_nigra/juvenile_2.webp",
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wipperf%C3%BCrth_-_G%C3%BCttenhausen_-_Ciconia_nigra_04_ies.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

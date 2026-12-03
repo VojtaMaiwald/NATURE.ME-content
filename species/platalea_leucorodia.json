@@ -72,6 +72,86 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/platalea_leucorodia/bird_4.webp",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%B6fflerkolonie.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platalea_leucorodia/bird_5.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bill_Top_Eurasian_Spoonbill_Ranganathittu_Karnataka_Jan24_A7C_09155.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platalea_leucorodia/bird_6.webp",
+      "author": "Marcin Konsek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Jurong_Bird_Park_(232).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platalea_leucorodia/bird_7.webp",
+      "author": "Artemy Voikhansky",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flock_of_spoonbills.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platalea_leucorodia/bird_8.webp",
+      "author": "Afsarnayakkan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_spoonbill_26.jpg",
+      "width": 900,
+      "height": 719
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platalea_leucorodia/bird_9.webp",
+      "author": "Afsarnayakkan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_spoonbill_18.jpg",
+      "width": 900,
+      "height": 854
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platalea_leucorodia/bird_10.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glossy_ibis_(Plegadis_falcinellus)_and_Eurasian_spoonbill_(Platalea_leucorodia).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platalea_leucorodia/bird_11.webp",
+      "author": "Skander zarrad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spatule_blanche_%C3%A0_Djerba.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/platalea_leucorodia/flight_1.webp",
       "author": "Alexis Lours",
@@ -80,6 +160,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_spoonbill_in_flight.jpg",
       "width": 900,
       "height": 553
+    },
+    {
+      "kind": "flight",
+      "asset": "images/platalea_leucorodia/flight_2.webp",
+      "author": "Skander zarrad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spatule_blanche_en_plein_vol.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/platalea_leucorodia/flight_3.webp",
+      "author": "ferran pestaña uploaded by benjli",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_Spoonbill_(Platalea_leucorodia)_flying.jpg",
+      "width": 900,
+      "height": 608
+    },
+    {
+      "kind": "flight",
+      "asset": "images/platalea_leucorodia/flight_4.webp",
+      "author": "Hari K Patibanda",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Spoonbill_landing_in_the_water_(49919598396).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/platalea_leucorodia/juvenile_1.webp",
+      "author": "Juan Emilio from Las Palmas de Gran Canaria, España",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esp%C3%A1tula_-_Platalea_leucorodia_(Threskiornithidae)_(6993875667).jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

@@ -70,6 +70,106 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/rhea_americana/bird_4.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhea_americana_-_Maroparque_01.jpg",
+      "width": 900,
+      "height": 726
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhea_americana/bird_5.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:032_Greater_rhea_and_Pink_Ip%C3%AA_trees_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhea_americana/bird_6.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:179_Greater_rhea_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhea_americana/bird_7.webp",
+      "author": "Quartl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhea_americana_qtl2.jpg",
+      "width": 900,
+      "height": 626
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhea_americana/bird_8.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greater_rhea_(Rhea_americana).JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhea_americana/bird_9.webp",
+      "author": "Adrian Vallarino Chiossi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greater_rheas_(Rhea_americana).jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhea_americana/bird_10.webp",
+      "author": "Xonqnopp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pal20211026120523.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhea_americana/bird_11.webp",
+      "author": "Garst, Warren, 1922-2016, photographer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greater_rhea_walking_in_grass_-_DPLA_-_005cf78e6aee8cdcfbbf28df04097a4d.jpg",
+      "width": 900,
+      "height": 614
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhea_americana/bird_12.webp",
+      "author": "Manfred Werner - Tsui",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nandu_(Rhea_americana)_Zoo_Salzburg_2014_d.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rhea_americana/bird_13.webp",
+      "author": "Sanjay Acharya",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greater_Rhea.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "juvenile",
       "asset": "images/rhea_americana/juvenile_1.webp",
       "author": "NobbiP",

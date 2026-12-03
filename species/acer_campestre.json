@@ -87,6 +87,68 @@
       "height": 673
     },
     {
+      "kind": "tree",
+      "asset": "images/acer_campestre/tree_5.webp",
+      "author": "Sten Porse",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer-campestre-habitus.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_campestre/tree_6.webp",
+      "author": "Hopefully Acceptable Username",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valentines_Park_Maple_(8).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_campestre/tree_7.webp",
+      "author": "Amadalvarez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camprodon_Auro_del_Remei_0768.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_campestre/tree_8.webp",
+      "season": "winter",
+      "author": "Feel free to use my photos, but please mention me as the author and if you want send me a message . or ( rufre@lenz-n...",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahorn_auf_dem_B%C3%B6dele_2.JPG",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_campestre/tree_9.webp",
+      "season": "autumn",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20131115Acer_campestre1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_campestre/tree_10.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_campestre_JPG1.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/acer_campestre/leaf_1.webp",
       "author": "David Perez",
@@ -107,6 +169,37 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/acer_campestre/leaf_3.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_campestre_04.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_campestre/leaf_4.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_campestre_in_Aveyron_(25).jpg",
+      "width": 900,
+      "height": 751
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_campestre/leaf_5.webp",
+      "season": "autumn",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_campestre_in_Aveyron_(27).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/acer_campestre/bark_1.webp",
       "author": "Spiritia",
@@ -117,6 +210,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/acer_campestre/bark_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140224Acer_campestre.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "fruit",
       "asset": "images/acer_campestre/fruit_1.webp",
       "author": "Krzysztof Golik",
@@ -125,6 +228,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_campestre_01.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/acer_campestre/fruit_2.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_campestre_sl2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acer_campestre/flower_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%BB%D1%81%D0%BA%D0%B8_%D0%BA%D0%BB%D0%B5%D0%BD_%E2%80%93_%D1%81%D1%8A%D1%86%D0%B2%D0%B5%D1%82%D0%B8%D0%B5.jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

@@ -82,6 +82,74 @@
       "height": 590
     },
     {
+      "kind": "tree",
+      "asset": "images/acer_platanoides/tree_5.webp",
+      "season": "autumn",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norway_maple_in_Prospect_Park_(64091).jpg",
+      "width": 730,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_platanoides/tree_6.webp",
+      "author": "Peterf",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturdenkmal_Spitzahorn_Mariahilfplatz_M%C3%BCnchen.jpg",
+      "width": 712,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_platanoides/tree_7.webp",
+      "author": "Michael Kranewitter",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiener_Naturdenkmal_501_-_Spitzahorn_(D%C3%B6bling)_e.jpg",
+      "width": 514,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_platanoides/tree_8.webp",
+      "season": "spring",
+      "author": "Krzysztof Ziarnek",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_platanoides_bloom_kz.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_platanoides/tree_9.webp",
+      "season": "winter",
+      "author": "Roman Eisele",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_Rappenau_-_Bonfeld_-_Spitzahorn_in_Morgend%C3%A4mmerung_im_Januar_(1).jpg",
+      "width": 642,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_platanoides/tree_10.webp",
+      "season": "autumn",
+      "focus": [
+        0.7,
+        0.6
+      ],
+      "author": "Isiwal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6nb%C3%BChel-Aggsbach_Ruine_Aggstein-3492.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/acer_platanoides/leaf_1.webp",
       "author": "T. Kebert",
@@ -102,12 +170,53 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/acer_platanoides/leaf_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_%C3%97_dieckii_Klon_Diecka_2020-08-07_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_platanoides/leaf_4.webp",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_platanoides_15-p.bot-a.platanoides-018.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_platanoides/leaf_5.webp",
+      "season": "autumn",
+      "author": "Robert Flogaus-Faust",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_platanoides_2_RF.jpg",
+      "width": 877,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/acer_platanoides/bark_1.webp",
       "author": "Krzysztof Ziarnek",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_platanoides_bark.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/acer_platanoides/bark_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B5%D1%81%D1%82%D0%B8%D0%BB_%E2%80%93_%D0%BA%D0%BE%D1%80%D0%B0_2.jpg",
       "width": 675,
       "height": 900
     },
@@ -120,6 +229,27 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helicopter_Seeds.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/acer_platanoides/fruit_2.webp",
+      "author": "Krzysztof Ziarnek",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_platanoides_fruit_kz.jpg",
+      "width": 900,
+      "height": 615
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acer_platanoides/flower_1.webp",
+      "season": "spring",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_platanoides_Klon_zwyczajny_2020-04-19_04.jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

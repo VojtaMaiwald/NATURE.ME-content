@@ -60,6 +60,66 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/quercus_suber/tree_3.webp",
+      "author": "MargaretRDonald",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cork_tree_TenterfieldIMG_20230216_084535.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_suber/tree_4.webp",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cork_oak_tree_(Quercus_suber)_next_to_a_country_road_in_the_early_morning,_Monte_Real,_Portugal_julesvernex2.jpg",
+      "width": 900,
+      "height": 626
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_suber/tree_5.webp",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cork_oak_tree_(Quercus_suber)_next_to_Menir_da_Meada,_Meada,_Portugal_julesvernex2.jpg",
+      "width": 900,
+      "height": 613
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_suber/tree_6.webp",
+      "author": "Ken & Nyetta",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Cork_Tree_-_Apr_2011.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_suber/tree_7.webp",
+      "author": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of th...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-01-22_A_cork_oak_tree,_Pinhal,_Albufeira.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_suber/tree_8.webp",
+      "author": "UNAC - Union of the Mediterranean Forest / União da Floresta Mediterrânica",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Whistler_cork_oak_tree_PT.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
       "kind": "leaf",
       "asset": "images/quercus_suber/leaf_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -80,12 +140,52 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/quercus_suber/leaf_3.webp",
+      "author": "Xemenendura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bellotas_de_alcornoque.JPG",
+      "width": 900,
+      "height": 764
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_suber/leaf_4.webp",
+      "author": "User:Xemenendura",
+      "license": "CC BY-SA 2.1 ES",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/es/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_suber_2.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_suber/leaf_5.webp",
+      "author": "IKAl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_suber_Blatt.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/quercus_suber/bark_1.webp",
       "author": "Arielinson",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cork_oak_in_Israel_-_Bark_-2.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/quercus_suber/bark_2.webp",
+      "author": "Arielinson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cork_oak_in_Israel_-_Bark.JPG",
       "width": 675,
       "height": 900
     },
@@ -100,12 +200,42 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/quercus_suber/fruit_2.webp",
+      "author": "Xemenendura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bellotas_alcornoque.JPG",
+      "width": 737,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/quercus_suber/fruit_3.webp",
+      "author": "SABENCIA Bertu Ordiales",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_suber._Sufrera_(llande).jpg",
+      "width": 900,
+      "height": 754
+    },
+    {
       "kind": "flower",
       "asset": "images/quercus_suber/flower_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_suber_kz08.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/quercus_suber/flower_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_suber_kz06.jpg",
       "width": 900,
       "height": 675
     }

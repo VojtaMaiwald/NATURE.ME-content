@@ -76,6 +76,67 @@
       "height": 605
     },
     {
+      "kind": "tree",
+      "asset": "images/castanea_sativa/tree_4.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gufidaun_im_Eisacktal_Edelkastanien.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/castanea_sativa/tree_5.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lajen_Edelkastanie_Unterbuchfelder_Lajen_Ried_Strasse.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/castanea_sativa/tree_6.webp",
+      "author": "Chris.urs-o",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree.4111.JPG",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "tree",
+      "asset": "images/castanea_sativa/tree_7.webp",
+      "season": "winter",
+      "author": "Dr Duncan Pepper",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Sweet_Chestnut_Tree_-_geograph.org.uk_-_1771962.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/castanea_sativa/tree_8.webp",
+      "author": "Miguel Angel Masegosa Martínez",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casta%C3%B1o_centenario_(Castanea_sativa)_(45032673662).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/castanea_sativa/tree_9.webp",
+      "author": "Cayambe at Luxembourgish Wikipedia",
+      "license": "CC BY-SA 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SK%C3%A4schtebamPl%C3%A4itreng01.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "leaf",
       "asset": "images/castanea_sativa/leaf_1.webp",
       "author": "Vassil",
@@ -107,6 +168,26 @@
       "height": 599
     },
     {
+      "kind": "leaf",
+      "asset": "images/castanea_sativa/leaf_4.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castanea_sativa_0007.JPG",
+      "width": 900,
+      "height": 663
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/castanea_sativa/leaf_5.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140523Castanea_sativa4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/castanea_sativa/bark_1.webp",
       "author": "H. Zell",
@@ -117,12 +198,53 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/castanea_sativa/bark_2.webp",
+      "author": "OliBac from FRANCE",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2taignier_sweet_chestnut_tree_Castanea_sativa.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "fruit",
       "asset": "images/castanea_sativa/fruit_1.webp",
       "author": "Arnold Unterholzner",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kastanie_im_kortscher_Kastanienhain_-_panoramio.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/castanea_sativa/fruit_2.webp",
+      "author": "Fagus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anadolu_kestanesi-3.JPG",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/castanea_sativa/fruit_3.webp",
+      "season": "autumn",
+      "author": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of th...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-2021-11-07_Castanea_sativa_(fruit),_Lions_Mouth,_Aylmerton_(2).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/castanea_sativa/flower_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castanea_sativa_0003.JPG",
       "width": 900,
       "height": 675
     }

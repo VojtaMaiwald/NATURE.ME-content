@@ -72,6 +72,80 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/bubo_bubo/bird_4.webp",
+      "author": "Dirk Van Esbroeck",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oehoe2008.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_bubo/bird_5.webp",
+      "author": "Bgag",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_eagle-owl,_Almaty_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_bubo/bird_6.webp",
+      "author": "Carlos Delgado",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_sibiricus_-_01.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_bubo/bird_7.webp",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_September_2014-4.jpg",
+      "width": 900,
+      "height": 689
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_bubo/bird_8.webp",
+      "author": "Flickr user indygnome",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_portrait.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_bubo/bird_9.webp",
+      "focus": [
+        0.35,
+        0.55
+      ],
+      "author": "Blondinrikard Fröberg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_eagle-owl,_Bubo_bubo,_Berguv_(50890800777).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_bubo/bird_10.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_eagle-owl_(44088).jpg",
+      "width": 900,
+      "height": 635
+    },
+    {
       "kind": "flight",
       "asset": "images/bubo_bubo/flight_1.webp",
       "author": "Charlie Marshall from Bristol UK, United Kingdom",
@@ -82,6 +156,36 @@
       "height": 641
     },
     {
+      "kind": "flight",
+      "asset": "images/bubo_bubo/flight_2.webp",
+      "author": "Carsten Steger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Western_Siberian_eagle-owl_in_flight.jpg",
+      "width": 900,
+      "height": 584
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bubo_bubo/flight_3.webp",
+      "author": "Takashi Hososhima from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_-Kakegawa_Kacho-en,_Kakegawa,_Shizuoka,_Japan_-flying-8a.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bubo_bubo/flight_4.webp",
+      "author": "Mike Prince from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eagle_Owl_(43847263344).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "juvenile",
       "asset": "images/bubo_bubo/juvenile_1.webp",
       "author": "Protector 66",
@@ -90,6 +194,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_Bubo_Uhuk%C3%BCken_02.JPG",
       "width": 900,
       "height": 685
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/bubo_bubo/juvenile_2.webp",
+      "author": "Hobbyfotowiki",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_eagle-owl_(Bubo_bubo).jpg",
+      "width": 900,
+      "height": 596
     }
   ]
 }

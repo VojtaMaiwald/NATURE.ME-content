@@ -70,6 +70,38 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/sassafras_albidum/tree_4.webp",
+      "season": "spring",
+      "author": "Homoarborea",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassafras_albidum_(1)_foto_uit_B._G._Bonn.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sassafras_albidum/tree_5.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-04-20_17_17_05_View_up_into_the_canopies_of_a_Sassafras_in_bloom_(foreground)_and_a_Norway_Maple_leafing_out_(background)_on_the_edge_of_the_forest_within_Ann_M._Banchoff_Park_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sassafras_albidum/tree_6.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassafras_albidum_44zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/sassafras_albidum/leaf_1.webp",
       "author": "KATHERINE WAGNER-REISS",
@@ -90,6 +122,47 @@
       "height": 638
     },
     {
+      "kind": "leaf",
+      "asset": "images/sassafras_albidum/leaf_3.webp",
+      "author": "John Stockla",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassafras_Leaf.jpg",
+      "width": 900,
+      "height": 773
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sassafras_albidum/leaf_4.webp",
+      "author": "Alex Abair",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassafras_albidum_532124978.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sassafras_albidum/leaf_5.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassafras_albidum_7zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sassafras_albidum/leaf_6.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-11-02_13_56_54_Sassafras_foliage_during_autumn_along_Poor_Farm_Road_in_Hopewell_Township,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/sassafras_albidum/bark_1.webp",
       "author": "and (c)2006 Derek Ramsey ( Ram-Man )",
@@ -98,6 +171,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassafras_albidum_Trunk_Bark_3264px.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sassafras_albidum/bark_2.webp",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassafras_(30572328980).jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -110,6 +193,16 @@
       "height": 600
     },
     {
+      "kind": "fruit",
+      "asset": "images/sassafras_albidum/fruit_2.webp",
+      "author": "Alex Abair",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassafras_albidum_561207355.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/sassafras_albidum/flower_1.webp",
       "season": "spring",
@@ -119,6 +212,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassafras_albidum_(4)_foto_uit_B._G._Bonn.jpg",
       "width": 900,
       "height": 598
+    },
+    {
+      "kind": "flower",
+      "asset": "images/sassafras_albidum/flower_2.webp",
+      "author": "Homoarborea",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassafras_albidum_(2)_foto_uit_B._G._Bonn.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "flower",
+      "asset": "images/sassafras_albidum/flower_3.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-04-19_10_43_20_Sassafras_flowers_along_Broad_Avenue_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

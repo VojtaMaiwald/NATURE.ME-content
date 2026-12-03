@@ -70,6 +70,106 @@
       "height": 807
     },
     {
+      "kind": "bird",
+      "asset": "images/lamprotornis_superbus/bird_4.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamprotornis_superbus_-_Karlsruhe_Zoo_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lamprotornis_superbus/bird_5.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estornino_soberbio_(Lamprotornis_superbus),_parque_nacional_del_lago_Nakuru,_Kenia,_2024-05-19,_DD_06.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lamprotornis_superbus/bird_6.webp",
+      "author": "Sumeet Moghe",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_Starling_Portrait.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lamprotornis_superbus/bird_7.webp",
+      "author": "DickDaniels ( http://theworldbirds.org/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_Starling_RWD5.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lamprotornis_superbus/bird_8.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estornino_soberbio_(Lamprotornis_superbus),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-25,_DD_81.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lamprotornis_superbus/bird_9.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estornino_soberbio_(Lamprotornis_superbus),_parque_nacional_Serengueti,_Tanzania,_2024-05-26,_DD_62.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lamprotornis_superbus/bird_10.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estornino_soberbio_(Lamprotornis_superbus),_parque_nacional_Serengueti,_Tanzania,_2024-05-26,_DD_60.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lamprotornis_superbus/bird_11.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_starling_(Lamprotornis_superbus).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lamprotornis_superbus/bird_12.webp",
+      "author": "Becky Matsubara from El Sobrante, California",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_Starling_(27557282363).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/lamprotornis_superbus/bird_13.webp",
+      "author": "Benh LIEU SONG",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamprotornis_superbus,_Naivasha_Lake,_Kenya_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/lamprotornis_superbus/flight_1.webp",
       "author": "Dwergenpaartje",

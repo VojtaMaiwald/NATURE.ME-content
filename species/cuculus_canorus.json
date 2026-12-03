@@ -72,6 +72,86 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/cuculus_canorus/bird_4.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_cuckoo_by_Tisha_Mukherjee_07.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cuculus_canorus/bird_5.webp",
+      "author": "Afsarnayakkan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_cuckoo_-_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cuculus_canorus/bird_6.webp",
+      "author": "Shino jacob koottanad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_cuckoo_(Cuculus_canorus)_photo.jpg",
+      "width": 594,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cuculus_canorus/bird_7.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Cuckoo_by_Tisha_Mukherjee_19.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cuculus_canorus/bird_8.webp",
+      "author": "Alastair Rae from London, United Kingdom",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Cuckoo_(34429576501).jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cuculus_canorus/bird_9.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Cuckoo_by_Tisha_Mukherjee_13.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cuculus_canorus/bird_10.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Cuckoo_by_Tisha_Mukherjee_12.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cuculus_canorus/bird_11.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Cuckoo_by_Tisha_Mukherjee_16.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/cuculus_canorus/flight_1.webp",
       "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
@@ -80,6 +160,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuckoo_(51190988411).jpg",
       "width": 900,
       "height": 720
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cuculus_canorus/flight_2.webp",
+      "author": "Sunuwargr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Common_Cuckoo_(Cuculus_canorus)_in_flight_carrying_a_caterpillar_in_Jhor,_Kathmandu_Valley.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cuculus_canorus/flight_3.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Cuckoo_in_Lepcha_Jagat_October_2025_by_Tisha_Mukherjee_02.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "juvenile",

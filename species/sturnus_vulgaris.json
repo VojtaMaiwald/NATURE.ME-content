@@ -72,6 +72,96 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/sturnus_vulgaris/bird_4.webp",
+      "author": "Another one of my pictures: This photograph was taken by Medium69 (William Crochot) and released under the license st...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sturnus_vulgaris_(Common_Starling)_-_20150801_17h08_(10638).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sturnus_vulgaris/bird_5.webp",
+      "author": "marsupium photography",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Starling,_Blyth_(12598795653).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sturnus_vulgaris/bird_6.webp",
+      "author": "hedera.baltica from Wrocław, Poland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Starling_singing,_Wroc%C5%82aw,_Poland_(52885951324).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sturnus_vulgaris/bird_7.webp",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Starling.(Sturnus_vulgaris)_(28169019755).jpg",
+      "width": 900,
+      "height": 545
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sturnus_vulgaris/bird_8.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_starling_in_CP_(33849).jpg",
+      "width": 900,
+      "height": 721
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sturnus_vulgaris/bird_9.webp",
+      "author": "Ingrid Taylar",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sturnus_vulgaris_-California-8.jpg",
+      "width": 900,
+      "height": 650
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sturnus_vulgaris/bird_10.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sturnus_vulgaris_(European_starling)_at_Bodega_Head-1209.jpg",
+      "width": 900,
+      "height": 695
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sturnus_vulgaris/bird_11.webp",
+      "author": "hedera.baltica from Wrocław, Poland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs_Starling_(51160125355).jpg",
+      "width": 900,
+      "height": 557
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sturnus_vulgaris/bird_12.webp",
+      "author": "hedera.baltica from Wrocław, Poland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs_Starling_(46561839915).jpg",
+      "width": 900,
+      "height": 612
+    },
+    {
       "kind": "flight",
       "asset": "images/sturnus_vulgaris/flight_1.webp",
       "author": "Ralf Hüsges",
@@ -80,6 +170,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steigflug_(54094247446)_v2.jpg",
       "width": 881,
       "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sturnus_vulgaris/flight_2.webp",
+      "author": "C H Apperson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_Starling_May_2019.jpg",
+      "width": 900,
+      "height": 694
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sturnus_vulgaris/flight_3.webp",
+      "author": "marsupium photography",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Lighthouse_(12598795863).jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "juvenile",

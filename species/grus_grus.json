@@ -72,12 +72,122 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/grus_grus/bird_4.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grulla_com%C3%BAn_(Grus_grus),_Las_Cuerlas,_Teruel,_Espa%C3%B1a,_2017-01-04,_DD_27.jpg",
+      "width": 900,
+      "height": 628
+    },
+    {
+      "kind": "bird",
+      "asset": "images/grus_grus/bird_5.webp",
+      "author": "Andreas Eichler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017.07.04.-01-Wendisch_Rietz--Kranich.jpg",
+      "width": 875,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/grus_grus/bird_6.webp",
+      "author": "Andreas Weith",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crane_(Grus_grus)_calling).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/grus_grus/bird_7.webp",
+      "author": "Ken Billington",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crane_(Grus_grus)_(3).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/grus_grus/bird_8.webp",
+      "author": "Andreas Trepte",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_crane_grus_grus.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/grus_grus/bird_9.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grus_grus_-_Common_Crane_04.jpg",
+      "width": 900,
+      "height": 565
+    },
+    {
+      "kind": "bird",
+      "asset": "images/grus_grus/bird_10.webp",
+      "author": "Andreas Weith",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cranes_(Grus_grus)_feeding_on_a_meadow.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/grus_grus/bird_11.webp",
+      "author": "Andreas Weith",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crane_(Grus_grus)_calling.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
       "kind": "flight",
       "asset": "images/grus_grus/flight_1.webp",
       "author": "מינוזיג - MinoZig",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grus_grus_in_flight,_Israel.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/grus_grus/flight_2.webp",
+      "author": "Mike Duchstein",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crane_in_flight_Szeged_Feh%C3%A9r-t%C3%B3_bird_migration_2023_hungary_MD284.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/grus_grus/flight_3.webp",
+      "author": "Prasan Shrestha",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Common_Crane.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "flight",
+      "asset": "images/grus_grus/flight_4.webp",
+      "author": "Gllawm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grus_grus_(P%C3%A9rign%C3%A9)_18022022_03.jpg",
       "width": 900,
       "height": 600
     },

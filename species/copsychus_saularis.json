@@ -70,12 +70,92 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/copsychus_saularis/bird_4.webp",
+      "author": "JyotiPN",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_magpie-robin_(Copsychus_saularis),_male_in_Jorhat,_Assam_DSC_4847.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/copsychus_saularis/bird_5.webp",
+      "author": "lwolfartist",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unidentified_bird_-_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/copsychus_saularis/bird_6.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_magpie_robin_(Copsychus_saularis)_male_Pokhara.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/copsychus_saularis/bird_7.webp",
+      "author": "GerifalteDelSabana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copsychus_saularis_juvvy_@_KL.jpg",
+      "width": 900,
+      "height": 541
+    },
+    {
+      "kind": "bird",
+      "asset": "images/copsychus_saularis/bird_8.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_Magpie-Robin_in_Mahabaleshwar_August_2025_by_Tisha_Mukherjee_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/copsychus_saularis/bird_9.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_Magpie_Robin_Sheikalmudi_Feb26_A7CR_10383.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/copsychus_saularis/bird_10.webp",
+      "author": "GerifalteDelSabana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copsychus_saularis_@_Kuala_Lumpur_9.jpg",
+      "width": 900,
+      "height": 562
+    },
+    {
       "kind": "female",
       "asset": "images/copsychus_saularis/female_1.webp",
       "author": "Charles J. Sharp",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_magpie-robin_(Copsychus_saularis_saularis)_female_Siem_Reap.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/copsychus_saularis/female_2.webp",
+      "author": "Rushen",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copsychus_saularis,_oriental_magpie-robin_(female)_-_Bangkok_(11287911916).jpg",
       "width": 900,
       "height": 600
     },
@@ -88,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Busy_Dad_(19540961835).jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/copsychus_saularis/flight_2.webp",
+      "author": "Charles Lam",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/copsychus_saularis/flight_3.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(8368562315).jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "juvenile",

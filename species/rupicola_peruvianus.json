@@ -70,6 +70,86 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/rupicola_peruvianus/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andean_cock-of-the-rock_(Rupicola_peruvianus_sanguinolentus)_male_Antioquia_3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rupicola_peruvianus/bird_5.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andean_cock-of-the-rock_(Rupicola_peruvianus_sanguinolentus)_male_Antioquia_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rupicola_peruvianus/bird_6.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andean_cock-of-the-rock_(Rupicola_peruvianus)_Antioquia_4.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rupicola_peruvianus/bird_7.webp",
+      "author": "Félix Uribe from Rionegro, Antioquia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rupicola_peruvianus_Gallito_de_roca_andino_Andean-Cock-of-the-Rock_(male)_(13999486094).jpg",
+      "width": 729,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rupicola_peruvianus/bird_8.webp",
+      "author": "Félix Uribe from Rionegro, Antioquia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rupicola_peruvianus_Gallito_de_roca_andino_Andean-Cock-of-the-Rock_(male)_(7618808774).jpg",
+      "width": 724,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rupicola_peruvianus/bird_9.webp",
+      "author": "Félix Uribe from Rionegro, Antioquia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rupicola_peruvianus_Gallito_de_roca_andino_Andean-Cock-of-the-Rock_(male)_(13975950606).jpg",
+      "width": 900,
+      "height": 724
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rupicola_peruvianus/bird_10.webp",
+      "author": "Marie de Carne",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coq-of-the-Rock.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/rupicola_peruvianus/bird_11.webp",
+      "author": "Jdpecuador",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AndeanCock-of-the-Rock_1.JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "female",
       "asset": "images/rupicola_peruvianus/female_1.webp",
       "author": "Jean",
@@ -77,6 +157,26 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rupicola_peruvianus_-San_Diego_Zoo,_USA_-female-8a.jpg",
       "width": 866,
+      "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/rupicola_peruvianus/female_2.webp",
+      "author": "West Chester Dumonts",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rupicola_peruvianus_-Cincinnati_Zoo,_Ohio,_USA_-male-8a.jpg",
+      "width": 900,
+      "height": 834
+    },
+    {
+      "kind": "female",
+      "asset": "images/rupicola_peruvianus/female_3.webp",
+      "author": "Félix Uribe from Rionegro, Antioquia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rupicola_peruvianus_Gallito_de_roca_andino_Andean-Cock-of-the-Rock_(female)_(7077988631).jpg",
+      "width": 652,
       "height": 900
     }
   ]

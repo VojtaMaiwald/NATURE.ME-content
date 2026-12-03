@@ -71,6 +71,106 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/fratercula_arctica/bird_4.webp",
+      "author": "Boaworm",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puffin_Latrabjarg_Iceland.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fratercula_arctica/bird_5.webp",
+      "author": "Richard Bartz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papageitaucher_Fratercula_arctica.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fratercula_arctica/bird_6.webp",
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fratercula_arctica,_Borgarfj%C3%B6r%C3%B0ur_eystri,_Iceland,_20240717_1152_1838.jpg",
+      "width": 779,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fratercula_arctica/bird_7.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fratercula_arctica_-_Tierpark_Hagenbeck_01.jpg",
+      "width": 900,
+      "height": 883
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fratercula_arctica/bird_8.webp",
+      "author": "Romaniviatores",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:03_Couple_of_atlantic_puffins_on_Treshnish_Isles_by_Romaniviatores.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fratercula_arctica/bird_9.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puffin_Close-up._(42458232072).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fratercula_arctica/bird_10.webp",
+      "author": "JoachimKohler-HB",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papageientaucher_im_Tierpark_D%C3%A4hlh%C3%B6lzli_in_Bern_(2014).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fratercula_arctica/bird_11.webp",
+      "author": "Andreas Trepte",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlantic_Puffin_Fratercula_arctica.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fratercula_arctica/bird_12.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica)_outside_burrow.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fratercula_arctica/bird_13.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica)_in_burrow.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/fratercula_arctica/flight_1.webp",
       "author": "Jakub Hałun",
@@ -79,6 +179,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fratercula_arctica,_Borgarfj%C3%B6r%C3%B0ur_eystri,_Iceland,_20240717_1131_1638.jpg",
       "width": 900,
       "height": 599
+    },
+    {
+      "kind": "flight",
+      "asset": "images/fratercula_arctica/flight_2.webp",
+      "author": "Tony Wood",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fratercula_arctica_-Skomer_Island,_Wales_-flying_with_fish_in_beak-8.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/fratercula_arctica/flight_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlantic_puffin_(Fratercula_arctica_arctica)_in_flight_Flatey_3.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

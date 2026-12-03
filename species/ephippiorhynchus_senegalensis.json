@@ -70,6 +70,96 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/ephippiorhynchus_senegalensis/bird_4.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ephippiorhynchus_senegalensis_-_R%C3%A9serve_africaine_de_Sigean_01.jpg",
+      "width": 622,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ephippiorhynchus_senegalensis/bird_5.webp",
+      "author": "I've Got It On Film!",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saddle-billed_stork,_South_Luangwa_National_Park_(51871418611).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ephippiorhynchus_senegalensis/bird_6.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ephippiorhynchus_senegalensis_-_Palmitos_Park.jpg",
+      "width": 900,
+      "height": 682
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ephippiorhynchus_senegalensis/bird_7.webp",
+      "author": "Alberto-g-rovi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Animales_bioparc-valencia-2012_(15).JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ephippiorhynchus_senegalensis/bird_8.webp",
+      "author": "hyper7pro",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ephippiorhynchus_senegalensis_-Kruger_National_Park,_Limpopo,_South_Africa-8.jpg",
+      "width": 770,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ephippiorhynchus_senegalensis/bird_9.webp",
+      "author": "Steve Garvie",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saddle-billed_Stork_(Ephippiorhynchus_senegalensis)_female.jpg",
+      "width": 900,
+      "height": 614
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ephippiorhynchus_senegalensis/bird_10.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saddle-billed_Stork_(Ephippiorhynchus_senegalensis)_male_..._(52099077875).jpg",
+      "width": 634,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ephippiorhynchus_senegalensis/bird_11.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saddle-billed_Stork_(Ephippiorhynchus_senegalensis)_female_(32534469984).jpg",
+      "width": 900,
+      "height": 575
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ephippiorhynchus_senegalensis/bird_12.webp",
+      "author": "Geoff Gallice",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ephippiorhynchus_senegalensis_-South_Luangwa_National_Park,_Zambia_-female-8.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/ephippiorhynchus_senegalensis/flight_1.webp",
       "author": "Adam John Bourke",
@@ -78,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saddle-billed_Stork_on_the_wing.jpg",
       "width": 900,
       "height": 465
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ephippiorhynchus_senegalensis/flight_2.webp",
+      "author": "Sea1109",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saddle-billed_Stork_in_flight.jpg",
+      "width": 900,
+      "height": 586
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ephippiorhynchus_senegalensis/flight_3.webp",
+      "author": "Rod Waddington from Kergunyah, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saddle-billed_Stork,_Uganda_(15191938619).jpg",
+      "width": 900,
+      "height": 590
     },
     {
       "kind": "juvenile",

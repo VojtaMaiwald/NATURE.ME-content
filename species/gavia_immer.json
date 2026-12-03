@@ -71,6 +71,96 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/gavia_immer/bird_4.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gavia_immer2_BS.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gavia_immer/bird_5.webp",
+      "author": "Mykola Swarnyk",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GNLoon_WhiteLake1.JPG",
+      "width": 900,
+      "height": 562
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gavia_immer/bird_6.webp",
+      "author": "ADJ82",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gavia_immer_(Common_Loon)_Portrait-1APR2017.jpg",
+      "width": 900,
+      "height": 567
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gavia_immer/bird_7.webp",
+      "author": "ALAN SCHMIERER",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LOON,_COMMON_(3-23-10)_morro_bay,_ca_-05_(4458415779).jpg",
+      "width": 900,
+      "height": 763
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gavia_immer/bird_8.webp",
+      "author": "Nigel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Loon_-_MGL2236.jpg",
+      "width": 900,
+      "height": 887
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gavia_immer/bird_9.webp",
+      "author": "Art Weber/U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Loon_head_sideways.jpg",
+      "width": 900,
+      "height": 595
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gavia_immer/bird_10.webp",
+      "author": "Seney Natural History Association",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Photo_Contest_-_Youth_Category_(7939544774).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gavia_immer/bird_11.webp",
+      "author": "Seney Natural History Association",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Photo_Contest_-_Wildlife_Category_(7985476789).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gavia_immer/bird_12.webp",
+      "author": "peterichman",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Northern_Diver_(_Gavia_immer_)_Juvenile_..._Scarborough_Harbour_,_Yorkshire_(53444138635).jpg",
+      "width": 900,
+      "height": 558
+    },
+    {
       "kind": "flight",
       "asset": "images/gavia_immer/flight_1.webp",
       "author": "Ano Lobb",
@@ -79,6 +169,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gavia_immer_-Marshfield,_Vermont,_USA_-flying-8_(5).jpg",
       "width": 900,
       "height": 499
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gavia_immer/flight_2.webp",
+      "author": "lwolfartist",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Loon_Barnegat_Lighthouse_SP_3.5.22_DSC_7756.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gavia_immer/flight_3.webp",
+      "author": "Cinnamon3250",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_common_loon.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "juvenile",

@@ -70,6 +70,59 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/cercis_canadensis/tree_4.webp",
+      "season": "spring",
+      "author": "Dcrjsr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_canadensis_redbud_tree_bloom.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercis_canadensis/tree_5.webp",
+      "season": "spring",
+      "author": "Kljania",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Redbud_trees.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercis_canadensis/tree_6.webp",
+      "season": "spring",
+      "author": "Jefferson National Expansion Memorial, NPS from St. Louis, MO, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_pond_framed_by_Redbud_trees_(5264182310).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercis_canadensis/tree_7.webp",
+      "author": "Lambique",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Redbud_tree_(Cercis_canadensis)_Broad_View.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercis_canadensis/tree_8.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_canadensis_texensis_3zz.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/cercis_canadensis/leaf_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -90,6 +143,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/cercis_canadensis/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110609-6190-Cercis_canadensis-leaves-Shibuya_Farm_Kula-Maui_(25096442345).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cercis_canadensis/leaf_4.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_canadensis_15zz.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cercis_canadensis/leaf_5.webp",
+      "author": "USGS Bee Inventory and Monitoring Lab from Beltsville, Maryland, USA",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_canadensis,_5,_Redbud,_Howard_County,_Md,_2018-05-17-15.05_(30680776788).jpg",
+      "width": 900,
+      "height": 868
+    },
+    {
       "kind": "bark",
       "asset": "images/cercis_canadensis/bark_1.webp",
       "author": "David Ratledge",
@@ -97,6 +180,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eastern_Redbud_(Cercis_canadensis)_Bark_and_Blooms_-_Knoxville,_Tennessee_-_April_10,_2020.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cercis_canadensis/bark_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_canadensis_32zz.jpg",
+      "width": 600,
       "height": 900
     },
     {
@@ -110,6 +203,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/cercis_canadensis/fruit_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_canadensis_texensis_2zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flower",
       "asset": "images/cercis_canadensis/flower_1.webp",
       "author": "Ryan Hagerty",
@@ -118,6 +221,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pink_flowers_on_an_eastern_redbud_tree_ceris_canadensis.jpg",
       "width": 900,
       "height": 598
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cercis_canadensis/flower_2.webp",
+      "author": "Екатерина Борисова",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82._%D0%91%D0%B0%D0%B3%D1%80%D1%8F%D0%BD%D0%B8%D0%BA_%D0%BD%D0%B0_%D1%83%D0%BB%D0%B8%D1%86%D0%B5_%D0%9C%D1%83%D0%BA%D0%B8%D0%BC%D0%B8_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cercis_canadensis/flower_3.webp",
+      "author": "ShenandoahNPS",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Redbud_Blossoms_on_a_Rainy_Day_(52795947675).jpg",
+      "width": 900,
+      "height": 672
     }
   ]
 }

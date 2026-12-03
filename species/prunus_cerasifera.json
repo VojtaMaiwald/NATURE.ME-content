@@ -85,6 +85,61 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/prunus_cerasifera/tree_5.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140317Prunus_cerasifera_Hockenheimer_Rheinbogen5.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_cerasifera/tree_6.webp",
+      "season": "spring",
+      "author": "Lukas Beck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leipzig_lub_2025-03-22_img01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_cerasifera/tree_7.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140312Prunus_cerasifera_Saarbruecken4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_cerasifera/tree_8.webp",
+      "season": "autumn",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20121021Prunus_cerasifera_Hockenheim.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_cerasifera/tree_9.webp",
+      "season": "autumn",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20141123Prunus_cerasifera.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/prunus_cerasifera/leaf_1.webp",
       "author": "Karl Gruber",
@@ -105,6 +160,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/prunus_cerasifera/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110331-4396-Prunus_cerasifera_x_salicina-leaves-Shibuya_Farm_Kula-Maui_(24714017219).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_cerasifera/leaf_4.webp",
+      "author": "Karl Gruber",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pflaume_9726.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/prunus_cerasifera/bark_1.webp",
       "author": "Chiswick Chap",
@@ -115,6 +190,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/prunus_cerasifera/bark_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140303Prunus_cerasifera_Hockenheimer_Rheinbogen2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "fruit",
       "asset": "images/prunus_cerasifera/fruit_1.webp",
       "author": "Forest and Kim Starr",
@@ -123,6 +208,48 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110609-6109-Prunus_cerasifera-fruit-Shibuya_Farm_Kula-Maui_(24729074889).jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/prunus_cerasifera/fruit_2.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dudenhofen_Mirabellen.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/prunus_cerasifera/fruit_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110727-7940-Prunus_cerasifera_x_salicina-fruit-Polipoli-Maui_(24983742512).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_cerasifera/flower_1.webp",
+      "season": "spring",
+      "author": "Trachemys",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blossom_of_Mirabelle_plum.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_cerasifera/flower_2.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140312Prunus_cerasifera_Saarbruecken3.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

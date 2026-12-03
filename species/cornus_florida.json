@@ -60,6 +60,71 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/cornus_florida/tree_3.webp",
+      "season": "spring",
+      "author": "Marc Merlin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oakland_Cemetery_dogwood_tree_and_downtown_Atlanta_skyline.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cornus_florida/tree_4.webp",
+      "season": "spring",
+      "author": "Melmakko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowering_Dogwood_Tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cornus_florida/tree_5.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornus_Dixie_Colonnade_0zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cornus_florida/tree_6.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-04-20_15_37_04_White_Flowering_Dogwood_blooming_within_the_forest_along_the_Rocky_Run_Stream_Valley_Trail_within_Rocky_Run_Stream_Valley_Park_in_Chantilly,_Fairfax_County,_Virginia.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cornus_florida/tree_7.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-10-30_10_36_11_Flowering_Dogwood_during_autumn_on_Glen_Mawr_Drive_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 589
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cornus_florida/tree_8.webp",
+      "season": "winter",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-30_12_04_24_Flowering_Dogwood_on_Broad_Avenue_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/cornus_florida/leaf_1.webp",
       "author": "Dcrjsr",
@@ -91,6 +156,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/cornus_florida/leaf_4.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornus_florida_19zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cornus_florida/leaf_5.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornus_florida_in_Eastwoodhill_Arboretum_(3).jpg",
+      "width": 899,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/cornus_florida/bark_1.webp",
       "author": "and (c)2007 Derek Ramsey ( Ram-Man )",
@@ -99,6 +184,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowering_Dogwood_Cornus_florida_Bark_Closeup_1800px.jpg",
       "width": 579,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cornus_florida/bark_2.webp",
+      "author": "PumpkinSky",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornus_florida_CG_NBG_LR.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "fruit",
@@ -111,12 +206,42 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/cornus_florida/fruit_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornus_florida_12zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flower",
       "asset": "images/cornus_florida/flower_1.webp",
       "author": "and (c)2007 Derek Ramsey ( Ram-Man )",
       "license": "CC BY-SA 2.5",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowering_Dogwood_Cornus_florida_Lone_Flower_3008px.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cornus_florida/flower_2.webp",
+      "author": "Steve Karg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dogwood_tree_flowers.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cornus_florida/flower_3.webp",
+      "author": "and (c)2007 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowering_Dogwood_Cornus_florida_Tree_Flowers_3008px.jpg",
       "width": 900,
       "height": 598
     }

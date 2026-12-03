@@ -83,6 +83,71 @@
       "height": 608
     },
     {
+      "kind": "tree",
+      "asset": "images/pyrus_communis/tree_5.webp",
+      "author": "Reinhold Möller Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sassendorf_Birnbaum-20240406-RM-170943.jpg",
+      "width": 900,
+      "height": 716
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pyrus_communis/tree_6.webp",
+      "season": "spring",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pyrus_communis_20D_5003.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pyrus_communis/tree_7.webp",
+      "season": "spring",
+      "author": "Kai Kemmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bl%C3%BChender_Birnbaum_zwischen_Kaitsch_und_99441_Kiliansroda,_Germany_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pyrus_communis/tree_8.webp",
+      "season": "spring",
+      "author": "Roman Eisele",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neudenau_-_Herbolzheim_-_Felder,_grasiger_Weg_und_Birnbaum_im_April_(1.1).jpg",
+      "width": 900,
+      "height": 715
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pyrus_communis/tree_9.webp",
+      "season": "autumn",
+      "author": "Roman Eisele",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beilstein_-_Billensbach_-_Birnbaum_am_Waldrand_im_Herbstlaub.jpg",
+      "width": 900,
+      "height": 661
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pyrus_communis/tree_10.webp",
+      "season": "winter",
+      "author": "Roman Eisele",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steinheim_an_der_Murr_-_H%C3%B6pfigheim_-_Wacholderberg_-_alter_Birnbaum_am_Hauptweg_im_Winter.jpg",
+      "width": 687,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pyrus_communis/leaf_1.webp",
       "author": "Abraham",
@@ -103,6 +168,26 @@
       "height": 612
     },
     {
+      "kind": "leaf",
+      "asset": "images/pyrus_communis/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-140614-4548-Pyrus_communis-Hood_pear_4_in_1_Flordahome_young_fruit_and_leaves-Hawea_Pl_Olinda-Maui_(25243727465).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pyrus_communis/leaf_4.webp",
+      "author": "Andreas Gabler, Weixdorf",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pear_leaves_with_stemphylium_vesicarium.jpg",
+      "width": 676,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/pyrus_communis/bark_1.webp",
       "author": "Joris Egger",
@@ -110,6 +195,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rindenbild_Gelbm%C3%B6stler.JPG",
       "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pyrus_communis/bark_2.webp",
+      "author": "Stilfehler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Luis_Obispo_Mystery_Tree_1d.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -121,6 +216,37 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freshly-picked-pear.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pyrus_communis/fruit_2.webp",
+      "season": "autumn",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clapps_Liebling_Herbstbirne.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pyrus_communis/fruit_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-140614-4541-Pyrus_communis-Hood_pear_fruit_and_leaves-Hawea_Pl_Olinda-Maui_(24876018119).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pyrus_communis/flower_1.webp",
+      "author": "Ввласенко",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_pear_(Pyrus_communis)_blooming.jpg",
+      "width": 872,
+      "height": 900
     }
   ]
 }

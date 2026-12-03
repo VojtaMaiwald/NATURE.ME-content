@@ -70,6 +70,86 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/terathopius_ecaudatus/bird_4.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleur_Eagle_(Terathopius_ecaudatus)_male_(12639730324).jpg",
+      "width": 900,
+      "height": 652
+    },
+    {
+      "kind": "bird",
+      "asset": "images/terathopius_ecaudatus/bird_5.webp",
+      "author": "Rolf Dietrich Brecher from Germany",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terathopius_ecaudatus_(48315971847).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/terathopius_ecaudatus/bird_6.webp",
+      "author": "Bernard DUPONT",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleur_(Terathopius_ecaudatus)_male_..._-_54493360573.jpg",
+      "width": 761,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/terathopius_ecaudatus/bird_7.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleur_(Terathopius_ecaudatus)_immature_..._(53893821432).jpg",
+      "width": 713,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/terathopius_ecaudatus/bird_8.webp",
+      "author": "Leonemanuel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleur_drinking_water.jpg",
+      "width": 869,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/terathopius_ecaudatus/bird_9.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Day_70_Bateleur_(Terathopius_ecaudatus)_female_..._(53362003174).jpg",
+      "width": 658,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/terathopius_ecaudatus/bird_10.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleurs_(Terathopius_ecaudatus)_pair_(female_right)_..._(51681423042).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/terathopius_ecaudatus/bird_11.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleurs_(Terathopius_ecaudatus)_couple_(female_left)_(14047542781).jpg",
+      "width": 900,
+      "height": 653
+    },
+    {
       "kind": "flight",
       "asset": "images/terathopius_ecaudatus/flight_1.webp",
       "author": "Lip Kee from Singapore, Republic of Singapore",
@@ -80,6 +160,26 @@
       "height": 900
     },
     {
+      "kind": "flight",
+      "asset": "images/terathopius_ecaudatus/flight_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleur_(Terathopius_ecaudatus)_male_in_flight_Serengeti.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/terathopius_ecaudatus/flight_3.webp",
+      "author": "Benjamin Hollis from Seattle, WA, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terathopius_ecaudatus_-near_Kwara_Camp,_North-West_District,_Botswana-8.jpg",
+      "width": 900,
+      "height": 724
+    },
+    {
       "kind": "juvenile",
       "asset": "images/terathopius_ecaudatus/juvenile_1.webp",
       "author": "Bernard DUPONT from FRANCE",
@@ -88,6 +188,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleur_(Terathopius_ecaudatus)_immature_foraging_on_the_ground_..._(51891610332).jpg",
       "width": 900,
       "height": 608
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/terathopius_ecaudatus/juvenile_2.webp",
+      "author": "Bernard DUPONT",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleur_(Terathopius_ecaudatus)_juvenile.jpg",
+      "width": 847,
+      "height": 900
     }
   ]
 }

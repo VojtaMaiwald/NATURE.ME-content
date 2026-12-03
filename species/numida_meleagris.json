@@ -70,6 +70,106 @@
       "height": 603
     },
     {
+      "kind": "bird",
+      "asset": "images/numida_meleagris/bird_4.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallina_de_Guinea_(Numida_meleagris),_parque_nacional_Kruger,_Sud%C3%A1frica,_2018-07-25,_DD_48.jpg",
+      "width": 900,
+      "height": 831
+    },
+    {
+      "kind": "bird",
+      "asset": "images/numida_meleagris/bird_5.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Numida_meleagris_-_Heidelberg.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/numida_meleagris/bird_6.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helmeted_guineafowl_(Numida_meleagris_damarensis)_head.jpg",
+      "width": 900,
+      "height": 732
+    },
+    {
+      "kind": "bird",
+      "asset": "images/numida_meleagris/bird_7.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallina_de_Guinea_(Numida_meleagris),_zona_de_conservaci%C3%B3n_de_Ngorongoro,_Tanzania,_2024-05-27,_DD_62.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/numida_meleagris/bird_8.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:177_Helmeted_guinea_fowl_fighting_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/numida_meleagris/bird_9.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reichenow%27s_helmeted_guineafowl_(Numida_meleagris_reichenowi)_Serengeti.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/numida_meleagris/bird_10.webp",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Numida_meleagris.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "bird",
+      "asset": "images/numida_meleagris/bird_11.webp",
+      "author": "JJ Harrison",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helmeted_Guineafowl_0A2A3989.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/numida_meleagris/bird_12.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helmeted_Guinea_Fowl_Grass_Serengeti_Nov26_A7CR_16802.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/numida_meleagris/bird_13.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helmeted_Guineafowl_(Numida_meleagris)_(18045235579).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/numida_meleagris/flight_1.webp",
       "author": "I've Got It On Film!",
@@ -88,6 +188,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guineafowl_(Numida_meleagris)_chick_(14030757885).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/numida_meleagris/juvenile_2.webp",
+      "author": "Chris Eason",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helmeted_Guineafowl_and_chicks_2247191680.jpg",
+      "width": 900,
+      "height": 598
     }
   ]
 }

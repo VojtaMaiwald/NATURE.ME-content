@@ -71,6 +71,76 @@
       "height": 598
     },
     {
+      "kind": "bird",
+      "asset": "images/morus_bassanus/bird_4.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morus_bassanus_-_Wilhelma_01.jpg",
+      "width": 900,
+      "height": 634
+    },
+    {
+      "kind": "bird",
+      "asset": "images/morus_bassanus/bird_5.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morus_bassanus_-_Zoo_am_Meer_-_Bremerhaven_02.jpg",
+      "width": 900,
+      "height": 719
+    },
+    {
+      "kind": "bird",
+      "asset": "images/morus_bassanus/bird_6.webp",
+      "author": "Christoph Müller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_gannet_heligoland-2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/morus_bassanus/bird_7.webp",
+      "author": "caroline legg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morus_bassanus_(50071607728).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/morus_bassanus/bird_8.webp",
+      "author": "Tuxyso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morus_bassanus_Zoo_Bremerhaven_01.jpg",
+      "width": 900,
+      "height": 687
+    },
+    {
+      "kind": "bird",
+      "asset": "images/morus_bassanus/bird_9.webp",
+      "author": "joergens.mi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helgoland_jm22483.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/morus_bassanus/bird_10.webp",
+      "author": "Rifellner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basst%C3%B6lpel_(Morus_bassanus)_auf_Helgoland.jpg",
+      "width": 761,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/morus_bassanus/flight_1.webp",
       "author": "Philipp Falkenhagen",
@@ -81,12 +151,52 @@
       "height": 600
     },
     {
+      "kind": "flight",
+      "asset": "images/morus_bassanus/flight_2.webp",
+      "author": "Andreas Trepte",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morus_bassanus_adu.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/morus_bassanus/flight_3.webp",
+      "author": "Carsten Steger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_gannet_in_flight,_Lummenfelsen,_Heligoland,_Germany.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/morus_bassanus/flight_4.webp",
+      "author": "Mensch01",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bast%C3%B6lpel_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "juvenile",
       "asset": "images/morus_bassanus/juvenile_1.webp",
       "author": "Charles J. Sharp",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_gannet_(Morus_bassanus)_juvenile_Sagres.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/morus_bassanus/juvenile_2.webp",
+      "author": "Bardrock",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_Morus_bassanus.JPG",
       "width": 900,
       "height": 600
     }

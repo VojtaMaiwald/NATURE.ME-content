@@ -70,6 +70,76 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/spinus_tristis/bird_4.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_goldfinch_eating_an_insect_(42930).jpg",
+      "width": 900,
+      "height": 656
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spinus_tristis/bird_5.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gaillardia_%C3%97_grandiflora_Spinus_tristis_JRVdH_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spinus_tristis/bird_6.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260915_american_goldfinch_casa_PD08515-2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spinus_tristis/bird_7.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240718_american_goldfinch_pleasant_valley_PD206284_03.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spinus_tristis/bird_8.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20241110_american_goldfinch_bolton_notch_sp_PD203062.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spinus_tristis/bird_9.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Echinacea_purpurea_Spinus_tristis_JRVdH_05.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spinus_tristis/bird_10.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20261101_american_goldfinch_casa_PD08025.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "female",
       "asset": "images/spinus_tristis/female_1.webp",
       "author": "Casey Helton",
@@ -80,6 +150,26 @@
       "height": 900
     },
     {
+      "kind": "female",
+      "asset": "images/spinus_tristis/female_2.webp",
+      "author": "Darren Swim",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Goldfinch_Female_(13826)-Relic38.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/spinus_tristis/female_3.webp",
+      "author": "MesoComet",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_American_goldfinch.jpg",
+      "width": 900,
+      "height": 525
+    },
+    {
       "kind": "flight",
       "asset": "images/spinus_tristis/flight_1.webp",
       "author": "Casey Helton",
@@ -88,6 +178,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldfinch_chase_-_Sitka_Sedge.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/spinus_tristis/flight_2.webp",
+      "author": "Frank thefixer",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Finch_in_Flight.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/spinus_tristis/flight_3.webp",
+      "author": "Amy",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Goldfinch_Flight.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

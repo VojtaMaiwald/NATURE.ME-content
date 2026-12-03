@@ -72,6 +72,76 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/erithacus_rubecula/bird_4.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_robin_Cr%C3%A9teil_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/erithacus_rubecula/bird_5.webp",
+      "author": "C-M",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_profile.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/erithacus_rubecula/bird_6.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_robin_(Erithacus_rubecula)_singing_4.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/erithacus_rubecula/bird_7.webp",
+      "author": "Czeva",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zoo_Ohrada,_%C4%8Dervenka_01.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/erithacus_rubecula/bird_8.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_Robin_(erithacus_rubecula)_singing.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/erithacus_rubecula/bird_9.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Petirrojo_europeo_(Erithacus_rubecula),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_14.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/erithacus_rubecula/bird_10.webp",
+      "author": "PierreSelim",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rouge_gorge_familier_-_crop_(WB_correction).jpg",
+      "width": 900,
+      "height": 586
+    },
+    {
       "kind": "flight",
       "asset": "images/erithacus_rubecula/flight_1.webp",
       "author": "Paul Tomlin",
@@ -82,6 +152,26 @@
       "height": 900
     },
     {
+      "kind": "flight",
+      "asset": "images/erithacus_rubecula/flight_2.webp",
+      "author": "Joe Dyer from Buckhurst Hill, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robin_in_Flight_(8398860133).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/erithacus_rubecula/flight_3.webp",
+      "author": "Durkadenz",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danflug.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
       "kind": "juvenile",
       "asset": "images/erithacus_rubecula/juvenile_1.webp",
       "author": "Julian Herzog ( Website )",
@@ -90,6 +180,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_European_Robin_Smaithwaite_Banks_Lake_District_2025_01.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/erithacus_rubecula/juvenile_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_robin_(Erithacus_rubecula)_juvenile.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

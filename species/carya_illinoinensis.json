@@ -81,6 +81,68 @@
       "height": 506
     },
     {
+      "kind": "tree",
+      "asset": "images/carya_illinoinensis/tree_5.webp",
+      "author": "User:Seqqis",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pecan_Tree.jpeg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_illinoinensis/tree_6.webp",
+      "author": "PMATAS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pecan_tree.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_illinoinensis/tree_7.webp",
+      "author": "Todd Dwyer",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pecan_Tree_at_Barton_Springs_Pool.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_illinoinensis/tree_8.webp",
+      "author": "Keithimus at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EvermanPark.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_illinoinensis/tree_9.webp",
+      "season": "autumn",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070205-4085_Carya_pecan.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_illinoinensis/tree_10.webp",
+      "season": "autumn",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110209-0958-Carya_illinoinensis-habit_fall_colors-MISC_Piiholo-Maui_(24956914602).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/carya_illinoinensis/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -101,6 +163,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/carya_illinoinensis/leaf_3.webp",
+      "author": "MPF",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carya_illinoinensis_foliage_2.jpg",
+      "width": 900,
+      "height": 709
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/carya_illinoinensis/leaf_4.webp",
+      "author": "Homoarborea",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carya_illinoinensis_(1).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/carya_illinoinensis/leaf_5.webp",
+      "author": "Sealox",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pecan_scab.jpg",
+      "width": 900,
+      "height": 809
+    },
+    {
       "kind": "bark",
       "asset": "images/carya_illinoinensis/bark_1.webp",
       "author": "MONGO",
@@ -111,6 +203,16 @@
       "height": 789
     },
     {
+      "kind": "bark",
+      "asset": "images/carya_illinoinensis/bark_2.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carya_illinoinensis_(pecan_tree)_4_(38950710384).jpg",
+      "width": 900,
+      "height": 609
+    },
+    {
       "kind": "fruit",
       "asset": "images/carya_illinoinensis/fruit_1.webp",
       "author": "Loadmaster (David R. Tribble) This image was made by Loadmaster (David R. Tribble) . Email the author: David R. Tribb...",
@@ -119,6 +221,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pecans-4352.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/carya_illinoinensis/fruit_2.webp",
+      "author": "Brad Haire, University of Georgia, USA",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carya_illinoinensis_foliagenuts.jpg",
+      "width": 900,
+      "height": 680
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/carya_illinoinensis/fruit_3.webp",
+      "author": "Geo Lightspeed7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pecan_hulls_burst_open_revealing_fruit.jpg",
+      "width": 900,
+      "height": 836
     }
   ]
 }

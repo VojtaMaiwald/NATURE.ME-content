@@ -70,6 +70,86 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/anser_indicus/bird_4.webp",
+      "author": "Ursula Jaeger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streifenganspaar_im_Nymphenburger_Schlosspark_M%C3%BCnchen.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anser_indicus/bird_5.webp",
+      "author": "Horst J. Meuter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streifengans_-_Indische_Gans_-_Anser_indicus_-_03.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anser_indicus/bird_6.webp",
+      "author": "Noel Reynolds",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-headed_Goose_(Anser_indicus)_(7133425337).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anser_indicus/bird_7.webp",
+      "author": "Musicaline",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oies_%C3%A0_t%C3%AAte_barr%C3%A9e_DSCF1062.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anser_indicus/bird_8.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-headed_geese_(Anser_indicus).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anser_indicus/bird_9.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-headed_Goose_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anser_indicus/bird_10.webp",
+      "author": "Prataap Gurung",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-headed_goose_(Anser_indicus)_PG_2019_06.jpg",
+      "width": 900,
+      "height": 667
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anser_indicus/bird_11.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-headed_Goose_by_Tisha_Mukherjee_11.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/anser_indicus/flight_1.webp",
       "author": "Neha Sharma",
@@ -78,6 +158,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar_Headed_Geese_Flight_Pong_Jan20_DSC_0776.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/anser_indicus/flight_2.webp",
+      "author": "Davidvraju",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-headed_geese_in_flight_(2011)_1920.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/anser_indicus/flight_3.webp",
+      "author": "Tsrawal",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-headed_Geese_in_Koonthalulam,_India,_by_Dr._Tejinder_Singh_Rawal.jpg",
+      "width": 900,
+      "height": 596
     },
     {
       "kind": "juvenile",

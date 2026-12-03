@@ -71,6 +71,79 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/gleditsia_triacanthos/tree_4.webp",
+      "author": "Gerd Eichmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baden-Baden-Gleditsia_triacanthos-02-Lederhuelsenbaum-Kunsthalle-2020-gje.jpg",
+      "width": 585,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/gleditsia_triacanthos/tree_5.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honey_Locust_P9190056.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/gleditsia_triacanthos/tree_6.webp",
+      "author": "Billy Hathorn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honey_locust_tree,_Morristown,_NJ_IMG_6472.JPG",
+      "width": 900,
+      "height": 594
+    },
+    {
+      "kind": "tree",
+      "asset": "images/gleditsia_triacanthos/tree_7.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-10-14_16_14_32_Honey_Locusts_changing_color_during_autumn_at_the_Ewing_Square_Shopping_Center_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/gleditsia_triacanthos/tree_8.webp",
+      "season": "autumn",
+      "author": "Qviri",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baldwin_Street_with_autumn_foliage,_Toronto,_October_2026.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/gleditsia_triacanthos/tree_9.webp",
+      "season": "winter",
+      "author": "Gerd Eichmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baden-Baden-Gleditsia_triacanthos-18-Lederhuelsenbaum-Winter-2013-gje.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/gleditsia_triacanthos/tree_10.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-07-06_17_48_51_Honey_locust_trees_in_Denio,_Nevada.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/gleditsia_triacanthos/leaf_1.webp",
       "author": "Gmihail at Serbian Wikipedia",
@@ -91,6 +164,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/gleditsia_triacanthos/leaf_3.webp",
+      "author": "Slarson789",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:B8-_Gleditsia_triacanthos_(Honey_Locust)_(close_view).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/gleditsia_triacanthos/leaf_4.webp",
+      "author": "Thomas Bresson",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013-05-03_23-12-04-fevier-amerique-25f.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/gleditsia_triacanthos/bark_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -98,6 +191,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gleditsia_triacanthos_Iglicznia_tr%C3%B3jcierniowa_2023-04-23_04.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/gleditsia_triacanthos/bark_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gleditsia_triacanthos_Iglicznia_tr%C3%B3jcierniowa_2023-06-09_02.jpg",
+      "width": 900,
       "height": 900
     },
     {
@@ -111,12 +214,32 @@
       "height": 600
     },
     {
+      "kind": "fruit",
+      "asset": "images/gleditsia_triacanthos/fruit_2.webp",
+      "author": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hortus_Haren_(Groningen)_06-04-2026._(actm.)_09.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
       "kind": "flower",
       "asset": "images/gleditsia_triacanthos/flower_1.webp",
       "author": "Andrey Butko",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gleditsia_triacanthos_in_Donetsk_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/gleditsia_triacanthos/flower_2.webp",
+      "author": "Yuriy Kvach",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyrdopark_Luzanivka_33.JPG",
       "width": 900,
       "height": 675
     }

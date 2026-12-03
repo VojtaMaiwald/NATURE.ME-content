@@ -119,6 +119,17 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_intermedia_fruit_Weinsberg_20070825_2.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/sorbus_intermedia/flower_1.webp",
+      "season": "spring",
+      "author": "Afanasovich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_intermedia_05.jpg",
+      "width": 506,
+      "height": 900
     }
   ]
 }

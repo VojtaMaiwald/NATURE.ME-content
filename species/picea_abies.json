@@ -74,6 +74,67 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/picea_abies/tree_4.webp",
+      "author": "Simon Koopmann",
+      "license": "CC BY-SA 2.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aebnistettenflue_entlebuch_03.JPG",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_abies/tree_5.webp",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conifere,_Ribnitz-Damgarten_(P1070875).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_abies/tree_6.webp",
+      "author": "Oto Zapletal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smrek_oby%C4%8Dajn%C3%BD_v_Dolnom_Kub%C3%ADne,_Slovensko.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_abies/tree_7.webp",
+      "author": "Herzi Pinki",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Almesbrunnberg,_trees.jpg",
+      "width": 610,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_abies/tree_8.webp",
+      "season": "winter",
+      "author": "Dan Paul idantero",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fir_trees_in_the_cold_snow_(Unsplash).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_abies/tree_9.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balest_Urtij%C3%ABi_Mont_de_S%C3%ABuc_Scili%C3%ABr_y_Bulacia_Gran_Punton.jpg",
+      "width": 819,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/picea_abies/leaf_1.webp",
       "author": "Steinsplitter",
@@ -94,6 +155,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/picea_abies/leaf_3.webp",
+      "author": "W.carter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_shoots_on_a_spruce_in_Lah%C3%A4lla_3.jpg",
+      "width": 900,
+      "height": 754
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_abies/leaf_4.webp",
+      "author": "W.carter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_shoots_on_a_spruce_in_Lah%C3%A4lla_4.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/picea_abies/bark_1.webp",
       "author": "Agnieszka Kwiecień ( Nova )",
@@ -101,6 +182,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_abies_bark.jpg",
       "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/picea_abies/bark_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oxalis_acetosella_Szczawik_zaj%C4%99czy_2023-11-01_Borowa_01.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -114,6 +205,26 @@
       "height": 665
     },
     {
+      "kind": "fruit",
+      "asset": "images/picea_abies/fruit_2.webp",
+      "author": "Sdjurovic",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_abies_IMG_6858.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/picea_abies/fruit_3.webp",
+      "author": "Tinyruin",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gierather_Wald_-_Tannenzapfen.JPG",
+      "width": 900,
+      "height": 599
+    },
+    {
       "kind": "flower",
       "asset": "images/picea_abies/flower_1.webp",
       "author": "Ursula Jaeger",
@@ -121,6 +232,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gemeine_Fichte_Detail_weiblicher_Bl%C3%BCtenzapfen.jpg",
       "width": 592,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/picea_abies/flower_2.webp",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_flowers_on_a_Norway_spruce_2.jpg",
+      "width": 602,
       "height": 900
     }
   ]

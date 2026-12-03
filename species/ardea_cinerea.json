@@ -72,6 +72,96 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/ardea_cinerea/bird_4.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea_head_-_Heidelberg.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_cinerea/bird_5.webp",
+      "author": "El Golli Mohamed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%A9ron_cendr%C3%A9_avec_une_couleuvre_viperine_%C3%A0_Ichkeul.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_cinerea/bird_6.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea_in_Aveyron_15.jpg",
+      "width": 900,
+      "height": 547
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_cinerea/bird_7.webp",
+      "author": "Ввласенко",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grey_heron_at_sunset._Eriyadu,_Maldives.jpg",
+      "width": 900,
+      "height": 735
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_cinerea/bird_8.webp",
+      "author": "Arabsalam",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_und_Garten_Schwetzingen_15.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_cinerea/bird_9.webp",
+      "author": "Julian Fahrbach",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morgentoilette.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_cinerea/bird_10.webp",
+      "author": "Susanne Nilsson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heron_(28082212903).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_cinerea/bird_11.webp",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grey_heron_eating_fish_near_a_pond_of_Busan_Citizens_Park_in_South_Korea.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_cinerea/bird_12.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grey_heron_(00129p).jpg",
+      "width": 782,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/ardea_cinerea/flight_1.webp",
       "author": "Nicolas Weghaupt",
@@ -80,6 +170,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_cinera_flying.JPG",
       "width": 900,
       "height": 596
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ardea_cinerea/flight_2.webp",
+      "author": "Hari K Patibanda",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Grey_Heron_in_Flight_(49135783408).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ardea_cinerea/flight_3.webp",
+      "author": "Yasuo Hamashima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea_Flying_Gumma-ken_Japan_20250105-_YAS2891-2.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "juvenile",

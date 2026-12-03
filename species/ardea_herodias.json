@@ -70,6 +70,96 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/ardea_herodias/bird_4.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_blue_heron_in_GWC_(21718).jpg",
+      "width": 900,
+      "height": 654
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_herodias/bird_5.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garza_azulada_(Ardea_herodias),_Las_Bachas,_isla_Santa_Cruz,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-23,_DD_12_ver_II.jpg",
+      "width": 900,
+      "height": 535
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_herodias/bird_6.webp",
+      "author": "Acarpentier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Grand_Heron.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_herodias/bird_7.webp",
+      "author": "Basar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_herodias51.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_herodias/bird_8.webp",
+      "author": "Dori",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Heron_0887.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_herodias/bird_9.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Blue_Heron_(Ardea_herodias),_hunting.jpg",
+      "width": 900,
+      "height": 572
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_herodias/bird_10.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_blue_heron_eating_a_snake_(94629).jpg",
+      "width": 900,
+      "height": 699
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_herodias/bird_11.webp",
+      "author": "Grendelkhan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_herodias_head_at_St._Pete_Beach.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardea_herodias/bird_12.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_herodias_herodias_Czapla_modra_2018-07-19_Orlando_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/ardea_herodias/flight_1.webp",
       "author": "Paul Danese",
@@ -78,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260904_great_blue_heron_ct_river_cruise_PD07008.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ardea_herodias/flight_2.webp",
+      "author": "Bear Golden Retriever",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_herodias_-Montezuma_National_Wildlife_Refuge,_USA-8b.jpg",
+      "width": 900,
+      "height": 892
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ardea_herodias/flight_3.webp",
+      "author": "Bear Golden Retriever",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_herodias_-Montezuma_National_Wildlife_Refuge,_USA-8c.jpg",
+      "width": 900,
+      "height": 608
     },
     {
       "kind": "juvenile",

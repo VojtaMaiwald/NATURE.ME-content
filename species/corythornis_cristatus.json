@@ -68,6 +68,126 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pr%C3%ADncipe_malachite_kingfisher_(Corythornis_cristatus_nais).jpg",
       "width": 696,
       "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malachite_kingfisher_(Corythornis_cristatus_cristatus)_Namibia.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_5.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malachite_kingfisher_(Corythornis_cristatus_cristatus).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_6.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pr%C3%ADncipe_malachite_kingfisher_(Corythornis_cristatus_nais)_2.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_7.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malachite_kingfisher_(Corythornis_cristatus_stuartkeithi).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_8.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malachite_kingfisher_(Corythornis_cristatus_galerita).jpg",
+      "width": 696,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_9.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malachite_Kingfisher_(Corythornis_cristatus)_(31836935510).jpg",
+      "width": 900,
+      "height": 636
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_10.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Day_7_Malachite_Kingfisher_(Corythornis_cristatus)_(53216008032).jpg",
+      "width": 900,
+      "height": 620
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_11.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Day_1_Malachite_Kingfisher_(Corythornis_cristatus)_(53203468330).jpg",
+      "width": 900,
+      "height": 712
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_12.webp",
+      "author": "Thomas Fuhrmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malachite_kingfisher_(Corythornis_cristatus)_-_Lake_Bunyonyi_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_13.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malachite_Kingfisher_(Corythornis_cristatus)_(51850756117).jpg",
+      "width": 900,
+      "height": 564
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_14.webp",
+      "author": "Fanny Schertzer",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malachite_kingfisher_-_Queen_Elizabeth_National_Park,_Uganda_(3).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/corythornis_cristatus/bird_15.webp",
+      "author": "Thomas Fuhrmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malachite_kingfisher_(Corythornis_cristatus)_-_Lake_Bunyonyi_16.jpg",
+      "width": 600,
+      "height": 900
     }
   ]
 }

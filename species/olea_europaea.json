@@ -72,6 +72,76 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/olea_europaea/tree_4.webp",
+      "author": "Palauenc05",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lun_olive_tree_1600_years.jpg",
+      "width": 900,
+      "height": 782
+    },
+    {
+      "kind": "tree",
+      "asset": "images/olea_europaea/tree_5.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olea_europaea_-_Zeytin.JPG",
+      "width": 900,
+      "height": 606
+    },
+    {
+      "kind": "tree",
+      "asset": "images/olea_europaea/tree_6.webp",
+      "author": "JMK",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olea_europaea_subsp_cuspidata,_habitus,_Pretoria_NBT,_b.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "tree",
+      "asset": "images/olea_europaea/tree_7.webp",
+      "author": "Palauenc05",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lun_Olivenbaum_2000J_(3).jpg",
+      "width": 900,
+      "height": 644
+    },
+    {
+      "kind": "tree",
+      "asset": "images/olea_europaea/tree_8.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-100518-6305-Olea_europaea_subsp_europaea-habit_large_tree-Crater_Rd_Kula-Maui_(25012191086).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/olea_europaea/tree_9.webp",
+      "author": "Fallaner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holy_Land_2018_(1)_P024_Gethsemane_olive_trees.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/olea_europaea/tree_10.webp",
+      "author": "Bernard Gagnon",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olive_trees_in_Alberobello.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/olea_europaea/leaf_1.webp",
       "author": "Rnbc at en.wikipedia",
@@ -92,6 +162,26 @@
       "height": 629
     },
     {
+      "kind": "leaf",
+      "asset": "images/olea_europaea/leaf_3.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olea_europaea_006.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/olea_europaea/leaf_4.webp",
+      "author": "Prahlad balaji",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olive_leaves_and_fruit.jpg",
+      "width": 900,
+      "height": 629
+    },
+    {
       "kind": "bark",
       "asset": "images/olea_europaea/bark_1.webp",
       "author": "Joanbanjo",
@@ -100,6 +190,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olivera_del_Diluvi,_tronc.jpg",
       "width": 900,
       "height": 626
+    },
+    {
+      "kind": "bark",
+      "asset": "images/olea_europaea/bark_2.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olea_europaea_005.JPG",
+      "width": 600,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -112,6 +212,16 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/olea_europaea/fruit_2.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olea_europaea_007.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/olea_europaea/flower_1.webp",
       "author": "Nefronus",
@@ -120,6 +230,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olea_europaea_flowers_Mattinata.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/olea_europaea/flower_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180919-0980-Olea_europaea_subsp_europaea-flowers_leaves-Skyline_Zipline_Crater_Rd-Maui_(45091309564).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

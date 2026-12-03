@@ -71,6 +71,76 @@
       "height": 506
     },
     {
+      "kind": "bird",
+      "asset": "images/haliaeetus_albicilla/bird_4.webp",
+      "author": "LG Nyqvist",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-tailed_eagle_LGphoto.jpg",
+      "width": 900,
+      "height": 607
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_albicilla/bird_5.webp",
+      "author": "Rob Farrow",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Tailed_Sea_Eagle_(Haliaeetus_albicilla)_adult_-_geograph.org.uk_-_5836732.jpg",
+      "width": 900,
+      "height": 818
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_albicilla/bird_6.webp",
+      "author": "LG Nyqvist",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sea_eagle_LGphoto.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_albicilla/bird_7.webp",
+      "author": "Gzen92",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pygargue_%C3%A0_queue_blanche_(Haliaeetus_albicilla)_(Rhodes).jpg",
+      "width": 900,
+      "height": 827
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_albicilla/bird_8.webp",
+      "author": "Gzen92",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pygargue_%C3%A0_queue_blanche_(Haliaeetus_albicilla)_(3).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_albicilla/bird_9.webp",
+      "author": "Reinhold Möller Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wildpark_Schloss_Tambach_Seeadler-20240908-RM-112312.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_albicilla/bird_10.webp",
+      "author": "Reinhold Möller Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wildpark_Schloss_Tambach_Seeadler-20240908-RM-112942.jpg",
+      "width": 900,
+      "height": 636
+    },
+    {
       "kind": "flight",
       "asset": "images/haliaeetus_albicilla/flight_1.webp",
       "author": "Andreas Weith",
@@ -81,12 +151,52 @@
       "height": 551
     },
     {
+      "kind": "flight",
+      "asset": "images/haliaeetus_albicilla/flight_2.webp",
+      "author": "Ferdinando sacchetti",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aquila_di_mare_FS1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haliaeetus_albicilla/flight_3.webp",
+      "author": "michael clarke stuff",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haliaeetus_albicilla_-Volga_River,_Russia_-flying-8_(1).jpg",
+      "width": 900,
+      "height": 739
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haliaeetus_albicilla/flight_4.webp",
+      "author": "David.Monniaux",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bird_safari_Gjesv%C3%A6r_2025-07-31_IMG_4024.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "juvenile",
       "asset": "images/haliaeetus_albicilla/juvenile_1.webp",
       "author": "Tauri Pärna",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merikotkas.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/haliaeetus_albicilla/juvenile_2.webp",
+      "author": "Hobbyfotowiki",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juveniler_Seeadler,_St.Peter-Ording.jpg",
       "width": 900,
       "height": 600
     }

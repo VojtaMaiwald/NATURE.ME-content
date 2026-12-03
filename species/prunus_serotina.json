@@ -82,6 +82,60 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/prunus_serotina/tree_5.webp",
+      "author": "MaxFrear",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Cherry_01_Max_Frear_2008.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serotina/tree_6.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140517Prunus_serotina.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serotina/tree_7.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-05-13_09_45_34_Native_cherry_in_South_Riding,_Virginia.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serotina/tree_8.webp",
+      "season": "autumn",
+      "author": "Kenraiz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_serotina_kz10.JPG",
+      "width": 900,
+      "height": 626
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_serotina/tree_9.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-11-02_11_45_54_Black_Cherry_and_other_trees_during_autumn_along_Upper_Ferry_Road_in_Ewing,_New_Jersey.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/prunus_serotina/leaf_1.webp",
       "author": "Katrin Schneider / korina.info",
@@ -102,6 +156,26 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/prunus_serotina/leaf_3.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140425Prunus_serotina3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_serotina/leaf_4.webp",
+      "author": "Pama",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Czeremcha_ameryka%C5%84ska_6544_7689.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/prunus_serotina/bark_1.webp",
       "author": "Famartin",
@@ -112,6 +186,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/prunus_serotina/bark_2.webp",
+      "author": "NPS",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Cherry_tree_bark_(984b85c4-de1d-4dbd-bcf7-0d26dcfd317a).jpg",
+      "width": 900,
+      "height": 849
+    },
+    {
       "kind": "fruit",
       "asset": "images/prunus_serotina/fruit_1.webp",
       "author": "Frank Vincentz",
@@ -120,6 +204,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhede_-_Emsaltarm_Borsum_%2B_Prunus_serotina_02_ies.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/prunus_serotina/fruit_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140808Prunus_serotina2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/prunus_serotina/fruit_3.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140808Prunus_serotina3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_serotina/flower_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-05-13_09_45_41_Native_cherry_blossoms_in_South_Riding,_Virginia.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_serotina/flower_2.webp",
+      "author": "Awinch1001",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus-serotina-flowers.jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

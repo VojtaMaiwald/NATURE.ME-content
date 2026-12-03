@@ -72,6 +72,47 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/fraxinus_pennsylvanica/tree_4.webp",
+      "author": "BethGwynne",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trees_and_planters_on_a_median_strip.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fraxinus_pennsylvanica/tree_5.webp",
+      "season": "winter",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraxinus_pennsylvanica_15-p.bot-fraxi.penn-13.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fraxinus_pennsylvanica/tree_6.webp",
+      "author": "DagafeSQV",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freixe_americ%C3%A0_del_Jard%C3%AD_Bot%C3%A0nic_Vell.JPG",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fraxinus_pennsylvanica/tree_7.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Ash_(Swamp_Ash)_-_Fraxinus_pennsylvaniaca_P9190050.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/fraxinus_pennsylvanica/leaf_1.webp",
       "author": "Unknown author",
@@ -92,6 +133,37 @@
       "height": 611
     },
     {
+      "kind": "leaf",
+      "asset": "images/fraxinus_pennsylvanica/leaf_3.webp",
+      "author": "Matt Lavin from Bozeman, Montana, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraxinus_pennsylvanica_(5107489733).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fraxinus_pennsylvanica/leaf_4.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-10-29_13_12_58_Green_Ash_foliage_during_autumn_coloration_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fraxinus_pennsylvanica/leaf_5.webp",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraxinus_pennsylvanica_15-p.bot-fraxi.penn-10.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/fraxinus_pennsylvanica/bark_1.webp",
       "author": "MONGO",
@@ -100,6 +172,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Ash_(Fraxinus_pennsylvanica)_bark_detail.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/fraxinus_pennsylvanica/bark_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D0%BD%D1%81%D0%B8%D0%BB%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D1%8F%D1%81%D0%B5%D0%BD_-_%D0%BA%D0%BE%D1%80%D0%B0.jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -112,6 +194,26 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/fraxinus_pennsylvanica/fruit_2.webp",
+      "author": "Katrin Schneider / korina.info",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korina_2012-08-28_Fraxinus_pennsylvanica_5.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/fraxinus_pennsylvanica/fruit_3.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraxinus_pensylvanica_a1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/fraxinus_pennsylvanica/flower_1.webp",
       "author": "Utar Sigmal",
@@ -119,6 +221,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D0%BD%D1%81%D0%B8%D0%BB%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D1%8F%D1%81%D0%B5%D0%BD_%E2%80%93_%D1%81%D1%8A%D1%86%D0%B2%D0%B5%D1%82%D0%B8%D1%8F_6.jpg",
       "width": 714,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/fraxinus_pennsylvanica/flower_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D0%BD%D1%81%D0%B8%D0%BB%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D1%8F%D1%81%D0%B5%D0%BD_%E2%80%93_%D1%81%D1%8A%D1%86%D0%B2%D0%B5%D1%82%D0%B8%D1%8F.jpg",
+      "width": 675,
       "height": 900
     }
   ]

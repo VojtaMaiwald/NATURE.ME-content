@@ -70,6 +70,46 @@
       "height": 506
     },
     {
+      "kind": "bird",
+      "asset": "images/psittacus_erithacus/bird_4.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacus_erithacus_-_Vogelburg_Weilrod_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/psittacus_erithacus/bird_5.webp",
+      "author": "RIDH-1",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_grey_parrot_(psttacus_erithacus).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/psittacus_erithacus/bird_6.webp",
+      "author": "Morten Ross",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacus_erithacus_110514888.jpg",
+      "width": 682,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/psittacus_erithacus/bird_7.webp",
+      "author": "Lucy Keith-Diagne",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacus_erithacus_107150604.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/psittacus_erithacus/flight_1.webp",
       "author": "Robert01",
@@ -78,6 +118,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacus_erithacus_-flying-8a.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/psittacus_erithacus/flight_2.webp",
+      "author": "avocat",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacus_erithacus_663525642.jpg",
+      "width": 900,
+      "height": 743
+    },
+    {
+      "kind": "flight",
+      "asset": "images/psittacus_erithacus/flight_3.webp",
+      "author": "avocat",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacus_erithacus_663525642_(rotated).jpg",
+      "width": 900,
+      "height": 506
     }
   ]
 }

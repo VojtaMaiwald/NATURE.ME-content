@@ -70,6 +70,116 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_4.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avutarda_kori_(Ardeotis_kori),_zona_de_conservaci%C3%B3n_de_Ngorongoro,_Tanzania,_2024-05-27,_DD_38.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_5.webp",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardeotis_kori.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_6.webp",
+      "author": "Kemmi.1 (Stefan Kemmerling)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardeotis_kori_Riesentrappe_Kori_Bustard.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_7.webp",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardeotis_kori_1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_8.webp",
+      "author": "Winfried Bruenken ( Amrum )",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardeotis_kori_Etosha.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_9.webp",
+      "author": "Lip Kee from Singapore, Republic of Singapore",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kori_Bustard_(Ardeotis_kori)_(21186938211).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_10.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kori_Bustard_(Ardeotis_kori)_and_Southern_Carmine_Bee-eater_(Merops_nubicoides)_(6021439753).jpg",
+      "width": 900,
+      "height": 540
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_11.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kori_Bustard_(Ardeotis_kori)_(7026849777).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_12.webp",
+      "author": "Ray in Manila",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kori_Bustard,_Maasai_Mara.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_13.webp",
+      "author": "Harvey Barrison from Massapequa, NY, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ngorongoro_2012_05_30_2538_(7500992018).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ardeotis_kori/bird_14.webp",
+      "author": "Garst, Warren, 1922-2016, photographer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kori_bustard_walking_in_grass_-_DPLA_-_2fb99868220708bdc526966b56d0dab8.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/ardeotis_kori/flight_1.webp",
       "author": "Arnstein Rønning",

@@ -70,6 +70,106 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/dryocopus_pileatus/bird_4.webp",
+      "author": "Shenandoah National Park from Virginia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pileated_Woodpecker_(9597212081).jpg",
+      "width": 741,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dryocopus_pileatus/bird_5.webp",
+      "author": "Joshlaymon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PileatedWoodpeckerFeedingonTree.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dryocopus_pileatus/bird_6.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pileated_Woodpecker_(4342547746).jpg",
+      "width": 719,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dryocopus_pileatus/bird_7.webp",
+      "author": "Mykola Swarnyk",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dryocopus_pileatus_Bruce%27s_Mill.jpg",
+      "width": 728,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dryocopus_pileatus/bird_8.webp",
+      "author": "pelican from Tokyo, Japan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Zoological_Park,_Washington_DC,_USA_(14355323559).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dryocopus_pileatus/bird_9.webp",
+      "author": "gary_leavens",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dryocopus_pileatus_(Pileated_Woodpecker)_14.jpg",
+      "width": 900,
+      "height": 730
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dryocopus_pileatus/bird_10.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dryocopus_pileatus_UL_06.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/dryocopus_pileatus/bird_11.webp",
+      "author": "DickDaniels ( http://theworldbirds.org/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pileated_Woodpecker_Ash_RWD2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/dryocopus_pileatus/flight_1.webp",
+      "author": "Pwieland",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PileatedWoodpeckerFlight.jpg",
+      "width": 900,
+      "height": 584
+    },
+    {
+      "kind": "flight",
+      "asset": "images/dryocopus_pileatus/flight_2.webp",
+      "author": "Johnathan Nightingale",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pileated_Woodpecker!.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "juvenile",
       "asset": "images/dryocopus_pileatus/juvenile_1.webp",
       "author": "Seney Natural History Association",

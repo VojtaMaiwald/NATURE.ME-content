@@ -62,6 +62,87 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_sylvestris/tree_3.webp",
+      "author": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delleboersterheide,_natuurgebied_van_het_It_Fryske_Gea._25-12-2019._(actm.)_10.jpg",
+      "width": 900,
+      "height": 572
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_sylvestris/tree_4.webp",
+      "author": "Simon Koopmann",
+      "license": "CC BY-SA 2.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seebruecke_Prerow_002.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_sylvestris/tree_5.webp",
+      "author": "Kreuzschnabel",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Track_on_Fremington_Edge.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_sylvestris/tree_6.webp",
+      "author": "AnneChrist Simon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baum_Boberger_Niederung.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_sylvestris/tree_7.webp",
+      "author": "Ruslan Kastani",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_sylvestris_solitary_tree_in_Semey_Ormany.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_sylvestris/tree_8.webp",
+      "author": "mroszewski",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arjeplog_V,_Sweden_-_panoramio.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_sylvestris/tree_9.webp",
+      "author": "Ximonic (Simo Räsänen)",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_protected_pine_of_Vanha_Myllypolku_in_Havukoski,_Vantaa,_Finland,_2021_April.jpg",
+      "width": 798,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_sylvestris/tree_10.webp",
+      "season": "winter",
+      "author": "Grzegorz W. Tężycki",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_tree_and_traction_pole_~23yczphk.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_sylvestris/leaf_1.webp",
       "author": "George Chernilevsky",
@@ -82,6 +163,26 @@
       "height": 626
     },
     {
+      "kind": "leaf",
+      "asset": "images/pinus_sylvestris/leaf_3.webp",
+      "author": "Azymut (Rafał M. Socha)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:O%C5%9Brodek_Dydaktyczno-Muzealny_Poleskiego_Parku_Narodowego_(32).JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_sylvestris/leaf_4.webp",
+      "author": "Lusyanya",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_and_small_cone.jpg",
+      "width": 676,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/pinus_sylvestris/bark_1.webp",
       "author": "Kazisvet",
@@ -92,6 +193,16 @@
       "height": 603
     },
     {
+      "kind": "bark",
+      "asset": "images/pinus_sylvestris/bark_2.webp",
+      "author": "Juandev",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Velk%C3%A1_Niva_(013).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "fruit",
       "asset": "images/pinus_sylvestris/fruit_1.webp",
       "author": "Tim Stahel",
@@ -100,6 +211,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinecone.png",
       "width": 900,
       "height": 508
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_sylvestris/fruit_2.webp",
+      "author": "Jebulon",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conif%C3%A8re_Dordogne.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_sylvestris/fruit_3.webp",
+      "author": "Stiller Beobachter from Ansbach, Germany",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_cone_-_Flickr_-_Stiller_Beobachter.jpg",
+      "width": 900,
+      "height": 528
     },
     {
       "kind": "flower",

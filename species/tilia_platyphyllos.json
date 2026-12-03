@@ -75,6 +75,67 @@
       "height": 676
     },
     {
+      "kind": "tree",
+      "asset": "images/tilia_platyphyllos/tree_4.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_platyphyllos_habitus.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_platyphyllos/tree_5.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_platyphyllos_(Emptine)_JPG1a.jpg",
+      "width": 900,
+      "height": 582
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_platyphyllos/tree_6.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conjoux_JPG001.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_platyphyllos/tree_7.webp",
+      "author": "Uoaei1",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitterbach_Kapschgasse_Linde_03.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_platyphyllos/tree_8.webp",
+      "author": "Globetrotter19",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marl_twin_town_memorial_tree,_Vizslapark,_2020_Zalaegerszeg.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_platyphyllos/tree_9.webp",
+      "season": "autumn",
+      "author": "Johann Jaritz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Pritschitz_Klagenfurter_Strasse_Pritschitzer_Weg_Franzosenlinde_12122018_5633.jpg",
+      "width": 724,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/tilia_platyphyllos/leaf_1.webp",
       "author": "AnRo0002",
@@ -95,6 +156,36 @@
       "height": 701
     },
     {
+      "kind": "leaf",
+      "asset": "images/tilia_platyphyllos/leaf_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_platyphyllos_Lipa_szerokolistna_2021-08-21_Wie%C5%BCyca_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_platyphyllos/leaf_4.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140515Tilia_platyphyllos3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_platyphyllos/leaf_5.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_platyphyllos_leaf_abaxial.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/tilia_platyphyllos/bark_1.webp",
       "author": "Gmihail at Serbian Wikipedia",
@@ -105,6 +196,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/tilia_platyphyllos/bark_2.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_platyphyllos_-_Conjoux_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "fruit",
       "asset": "images/tilia_platyphyllos/fruit_1.webp",
       "author": "Zerocool.marko",
@@ -113,6 +214,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_platyphyllos_-_Krpunolisna_lipa_(1).jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tilia_platyphyllos/fruit_2.webp",
+      "author": "Petr Filippov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vejdova_l%C3%ADpa_8.JPG",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tilia_platyphyllos/fruit_3.webp",
+      "author": "Pleple2000",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tilia_platyphyllos_Owoce_lipy_656.jpg",
+      "width": 900,
+      "height": 666
     },
     {
       "kind": "flower",

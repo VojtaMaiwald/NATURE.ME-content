@@ -66,6 +66,86 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furnarius_rufus_(Jo%C3%A3o-de-barro).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/furnarius_rufus/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rufous_hornero_(Furnarius_rufus)_Colonia.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/furnarius_rufus/bird_5.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:051_Rufous_hornero_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/furnarius_rufus/bird_6.webp",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furnarius_rufus_(30696414325).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/furnarius_rufus/bird_7.webp",
+      "author": "Marcos Anders",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_buen_hornero.JPG",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "bird",
+      "asset": "images/furnarius_rufus/bird_8.webp",
+      "author": "Sturm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cemit%C3%A9rio_do_Bonfim_(May_2023)_004.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/furnarius_rufus/bird_9.webp",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Furnarius_rufus_(6221858256).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/furnarius_rufus/bird_10.webp",
+      "author": "AUGUSTO JANISKI JUNIOR from Curitiba, Brasil",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bird_in_Brazil_by_Augusto_Janiski_Junior_-_Flickr_-_AUGUSTO_JANISKI_JUNIOR.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/furnarius_rufus/bird_11.webp",
+      "author": "Luciana Marquez Cunha Muniz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bosque_Baba%C3%A7u,_Lago_Ja%C3%B3_07.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

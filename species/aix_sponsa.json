@@ -70,6 +70,66 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/aix_sponsa/bird_4.webp",
+      "author": "Francis C. Franklin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Aix_sponsa_portrait.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_sponsa/bird_5.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_duck_in_Central_Park_(40771).jpg",
+      "width": 900,
+      "height": 680
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_sponsa/bird_6.webp",
+      "author": "tgreyfox",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aix_sponsa_-British_Columbia_,_Canada_-male-8a.jpg",
+      "width": 900,
+      "height": 655
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_sponsa/bird_7.webp",
+      "author": "Frank Vassen",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Wood_Duck_(Aix_sponsa),_Parc_du_Rouge-Clo%C3%AEtre,_Brussels.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_sponsa/bird_8.webp",
+      "author": "Frank Vassen from Brussels, Belgium",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Wood_Duck_(Aix_sponsa),_Parc_du_Rouge-Clo%C3%AEtre,_Brussels_(6973269405).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_sponsa/bird_9.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_duck_in_CP_(40870).jpg",
+      "width": 815,
+      "height": 900
+    },
+    {
       "kind": "female",
       "asset": "images/aix_sponsa/female_1.webp",
       "author": "Rhododendrites",
@@ -80,6 +140,26 @@
       "height": 645
     },
     {
+      "kind": "female",
+      "asset": "images/aix_sponsa/female_2.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_duck_female_(73468).jpg",
+      "width": 900,
+      "height": 602
+    },
+    {
+      "kind": "female",
+      "asset": "images/aix_sponsa/female_3.webp",
+      "author": "Frank Vassen from Brussels, Belgium",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Wood_Duck_(Aix_sponsa),_Parc_du_Rouge-Clo%C3%AEtre,_Brussels_(6932315017).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/aix_sponsa/flight_1.webp",
       "author": "Manjithkaini",
@@ -88,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_Duck_in_Flight.jpg",
       "width": 900,
       "height": 643
+    },
+    {
+      "kind": "flight",
+      "asset": "images/aix_sponsa/flight_2.webp",
+      "author": "Ron Knight from Seaford, East Sussex, United Kingdom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_Duck_(Aix_sponsa)_(19729068324).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/aix_sponsa/flight_3.webp",
+      "author": "Bert de Tilly",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_duck.3.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "juvenile",

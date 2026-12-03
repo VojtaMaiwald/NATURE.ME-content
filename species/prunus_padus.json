@@ -60,6 +60,71 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/prunus_padus/tree_3.webp",
+      "author": "Udo Schröter",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baum_M%C3%A4lardalen.jpg",
+      "width": 676,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_padus/tree_4.webp",
+      "season": "spring",
+      "author": "Kor!An (Андрей Корзун)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padus_avium_(a_pond)_02.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_padus/tree_5.webp",
+      "season": "spring",
+      "author": "Kor!An (Андрей Корзун)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padus_avium_(a_pond)_01.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_padus/tree_6.webp",
+      "season": "spring",
+      "author": "Juan de Vojníkov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowering_plants_BCP_024.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_padus/tree_7.webp",
+      "season": "spring",
+      "author": "Bernt Fransson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%A4gg_014.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_padus/tree_8.webp",
+      "season": "winter",
+      "author": "W.carter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Houses_in_winter_at_S%C3%A5gv%C3%A4gen.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/prunus_padus/leaf_1.webp",
       "author": "Wilhelm Zimmerling PAR",
@@ -91,12 +156,42 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/prunus_padus/leaf_4.webp",
+      "author": "Joanna Boisse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Czeremcha_zwyczajna_7986_7687.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_padus/leaf_5.webp",
+      "author": "Øystein H. Brekke",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heggeblad.JPG",
+      "width": 900,
+      "height": 506
+    },
+    {
       "kind": "bark",
       "asset": "images/prunus_padus/bark_1.webp",
       "author": "Stefan.lefnaer",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_padus_subsp._padus_sl20.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/prunus_padus/bark_2.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_padus_subsp._padus_sl21.jpg",
       "width": 675,
       "height": 900
     },
@@ -111,6 +206,16 @@
       "height": 670
     },
     {
+      "kind": "fruit",
+      "asset": "images/prunus_padus/fruit_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_padus_in_La_Jaysinia_(1).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/prunus_padus/flower_1.webp",
       "author": "Ввласенко",
@@ -119,6 +224,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_padus_in_April.jpg",
       "width": 900,
       "height": 541
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_padus/flower_2.webp",
+      "author": "Екатерина Борисова",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%B5%D0%BC%D1%83%D1%85%D0%B0_%D0%B2_%D0%A1%D0%9F%D0%B1_04.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_padus/flower_3.webp",
+      "author": "Jebulon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_padus1.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

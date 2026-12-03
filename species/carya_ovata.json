@@ -60,6 +60,79 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/carya_ovata/tree_3.webp",
+      "author": "KATHERINE WAGNER-REISS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carya_ovata%E2%80%94tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_ovata/tree_4.webp",
+      "author": "Pieter Deurne",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Witte_bitternoot_(Carya_Ovata)_in_Hub_van_Doornepark_Deurne_2021.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_ovata/tree_5.webp",
+      "author": "Hopefully Acceptable Username",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greenwich_Park_Shagbark_Hickory_(1).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_ovata/tree_6.webp",
+      "season": "autumn",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shagbark_Hickory_in_Elizabeth_Park,_West_Hartford,_CT_-_October_14,_2010.jpg",
+      "width": 673,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_ovata/tree_7.webp",
+      "season": "autumn",
+      "author": "Plant Image Library from Boston, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carya_ovata_(Shagbark_Hickory)_(26470327339).jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_ovata/tree_8.webp",
+      "author": "Charro Badger, lincolnloggers on flickr.com",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shagbark_hickory_trunk_detail_2006-04-28.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carya_ovata/tree_9.webp",
+      "season": "winter",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-30_12_16_41_Shagbark_Hickory_near_Metzger_Drive_at_the_College_of_New_Jersey_in_Ewing,_New_Jersey.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/carya_ovata/leaf_1.webp",
       "author": "Kristel Schoonderwoerd",
@@ -80,12 +153,52 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/carya_ovata/leaf_3.webp",
+      "author": "Dcrjsr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shagbark_hickory_spring_leaf_cluster.jpg",
+      "width": 900,
+      "height": 773
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/carya_ovata/leaf_4.webp",
+      "author": "John B. - Dendroica cerulea",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carya_ovata_(8745432604).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/carya_ovata/leaf_5.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hickory_2020-07-06_028.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/carya_ovata/bark_1.webp",
       "author": "Famartin",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-03-03_10_34_58_Shagbark_Hickory_trunk_within_the_woodlands_along_the_West_Branch_Shabakunk_Creek_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/carya_ovata/bark_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-03-03_10_33_36_Shagbark_Hickory_bark_within_the_woodlands_along_the_West_Branch_Shabakunk_Creek_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
       "width": 675,
       "height": 900
     },
@@ -100,6 +213,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/carya_ovata/fruit_2.webp",
+      "author": "William (Ned) Friedman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carya_ovata_immature_fruit.jpg",
+      "width": 900,
+      "height": 645
+    },
+    {
       "kind": "flower",
       "asset": "images/carya_ovata/flower_1.webp",
       "author": "William (Ned) Friedman",
@@ -108,6 +231,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carya_ovata_male_flowers.jpg",
       "width": 449,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/carya_ovata/flower_2.webp",
+      "author": "William (Ned) Friedman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carya_ovata_female_flowers.jpg",
+      "width": 900,
+      "height": 769
     }
   ]
 }

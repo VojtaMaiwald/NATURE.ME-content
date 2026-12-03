@@ -81,6 +81,68 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/platanus_occidentalis/tree_5.webp",
+      "author": "Maatpublishing",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hethert_tree.jpg",
+      "width": 900,
+      "height": 844
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_occidentalis/tree_6.webp",
+      "author": "PookieFugglestein",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bicentennial_sycamore_tree.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_occidentalis/tree_7.webp",
+      "author": "Plefkag",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sycamore_Moon_Tree_at_Core_Creek_State_Park,_Bucks_County_PA.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_occidentalis/tree_8.webp",
+      "author": "Whoisjohngalt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moon_Tree_in_Keystone_Heights_Florida.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_occidentalis/tree_9.webp",
+      "season": "autumn",
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potomac_River_and_C%26O_Canal_near_Shepherdstown_MD1.jpg",
+      "width": 683,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_occidentalis/tree_10.webp",
+      "season": "winter",
+      "author": "Huw Williams ( Huwmanbeing )",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sycamore_in_Warren_County,_Indiana.png",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/platanus_occidentalis/leaf_1.webp",
       "author": "Katja Schulz from Washington, D. C., USA",
@@ -101,12 +163,53 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/platanus_occidentalis/leaf_3.webp",
+      "author": "KATHERINE WAGNER-REISS",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platanus_occidentalis%E2%80%94_stipules_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platanus_occidentalis/leaf_4.webp",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platanus_occidentalis_(30133997444).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platanus_occidentalis/leaf_5.webp",
+      "author": "Mohamed Rezk",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A11-2-Platanus_occidentalis_(Eastern_Sycamore).JPG",
+      "width": 672,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/platanus_occidentalis/bark_1.webp",
       "author": "Cbaile19",
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sycamore_Bark,_2015-05-24,_Smithfield_East_End_Cemetery,_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/platanus_occidentalis/bark_2.webp",
+      "season": "winter",
+      "author": "Cbaile19",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sycamore_tree,_Allegheny_Observatory,_2021-12-23,_02.jpg",
       "width": 675,
       "height": 900
     },
@@ -118,6 +221,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platanus9155_(30896506630).jpg",
       "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/platanus_occidentalis/fruit_2.webp",
+      "author": "Ryan Hodnett",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Sycamore_(Platanus_occidentalis)_Fruit_-_London,_Ontario_2015-04-04.jpg",
+      "width": 600,
       "height": 900
     }
   ]

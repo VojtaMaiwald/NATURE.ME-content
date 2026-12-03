@@ -68,6 +68,56 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/malurus_cyaneus/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_fairywren_(Malurus_cyaneus_cyaneus)_male_Mount_Lofty.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/malurus_cyaneus/bird_5.webp",
+      "author": "Sardaka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1)Superb_fairy_wren.jpg",
+      "width": 900,
+      "height": 724
+    },
+    {
+      "kind": "bird",
+      "asset": "images/malurus_cyaneus/bird_6.webp",
+      "author": "Sardaka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1)Superb_fairy-wren-8.jpg",
+      "width": 836,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/malurus_cyaneus/bird_7.webp",
+      "author": "Sardaka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1)Superb_fairy-wren-9.jpg",
+      "width": 823,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/malurus_cyaneus/bird_8.webp",
+      "author": "Rehctiwt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fairy_wren_4.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "female",
       "asset": "images/malurus_cyaneus/female_1.webp",
       "author": "dr.scott.mills",
@@ -78,6 +128,36 @@
       "height": 676
     },
     {
+      "kind": "female",
+      "asset": "images/malurus_cyaneus/female_2.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Suberb_Fairy-wren_(32222869816).jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "female",
+      "asset": "images/malurus_cyaneus/female_3.webp",
+      "author": "Benjamint444",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_Wren_female444.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "female",
+      "asset": "images/malurus_cyaneus/female_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_fairywren_(Malurus_cyaneus_cyaneus)_female_South_Bruny_2.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "juvenile",
       "asset": "images/malurus_cyaneus/juvenile_1.webp",
       "author": "LiquidGhoul",
@@ -86,6 +166,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_fairy_wren2_LiquidGhoul.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/malurus_cyaneus/juvenile_2.webp",
+      "author": "KeresH",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_first_moult.jpg",
+      "width": 900,
+      "height": 719
     }
   ]
 }

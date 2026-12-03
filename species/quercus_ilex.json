@@ -62,6 +62,66 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/quercus_ilex/tree_3.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alone_tree_in_Karata%C5%9F_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_ilex/tree_4.webp",
+      "author": "Kraumor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alzina_del_Quel%C3%A0s.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_ilex/tree_5.webp",
+      "author": "Javier Giménez",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carrasca_del_Plano_del_%C3%81guila_-_panoramio.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_ilex/tree_6.webp",
+      "author": "Fritz Geller-Grimm",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frouzet_fg02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_ilex/tree_7.webp",
+      "author": "Txo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garai_Garaiko_artea.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_ilex/tree_8.webp",
+      "author": "Houssain tork",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_from_the_Middle_Atlas_Mountains.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/quercus_ilex/leaf_1.webp",
       "author": "Ranko",
@@ -82,6 +142,46 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/quercus_ilex/leaf_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_ilex_kz07.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_ilex/leaf_4.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_ilex_in_Herault_(4).jpg",
+      "width": 900,
+      "height": 631
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_ilex/leaf_5.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_ilex_in_Jardin_botanique_de_la_Charme_02.jpg",
+      "width": 677,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_ilex/leaf_6.webp",
+      "author": "Ryan Hodnett",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holm_Oak_(Leccio)_(Quercus_ilex)_-_Rome,_Italy_2024-03-02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/quercus_ilex/bark_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -89,6 +189,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_ilex_D%C4%85b_ostrolistny_2021-06-09_02.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/quercus_ilex/bark_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_ilex_in_Herault_(5).jpg",
+      "width": 843,
       "height": 900
     },
     {
@@ -102,6 +212,16 @@
       "height": 600
     },
     {
+      "kind": "fruit",
+      "asset": "images/quercus_ilex/fruit_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_ilex_in_Herault_(2).jpg",
+      "width": 621,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/quercus_ilex/flower_1.webp",
       "season": "spring",
@@ -111,6 +231,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_ilex_Male_catkins.JPG",
       "width": 900,
       "height": 603
+    },
+    {
+      "kind": "flower",
+      "asset": "images/quercus_ilex/flower_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_ilex_D%C4%85b_ostrolistny_2022-05-22_02.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

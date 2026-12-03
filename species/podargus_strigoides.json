@@ -68,6 +68,106 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tawny_Frogmouth_2.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/podargus_strigoides/bird_4.webp",
+      "author": "belgianchocolate from antwerpen, belgium , België , Belgique",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uilnachtzwaluw_(1352998677).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/podargus_strigoides/bird_5.webp",
+      "author": "Garrytre",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podargus_strigoides_-_Family_of_four_-_camouflage_position.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/podargus_strigoides/bird_6.webp",
+      "author": "Wayne Butterworth",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Family_of_Tawny_Frogmouths.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/podargus_strigoides/bird_7.webp",
+      "author": "Wildlifecartoons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tawny_Frog_Mouth,_Mulligans_Flat_Nature_Reserve,_ACT.jpg",
+      "width": 900,
+      "height": 567
+    },
+    {
+      "kind": "bird",
+      "asset": "images/podargus_strigoides/bird_8.webp",
+      "author": "Richard N Horne",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Tawny_frogmouth,_Podargus_strigoides.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/podargus_strigoides/bird_9.webp",
+      "author": "John Manger, CSIRO",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3346_Tawny_Frogmouth.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/podargus_strigoides/bird_10.webp",
+      "author": "Tatters:) on Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podargus_strigoides_Rainworth.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/podargus_strigoides/bird_11.webp",
+      "author": "Andrew Beeston from Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podargus_strigoides_-West_Ryde,_Sydney,_New_South_Wales-8.jpg",
+      "width": 838,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/podargus_strigoides/bird_12.webp",
+      "author": "DepthsInspired",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20251213b_Tawny_Frogmouth.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/podargus_strigoides/juvenile_1.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tawny_Frogmouth_(Juveniles)_(39490739402).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

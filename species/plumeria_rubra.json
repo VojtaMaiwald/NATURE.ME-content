@@ -71,6 +71,67 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/plumeria_rubra/tree_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090623-1729-Plumeria_rubra-habit_view_ocean-Hana-Maui_(24671747270).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/plumeria_rubra/tree_5.webp",
+      "author": "WMaryLockmena Tcsa",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E9%BE%8D%E8%8F%AF_Longhua_%E5%A4%A9%E8%8B%B1%E8%A1%97_Tianying_Street_%E9%9B%9E%E8%9B%8B%E6%A8%B9_tree_March_2024_R12S.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/plumeria_rubra/tree_6.webp",
+      "author": "An Nam Hà",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alone_frangipani_tree_of_Rosy_Quarter_YHPV_20-02-2026.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/plumeria_rubra/tree_7.webp",
+      "author": "Gul Kiyani",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Champa_tree_with_yellow_flowers_in_Islamabad,_Pakistan.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/plumeria_rubra/tree_8.webp",
+      "season": "winter",
+      "author": "Adityamadhav83",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plumeria_rubra_tree_with_flowers_on_Bodhikonda.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/plumeria_rubra/tree_9.webp",
+      "author": "Zachi Evenor and User:MathKnight",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plumeria-tree-Tel-Aviv-ZE-MK-1.jpg",
+      "width": 900,
+      "height": 637
+    },
+    {
       "kind": "leaf",
       "asset": "images/plumeria_rubra/leaf_1.webp",
       "author": "Aathavan jaffna",
@@ -89,6 +150,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_Central_%E9%9B%9E%E8%9B%8B%E8%8A%B1_Plumeria_rubra_green_leaves_June-2012.JPG",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/plumeria_rubra/leaf_3.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-08-03_15_32_36_Plumeria_leaves_and_flowers_along_Mercer_County_Route_643_(Lower_Ferry_Road)_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/plumeria_rubra/leaf_4.webp",
+      "author": "HGoejyu WALGOI",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HK_Central_Connaught_Road_Central_Connaught_Place_%E9%9B%9E%E8%9B%8B%E8%8A%B1_green_leaves_October_2024_R12S.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/plumeria_rubra/leaf_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120620-7579-Plumeria_rubra-flowers_and_leaves-Kula_Agriculture_Park-Maui_(24519082323).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/plumeria_rubra/leaf_6.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090609-0347-Plumeria_rubra-red_flowers_and_leaves-Haiku-Maui_(24336332563).jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "bark",
@@ -117,6 +218,26 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alari_flower.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/plumeria_rubra/flower_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-08-03_15_32_44_Plumeria_flowers_along_Mercer_County_Route_643_(Lower_Ferry_Road)_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/plumeria_rubra/flower_3.webp",
+      "author": "de:Benutzer:AlterVista",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rote_Frangipani.jpg",
       "width": 900,
       "height": 675
     }

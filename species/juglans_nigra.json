@@ -59,6 +59,77 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/juglans_nigra/tree_3.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_walnut_in_Prospect_Park_(92401p).jpg",
+      "width": 591,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juglans_nigra/tree_4.webp",
+      "author": "Jim Linwood from London",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Mable_Hill_Park_Black_Walnut_Tree_-_London._(4621671958).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juglans_nigra/tree_5.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cylburn_Arboretum_Black_Walnut_June_2024.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juglans_nigra/tree_6.webp",
+      "author": "Marek Olbrzymek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Walnut_Tree_in_Kvasice_CZ.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juglans_nigra/tree_7.webp",
+      "season": "winter",
+      "author": "Adrian Grycuk",
+      "license": "CC BY-SA 3.0 PL",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pomnik_przyrody_orzech_czarny_rosn%C4%85cy_przy_pa%C5%82acu_Krasi%C5%84skich_w_Warszawie_2023.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juglans_nigra/tree_8.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tournai_AR1aJPG.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juglans_nigra/tree_9.webp",
+      "author": "R. A. Nonenmacher",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juglans_nigra_SCA-0322.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/juglans_nigra/leaf_1.webp",
       "author": "Forest & Kim Starr",
@@ -90,6 +161,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/juglans_nigra/leaf_4.webp",
+      "author": "Sebastian Wallroth",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Park_am_Wei%C3%9Fen_See_2014_045.JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/juglans_nigra/leaf_5.webp",
+      "author": "Jeffrey Beall",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Walnut_Leaves.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/juglans_nigra/bark_1.webp",
       "author": "Gmihail at Serbian Wikipedia",
@@ -98,6 +189,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juglans_nigra_bark.jpg",
       "width": 900,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/juglans_nigra/bark_2.webp",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Walnut_Bark_Detail.JPG",
+      "width": 900,
+      "height": 721
     },
     {
       "kind": "fruit",
@@ -118,6 +219,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juglans_nigra_BW_2024-04-09_17-44-42_Stack.jpg",
       "width": 900,
       "height": 598
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/juglans_nigra/fruit_3.webp",
+      "author": "Ryan Hodnett",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eastern_Black_Walnut_(Juglans_nigra)_-_Kitchener,_Ontario_2019-07-28.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/juglans_nigra/flower_1.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_catkins_Juglans_nigra1.jpg",
+      "width": 900,
+      "height": 900
     }
   ]
 }

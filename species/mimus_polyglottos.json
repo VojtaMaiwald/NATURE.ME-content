@@ -70,6 +70,96 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/mimus_polyglottos/bird_4.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_mockingbird_in_Green-Wood_Cemetery_(55669).jpg",
+      "width": 900,
+      "height": 680
+    },
+    {
+      "kind": "bird",
+      "asset": "images/mimus_polyglottos/bird_5.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mockingbird_on_the_North_Lake_Trail_(36851).jpg",
+      "width": 900,
+      "height": 679
+    },
+    {
+      "kind": "bird",
+      "asset": "images/mimus_polyglottos/bird_6.webp",
+      "author": "Mdf , edited by Fir0002",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mimus-polyglottos-002_edit.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "bird",
+      "asset": "images/mimus_polyglottos/bird_7.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_mockingbird_in_JBWR_(50741).jpg",
+      "width": 846,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/mimus_polyglottos/bird_8.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mockingbird_in_GWC_(80753).jpg",
+      "width": 900,
+      "height": 638
+    },
+    {
+      "kind": "bird",
+      "asset": "images/mimus_polyglottos/bird_9.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mockingbird_(78213).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/mimus_polyglottos/bird_10.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250113_northern_mockingbird_hockanum_river_PD202082.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/mimus_polyglottos/bird_11.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:202403081740_northern_mockingbird_south_meadows_PD202970.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/mimus_polyglottos/bird_12.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_mockingbird_(60331).jpg",
+      "width": 900,
+      "height": 638
+    },
+    {
       "kind": "flight",
       "asset": "images/mimus_polyglottos/flight_1.webp",
       "author": "Russ",
@@ -78,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mockingbird_in_flight_west_meadow_(27820213361).jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/mimus_polyglottos/flight_2.webp",
+      "author": "Dorian Wallender from Lake Havasu City, Arizona, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MOCKINGBIRD_(33976805456).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/mimus_polyglottos/flight_3.webp",
+      "author": "Chiltepinster",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mocking_Bird_Dance.jpg",
+      "width": 900,
+      "height": 604
     },
     {
       "kind": "juvenile",

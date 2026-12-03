@@ -72,6 +72,96 @@
       "height": 722
     },
     {
+      "kind": "bird",
+      "asset": "images/coracias_garrulus/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_roller_(Coracias_garrulus)_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_garrulus/bird_5.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_roller_(Coracias_garrulus).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_garrulus/bird_6.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coracias_garrulus_-_European_roller_05.jpg",
+      "width": 900,
+      "height": 606
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_garrulus/bird_7.webp",
+      "author": "Zuzka.lacko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coracias_garrulus_arch%C3%ADv_SOS.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_garrulus/bird_8.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coracias_garrulus_-_European_roller_06.jpg",
+      "width": 900,
+      "height": 609
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_garrulus/bird_9.webp",
+      "author": "Wald1siedel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coracias_garrulusBlauracke_05.jpg",
+      "width": 900,
+      "height": 695
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_garrulus/bird_10.webp",
+      "author": "Artur Mikołajewski",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coracias_garrulus_am.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_garrulus/bird_11.webp",
+      "author": "I Love Trees",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coracias_garrulus_-Kruger_National_Park,_South_Africa-8.jpg",
+      "width": 900,
+      "height": 647
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_garrulus/bird_12.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passing_(19938746882).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
       "kind": "flight",
       "asset": "images/coracias_garrulus/flight_1.webp",
       "author": "Charles J. Sharp",
@@ -80,6 +170,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_roller_(Coracias_garrulus)_in_flight.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/coracias_garrulus/flight_2.webp",
+      "author": "Norberto Esteves",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coracias_garrulus,_Alentejo,_Portugal.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/coracias_garrulus/flight_3.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arrival_(47961559816).jpg",
+      "width": 900,
+      "height": 720
     }
   ]
 }

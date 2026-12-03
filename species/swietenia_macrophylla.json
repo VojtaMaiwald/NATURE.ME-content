@@ -62,6 +62,56 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/swietenia_macrophylla/tree_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180406-0651-Swietenia_macrophylla-fruiting_habit-Airpot_Hilo-Hawaii_(26497888637).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/swietenia_macrophylla/tree_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110330-4019-Swietenia_macrophylla-habit-Garden_of_Eden_Keanae-Maui_(24450434044).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/swietenia_macrophylla/tree_5.webp",
+      "author": "Titha62",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caoba_(Swietenia_macrophylla),_%C3%A1rbol_patrimonial_de_la_provincia_de_Moyobamba_06.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/swietenia_macrophylla/tree_6.webp",
+      "author": "Titha62",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caoba_(Swietenia_macrophylla),_%C3%A1rbol_patrimonial_de_la_provincia_de_Moyobamba_08.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/swietenia_macrophylla/tree_7.webp",
+      "author": "Ken Lund from Reno, Nevada, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swietenia_macrophylla_(51130674584).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/swietenia_macrophylla/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -82,6 +132,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/swietenia_macrophylla/leaf_3.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swietenia_macrophylla_2zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/swietenia_macrophylla/leaf_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090714-2830-Swietenia_macrophylla-leaves-Honokahau_Valley-Maui_(24968218295).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/swietenia_macrophylla/leaf_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090714-2836-Swietenia_macrophylla-leaves-Honokahau_Valley-Maui_(24941925416).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/swietenia_macrophylla/bark_1.webp",
       "author": "Vinayaraj",
@@ -92,6 +172,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/swietenia_macrophylla/bark_2.webp",
+      "author": "Jeevan Jose, Kerala, India",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swietenia_macrophylla_at_Kadavoor.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "fruit",
       "asset": "images/swietenia_macrophylla/fruit_1.webp",
       "author": "Forest and Kim Starr",
@@ -100,6 +190,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-180406-0653-Swietenia_macrophylla-fruit_leaves-Airport_Hilo-Hawaii_(41326315972).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/swietenia_macrophylla/fruit_2.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swietenia_macrophylla_seeds_at_Periya_(6).jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "flower",

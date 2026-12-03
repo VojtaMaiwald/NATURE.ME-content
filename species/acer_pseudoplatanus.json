@@ -75,6 +75,69 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/acer_pseudoplatanus/tree_4.webp",
+      "season": "summer",
+      "author": "Im Fokus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wuppertal,_Engelsgarten,_NO-Rand,_westl._Berg-Ahorn.jpg",
+      "width": 667,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_pseudoplatanus/tree_5.webp",
+      "season": "summer",
+      "author": "Im Fokus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wuppertal,_Engelsgarten,_NO-Rand,_Berg-Ahorn-Duo,_Bild_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_pseudoplatanus/tree_6.webp",
+      "author": "Richard Mayer",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahornbaum_-_panoramio.jpg",
+      "width": 900,
+      "height": 678
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_pseudoplatanus/tree_7.webp",
+      "author": "UnreifeKirsche",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ahornbaum_auf_dem_Farrenberg.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_pseudoplatanus/tree_8.webp",
+      "author": "Craig Wallace",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Tree,_Kirkwall_-_geograph.org.uk_-_7620605.jpg",
+      "width": 695,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_pseudoplatanus/tree_9.webp",
+      "season": "spring",
+      "author": "Adrian Taylor",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_tree_in_Sycamore_Gap_-_geograph.org.uk_-_7896908.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/acer_pseudoplatanus/leaf_1.webp",
       "author": "Jutta234",
@@ -96,6 +159,36 @@
       "height": 766
     },
     {
+      "kind": "leaf",
+      "asset": "images/acer_pseudoplatanus/leaf_3.webp",
+      "author": "Rudolphous",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_(Gewone_esdoorn)_-_Klein_Leeuwenhorst,_Noordwijkerhout.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_pseudoplatanus/leaf_4.webp",
+      "author": "Flocci Nivis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260517_Pediaspis_aceris_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_pseudoplatanus/leaf_5.webp",
+      "author": "Aethonatic",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_(5)_-_16_June_2025.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/acer_pseudoplatanus/bark_1.webp",
       "author": "Krzysztof Golik",
@@ -104,6 +197,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_Acer_pseudoplatanus.jpg",
       "width": 600,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/acer_pseudoplatanus/bark_2.webp",
+      "author": "Pieter Delicaat",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kleve-Keeken_Katharinenweg_13_PM18-06.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "fruit",
@@ -116,6 +219,16 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/acer_pseudoplatanus/fruit_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130817Acer_pseudoplatanus4.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/acer_pseudoplatanus/flower_1.webp",
       "author": "Krzysztof Ziarnek",
@@ -124,6 +237,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_infloresc_kz.JPG",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acer_pseudoplatanus/flower_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_kz06.jpg",
+      "width": 900,
+      "height": 643
     }
   ]
 }

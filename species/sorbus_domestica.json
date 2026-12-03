@@ -84,6 +84,68 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/sorbus_domestica/tree_5.webp",
+      "season": "spring",
+      "author": "Friedrich Haag",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:073_2015_05_25_Speierling_s%C3%BCdlich_von_Meckenheim_(Wiki_Loves_Earth_2015).jpg",
+      "width": 900,
+      "height": 702
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_domestica/tree_6.webp",
+      "author": "Friedrich Haag",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:065_2015_05_25_Speierling_am_Hohlweg_(Wiki_Loves_Earth_2015).jpg",
+      "width": 851,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_domestica/tree_7.webp",
+      "author": "Rainer Lippert",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Speierling_Castell,_2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_domestica/tree_8.webp",
+      "author": "Martin Babarik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Sorb_Tree_near_Uzovsk%C3%A1_Panica_SK.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_domestica/tree_9.webp",
+      "author": "KaiBorgeest",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AB_ND08_ServiceTree_May.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_domestica/tree_10.webp",
+      "season": "autumn",
+      "author": "Chorda666",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adamcova_oskeru%C5%A1a.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/sorbus_domestica/leaf_1.webp",
       "season": "spring",
@@ -105,6 +167,36 @@
       "height": 674
     },
     {
+      "kind": "leaf",
+      "asset": "images/sorbus_domestica/leaf_3.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_domestica_sl13.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_domestica/leaf_4.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_domestica_sl11.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_domestica/leaf_5.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_domestica_sl10.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/sorbus_domestica/bark_1.webp",
       "author": "Michael Kranewitter, Vienna",
@@ -112,6 +204,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Speierling_-_Rinde.JPG",
       "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sorbus_domestica/bark_2.webp",
+      "author": "Braveheart",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Speierling,_Winzendorf_08.jpg",
+      "width": 600,
       "height": 900
     },
     {
@@ -123,6 +225,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_domestica_000_045_481_O.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sorbus_domestica/fruit_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130623Sorbus_domestica2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sorbus_domestica/fruit_3.webp",
+      "author": "Colsu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_domestica_-_fruit.jpg",
+      "width": 900,
+      "height": 598
     }
   ]
 }

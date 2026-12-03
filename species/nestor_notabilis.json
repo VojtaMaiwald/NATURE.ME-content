@@ -70,6 +70,76 @@
       "height": 598
     },
     {
+      "kind": "bird",
+      "asset": "images/nestor_notabilis/bird_4.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nestor_notabilis_in_Arthur%27s_Pass_NP_02.jpg",
+      "width": 900,
+      "height": 619
+    },
+    {
+      "kind": "bird",
+      "asset": "images/nestor_notabilis/bird_5.webp",
+      "author": "Ben Hofstetter",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Profile_of_a_kea.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/nestor_notabilis/bird_6.webp",
+      "author": "Tony Hisgett from Birmingham, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kea_9_(31516949041).jpg",
+      "width": 841,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/nestor_notabilis/bird_7.webp",
+      "author": "Tony Hisgett from Birmingham, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kea_10_(31516930061).jpg",
+      "width": 900,
+      "height": 667
+    },
+    {
+      "kind": "bird",
+      "asset": "images/nestor_notabilis/bird_8.webp",
+      "author": "JJ Harrison",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kea_0A2A7264.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/nestor_notabilis/bird_9.webp",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kea._(8367287212).jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/nestor_notabilis/bird_10.webp",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kea_(Nestor_notabilis)_(8100867771).jpg",
+      "width": 900,
+      "height": 628
+    },
+    {
       "kind": "flight",
       "asset": "images/nestor_notabilis/flight_1.webp",
       "author": "Christian Mehlführer, User:Chmehl",
@@ -80,6 +150,26 @@
       "height": 600
     },
     {
+      "kind": "flight",
+      "asset": "images/nestor_notabilis/flight_2.webp",
+      "author": "Tony Hisgett from Birmingham, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keas_(31472122421).jpg",
+      "width": 900,
+      "height": 696
+    },
+    {
+      "kind": "flight",
+      "asset": "images/nestor_notabilis/flight_3.webp",
+      "author": "Ben Hofstetter",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flight_of_the_kea.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "juvenile",
       "asset": "images/nestor_notabilis/juvenile_1.webp",
       "author": "Christian Mehlführer, User:Chmehl",
@@ -88,6 +178,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kea_MC.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/nestor_notabilis/juvenile_2.webp",
+      "author": "Tony Hisgett from Birmingham, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_Kea_(30849890373).jpg",
+      "width": 900,
+      "height": 793
     }
   ]
 }

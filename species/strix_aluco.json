@@ -72,6 +72,96 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/strix_aluco/bird_4.webp",
+      "author": "Andreas Trepte",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Waldkauz-Strix_aluco.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/strix_aluco/bird_5.webp",
+      "author": "K.-M. Hansche - Edited by: Arad",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tawny_wiki_edit1.jpg",
+      "width": 606,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/strix_aluco/bird_6.webp",
+      "author": "Richard Bartz , Munich aka Makro Freak",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strix_aluco_Richard_Bartz.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/strix_aluco/bird_7.webp",
+      "author": "Chrumps",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strix_aluco_aluco.jpg",
+      "width": 643,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/strix_aluco/bird_8.webp",
+      "author": "Peter Trimming",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:On_Otter_Watch.jpg",
+      "width": 900,
+      "height": 627
+    },
+    {
+      "kind": "bird",
+      "asset": "images/strix_aluco/bird_9.webp",
+      "author": "Alexander Flume",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kautz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/strix_aluco/bird_10.webp",
+      "author": "Mukkasfoto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kattuggla,_ton%C3%A5ring.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/strix_aluco/bird_11.webp",
+      "author": "WaldFeewald",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C3%B6sender_Waldkauz.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/strix_aluco/bird_12.webp",
+      "author": "Aneta p",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puszczyk_zwyczajny.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/strix_aluco/flight_1.webp",
       "author": "Peter Trimming",
@@ -80,6 +170,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27Aluco%27_-_geograph.org.uk_-_2448936.jpg",
       "width": 900,
       "height": 758
+    },
+    {
+      "kind": "flight",
+      "asset": "images/strix_aluco/flight_2.webp",
+      "author": "BVA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tawny_owl_at_night_(42511916510).jpg",
+      "width": 900,
+      "height": 667
+    },
+    {
+      "kind": "flight",
+      "asset": "images/strix_aluco/flight_3.webp",
+      "author": "Peter Trimming from Croydon, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%27Florence%27_(5541288208).jpg",
+      "width": 900,
+      "height": 590
     },
     {
       "kind": "juvenile",

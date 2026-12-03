@@ -71,6 +71,61 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/cercis_siliquastrum/tree_4.webp",
+      "season": "spring",
+      "author": "Bosc d'Anjou from Portugal",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Judas_tree_(33424813700).jpg",
+      "width": 900,
+      "height": 645
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercis_siliquastrum/tree_5.webp",
+      "season": "spring",
+      "author": "Lazaregagnidze",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E1%83%90%E1%83%A0%E1%83%A6%E1%83%90%E1%83%95%E1%83%90%E1%83%9C%E1%83%98_Cercis_siliquastrum_Judasbaum_2.JPG",
+      "width": 664,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercis_siliquastrum/tree_6.webp",
+      "season": "spring",
+      "author": "Anna1894",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trees2165.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercis_siliquastrum/tree_7.webp",
+      "season": "spring",
+      "author": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_Judas_tree_at_Myddelton_House,_Enfield,_London,_England.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cercis_siliquastrum/tree_8.webp",
+      "season": "autumn",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_in_Golden_Valley_Tree_Park,_May_2022_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/cercis_siliquastrum/leaf_1.webp",
       "author": "Claus Ableiter",
@@ -91,6 +146,36 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/cercis_siliquastrum/leaf_3.webp",
+      "author": "JLPC",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbre_de_Jud%C3%A9e_FR_2012.jpg",
+      "width": 900,
+      "height": 605
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cercis_siliquastrum/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_kz1.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cercis_siliquastrum/leaf_5.webp",
+      "author": "No machine-readable author provided. Sirbone72~commonswiki assumed (based on copyright claims)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_Siliquastrum_leaves.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/cercis_siliquastrum/bark_1.webp",
       "author": "Spiritia",
@@ -98,6 +183,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_bark,_Varna_1.jpg",
       "width": 508,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cercis_siliquastrum/bark_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B8%D0%B2_%D1%80%D0%BE%D0%B6%D0%BA%D0%BE%D0%B2_%E2%80%93_%D1%81%D1%82%D1%8A%D0%B1%D0%BB%D0%BE_2.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -111,6 +206,16 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/cercis_siliquastrum/fruit_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_Judaszowiec_wschodni_2021-10-02_03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/cercis_siliquastrum/flower_1.webp",
       "season": "spring",
@@ -120,6 +225,27 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140407Cercis_siliquastrum5.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cercis_siliquastrum/flower_2.webp",
+      "author": "Didier Descouens",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_MHNT.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cercis_siliquastrum/flower_3.webp",
+      "season": "spring",
+      "author": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cercis_siliquastrum_Judas_tree_flowering_trunk_at_Myddelton_House,_Enfield,_London_01.jpg",
+      "width": 600,
+      "height": 900
     }
   ]
 }

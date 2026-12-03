@@ -70,6 +70,38 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/ficus_carica/tree_4.webp",
+      "season": "winter",
+      "author": "de:Benutzer:Gibe",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feigenbaum.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_carica/tree_5.webp",
+      "author": "Adsp",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_carica_Obers%C3%B6llbach_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ficus_carica/tree_6.webp",
+      "season": "winter",
+      "author": "Daniel Capilla",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_carica_in_Patrocinio_Square.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/ficus_carica/leaf_1.webp",
       "author": "Björn S",
@@ -101,6 +133,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/ficus_carica/leaf_4.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_carica_008.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_carica/leaf_5.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140627Ficus_carica2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ficus_carica/leaf_6.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_carica_005.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
       "kind": "bark",
       "asset": "images/ficus_carica/bark_1.webp",
       "author": "Joanbanjo",
@@ -111,6 +173,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/ficus_carica/bark_2.webp",
+      "author": "pere prlpz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Figuera_del_parc_de_les_Aig%C3%BCes_P1500829.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "fruit",
       "asset": "images/ficus_carica/fruit_1.webp",
       "author": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of th...",
@@ -119,6 +191,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-08-03_Fruit_on_a_Fig-tree,_Pinhal,_Albufeira_(1).JPG",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_carica/fruit_2.webp",
+      "author": "Silverije",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smokve_na_grani.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ficus_carica/fruit_3.webp",
+      "author": "Bogdan Giuşcă",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corfu_fig_fruits_bgiu.jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

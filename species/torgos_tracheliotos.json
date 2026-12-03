@@ -70,6 +70,56 @@
       "height": 883
     },
     {
+      "kind": "bird",
+      "asset": "images/torgos_tracheliotos/bird_4.webp",
+      "author": "belgianchocolate from antwerpen, belgium , België , Belgique",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gier_(106763171).jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "bird",
+      "asset": "images/torgos_tracheliotos/bird_5.webp",
+      "author": "KCZooFan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lappet-faced_Vulture_1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/torgos_tracheliotos/bird_6.webp",
+      "author": "Jerry Pank from Dartford, United Kingdom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lappet-faced_vulture.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "bird",
+      "asset": "images/torgos_tracheliotos/bird_7.webp",
+      "author": "William Andrus from Greeley, CO, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torgos_tracheliotos_-Denver_Zoo,_Colorado,_USA-8a.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/torgos_tracheliotos/bird_8.webp",
+      "author": "KCZooFan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lappet-faced_Vulture_2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/torgos_tracheliotos/flight_1.webp",
       "author": "Dwergenpaartje",
@@ -78,6 +128,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torgos_tracheliotus_MM_flight.jpg",
       "width": 900,
       "height": 727
+    },
+    {
+      "kind": "flight",
+      "asset": "images/torgos_tracheliotos/flight_2.webp",
+      "author": "Liviocontini15",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lappetfacedvulture_in_flight.jpg",
+      "width": 900,
+      "height": 848
+    },
+    {
+      "kind": "flight",
+      "asset": "images/torgos_tracheliotos/flight_3.webp",
+      "author": "Packrueger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aegypius_tracheliotus_in_flight.jpg",
+      "width": 900,
+      "height": 598
     }
   ]
 }

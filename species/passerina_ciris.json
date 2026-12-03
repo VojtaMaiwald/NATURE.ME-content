@@ -70,6 +70,26 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/passerina_ciris/bird_4.webp",
+      "author": "Shiva Shenoy",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Painted_bunting1.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/passerina_ciris/bird_5.webp",
+      "author": "sergio niebla from Cd. Victoria, Tamaulipas, México",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passerina_ciris._Color%C3%ADn_sietecolores_(25991103768).jpg",
+      "width": 900,
+      "height": 683
+    },
+    {
       "kind": "female",
       "asset": "images/passerina_ciris/female_1.webp",
       "author": "kcthetc1",
@@ -78,6 +98,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passerina_ciris_463767050.jpg",
       "width": 759,
       "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/passerina_ciris/female_2.webp",
+      "author": "kcthetc1",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passerina_ciris_464189767.jpg",
+      "width": 847,
+      "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/passerina_ciris/female_3.webp",
+      "author": "kcthetc1",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passerina_ciris_462160436.jpg",
+      "width": 900,
+      "height": 728
+    },
+    {
+      "kind": "female",
+      "asset": "images/passerina_ciris/female_4.webp",
+      "author": "kcthetc1",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passerina_ciris_464802870.jpg",
+      "width": 900,
+      "height": 715
     }
   ]
 }

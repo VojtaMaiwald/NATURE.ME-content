@@ -60,6 +60,46 @@
       "height": 506
     },
     {
+      "kind": "bird",
+      "asset": "images/ptilonorhynchus_violaceus/bird_3.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_Bowerbird_(Ptilonorhynchus_violaceus)_male_(9876264985).jpg",
+      "width": 900,
+      "height": 610
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ptilonorhynchus_violaceus/bird_4.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_Bowerbird_(Ptilonorhynchus_violaceus)_male_(10086625123).jpg",
+      "width": 813,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ptilonorhynchus_violaceus/bird_5.webp",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_Bower_Bird._Female_flies_in._(15625642067).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ptilonorhynchus_violaceus/bird_6.webp",
+      "author": "Christine",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_Bowerbird,_adult_and_immature_males,_Canberra_(6126773690).jpg",
+      "width": 900,
+      "height": 579
+    },
+    {
       "kind": "female",
       "asset": "images/ptilonorhynchus_violaceus/female_1.webp",
       "author": "John Manger, CSIRO",
@@ -68,6 +108,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3574_Satin_Bowerbird.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/ptilonorhynchus_violaceus/female_2.webp",
+      "author": "gailhampshire from Cradley, Malvern, U.K",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_Bowerbird._Female._Ptilinorhynchus_violaceus_(15184506623).jpg",
+      "width": 900,
+      "height": 701
+    },
+    {
+      "kind": "female",
+      "asset": "images/ptilonorhynchus_violaceus/female_3.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_Bowerbird_(Ptilonorhynchus_violaceus)_female_(9743759392).jpg",
+      "width": 759,
+      "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/ptilonorhynchus_violaceus/female_4.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_Bower_Bird_(Ptilonorhynchus_violaceus)_immature_male_(10539495724).jpg",
+      "width": 900,
+      "height": 585
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/ptilonorhynchus_violaceus/juvenile_1.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_Bowerbird_young_male_-_Brunkerville.jpg",
+      "width": 900,
+      "height": 900
     }
   ]
 }

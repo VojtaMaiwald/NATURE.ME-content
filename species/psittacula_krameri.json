@@ -71,6 +71,76 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/psittacula_krameri/bird_4.webp",
+      "author": "Princepauljoy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF_%E0%A6%B8%E0%A6%AC%E0%A7%81%E0%A6%9C_%E0%A6%9F%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%93_%E0%A6%A4%E0%A6%BE%E0%A6%B0_%E0%A6%A6%E0%A7%81%E0%A6%87%E0%A6%9F%E0%A6%BF_%E0%A6%9B%E0%A6%BE%E0%A6%A8%E0%A6%BE.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/psittacula_krameri/bird_5.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacula_krameri_-_Maroparque.jpg",
+      "width": 900,
+      "height": 759
+    },
+    {
+      "kind": "bird",
+      "asset": "images/psittacula_krameri/bird_6.webp",
+      "author": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacula_krameri,_Israel.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/psittacula_krameri/bird_7.webp",
+      "author": "Christoph Sager",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halsbandsittich_auf_Hotelbalkon_2025-11-20_CS.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/psittacula_krameri/bird_8.webp",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halsbandsittich_(Psittacula_krameri)_im_Garten.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/psittacula_krameri/bird_9.webp",
+      "author": "Andreas Eichler",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013.07.15.-4-Vogelstangsee_Mannheim-Halsbandsittich-Weibchen.jpg",
+      "width": 900,
+      "height": 802
+    },
+    {
+      "kind": "bird",
+      "asset": "images/psittacula_krameri/bird_10.webp",
+      "author": "Thinula",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Girawa.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "female",
       "asset": "images/psittacula_krameri/female_1.webp",
       "author": "Charles Lam",
@@ -81,6 +151,26 @@
       "height": 675
     },
     {
+      "kind": "female",
+      "asset": "images/psittacula_krameri/female_2.webp",
+      "author": "Flavio",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacula_krameri_-_Rehovot,_Israel_-female-8.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "female",
+      "asset": "images/psittacula_krameri/female_3.webp",
+      "author": "Garry Knight",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacula_krameri_-Wimbledon_Common,_London_-female-8.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/psittacula_krameri/flight_1.webp",
       "author": "Gowthaman k.a",
@@ -89,6 +179,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roseringed_parakeet_01.jpg",
       "width": 900,
       "height": 506
+    },
+    {
+      "kind": "flight",
+      "asset": "images/psittacula_krameri/flight_2.webp",
+      "author": "Sanjoykumar99",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A6%AC%E0%A7%81%E0%A6%9C_%E0%A6%9F%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE,_%E0%A6%A8%E0%A6%93%E0%A6%97%E0%A6%BE%E0%A6%81.jpg",
+      "width": 743,
+      "height": 900
     }
   ]
 }

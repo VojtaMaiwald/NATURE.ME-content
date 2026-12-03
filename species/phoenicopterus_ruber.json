@@ -71,6 +71,76 @@
       "height": 643
     },
     {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_ruber/bird_4.webp",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_in_S%C3%A3o_Paulo_Zoo.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_ruber/bird_5.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_-_R%C3%A9serve_africaine_de_Sigean_02.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_ruber/bird_6.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_%26_P._roseus_-_R%C3%A9serve_africaine_de_Sigean_01.jpg",
+      "width": 900,
+      "height": 629
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_ruber/bird_7.webp",
+      "author": "Snacke47",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SN_DSC_5584.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_ruber/bird_8.webp",
+      "author": "Thomas Griesbeck jack_scorner",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamingo_Thomas_Griesbeck_2016-09-06_(Unsplash).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_ruber/bird_9.webp",
+      "author": "Charles Patrick Ewing",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamingo_-_27302878861.jpg",
+      "width": 900,
+      "height": 593
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_ruber/bird_10.webp",
+      "author": "Amado Demesa from DF, México",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamenco_Americano,_American_Flamingo,_Phoenicopterus_ruber_(15599579873).jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
       "kind": "flight",
       "asset": "images/phoenicopterus_ruber/flight_1.webp",
       "author": "kuhnmi",
@@ -81,6 +151,36 @@
       "height": 506
     },
     {
+      "kind": "flight",
+      "asset": "images/phoenicopterus_ruber/flight_2.webp",
+      "author": "Fernando Flores from Caracas, Venezuela",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Flamingo_-_Flamenco_(Phoenicopterus_ruber)_(11854683776).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/phoenicopterus_ruber/flight_3.webp",
+      "author": "Brandon Trentler from USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Flamingo_-_Flickr_-_btrentler.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "flight",
+      "asset": "images/phoenicopterus_ruber/flight_4.webp",
+      "author": "Haplochromis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kubaflamingos_fliegend.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "juvenile",
       "asset": "images/phoenicopterus_ruber/juvenile_1.webp",
       "author": "JeffreyGammon",
@@ -89,6 +189,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Flamingo_Juvenile_JG.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/phoenicopterus_ruber/juvenile_2.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_Schlafender_Jungvogel.JPG",
+      "width": 675,
+      "height": 900
     }
   ]
 }

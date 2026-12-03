@@ -62,6 +62,69 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/quercus_rubra/tree_3.webp",
+      "season": "autumn",
+      "author": "Berri Gerjuoy. Msact at English Wikipedia",
+      "license": "CC BY-SA 1.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salem_Oak_Tree_-_Salem,_NJ_-_November_2012.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_rubra/tree_4.webp",
+      "season": "autumn",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%B2%D0%B5%D0%BD_%D0%B4%D1%8A%D0%B1_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_rubra/tree_5.webp",
+      "author": "Globetrotter19",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bourg-Saint-And%C3%A9ol_memorial_tree,_2020_Albertirsa.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_rubra/tree_6.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monceau-sur-Sambre_AR1aJPG.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_rubra/tree_7.webp",
+      "author": "Arlington National Cemetery",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medal_of_Honor_Trees_at_Arlington_National_Cemetery,_Arlington,_Virginia,_June_18,_2024_-_7.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_rubra/tree_8.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-11-29_11_39_42_The_crown_of_a_Red_Oak_during_late_autumn_within_Horsepen_Run_Stream_Valley_Park_in_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/quercus_rubra/leaf_1.webp",
       "author": "Angela Huster",
@@ -93,6 +156,37 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/quercus_rubra/leaf_4.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D1%87%D0%B5%D1%80%D0%B2%D0%B5%D0%BD_%D0%B4%D1%8A%D0%B1_-_%D0%BB%D0%B8%D1%81%D1%82%D0%B0_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_rubra/leaf_5.webp",
+      "season": "autumn",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III_--_2018_--_1487.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_rubra/leaf_6.webp",
+      "author": "Katrin Schneider / korina.info",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korina_2018-09-01_Quercus_rubra.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
       "kind": "bark",
       "asset": "images/quercus_rubra/bark_1.webp",
       "author": "David J. Stang",
@@ -101,6 +195,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_rubra_103zz.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/quercus_rubra/bark_2.webp",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_Red_Oak_(30905870111).jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "fruit",
@@ -113,6 +217,16 @@
       "height": 600
     },
     {
+      "kind": "fruit",
+      "asset": "images/quercus_rubra/fruit_2.webp",
+      "author": "AfroBrazilian",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_rubra_01.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/quercus_rubra/flower_1.webp",
       "author": "Ввласенко",
@@ -121,6 +235,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blooming_of_Red_oak_(Quercus_rubra).jpg",
       "width": 900,
       "height": 735
+    },
+    {
+      "kind": "flower",
+      "asset": "images/quercus_rubra/flower_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130424Quercus_rubra3.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

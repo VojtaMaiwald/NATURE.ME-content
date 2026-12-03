@@ -88,6 +88,69 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/betula_pendula/tree_5.webp",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solitaire_berk_(Betula)_in_een_prachtig_landschap._Locatie,_natuurgebied_Delleboersterheide_%E2%80%93_Catspoele_03.jpg",
+      "width": 752,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pendula/tree_6.webp",
+      "season": "summer",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Westruper_Heide_--_2025_--_8721.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pendula/tree_7.webp",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Popk%C3%B3w,_G%C3%B3ry_Bialskie,_Sudety_6.jpg",
+      "width": 900,
+      "height": 578
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pendula/tree_8.webp",
+      "author": "Percita at Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pendula_Finland.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pendula/tree_9.webp",
+      "season": "autumn",
+      "author": "ThibautRe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birch_with_autumn_foliage_in_Drakenbergsparken_02.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pendula/tree_10.webp",
+      "season": "winter",
+      "author": "A.Savin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kolomenskoe_in_white_-_Dec12_-_03_snow.jpg",
+      "width": 635,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/betula_pendula/leaf_1.webp",
       "author": "Marija Gajić",
@@ -108,6 +171,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/betula_pendula/leaf_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_oycoviensis_kz03.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_pendula/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_oycoviensis_kz01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_pendula/leaf_5.webp",
+      "author": "Marija Gajić",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pendula_(23).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/betula_pendula/bark_1.webp",
       "author": "gailhampshire from Cradley, Malvern, U.K",
@@ -118,6 +211,26 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/betula_pendula/bark_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-06-06_10_13_58_Birch_bark_on_a_tree_growing_along_Bridge_Plaza_North_in_Fort_Lee,_Bergen_County,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/betula_pendula/fruit_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_oycoviensis_kz02.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
       "kind": "flower",
       "asset": "images/betula_pendula/flower_1.webp",
       "author": "DimiTalen",
@@ -126,6 +239,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pendula_male_catkins_2.jpg",
       "width": 606,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/betula_pendula/flower_2.webp",
+      "author": "Peter O'Connor aka anemoneprojectors from Stevenage, United Kingdom",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silver_birch_(Betula_pendula)_female_catkin_(33926811091).jpg",
+      "width": 900,
+      "height": 676
     }
   ]
 }

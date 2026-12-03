@@ -70,6 +70,76 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/agelaius_phoeniceus/bird_4.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-winged_blackbird_singing_in_Montezuma_(14674).jpg",
+      "width": 900,
+      "height": 633
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agelaius_phoeniceus/bird_5.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agelaius_phoeniceus_PP.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agelaius_phoeniceus/bird_6.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-winged_blackbird_singing_(63493).jpg",
+      "width": 900,
+      "height": 627
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agelaius_phoeniceus/bird_7.webp",
+      "author": "Fabian Roudra Baroi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-winged_blackbird,_Highpark_05.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agelaius_phoeniceus/bird_8.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260423_red_winged_blackbird_ford_lake_PD06788.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agelaius_phoeniceus/bird_9.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20251016_red_winged_blackbird_ford_lake_PD204843.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/agelaius_phoeniceus/bird_10.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250406_red_winged_blackbird_beaver_brook_open_space_PD204356.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "female",
       "asset": "images/agelaius_phoeniceus/female_1.webp",
       "author": "No machine-readable author provided. Mdf assumed (based on copyright claims)",
@@ -80,6 +150,16 @@
       "height": 600
     },
     {
+      "kind": "female",
+      "asset": "images/agelaius_phoeniceus/female_2.webp",
+      "author": "Rodney Campbell",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agelaius_phoeniceus_-Michigan,_USA_-female-8.jpg",
+      "width": 900,
+      "height": 652
+    },
+    {
       "kind": "flight",
       "asset": "images/agelaius_phoeniceus/flight_1.webp",
       "author": "Scott Robinson",
@@ -88,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Redwing_Flight_2.jpg",
       "width": 900,
       "height": 524
+    },
+    {
+      "kind": "flight",
+      "asset": "images/agelaius_phoeniceus/flight_2.webp",
+      "author": "USFWS Mountain-Prairie",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-winged_Blackbird_in_Flight_(8601173968).jpg",
+      "width": 900,
+      "height": 667
+    },
+    {
+      "kind": "flight",
+      "asset": "images/agelaius_phoeniceus/flight_3.webp",
+      "author": "Unknown author Unknown author",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_red_wing_blackbird.jpg",
+      "width": 900,
+      "height": 610
     },
     {
       "kind": "juvenile",

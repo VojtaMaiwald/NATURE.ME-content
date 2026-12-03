@@ -71,6 +71,27 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/acer_opalus/tree_4.webp",
+      "author": "GioRan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_opalus_mill_20230526_103233.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_opalus/tree_5.webp",
+      "season": "autumn",
+      "author": "Isidre blanc",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ACER_OPALUS_-_QUERALT_-_IB-052_(Blada).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/acer_opalus/leaf_1.webp",
       "author": "Liné1",
@@ -91,6 +112,46 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/acer_opalus/leaf_3.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_opalus_in_Eastwoodhill_Arboretum_(2).jpg",
+      "width": 900,
+      "height": 732
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_opalus/leaf_4.webp",
+      "author": "Salicyna",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_opalus_2018-05-22_2458.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_opalus/leaf_5.webp",
+      "author": "MurielBendel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_opalus_leaf.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_opalus/leaf_6.webp",
+      "author": "Salicyna",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_opalus_2018-05-22_2460.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/acer_opalus/bark_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -99,6 +160,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_opalus_subsp._obtusatum_Klon_w%C5%82oski_podgat._t%C4%99polistny_2024-04-13_04.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/acer_opalus/bark_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_opalus_subsp._obtusatum_Klon_w%C5%82oski_podgat._t%C4%99polistny_2024-04-13_03.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "fruit",
@@ -111,6 +182,16 @@
       "height": 600
     },
     {
+      "kind": "fruit",
+      "asset": "images/acer_opalus/fruit_2.webp",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_opalus_in_Parc_de_la_Tete_d%27Or_(2).jpg",
+      "width": 900,
+      "height": 612
+    },
+    {
       "kind": "flower",
       "asset": "images/acer_opalus/flower_1.webp",
       "season": "spring",
@@ -118,6 +199,16 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowering_plants_BCP_017.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acer_opalus/flower_2.webp",
+      "author": "Isidre blanc",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ACER_OPALUS_-_MONTCALB_-_IB-053_(Blada).JPG",
       "width": 900,
       "height": 675
     }

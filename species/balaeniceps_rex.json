@@ -70,6 +70,76 @@
       "height": 735
     },
     {
+      "kind": "bird",
+      "asset": "images/balaeniceps_rex/bird_4.webp",
+      "author": "Olaf Oliviero Riemer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_(Schuhschnabel_-_Shoebill)_-_Weltvogelpark_Walsrode_2010-10.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/balaeniceps_rex/bird_5.webp",
+      "author": "Olaf Oliviero Riemer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schuhschnabel_(Koerperpflege)_-_Weltvogelpark_Walsrode_2010.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/balaeniceps_rex/bird_6.webp",
+      "author": "Hjalmar Gislason from Reykjavik, Iceland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shoebill_-_pretty_it_ain%27t!.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/balaeniceps_rex/bird_7.webp",
+      "author": "Guérin Nicolas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_2_(zoo_Zurich).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/balaeniceps_rex/bird_8.webp",
+      "author": "Leyo",
+      "license": "CC BY-SA 3.0 CH",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/ch/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_Zoo_Z%C3%BCrich_3.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/balaeniceps_rex/bird_9.webp",
+      "author": "pelican さん https://www.flickr.com/photos/pelican/",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noichi_zoo8_Shoebill.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/balaeniceps_rex/bird_10.webp",
+      "author": "Tasha Carl",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Gray_Eminence_(223709441).jpeg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/balaeniceps_rex/flight_1.webp",
       "author": "Johannes Bahrdt",

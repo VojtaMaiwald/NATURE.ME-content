@@ -84,6 +84,59 @@
       "height": 596
     },
     {
+      "kind": "tree",
+      "asset": "images/populus_alba/tree_5.webp",
+      "author": "Adam Hauner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Famous_tree_Topol_b%C3%ADl%C3%BD_v_Pozorce_in_2013_(2).JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_alba/tree_6.webp",
+      "season": "spring",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_alba_Topola_bia%C5%82a_2023-05-03_So%C5%82tysowice_07.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_alba/tree_7.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8F%D0%BB%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_7.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_alba/tree_8.webp",
+      "season": "autumn",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_alba_Topola_bia%C5%82a_2020-10-25_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_alba/tree_9.webp",
+      "season": "winter",
+      "author": "Herzi Pinki",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volkspark_Favoriten_01.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
       "kind": "leaf",
       "asset": "images/populus_alba/leaf_1.webp",
       "author": "H. Zell",
@@ -104,6 +157,48 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/populus_alba/leaf_3.webp",
+      "season": "summer",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_alba_Topola_bia%C5%82a_2020-06-29_04.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_alba/leaf_4.webp",
+      "season": "summer",
+      "author": "Joanna Boisse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Topola_bia%C5%82a_7521_7635.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_alba/leaf_5.webp",
+      "author": "Victor M. Vicente Selvas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulles_de_Populus_alba.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_alba/leaf_6.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8F%D0%BB%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0,_%D0%BA%D0%BB%D0%BE%D0%BD%D0%BA%D0%B0.jpg",
+      "width": 900,
+      "height": 814
+    },
+    {
       "kind": "bark",
       "asset": "images/populus_alba/bark_1.webp",
       "author": "Димитър Найденов / Dimìtar Nàydenov",
@@ -114,12 +209,42 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/populus_alba/bark_2.webp",
+      "author": "Utar Sigmal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8F%D0%BB%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_13.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/populus_alba/fruit_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8F%D0%BB%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%E2%80%93_%D0%BF%D0%BB%D0%BE%D0%B4%D0%BE%D0%B2%D0%B5_%D0%B8_%D0%BB%D0%B8%D1%81%D1%82%D0%B0.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/populus_alba/flower_1.webp",
       "author": "Димитър Найденов / Dimìtar Nàydenov",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8F%D0%BB%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%E2%80%93_%D0%BC%D1%8A%D0%B6%D0%BA%D0%BE_%D1%81%D1%8A%D1%86%D0%B2%D0%B5%D1%82%D0%B8%D0%B5_6.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/populus_alba/flower_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8F%D0%BB%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%E2%80%93_%D0%BC%D1%8A%D0%B6%D0%BA%D0%BE_%D1%81%D1%8A%D1%86%D0%B2%D0%B5%D1%82%D0%B8%D0%B5_3.jpg",
       "width": 675,
       "height": 900
     }

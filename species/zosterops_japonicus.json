@@ -70,6 +70,96 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/zosterops_japonicus/bird_4.webp",
+      "author": "Laitche",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_white-eye_in_Sakai,_Osaka,_February_2016.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zosterops_japonicus/bird_5.webp",
+      "author": "Laitche",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_white-eye_at_Tenn%C5%8Dji_Park_in_Osaka,_March_2016.jpg",
+      "width": 900,
+      "height": 593
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zosterops_japonicus/bird_6.webp",
+      "author": "Laitche",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_white-eye_at_Tenn%C5%8Dji_Park_in_Osaka,_January_2016.jpg",
+      "width": 900,
+      "height": 622
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zosterops_japonicus/bird_7.webp",
+      "author": "Kirkamon Guapo Cabello",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:07_Mountain_White-eye.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zosterops_japonicus/bird_8.webp",
+      "author": "Laitche",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_white-eye_at_Tenn%C5%8Dji_Park_in_Osaka,_March_2016_-_Crop.jpg",
+      "width": 900,
+      "height": 618
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zosterops_japonicus/bird_9.webp",
+      "author": "jiroh",
+      "license": "CC BY 2.1 JP",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.1/jp/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mejiro.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zosterops_japonicus/bird_10.webp",
+      "author": "Toshihiro Gamo from Yokohama, Kanagawa, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_White-eye_(%E3%83%A1%E3%82%B8%E3%83%AD)_(8311552656).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zosterops_japonicus/bird_11.webp",
+      "author": "Jason Thompson",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_White-Eye.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zosterops_japonicus/bird_12.webp",
+      "author": "Greg Peterson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_White_Eye_%E3%83%A1%E3%82%B8%E3%83%AD_(242130923).jpeg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/zosterops_japonicus/flight_1.webp",
       "author": "Yasuo Hamashima",
@@ -78,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zosterops_japonicus_Gumma-ken_Japan_20240310-_YAS5224.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/zosterops_japonicus/flight_2.webp",
+      "author": "Greg Peterson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_White_Eye_%E3%83%A1%E3%82%B8%E3%83%AD_(195520119).jpeg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/zosterops_japonicus/flight_3.webp",
+      "author": "kat",
+      "license": "CC BY 2.1 JP",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.1/jp/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zosterops_japonicus,_-Japan,_March_2011_a.jpg",
+      "width": 900,
+      "height": 665
     }
   ]
 }

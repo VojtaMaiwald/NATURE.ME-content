@@ -71,6 +71,86 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/antigone_antigone/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarus_crane_(Grus_antigone_antigone)_feeding_juvenile_Lumbini.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_antigone/bird_5.webp",
+      "author": "Marcin Konsek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Jurong_Bird_Park_(026).jpg",
+      "width": 900,
+      "height": 623
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_antigone/bird_6.webp",
+      "author": "Luc Viatour",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grus_antigone_Luc_viatour.jpg",
+      "width": 900,
+      "height": 895
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_antigone/bird_7.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:055_Sarus_cranes_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_antigone/bird_8.webp",
+      "author": "Sanjaya Tha Shrestha",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saras_crane_by_Sanjay_Tha_Shrestha.jpg",
+      "width": 900,
+      "height": 853
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_antigone/bird_9.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarus_Crane_by_Tisha_Mukherjee_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_antigone/bird_10.webp",
+      "author": "JJ Harrison",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarus_Crane_0A2A5229.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_antigone/bird_11.webp",
+      "author": "Garst, Warren, 1922-2016, photographer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_sarus_cranes_walking_in_tall_grass_-_DPLA_-_e961ccc6eafe76bd0188cf32c7aab770.jpg",
+      "width": 900,
+      "height": 605
+    },
+    {
       "kind": "flight",
       "asset": "images/antigone_antigone/flight_1.webp",
       "author": "Mike Prince from Bangalore, India",
@@ -79,6 +159,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarus_Cranes_(23277626629).jpg",
       "width": 900,
       "height": 506
+    },
+    {
+      "kind": "flight",
+      "asset": "images/antigone_antigone/flight_2.webp",
+      "author": "Mike Prince from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarus_Cranes_(23619492476).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/antigone_antigone/flight_3.webp",
+      "author": "Dr. Raju Kasambe",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarus_Cranes_Grus_antigone_Gondia_Maharashtra_(4).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/antigone_antigone/juvenile_1.webp",
+      "author": "Dr. Raju Kasambe",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarus_Cranes_Grus_antigone_with_juvenile_Maharashtra_(3).jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

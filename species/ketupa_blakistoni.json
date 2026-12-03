@@ -70,6 +70,26 @@
       "height": 898
     },
     {
+      "kind": "bird",
+      "asset": "images/ketupa_blakistoni/bird_4.webp",
+      "author": "Yinanzhangwildlifephotography",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:291A1924_1_2-%E6%81%A2%E5%A4%8D%E7%9A%84.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ketupa_blakistoni/bird_5.webp",
+      "author": "Robert tdc",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blakiston%60s_fish_owl.jpg",
+      "width": 900,
+      "height": 597
+    },
+    {
       "kind": "flight",
       "asset": "images/ketupa_blakistoni/flight_1.webp",
       "author": "Julie Edgley",

@@ -84,6 +84,67 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/carpinus_betulus/tree_5.webp",
+      "author": "Boschfoto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J%C3%A4gersbrunn,_Hainbuche_HB-05.jpg",
+      "width": 851,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carpinus_betulus/tree_6.webp",
+      "author": "Boschfoto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:J%C3%A4gersbrunn,_Hainbuche_HB-04.jpg",
+      "width": 900,
+      "height": 783
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carpinus_betulus/tree_7.webp",
+      "author": "X-Javier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbre_Mairie_Puteaux.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carpinus_betulus/tree_8.webp",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_-_Arnold_Arboretum_-_DSC06916.JPG",
+      "width": 810,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carpinus_betulus/tree_9.webp",
+      "season": "autumn",
+      "author": "Peterf",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturdenkmal_Hainbuche_Wilrampark_M%C3%BCnchen.jpg",
+      "width": 900,
+      "height": 844
+    },
+    {
+      "kind": "tree",
+      "asset": "images/carpinus_betulus/tree_10.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_001.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/carpinus_betulus/leaf_1.webp",
       "author": "4028mdk09",
@@ -104,12 +165,53 @@
       "height": 490
     },
     {
+      "kind": "leaf",
+      "asset": "images/carpinus_betulus/leaf_3.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_leaf_01_by_Line1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/carpinus_betulus/leaf_4.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130530Hain_Rotbuche.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/carpinus_betulus/leaf_5.webp",
+      "season": "autumn",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D0%B1%D1%8A%D1%80_-_%D0%BB%D0%B8%D1%81%D1%82.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
       "kind": "bark",
       "asset": "images/carpinus_betulus/bark_1.webp",
       "author": "Liné1",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_trunk_01_by_Line1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/carpinus_betulus/bark_2.webp",
+      "author": "Chhe",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CarpinusBetulusBark.jpg",
       "width": 675,
       "height": 900
     },
@@ -122,6 +224,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_05.2025_(6).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/carpinus_betulus/fruit_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130817Carpinus_betulus4.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/carpinus_betulus/flower_1.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_kz08.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

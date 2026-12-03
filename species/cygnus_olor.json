@@ -71,6 +71,86 @@
       "height": 821
     },
     {
+      "kind": "bird",
+      "asset": "images/cygnus_olor/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mute_swans_(Cygnus_olor)_and_cygnets.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_olor/bird_5.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_mute_swan_bathing_05.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_olor/bird_6.webp",
+      "author": "Geni",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mute_Swan_Emsworth2.JPG",
+      "width": 900,
+      "height": 681
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_olor/bird_7.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cygnus_olor_at_Las_Gallinas_Wildlife_Ponds.jpg",
+      "width": 900,
+      "height": 786
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_olor/bird_8.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cygnus_olor_%C5%81ab%C4%99d%C5%BA_niemy_2018-03-25_Wroc%C5%82aw_05.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_olor/bird_9.webp",
+      "author": "Père Igor",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cygne_tubercul%C3%A9_m%C3%A2le_%C3%A9tang_des_Landes.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_olor/bird_10.webp",
+      "author": "Fernando Losada Rodríguez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cygnus_olor.002_-_Culleredo.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_olor/bird_11.webp",
+      "author": "Shuvaev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swan_Pond_in_Morris_Arboretum_-_2022_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/cygnus_olor/flight_1.webp",
       "author": "Giles Laurent",
@@ -81,6 +161,26 @@
       "height": 600
     },
     {
+      "kind": "flight",
+      "asset": "images/cygnus_olor/flight_2.webp",
+      "author": "Mykola Swarnyk",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cygnus_olor_flight_Sam_Smith_Park_Toronto.jpg",
+      "width": 900,
+      "height": 581
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cygnus_olor/flight_3.webp",
+      "author": "François laheyne",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cygne_tubercul%C3%A9_en_vol..jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
       "kind": "juvenile",
       "asset": "images/cygnus_olor/juvenile_1.webp",
       "author": "Rhododendrites",
@@ -89,6 +189,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mute_swan_cygnet_pontoon_in_Prospect_Park_(80364).jpg",
       "width": 900,
       "height": 589
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/cygnus_olor/juvenile_2.webp",
+      "author": "Peter O'Connor aka anemoneprojectors from Stevenage, United Kingdom",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mute_Swan_(Cygnus_olor)_juv._(8521571942).jpg",
+      "width": 900,
+      "height": 676
     }
   ]
 }

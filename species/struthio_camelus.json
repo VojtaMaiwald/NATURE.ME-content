@@ -70,6 +70,86 @@
       "height": 540
     },
     {
+      "kind": "bird",
+      "asset": "images/struthio_camelus/bird_4.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Ostrich_(Struthio_camelus)_male_..._(52823651127).jpg",
+      "width": 862,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/struthio_camelus/bird_5.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_R%C3%A9serve_africaine_de_Sigean_04.jpg",
+      "width": 900,
+      "height": 743
+    },
+    {
+      "kind": "bird",
+      "asset": "images/struthio_camelus/bird_6.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_R%C3%A9serve_africaine_de_Sigean_02.jpg",
+      "width": 676,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/struthio_camelus/bird_7.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avestruz_de_cuello_azul_(Struthio_camelus_australis),_cabo_de_Buena_Esparanza,_Sud%C3%A1frica,_2018-07-23,_DD_87.jpg",
+      "width": 900,
+      "height": 731
+    },
+    {
+      "kind": "bird",
+      "asset": "images/struthio_camelus/bird_8.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masai_ostrich_(Struthio_camelus_massaicus)_male_Serengeti.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/struthio_camelus/bird_9.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_male_-_R%C3%BClzheim.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/struthio_camelus/bird_10.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Ostrich_(Struthio_camelus)_male_..._(52650089547).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/struthio_camelus/bird_11.webp",
+      "author": "Christoph Strässler",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Ostrich_and_Wildebeests,_Northern_Serengeti,_Tanzania.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
       "kind": "female",
       "asset": "images/struthio_camelus/female_1.webp",
       "author": "shankar s. from Dubai, United Emirates",
@@ -80,6 +160,26 @@
       "height": 600
     },
     {
+      "kind": "female",
+      "asset": "images/struthio_camelus/female_2.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostrich_(Struthio_camelus)_female_with_chicks_(6865184870).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "female",
+      "asset": "images/struthio_camelus/female_3.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Ostrich_(Struthio_camelus)_female_..._(Photo_JC_PLE)_(52876262652).jpg",
+      "width": 900,
+      "height": 646
+    },
+    {
       "kind": "juvenile",
       "asset": "images/struthio_camelus/juvenile_1.webp",
       "author": "Bernard DUPONT from FRANCE",
@@ -88,6 +188,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostrich_(Struthio_camelus)_juvenile_(7011235569).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/struthio_camelus/juvenile_2.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_juvenile_-_R%C3%BClzheim.jpg",
+      "width": 888,
+      "height": 900
     }
   ]
 }

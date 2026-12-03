@@ -72,6 +72,66 @@
       "height": 680
     },
     {
+      "kind": "bird",
+      "asset": "images/gypaetus_barbatus/bird_4.webp",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gypaetus_barbatus_in_Alpenzoo_Innsbruck.jpg",
+      "width": 900,
+      "height": 650
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gypaetus_barbatus/bird_5.webp",
+      "author": "Richard Bartz , Munich aka Makro Freak",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bartgeier_Gypaetus_barbatus_closeup1_Richard_Bartz.jpg",
+      "width": 669,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gypaetus_barbatus/bird_6.webp",
+      "author": "Richard Bartz , Munich aka Makro Freak",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bartgeier_Gypaetus_barbatus_front_Richard_Bartz.jpg",
+      "width": 615,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gypaetus_barbatus/bird_7.webp",
+      "author": "Chme82",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bartgeier_(Gypaetus_barbatus)_Goldau.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gypaetus_barbatus/bird_8.webp",
+      "author": "Richard Bartz , Munich aka Makro Freak",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bartgeier_Gypaetus_barbatus_closeup2_Richard_Bartz.jpg",
+      "width": 900,
+      "height": 612
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gypaetus_barbatus/bird_9.webp",
+      "author": "Rolf Dietrich Brecher from Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:I_see_you_(24101117948).jpg",
+      "width": 900,
+      "height": 673
+    },
+    {
       "kind": "flight",
       "asset": "images/gypaetus_barbatus/flight_1.webp",
       "author": "Giles Laurent",
@@ -82,6 +142,46 @@
       "height": 600
     },
     {
+      "kind": "flight",
+      "asset": "images/gypaetus_barbatus/flight_2.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:010d_Wild_Bearded_Vulture_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gypaetus_barbatus/flight_3.webp",
+      "author": "Tom Heijnen",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gypaetus_barbatus_-_Tom_Heijnen_-_409356031.jpeg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gypaetus_barbatus/flight_4.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:012_Wild_Bearded_Vulture_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gypaetus_barbatus/flight_5.webp",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bearded_vulture,_Gypaetus_barbatus,_also_known_as_the_L%C3%A4mmergeier,_Giant%27s_Castle,_KwaZulu-Natal,_South_Africa._(44991631431).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "juvenile",
       "asset": "images/gypaetus_barbatus/juvenile_1.webp",
       "author": "Munib Khanyari",
@@ -90,6 +190,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bearded_Vulture.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/gypaetus_barbatus/juvenile_2.webp",
+      "author": "עוזי פז",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:126899_gypaetus_barbatus_PikiWiki_Israel.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

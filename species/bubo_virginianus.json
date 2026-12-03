@@ -71,6 +71,56 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/bubo_virginianus/bird_4.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:004_Great_horned_owl_under_a_Pink_Ip%C3%AA_tree_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_virginianus/bird_5.webp",
+      "author": "Ashley98lee",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blending_In.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_virginianus/bird_6.webp",
+      "author": "blmcalifornia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Horned_Owl_and_Raven_(52149584080).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_virginianus/bird_7.webp",
+      "author": "U.S. Geological Survey from Reston, VA, USA",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:I_Hate_Winter_(16083892528).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_virginianus/bird_8.webp",
+      "author": "U.S. Geological Survey from Reston, VA, USA",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Just_Chillin%27_(15146516132).jpg",
+      "width": 900,
+      "height": 653
+    },
+    {
       "kind": "flight",
       "asset": "images/bubo_virginianus/flight_1.webp",
       "author": "Peter K Burian",
@@ -81,6 +131,26 @@
       "height": 600
     },
     {
+      "kind": "flight",
+      "asset": "images/bubo_virginianus/flight_2.webp",
+      "author": "lwolfartist",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_horned_owl_mobbed_by_crows_cromwell_1.2.23_DSC_8052.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bubo_virginianus/flight_3.webp",
+      "author": "Sunny",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Horned_Owl_(27957359939).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
       "kind": "juvenile",
       "asset": "images/bubo_virginianus/juvenile_1.webp",
       "author": "Yellowstone National Park from Yellowstone NP, USA",
@@ -89,6 +159,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_horned_owl_chick_in_cottonwood_tree_in_Mammoth_Hot_Springs_(27369438601).jpg",
       "width": 695,
       "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/bubo_virginianus/juvenile_2.webp",
+      "author": "Wildreturn",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bad_photo_day,_but_great_day_of_bird_lovin%27-_Great_Horned_Owl.jpg",
+      "width": 900,
+      "height": 685
     }
   ]
 }

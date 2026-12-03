@@ -70,12 +70,122 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/alopochen_aegyptiaca/bird_4.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gansos_egipcios_(Alopochen_aegyptiaca),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_49.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/alopochen_aegyptiaca/bird_5.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gansos_egipcios_(Alopochen_aegyptiaca),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_45.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/alopochen_aegyptiaca/bird_6.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_goose_(05633).jpg",
+      "width": 900,
+      "height": 661
+    },
+    {
+      "kind": "bird",
+      "asset": "images/alopochen_aegyptiaca/bird_7.webp",
+      "author": "Criss90kf",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zoo_IMG_1345.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/alopochen_aegyptiaca/bird_8.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_Alopochen-aegyptiacus_-_JPG3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/alopochen_aegyptiaca/bird_9.webp",
+      "author": "TristramBrelstaff",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian-goose-grey-morph-male.jpg",
+      "width": 639,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/alopochen_aegyptiaca/bird_10.webp",
+      "author": "Greenbox",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oie_egypte_20220409_0753.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/alopochen_aegyptiaca/bird_11.webp",
+      "author": "Tracie Hall from Orange County, us",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irvine_Regional_Park_(51156345123).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/alopochen_aegyptiaca/bird_12.webp",
+      "author": "Eitan Ferman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D7%99%D7%90%D7%95%D7%A8%D7%99%D7%AA_%D7%9E%D7%A6%D7%A8%D7%99%D7%AA_Alopochen_aegyptiaca.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/alopochen_aegyptiaca/flight_1.webp",
       "author": "Andreas Trepte",
       "license": "CC BY-SA 2.5",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian-Goose.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/alopochen_aegyptiaca/flight_2.webp",
+      "author": "I've Got It On Film!",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_goose,_South_Luangwa_National_Park_(51872006660).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/alopochen_aegyptiaca/flight_3.webp",
+      "author": "Frank N. Steiner",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilgans_P%C3%A4rchen.jpg",
       "width": 900,
       "height": 600
     },

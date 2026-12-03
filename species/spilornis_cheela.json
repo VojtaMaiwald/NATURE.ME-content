@@ -70,6 +70,86 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/spilornis_cheela/bird_4.webp",
+      "author": "Crisco 1492",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_crested_serpent_eagle_(Spilornis_cheela),_Gembira_Loka_Zoo,_Yogyakarta,_2015-03-15_02.jpg",
+      "width": 900,
+      "height": 633
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spilornis_cheela/bird_5.webp",
+      "author": "Thomas.abey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_serpent_eagle_(Spilornis_cheela).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spilornis_cheela/bird_6.webp",
+      "author": "Navaneeth KN from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_serpent_eagle_(30920563994).jpg",
+      "width": 900,
+      "height": 690
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spilornis_cheela/bird_7.webp",
+      "author": "Akasmita",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_Serpent_eagle_(Spilornis_cheela).jpg",
+      "width": 900,
+      "height": 620
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spilornis_cheela/bird_8.webp",
+      "author": "Sasidharanmanekkara",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_Serpent_Eagle_(Spilornis_cheela).jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spilornis_cheela/bird_9.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_Serpent_Eagle_(Spilornis_cheela)_(8070748710).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spilornis_cheela/bird_10.webp",
+      "author": "Srikaanth Sekar from Chennai, India",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_Serpent_Eagle_(20460856041).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spilornis_cheela/bird_11.webp",
+      "author": "Nrik kiran",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_serpent_eagle_(Spilornis_cheela)_8419.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/spilornis_cheela/flight_1.webp",
       "author": "Shino jacob koottanad",
@@ -78,6 +158,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_Serpent_Eagle_-_Spilornis_cheela_,flight.jpg",
       "width": 628,
       "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/spilornis_cheela/flight_2.webp",
+      "author": "Goodfriend19",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_serpant_eaglle_take_off.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/spilornis_cheela/flight_3.webp",
+      "author": "Shino jacob koottanad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_serpent_eagle_(Spilornis_cheela)_-_flight.jpg",
+      "width": 900,
+      "height": 584
     },
     {
       "kind": "juvenile",

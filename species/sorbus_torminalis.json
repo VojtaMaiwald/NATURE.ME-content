@@ -72,6 +72,37 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/sorbus_torminalis/tree_4.webp",
+      "author": "KarlTheo",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schlossgarten_Schwetzingen_250.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_torminalis/tree_5.webp",
+      "author": "Palickap",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Josefov_(HO),_Josefovsk%C3%A9_b%C3%BAdy,_je%C5%99%C3%A1by_a_kapli%C4%8Dka.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_torminalis/tree_6.webp",
+      "season": "winter",
+      "author": "Jiří Sedláček",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overview_of_Famous_trees_Stromo%C5%99ad%C3%AD_u_silnice_near_Kralice_nad_Oslavou,_T%C5%99eb%C3%AD%C4%8D_District.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/sorbus_torminalis/leaf_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -103,6 +134,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/sorbus_torminalis/leaf_4.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_in_Aveyron_(4).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_torminalis/leaf_5.webp",
+      "author": "Salicyna",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_2016-05-17_0287.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_torminalis/leaf_6.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_in_Aveyron_(7).jpg",
+      "width": 900,
+      "height": 712
+    },
+    {
       "kind": "bark",
       "asset": "images/sorbus_torminalis/bark_1.webp",
       "author": "Rosenzweig",
@@ -110,6 +171,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_Weinsberg_20070929_2.jpg",
       "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sorbus_torminalis/bark_2.webp",
+      "author": "Kenraiz",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_Sorbus_torminalis.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -121,6 +192,37 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_kz24.jpg",
       "width": 900,
       "height": 643
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sorbus_torminalis/fruit_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_torminalis_kz23.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sorbus_torminalis/fruit_3.webp",
+      "season": "autumn",
+      "author": "Olybrius",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argentr%C3%A9-du-Plessis_-_Sorbus_torminalis_-_20111104_(1).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "flower",
+      "asset": "images/sorbus_torminalis/flower_1.webp",
+      "author": "Bärbel Miemietz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-05-23_NSG_Herter_See_04.JPG",
+      "width": 900,
+      "height": 600
     }
   ]
 }

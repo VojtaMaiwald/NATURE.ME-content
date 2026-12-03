@@ -71,6 +71,46 @@
       "height": 598
     },
     {
+      "kind": "tree",
+      "asset": "images/ostrya_carpinifolia/tree_4.webp",
+      "author": "Globetrotter19",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Budai_Arbor%C3%A9tum._Fels%C5%91_kert._Koml%C3%B3b%C3%BCkk_(Ostrya_carpinifolia)._-_Budapest.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ostrya_carpinifolia/tree_5.webp",
+      "author": "Tmv23",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bornh%C3%B6vedstra%C3%9Fe_78,_Schwerin_-_Hopfenbuche_(2026-05-13).jpg",
+      "width": 774,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ostrya_carpinifolia/tree_6.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostrya_carpinifolia_JPG1a.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ostrya_carpinifolia/tree_7.webp",
+      "author": "koci",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nature_-_Natura_(15725958966).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/ostrya_carpinifolia/leaf_1.webp",
       "author": "Milanaranim",
@@ -91,12 +131,42 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/ostrya_carpinifolia/leaf_3.webp",
+      "author": "Christian Pirkl",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ID_1569_Hopfenbuche_0007.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ostrya_carpinifolia/leaf_4.webp",
+      "author": "Wlodzimierz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostrya_carpinifolia_NoviPazar2.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/ostrya_carpinifolia/bark_1.webp",
       "author": "Marija Gajić",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostrya_carpinifolia_(13).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ostrya_carpinifolia/bark_2.webp",
+      "author": "Marija Gajić",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostrya_carpinifolia_(14).JPG",
       "width": 900,
       "height": 675
     },
@@ -111,6 +181,26 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/ostrya_carpinifolia/fruit_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostrya_carpinifolia_Chmielograb_europejski_2019-07-20_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ostrya_carpinifolia/fruit_3.webp",
+      "author": "Franz Xaver",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostrya_carpinifolia_2.jpg",
+      "width": 900,
+      "height": 750
+    },
+    {
       "kind": "flower",
       "asset": "images/ostrya_carpinifolia/flower_1.webp",
       "author": "PLAKLE",
@@ -118,6 +208,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%CE%9F%CE%B9_%CE%AC%CF%81%CF%81%CE%B5%CE%BD%CE%B5%CF%82_%CE%AF%CE%BF%CF%85%CE%BB%CE%BF%CE%B9_%CF%84%CE%B7%CF%82_%CE%BF%CF%83%CF%84%CF%81%CF%85%CE%AC%CF%82_(Ostrya_carpinifolia),_%CE%8C%CE%BB%CF%85%CE%BC%CF%80%CE%BF%CF%82,_%CE%A0%CE%B9%CE%B5%CF%81%CE%AF%CE%B1,_23-3-2019.jpg",
       "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ostrya_carpinifolia/flower_2.webp",
+      "author": "G.Hagedorn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ostrya_carpinifolia_in_Italy_male_catkins.jpg",
+      "width": 674,
       "height": 900
     }
   ]

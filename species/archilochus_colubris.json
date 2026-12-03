@@ -70,6 +70,56 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/archilochus_colubris/bird_4.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archilochus_colubris_CT2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/archilochus_colubris/bird_5.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240707_ruby_throated_hummingbird_bafflin_sanctuary_PD204642_19.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/archilochus_colubris/bird_6.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240707_ruby_throated_hummingbird_bafflin_sanctuary_PD204642_43.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/archilochus_colubris/bird_7.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Archilochus_colubris_CT.jpg",
+      "width": 900,
+      "height": 894
+    },
+    {
+      "kind": "bird",
+      "asset": "images/archilochus_colubris/bird_8.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240707_ruby_throated_hummingbird_bafflin_sanctuary_PD204642_29.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "female",
       "asset": "images/archilochus_colubris/female_1.webp",
       "author": "Charles J. Sharp",
@@ -80,6 +130,26 @@
       "height": 900
     },
     {
+      "kind": "female",
+      "asset": "images/archilochus_colubris/female_2.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruby-throated_hummingbird_in_Central_Park_(54089).jpg",
+      "width": 900,
+      "height": 703
+    },
+    {
+      "kind": "female",
+      "asset": "images/archilochus_colubris/female_3.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruby-throated_hummingbird_in_Central_Park_(54249).jpg",
+      "width": 900,
+      "height": 700
+    },
+    {
       "kind": "flight",
       "asset": "images/archilochus_colubris/flight_1.webp",
       "author": "Gareth Rasberry",
@@ -88,6 +158,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruby-Throated_Hummingbird_in_flight.jpg",
       "width": 900,
       "height": 596
+    },
+    {
+      "kind": "flight",
+      "asset": "images/archilochus_colubris/flight_2.webp",
+      "author": "Eric Kilby from Somerville, MA, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruby_hummingbird_(4975523938).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "flight",
+      "asset": "images/archilochus_colubris/flight_3.webp",
+      "author": "Dominic Sherony",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruby-throated_Hummingbird_(Archilochus_colubris)_(6383396925).jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

@@ -71,6 +71,96 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/tichodroma_muraria/bird_4.webp",
+      "author": "Imran Shah from Islamabad, Pakistan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wallcreeper_(Tichodroma_muraria)_(27844633078).jpg",
+      "width": 900,
+      "height": 637
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tichodroma_muraria/bird_5.webp",
+      "author": "Pierre-Marie Epiney",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tichodrome_%C3%A9chelette_Tichodroma_muraria_aDSC_1009_(50997238804).jpg",
+      "width": 900,
+      "height": 634
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tichodroma_muraria/bird_6.webp",
+      "author": "Ninadoz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tichodrome_%C3%A9chelette_2.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tichodroma_muraria/bird_7.webp",
+      "author": "Lucianocasa",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picchio_muraiolo_femmina.jpg",
+      "width": 900,
+      "height": 567
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tichodroma_muraria/bird_8.webp",
+      "author": "Kookaburra 81",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tichodroma_muraria_-_Aragon.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tichodroma_muraria/bird_9.webp",
+      "author": "Ian Dugdale",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tichodroma_muraria_-_Ian_Dugdale_-_547329349.jpeg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tichodroma_muraria/bird_10.webp",
+      "author": "Ian Dugdale",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tichodroma_muraria_-_Ian_Dugdale_-_547329330.jpeg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tichodroma_muraria/bird_11.webp",
+      "author": "thibaudaronson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tichodroma_muraria_-_Embalse_de_Vadiello,_Huesca,_Spain_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tichodroma_muraria/bird_12.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wallcreeper_(Tichodroma_muraria)_female_Piatra_Craiului.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/tichodroma_muraria/flight_1.webp",
       "author": "Lucianocasa",
@@ -79,6 +169,30 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picchio_Muraiolo_in_volo.jpg",
       "width": 900,
       "height": 676
+    },
+    {
+      "kind": "flight",
+      "asset": "images/tichodroma_muraria/flight_2.webp",
+      "author": "Lucianocasa",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picchi_Muraioli,cure_parentali.jpg",
+      "width": 900,
+      "height": 642
+    },
+    {
+      "kind": "flight",
+      "asset": "images/tichodroma_muraria/flight_3.webp",
+      "focus": [
+        0.62,
+        0.4
+      ],
+      "author": "Pierre-Marie Epiney",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tichodrome_%C3%A9chelette_Tichodroma_muraria_aaDSC_5699_(51735981023).jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

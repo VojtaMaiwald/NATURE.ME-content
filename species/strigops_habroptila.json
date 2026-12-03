@@ -70,6 +70,26 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/strigops_habroptila/bird_4.webp",
+      "author": "User:Qwer6054",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kakapo_2013-10-21_18-26.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/strigops_habroptila/bird_5.webp",
+      "author": "Kimberley Collins",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C4%81k%C4%81p%C5%8D_head.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "juvenile",
       "asset": "images/strigops_habroptila/juvenile_1.webp",
       "author": "Kimberley Collins",

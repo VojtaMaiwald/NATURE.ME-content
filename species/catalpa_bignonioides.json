@@ -83,6 +83,67 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/catalpa_bignonioides/tree_5.webp",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalpa_bignonioides._Locatie_Hortus_Haren_02.jpg",
+      "width": 900,
+      "height": 585
+    },
+    {
+      "kind": "tree",
+      "asset": "images/catalpa_bignonioides/tree_6.webp",
+      "author": "Edwardx",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulham_Palace,_London_SW6_40.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/catalpa_bignonioides/tree_7.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-06-21_12_56_47_Catalpa_tree_blooming_along_Maryland_State_Route_255_(Galesville_Road-Main_Street)_in_Galesville,_Anne_Arundel_County,_Maryland.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/catalpa_bignonioides/tree_8.webp",
+      "author": "Ethan Doyle White",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalpa_Tree,_Rochester_(03).jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "tree",
+      "asset": "images/catalpa_bignonioides/tree_9.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalpa_bignonioides_Surmia_bignoniowa_2019-05-29_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/catalpa_bignonioides/tree_10.webp",
+      "season": "autumn",
+      "author": "Lichtblick2012",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trompetenbaum_im_Herbst,_Universit%C3%A4tsplatz,_Cottbus.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/catalpa_bignonioides/leaf_1.webp",
       "author": "Trivandos",
@@ -103,6 +164,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/catalpa_bignonioides/leaf_3.webp",
+      "author": "Shuvaev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalpa_bignonioides,_Morris_Arboretum_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/catalpa_bignonioides/leaf_4.webp",
+      "author": "Joanna Boisse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Surmia_bignoniowa_10324_6636.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/catalpa_bignonioides/bark_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -111,6 +192,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalpa_bignonioides_Surmia_bignoniowa_2011-09-11_05.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/catalpa_bignonioides/bark_2.webp",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hortus_Botanicus_Amsterdam._(d.j.b.)_02.jpg",
+      "width": 900,
+      "height": 813
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/catalpa_bignonioides/fruit_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalpa_bignonioides_Surmia_bignoniowa_2011-09-11_03.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/catalpa_bignonioides/fruit_2.webp",
+      "author": "Jamain",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalpa_bignonioides_fruits_J1.jpg",
+      "width": 900,
+      "height": 646
     },
     {
       "kind": "flower",
@@ -122,6 +233,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalpa_bignonioides_inflorescence.jpg",
       "width": 900,
       "height": 674
+    },
+    {
+      "kind": "flower",
+      "asset": "images/catalpa_bignonioides/flower_2.webp",
+      "author": "Ethan Doyle White",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catalpa_Tree,_Rochester_(05).jpg",
+      "width": 900,
+      "height": 654
     }
   ]
 }

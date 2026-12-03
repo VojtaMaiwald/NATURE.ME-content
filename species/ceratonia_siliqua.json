@@ -61,6 +61,56 @@
       "height": 778
     },
     {
+      "kind": "tree",
+      "asset": "images/ceratonia_siliqua/tree_3.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_002.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceratonia_siliqua/tree_4.webp",
+      "author": "Ariel Palmon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dayr_Aban_Carob_Tree_2.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceratonia_siliqua/tree_5.webp",
+      "author": "Gerda Arendt",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_on_small_farm,_Sant_Carles_de_Peralta,_Ibiza.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceratonia_siliqua/tree_6.webp",
+      "author": "Abraham",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_in_Capernaum_02.JPG",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ceratonia_siliqua/tree_7.webp",
+      "author": "Dguendel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lisbon,_Jardim_Bot%C3%A2nico_da_Ajuda,_carob_tree_(Ceratonia_siliqua).JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/ceratonia_siliqua/leaf_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -81,6 +131,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/ceratonia_siliqua/leaf_3.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_5Dsr_1644.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceratonia_siliqua/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_kz03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ceratonia_siliqua/leaf_5.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_5Dsr_1600.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/ceratonia_siliqua/bark_1.webp",
       "author": "Hanay",
@@ -89,6 +169,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carob_tree_trunk_Cave_in_Megadim_Cliff_Mount_Carmel.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ceratonia_siliqua/bark_2.webp",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_trunk_Porto_Covo_November_2025-1.jpg",
+      "width": 622,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -101,6 +191,26 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/ceratonia_siliqua/fruit_2.webp",
+      "author": "graphed by Adrian Pingstone",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carob_tree_unripe_pods_in_majorca_arp.jpg",
+      "width": 900,
+      "height": 660
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ceratonia_siliqua/fruit_3.webp",
+      "author": "Joe Mabel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bucharest_-_carob_tree_on_Strada_Vasile_Lucaciu_(cropped).jpg",
+      "width": 900,
+      "height": 666
+    },
+    {
       "kind": "flower",
       "asset": "images/ceratonia_siliqua/flower_1.webp",
       "author": "Javier martin",
@@ -109,6 +219,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_Inflorescencias_26-10-2010_ArboretoParqueElPilarCiudadReal.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ceratonia_siliqua/flower_2.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceratonia_siliqua_5Dsr_1659.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

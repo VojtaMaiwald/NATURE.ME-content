@@ -62,6 +62,67 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/fraxinus_ornus/tree_3.webp",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Dresdener_Str._40,_Blumen-Esche_und_Sitzgruppe_auf_Park-_und_Festplatz_Fleischerei_Lehmann,_Fr%C3%BChsommer,_01.jpg",
+      "width": 900,
+      "height": 792
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fraxinus_ornus/tree_4.webp",
+      "author": "Globetrotter19",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mannak%C3%B6ris_a_M%C3%A9zesv%C3%B6lgyi_%C3%81ltal%C3%A1nos_Iskola_el%C5%91tti,_2019_Veresegyh%C3%A1z.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fraxinus_ornus/tree_5.webp",
+      "season": "autumn",
+      "author": "Herzi Pinki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2_trees_in_Beheimgasse,_Vienna.jpg",
+      "width": 614,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fraxinus_ornus/tree_6.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraxinus_ornus_JPG2c.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fraxinus_ornus/tree_7.webp",
+      "author": "Fab5669",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2lons_-_petit_jard_(24).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fraxinus_ornus/tree_8.webp",
+      "author": "Sciencia58",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraxinus_ornus_-_Blumen_Esche_-_Manna_Esche.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/fraxinus_ornus/leaf_1.webp",
       "author": "Stefan.lefnaer",
@@ -93,6 +154,36 @@
       "height": 880
     },
     {
+      "kind": "leaf",
+      "asset": "images/fraxinus_ornus/leaf_4.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraxinus_ornus_(subsp._ornus)_sl9.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fraxinus_ornus/leaf_5.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraxinus_ornus_(subsp._ornus)_sl6.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fraxinus_ornus/leaf_6.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraxinus_ornus_(subsp._ornus)_sl10.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/fraxinus_ornus/bark_1.webp",
       "author": "Димитър Найденов / Dimìtar Nàydenov",
@@ -113,6 +204,26 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/fraxinus_ornus/fruit_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%8A%D0%B6%D0%B4%D1%80%D1%8F%D0%BD_%E2%80%93_%D0%BF%D0%BB%D0%BE%D0%B4%D0%BE%D0%B2%D0%B5_(%D0%BA%D1%80%D0%B8%D0%BB%D0%B0%D1%82%D0%BA%D0%B8).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/fraxinus_ornus/fruit_3.webp",
+      "author": "Utar Sigmal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%8A%D0%B6%D0%B4%D1%80%D1%8F%D0%BD_%E2%80%93_%D0%BA%D0%BB%D0%BE%D0%BD%D0%BA%D0%B0_6.jpg",
+      "width": 900,
+      "height": 737
+    },
+    {
       "kind": "flower",
       "asset": "images/fraxinus_ornus/flower_1.webp",
       "author": "Димитър Найденов / Dimìtar Nàydenov",
@@ -121,6 +232,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%8A%D0%B6%D0%B4%D1%80%D1%8F%D0%BD_%E2%80%93_%D1%81%D1%8A%D1%86%D0%B2%D0%B5%D1%82%D0%B8%D1%8F.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/fraxinus_ornus/flower_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%8A%D0%B6%D0%B4%D1%80%D1%8F%D0%BD_%E2%80%93_%D1%81%D1%8A%D1%86%D0%B2%D0%B5%D1%82%D0%B8%D1%8F_2.jpg",
+      "width": 900,
+      "height": 900
     }
   ]
 }

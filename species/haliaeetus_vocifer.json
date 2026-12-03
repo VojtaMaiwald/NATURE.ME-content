@@ -70,6 +70,96 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/haliaeetus_vocifer/bird_4.webp",
+      "author": "Garst, Warren, 1922-2016, photographer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_fish_eagle_perched_close_up_-_DPLA_-_81ead4d2747b692eae8fcb57a724b7b3.jpg",
+      "width": 587,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_vocifer/bird_5.webp",
+      "author": "flowcomm",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_eagle,_Queen_Elizabeth_Park,_Uganda_(52938311255).jpg",
+      "width": 900,
+      "height": 567
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_vocifer/bird_6.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigargo_vocinglero_(Haliaeetus_vocifer),_parque_nacional_de_Chobe,_Botsuana,_2018-07-28,_DD_59.jpg",
+      "width": 681,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_vocifer/bird_7.webp",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_fish_eagle_in_Chobe_National_Park_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_vocifer/bird_8.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_fish_eagle_(Haliaeetus_vocifer)_Zimbabwe.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_vocifer/bird_9.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_fish_eagle_(Haliaeetus_vocifer).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_vocifer/bird_10.webp",
+      "author": "AngMoKio",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schreiseeadler_Haliaeetus_vocifer_2_amk.jpg",
+      "width": 900,
+      "height": 636
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_vocifer/bird_11.webp",
+      "author": "flowcomm",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fish_eagle,_Masai_Mara_(52448394483).jpg",
+      "width": 900,
+      "height": 543
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_vocifer/bird_12.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Day_41_African_Fish-Eagle_(Icthyophaga_vocifer)_(53298075559).jpg",
+      "width": 900,
+      "height": 553
+    },
+    {
       "kind": "flight",
       "asset": "images/haliaeetus_vocifer/flight_1.webp",
       "author": "Charles J. Sharp",
@@ -78,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_fish_eagle_(Haliaeetus_vocifer)_with_fish.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haliaeetus_vocifer/flight_2.webp",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_fish_eagle,_Haliaeetus_vocifer,_at_Lake_Chivero,_Harare,_Zimbabwe_(21908277406).jpg",
+      "width": 900,
+      "height": 558
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haliaeetus_vocifer/flight_3.webp",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_fish_eagle,_Haliaeetus_vocifer,_at_Chobe_National_Park,_Botswana_(33516615051).jpg",
+      "width": 900,
+      "height": 593
     },
     {
       "kind": "juvenile",

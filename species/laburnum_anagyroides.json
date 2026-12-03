@@ -62,6 +62,72 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/laburnum_anagyroides/tree_3.webp",
+      "season": "spring",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Am_Wiesengrund_bei_Theodor-Schmidt-Str._60,_Goldregen_bl%C3%BChend,_Sp%C3%A4tfr%C3%BChling,_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/laburnum_anagyroides/tree_4.webp",
+      "season": "spring",
+      "author": "Hladac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Laburnum_anagyroides_11.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/laburnum_anagyroides/tree_5.webp",
+      "season": "spring",
+      "author": "Anneli Salo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laburnum_anagyroides_Kultasade_VI08_C_H5506.jpg",
+      "width": 678,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/laburnum_anagyroides/tree_6.webp",
+      "season": "spring",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laburnum_anagyroides_sl7.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/laburnum_anagyroides/tree_7.webp",
+      "season": "spring",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laburnum_anagyroides_sl8.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/laburnum_anagyroides/tree_8.webp",
+      "season": "spring",
+      "author": "jacilluch",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laburnum_anagyroides_(7735575986).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/laburnum_anagyroides/leaf_1.webp",
       "author": "Stefan.lefnaer",
@@ -82,6 +148,37 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/laburnum_anagyroides/leaf_3.webp",
+      "author": "Hladac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Laburnum_anagyroides_3.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/laburnum_anagyroides/leaf_4.webp",
+      "author": "Hladac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Laburnum_anagyroides_4.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/laburnum_anagyroides/leaf_5.webp",
+      "season": "spring",
+      "author": "Neelix at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaves4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/laburnum_anagyroides/bark_1.webp",
       "author": "Hladac",
@@ -89,6 +186,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Laburnum_anagyroides_10.jpg",
       "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/laburnum_anagyroides/bark_2.webp",
+      "author": "Ian Alexander",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GT_Laburnum_bark.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -102,6 +209,16 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/laburnum_anagyroides/fruit_2.webp",
+      "author": "Katrin Schneider / korina.info",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korina_2014-06-17_Laburnum_anagyroides.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/laburnum_anagyroides/flower_1.webp",
       "author": "Jebulon",
@@ -110,6 +227,17 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laburnum_anagyroides_Medik._Cytise_-_Aubour_JdP.jpg",
       "width": 900,
       "height": 855
+    },
+    {
+      "kind": "flower",
+      "asset": "images/laburnum_anagyroides/flower_2.webp",
+      "season": "spring",
+      "author": "Ввласенко",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_rain_(Laburnum_anagyroides).jpg",
+      "width": 873,
+      "height": 900
     }
   ]
 }

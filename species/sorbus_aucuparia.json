@@ -76,6 +76,67 @@
       "height": 773
     },
     {
+      "kind": "tree",
+      "asset": "images/sorbus_aucuparia/tree_4.webp",
+      "author": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cuolm_Sura_1585m._21-09-2022._(actm.)_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_aucuparia/tree_5.webp",
+      "author": "Eeno11",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rowan_tree_20081002b.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_aucuparia/tree_6.webp",
+      "author": "Arild Vågen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huvudsk%C3%A4r_August_2015_11.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_aucuparia/tree_7.webp",
+      "author": "Chris.urs-o",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree.2531.JPG",
+      "width": 676,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_aucuparia/tree_8.webp",
+      "author": "Aiden Maccormick, ScotlandBigPicture",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Survivor_Tree_UK.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_aucuparia/tree_9.webp",
+      "season": "winter",
+      "author": "Estormiz",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rowan_Hollihaka_Park_Oulu_20260131.jpg",
+      "width": 674,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/sorbus_aucuparia/leaf_1.webp",
       "author": "Liné1",
@@ -96,6 +157,37 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/sorbus_aucuparia/leaf_3.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_aucuparia_leaves_01_by_Line1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_aucuparia/leaf_4.webp",
+      "author": "This photography was created by Mariluna . Other photos see here",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_leaves_of_a_Sorbus.jpg",
+      "width": 789,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_aucuparia/leaf_5.webp",
+      "season": "autumn",
+      "author": "Joanna Boisse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_roslin_pl_Jarz%C4%85b_pospolity_5778_8361.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
       "kind": "bark",
       "asset": "images/sorbus_aucuparia/bark_1.webp",
       "author": "Rosser1954",
@@ -103,6 +195,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lenticels_on_Rowan_bark,_Chapeltoun,_North_Ayrshire.jpg",
       "width": 782,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sorbus_aucuparia/bark_2.webp",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_aucuparia_in_Araches-la-Frasse_(4).jpg",
+      "width": 600,
       "height": 900
     },
     {
@@ -116,12 +218,32 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/sorbus_aucuparia/fruit_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130921Sorbus_aucuparia1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/sorbus_aucuparia/flower_1.webp",
       "author": "3268zauber",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eberesche_Knospen_und_Bl%C3%BCten.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/sorbus_aucuparia/flower_2.webp",
+      "author": "Rosa-Maria Rinkl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_aucuparia_-_Ebereschen-Bl%C3%BCte.jpg",
       "width": 900,
       "height": 675
     }

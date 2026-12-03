@@ -70,6 +70,86 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/acridotheres_tristis/bird_4.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Myna_in_Rabindra_Sarobar_February_2025_by_Tisha_Mukherjee_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/acridotheres_tristis/bird_5.webp",
+      "author": "A. H. M Ibnul Arabi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_myna(Acridotheres_tristis),_Rajshahi_University,_Bangladesh.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/acridotheres_tristis/bird_6.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_myna_(Acridotheres_tristis)_Upolu.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/acridotheres_tristis/bird_7.webp",
+      "author": "Shagil Kannur",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_myna002.jpg",
+      "width": 900,
+      "height": 572
+    },
+    {
+      "kind": "bird",
+      "asset": "images/acridotheres_tristis/bird_8.webp",
+      "author": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acridotheres_tristis_(feral).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/acridotheres_tristis/bird_9.webp",
+      "author": "GerifalteDelSabana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acridotheres_tristis_@_Kuala_Lumpur_2.jpg",
+      "width": 900,
+      "height": 892
+    },
+    {
+      "kind": "bird",
+      "asset": "images/acridotheres_tristis/bird_10.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Myna_in_Bhitarkanika_National_Park_July_2026_by_Tisha_Mukherjee_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/acridotheres_tristis/bird_11.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Myna_by_Tisha_Mukherjee_09.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/acridotheres_tristis/flight_1.webp",
       "author": "Mohit khanal",
@@ -78,6 +158,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_common_myna_flying_shot_.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/acridotheres_tristis/flight_2.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(20063241569).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/acridotheres_tristis/flight_3.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taking_Off_(25469532465).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/acridotheres_tristis/flight_4.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(17364590551).jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "juvenile",

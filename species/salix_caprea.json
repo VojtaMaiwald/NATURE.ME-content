@@ -73,6 +73,60 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/salix_caprea/tree_4.webp",
+      "season": "summer",
+      "author": "Christian Ferrer",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trees,_V%C3%A9zoles_Lake.jpg",
+      "width": 900,
+      "height": 581
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_caprea/tree_5.webp",
+      "season": "summer",
+      "author": "Acabashi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salix_caprea_goat_pussy_willow_at_Easton_Lodge_Gardens,_Little_Easton,_Essex,_England.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_caprea/tree_6.webp",
+      "author": "Øyvind Holmstad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diverse_fotografier_fra_Toten%C3%A5sen_og_Mj%C3%B8slandet_13.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_caprea/tree_7.webp",
+      "season": "spring",
+      "author": "Unterillertaler",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gruorn_Weidenk%C3%A4tzchen.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_caprea/tree_8.webp",
+      "season": "summer",
+      "author": "Christian Ferrer",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_and_trees,_V%C3%A9zoles_Lake.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
       "kind": "leaf",
       "asset": "images/salix_caprea/leaf_1.webp",
       "author": "Willow",
@@ -93,12 +147,53 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/salix_caprea/leaf_3.webp",
+      "author": "Willow",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salix_caprea_026.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/salix_caprea/leaf_4.webp",
+      "author": "Wildfeuer",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008-08-29Salix_caprea048.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/salix_caprea/leaf_5.webp",
+      "season": "autumn",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Grenzstr._Ecke_Ortrander_Str.,_dreist%C3%A4mmige_Salweide,_Herbstbl%C3%A4tter,_04.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
       "kind": "bark",
       "asset": "images/salix_caprea/bark_1.webp",
       "author": "AnRo0002",
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140227Salix_caprea1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/salix_caprea/bark_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140224Salix_caprea6.jpg",
       "width": 675,
       "height": 900
     },
@@ -113,6 +208,16 @@
       "height": 752
     },
     {
+      "kind": "fruit",
+      "asset": "images/salix_caprea/fruit_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140424Salix_caprea2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/salix_caprea/flower_1.webp",
       "season": "spring",
@@ -122,6 +227,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wilgenkatjes_(Salix)_03.JPG",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/salix_caprea/flower_2.webp",
+      "author": "Didier Descouens",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salix_caprea_Male.jpg",
+      "width": 900,
+      "height": 758
+    },
+    {
+      "kind": "flower",
+      "asset": "images/salix_caprea/flower_3.webp",
+      "author": "Bernie",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salix_caprea_02.jpg",
+      "width": 900,
+      "height": 611
     }
   ]
 }

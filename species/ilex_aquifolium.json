@@ -61,6 +61,37 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/ilex_aquifolium/tree_3.webp",
+      "season": "winter",
+      "author": "Wilhelm Zimmerling PAR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Kirchplatz_2,_Stechpalme_im_Pfarrhausgarten,_Winter.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ilex_aquifolium/tree_4.webp",
+      "author": "Pásztörperc at Hungarian Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%C3%A1rosliget_magyal1.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ilex_aquifolium/tree_5.webp",
+      "author": "Jonathan Kington",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holly_bush_-_geograph.org.uk_-_1704981.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/ilex_aquifolium/leaf_1.webp",
       "author": "Luis Miguel Bugallo Sánchez ( Lmbuga Commons )( Lmbuga Galipedia ) Publicada por/ Publish by : Luis Miguel Bugallo Sá...",
@@ -81,12 +112,42 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/ilex_aquifolium/leaf_3.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilex_aquifolium_in_Jardin_botanique_de_la_Charme_02.jpg",
+      "width": 900,
+      "height": 721
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ilex_aquifolium/leaf_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090514-7787-Ilex_aquifolium-leaves-Kula-Maui_(24861859521).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/ilex_aquifolium/bark_1.webp",
       "author": "Hubi47",
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilex_aquifolium_bark_Hochr%C3%BCti.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ilex_aquifolium/bark_2.webp",
+      "author": "Chiswick Chap",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GT_Holly.jpg",
       "width": 675,
       "height": 900
     },
@@ -112,6 +173,26 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/ilex_aquifolium/fruit_3.webp",
+      "author": "Stephan Hense",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilex_aquifolium_-_Close_Up.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ilex_aquifolium/fruit_4.webp",
+      "author": "Halfp!nt",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Holly,_Ilex_Aquifolium_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flower",
       "asset": "images/ilex_aquifolium/flower_1.webp",
       "author": "Lamiot",
@@ -120,6 +201,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleur_m%C3%A2le_houx_Ilex_aquifolium_Lamiot_6_mai_2016a3.jpg",
       "width": 709,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ilex_aquifolium/flower_2.webp",
+      "author": "Lamiot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleur_m%C3%A2le_houx_Ilex_aquifolium_Lamiot_6_mai_2016a2.jpg",
+      "width": 900,
+      "height": 835
     }
   ]
 }

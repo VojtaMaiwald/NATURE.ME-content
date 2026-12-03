@@ -68,6 +68,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiwi_Mantell_(Apteryx_mantelli).jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/apteryx_mantelli/bird_4.webp",
+      "author": "The.Rohit",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apteryx_mantelli_-Rotorua,_North_Island,_New_Zealand-8a.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

@@ -73,6 +73,96 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/fulica_atra/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_coot_(Fulica_atra)_with_chicks.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fulica_atra/bird_5.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Focha_com%C3%BAn_(Fulica_atra),_Palacio_de_Nymphenburg,_M%C3%BAnich,_Alemania05.JPG",
+      "width": 900,
+      "height": 525
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fulica_atra/bird_6.webp",
+      "author": "Oceancetaceen Alice Chodura",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulica_atra_Duisburg.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fulica_atra/bird_7.webp",
+      "author": "jans canon",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coot_bird.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fulica_atra/bird_8.webp",
+      "author": "James Petts from London, England",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coot,_with_young_(14400699203).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fulica_atra/bird_9.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_coot_2025_10_26.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fulica_atra/bird_10.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_coot_(Fulica_atra)_Blenheim.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fulica_atra/bird_11.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_coot_(60587).jpg",
+      "width": 900,
+      "height": 685
+    },
+    {
+      "kind": "bird",
+      "asset": "images/fulica_atra/bird_12.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Fulica_atra.JPG",
+      "width": 900,
+      "height": 854
+    },
+    {
       "kind": "flight",
       "asset": "images/fulica_atra/flight_1.webp",
       "author": "Prasan Shrestha",
@@ -81,6 +171,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_coot_running_in_water.jpg",
       "width": 900,
       "height": 563
+    },
+    {
+      "kind": "flight",
+      "asset": "images/fulica_atra/flight_2.webp",
+      "author": "Avi Ohayon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Coot_landing,_Upper_Galilee,_Israel.jpg",
+      "width": 900,
+      "height": 681
+    },
+    {
+      "kind": "flight",
+      "asset": "images/fulica_atra/flight_3.webp",
+      "author": "Ekaterina Chernetsova (Papchinskaya) from Saint-Petersburg, Russia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulica_atra_(13734166673).jpg",
+      "width": 900,
+      "height": 540
     },
     {
       "kind": "juvenile",

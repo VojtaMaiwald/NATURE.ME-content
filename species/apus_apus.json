@@ -72,6 +72,56 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/apus_apus/bird_4.webp",
+      "author": "fs-phil",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Swift_at_Box_3.jpg",
+      "width": 900,
+      "height": 688
+    },
+    {
+      "kind": "bird",
+      "asset": "images/apus_apus/bird_5.webp",
+      "author": "Bengt Nyman from Vaxholm, Sweden",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NZ8_4364_(54792993547).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/apus_apus/bird_6.webp",
+      "author": "Finch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martinet_noir.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/apus_apus/bird_7.webp",
+      "author": "Finch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ailes_martinet_noir.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/apus_apus/bird_8.webp",
+      "author": "Koefbac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jerzyk_w_piwnicy_na_osiedlu_Stare_%C5%BBegrze_w_Poznaniu_-_czerwiec_2018_-_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/apus_apus/flight_1.webp",
       "author": "Paweł Kuźniar ( Jojo_1 , Jojo )",
@@ -80,6 +130,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apus_apus_01.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/apus_apus/flight_2.webp",
+      "author": "Dav Sargsyan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Swift,_Armenia_1.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

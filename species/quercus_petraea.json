@@ -75,6 +75,68 @@
       "height": 623
     },
     {
+      "kind": "tree",
+      "asset": "images/quercus_petraea/tree_4.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140525Quercus_petraea2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_petraea/tree_5.webp",
+      "author": "Walter Giannetti",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercia_delle_Checche_01.jpg",
+      "width": 900,
+      "height": 556
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_petraea/tree_6.webp",
+      "author": "Benh LIEU SONG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pontarme_Chene_des_gres.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_petraea/tree_7.webp",
+      "author": "Rosser1954",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Sessile_Oak_(Quercus_petraea),_Falls_of_Cruachan.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_petraea/tree_8.webp",
+      "season": "summer",
+      "author": "Tr.ma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dub_v_Mal%C3%A9_V%C3%ADsce.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_petraea/tree_9.webp",
+      "season": "winter",
+      "author": "DynaMoToR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Werner-Hempel-Eiche_Winter_(7).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/quercus_petraea/leaf_1.webp",
       "author": "AnRo0002",
@@ -106,6 +168,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/quercus_petraea/leaf_4.webp",
+      "author": "E Wusk",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_petraea_twigs_with_immature_acorns.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_petraea/leaf_5.webp",
+      "author": "Philipp Weigell",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_petraea_subsp._iberica_(1).jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_petraea/leaf_6.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_petraea_in_Tarn_(2).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/quercus_petraea/bark_1.webp",
       "author": "Димитър Найденов / Dimìtar Nàydenov",
@@ -113,6 +205,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD_%D0%B4%D1%8A%D0%B1_%E2%80%93_%D1%81%D1%82%D1%8A%D0%B1%D0%BB%D0%BE_8.jpg",
       "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/quercus_petraea/bark_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD_%D0%B4%D1%8A%D0%B1_%E2%80%93_%D1%81%D1%82%D1%8A%D0%B1%D0%BB%D0%BE_7.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -124,6 +226,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_petraea_foliage_acorns_Bulgaria.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/quercus_petraea/fruit_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD_%D0%B4%D1%8A%D0%B1_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82%D0%B0_%D0%B8_%D0%B6%D1%8A%D0%BB%D1%8A%D0%B4%D0%B8.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/quercus_petraea/flower_1.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD_%D0%B4%D1%8A%D0%B1_%E2%80%93_%D1%81%D1%8A%D1%86%D0%B2%D0%B5%D1%82%D0%B8%D1%8F_7.jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

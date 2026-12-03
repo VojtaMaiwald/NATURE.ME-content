@@ -74,6 +74,67 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/ulmus_glabra/tree_4.webp",
+      "author": "Globetrotter19",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_Adam_Beri-Balogh_memorial,_tree_and_bridges,_Route_56,_2016_Szekszard.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_glabra/tree_5.webp",
+      "author": "Stephan van Helden",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ND-07291_Alte_Berg-Ulme_an_der_Salinenpromenade.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_glabra/tree_6.webp",
+      "author": "Czeva",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dub_a_jilm_v_Horn%C3%AD_B%C5%99ezince_01.jpg",
+      "width": 745,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_glabra/tree_7.webp",
+      "author": "Naturpuur",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berg-Ulme_beim_Anwesen_Fischer_Cenjak,_St._Martinerstra%C3%9Fe_12,14,_Gemeinde_Finkenstein,_Villach-Land.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_glabra/tree_8.webp",
+      "season": "autumn",
+      "author": "Christian Pirkl",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ND_147_Bergulme_in_Gosau_002.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_glabra/tree_9.webp",
+      "author": "DIBI2010",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ilmenau_Grenzhammer_Ulme.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/ulmus_glabra/leaf_1.webp",
       "author": "Donald Hobern from Copenhagen, Denmark",
@@ -94,6 +155,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/ulmus_glabra/leaf_3.webp",
+      "author": "Dr Oldekop",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_Aproceros_leucopoda.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ulmus_glabra/leaf_4.webp",
+      "author": "Saglıkcıormancı",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da%C4%9F_Karaa%C4%9Fac%C4%B1_yapraklar%C4%B1.jpg",
+      "width": 508,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ulmus_glabra/leaf_5.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140602Ulmus_glabra4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/ulmus_glabra/bark_1.webp",
       "author": "T.Voekler",
@@ -102,6 +193,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_glabra_Wych_Elm_bark.jpg",
       "width": 900,
       "height": 676
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ulmus_glabra/bark_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140320Ulmus_glabra3.jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -114,6 +215,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/ulmus_glabra/fruit_2.webp",
+      "author": "Kusurija",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:UlmusGlabraGreenSeedsVs%C5%BE.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/ulmus_glabra/flower_1.webp",
       "author": "Ivar Leidus",
@@ -122,6 +233,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_glabra_flowers_-_Keila.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ulmus_glabra/flower_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140320Ulmus_glabra2.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

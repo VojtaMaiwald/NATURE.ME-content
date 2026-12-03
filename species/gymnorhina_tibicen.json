@@ -70,6 +70,76 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/gymnorhina_tibicen/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_magpie_(Gymnorhina_tibicen_telonocua)_female_Adelaide.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnorhina_tibicen/bird_5.webp",
+      "author": "Toby Hudson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Magpie.jpg",
+      "width": 900,
+      "height": 778
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnorhina_tibicen/bird_6.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_magpie_(Gymnorhina_tibicen_hypoleuca)_male_Maria_Island.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnorhina_tibicen/bird_7.webp",
+      "author": "Mark Gunn from Novato, California, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Magpie,_feral,_New_Zealand.jpg",
+      "width": 900,
+      "height": 882
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnorhina_tibicen/bird_8.webp",
+      "author": "Sardaka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1)Magpie-6.jpg",
+      "width": 900,
+      "height": 847
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnorhina_tibicen/bird_9.webp",
+      "author": "KeresH",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maria_Island_Magpie.jpg",
+      "width": 900,
+      "height": 621
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gymnorhina_tibicen/bird_10.webp",
+      "author": "Public domain Public domain false false This work has been released into the public domain by its author, Cygnis insi...",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gymnorhina_tibicen,_nesting.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/gymnorhina_tibicen/flight_1.webp",
       "author": "Department of Sustainability & Environment",
@@ -80,6 +150,26 @@
       "height": 600
     },
     {
+      "kind": "flight",
+      "asset": "images/gymnorhina_tibicen/flight_2.webp",
+      "author": "I Am birdsaspoetry.com ",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Magpie%E2%80%A6_Full_Glide.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gymnorhina_tibicen/flight_3.webp",
+      "author": "Sardaka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magpies_Flying_002a.jpg",
+      "width": 900,
+      "height": 747
+    },
+    {
       "kind": "juvenile",
       "asset": "images/gymnorhina_tibicen/juvenile_1.webp",
       "author": "Sardaka",
@@ -88,6 +178,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1)Immature_magpie_Coogee.jpg",
       "width": 900,
       "height": 731
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/gymnorhina_tibicen/juvenile_2.webp",
+      "author": "bertknot",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cracticus_tibicen_-Scarborough,_Queensland,_Australia_-juvenile-8.jpg",
+      "width": 900,
+      "height": 899
     }
   ]
 }

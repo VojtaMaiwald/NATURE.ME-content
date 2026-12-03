@@ -81,6 +81,57 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/fagus_grandifolia/tree_5.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-30_13_39_50_American_Beech_on_Maple_Avenue_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_grandifolia/tree_6.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-30_12_14_01_American_Beeches_near_Metzger_Drive_at_the_College_of_New_Jersey_in_Ewing,_New_Jersey.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_grandifolia/tree_7.webp",
+      "author": "Tim Kiser",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beech_trees_with_painted-over_graffiti_along_the_Red_Cedar_River_in_Meridian_Township,_Michigan,_2020-11-07-7241.jpg",
+      "width": 643,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_grandifolia/tree_8.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-08-27_17_04_12_View_of_the_%22Hobbit_Tree%22_along_the_Stony_Brook_Trail_in_the_Stony_Brook-Millstone_Watershed_Association,_New_Jersey.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_grandifolia/tree_9.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-05-11_10_37_00_View_of_a_large_American_Beech_tree_from_the_Old_Forge_Trail_in_Clayton_Park,_Upper_Freehold_Township,_New_Jersey.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/fagus_grandifolia/leaf_1.webp",
       "author": "Congaree National Park from Hopkins, SC, USA",
@@ -101,6 +152,37 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/fagus_grandifolia/leaf_3.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beech_leaf_7882.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fagus_grandifolia/leaf_4.webp",
+      "author": "NPS",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beech_Tree_with_Nuts_(d45179de-91bd-4a26-bef6-4149382b831c).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fagus_grandifolia/leaf_5.webp",
+      "season": "autumn",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_grandifolia_Leaves_-_Flickr_-_treegrow_(7).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/fagus_grandifolia/bark_1.webp",
       "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
@@ -111,12 +193,33 @@
       "height": 596
     },
     {
+      "kind": "bark",
+      "asset": "images/fagus_grandifolia/bark_2.webp",
+      "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Beech_Fagus_grandifolia_Bark_Horizontal.JPG",
+      "width": 900,
+      "height": 596
+    },
+    {
       "kind": "fruit",
       "asset": "images/fagus_grandifolia/fruit_1.webp",
       "author": "Famartin",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-10-14_11_58_27_Ripe_beechnuts_on_an_American_Beech_tree_along_Lochatong_Road_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/fagus_grandifolia/flower_1.webp",
+      "season": "spring",
+      "author": "Fritzflohrreynolds",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_grandifolia_-_American_Beech.jpg",
       "width": 900,
       "height": 675
     }

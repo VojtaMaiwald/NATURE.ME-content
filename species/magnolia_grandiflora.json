@@ -59,6 +59,76 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/magnolia_grandiflora/tree_3.webp",
+      "author": "Library of Congress, National Park Service, Nathan King, Kelsey Graczyk",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warren_G._Harding_Magnolia_tree,_White_House.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_grandiflora/tree_4.webp",
+      "author": "Riverbanks Outdoor Store from New Port Richey, FL, United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_grandiflora_Tree.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_grandiflora/tree_5.webp",
+      "author": "EncycloPetey",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:UCB_Magnolia_grandiflora_habit.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_grandiflora/tree_6.webp",
+      "author": "Arlington National Cemetery",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medal_of_Honor_Trees_at_Arlington_National_Cemetery,_Arlington,_Virginia,_June_18,_2024_-_23.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_grandiflora/tree_7.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090421-6303-Magnolia_grandiflora-flowering_habit-Pukalani-Maui_(24584819599).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_grandiflora/tree_8.webp",
+      "author": "Awinch1001",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MagnoliaIthaca.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/magnolia_grandiflora/tree_9.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070618-7344_Magnolia_grandiflora.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/magnolia_grandiflora/leaf_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -77,6 +147,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Immergr%C3%BCne_Magnolie_(Magnolia_grandiflora)_Blattdetail.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_grandiflora/leaf_3.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_grandiflora_Edith_Bogue_2zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_grandiflora/leaf_4.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_grandiflora_Alta_2zz.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/magnolia_grandiflora/leaf_5.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-30_13_03_12_Southern_Magnolia_foliage_and_fruit_husk_along_Lake_Boulevard_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "bark",
@@ -100,6 +200,16 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/magnolia_grandiflora/fruit_2.webp",
+      "author": "Herzi Pinki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_grandiflora,_Grado_01.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
       "kind": "flower",
       "asset": "images/magnolia_grandiflora/flower_1.webp",
       "author": "Anna Anichkova",
@@ -108,6 +218,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_grandiflora_3964.jpg",
       "width": 900,
       "height": 671
+    },
+    {
+      "kind": "flower",
+      "asset": "images/magnolia_grandiflora/flower_2.webp",
+      "author": "DavetheMage",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnolia_flower_Duke_campus.jpg",
+      "width": 900,
+      "height": 563
     }
   ]
 }

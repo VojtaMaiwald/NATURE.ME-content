@@ -70,6 +70,96 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/sagittarius_serpentarius/bird_4.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretarios_(Sagittarius_serpentarius),_parque_nacional_de_Amboseli,_Kenia,_2024-05-23,_DD_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sagittarius_serpentarius/bird_5.webp",
+      "author": "© Ben Lunsford",
+      "license": "CC BY-SA 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary-Bird.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sagittarius_serpentarius/bird_6.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretarybird_(Sagittarius_serpentarius)_(6482544931).jpg",
+      "width": 900,
+      "height": 540
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sagittarius_serpentarius/bird_7.webp",
+      "author": "Alandmanson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretarybird_2011_11_27_5815.jpg",
+      "width": 900,
+      "height": 677
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sagittarius_serpentarius/bird_8.webp",
+      "author": "Sumeet Moghe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_bird_Mara_for_WC.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sagittarius_serpentarius/bird_9.webp",
+      "author": "Jochen Teufel",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sagittarius_serpentarius_(Tierpark_Berlin,_2008).jpg",
+      "width": 900,
+      "height": 648
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sagittarius_serpentarius/bird_10.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretarybird_(Sagittarius_serpentarius)_(6476964565).jpg",
+      "width": 900,
+      "height": 540
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sagittarius_serpentarius/bird_11.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretarybird_(Sagittarius_serpentarius)_(6451396347).jpg",
+      "width": 900,
+      "height": 540
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sagittarius_serpentarius/bird_12.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretarybird_(Sagittarius_serpentarius)_(32499422152).jpg",
+      "width": 900,
+      "height": 584
+    },
+    {
       "kind": "flight",
       "asset": "images/sagittarius_serpentarius/flight_1.webp",
       "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
@@ -78,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_bird_in_flight._(52632827170).jpg",
       "width": 900,
       "height": 720
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sagittarius_serpentarius/flight_2.webp",
+      "author": "Stephen Temple from Cape Town, South Africa",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sagittarius_serpentarius_(31035947287).jpg",
+      "width": 900,
+      "height": 776
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sagittarius_serpentarius/flight_3.webp",
+      "author": "putneymark",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sagittarius_serpentarius_-Tsavo_East_National_Park,_Kenya_-flying-8_(1).jpg",
+      "width": 900,
+      "height": 585
     }
   ]
 }

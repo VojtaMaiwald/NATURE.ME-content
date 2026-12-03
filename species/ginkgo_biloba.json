@@ -83,6 +83,68 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/ginkgo_biloba/tree_5.webp",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_(ginkgo),_tree_with_a_spreading_crown_in_a_park_(SaatPilot).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ginkgo_biloba/tree_6.webp",
+      "author": "清水五月",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lushan_Botanical_Garden-Ginkgo_Tree_02.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ginkgo_biloba/tree_7.webp",
+      "author": "Matthewlunas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ID_01L21904L219TO01_Ginkgo_di_piazza_Cavour_04_Giardini_Cavour_Torino.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ginkgo_biloba/tree_8.webp",
+      "author": "Ivan Ruggiero I'd appreciate if you could mail me (ivanrugg+credit@gmail.com) if you want to use this picture out of...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alberi_Vercelli_3.jpg",
+      "width": 678,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ginkgo_biloba/tree_9.webp",
+      "season": "autumn",
+      "author": "Sofname",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%81%D1%96%D0%BD%D0%BD%D1%94_%D0%B7%D0%B0%D0%B1%D0%B0%D1%80%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F_%D0%BB%D0%B8%D1%81%D1%82%D0%BA%D1%96%D0%B2_%D0%B3%D1%96%D0%BD%D0%BA%D0%B3%D0%BE_%D0%B1%D1%96%D0%BB%D0%BE%D0%B1%D0%B0_(Ginkgo_biloba_L.)_%D0%90%D0%B2%D1%82%D0%BE%D1%80_%D1%84%D0%BE%D1%82%D0%BE_%D0%A6%D0%B8%D0%B1%D1%80%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%B0_%D0%9D.%D0%92.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ginkgo_biloba/tree_10.webp",
+      "season": "winter",
+      "author": "ZbnKhl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_in_Incheon,_Korea.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/ginkgo_biloba/leaf_1.webp",
       "author": "Arn",
@@ -103,12 +165,53 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/ginkgo_biloba/leaf_3.webp",
+      "author": "Gunnar Ries Amphibol",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gingko_biloba-P1080730.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ginkgo_biloba/leaf_4.webp",
+      "author": "Tylwyth Eldar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinosauria_-_Gingko.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ginkgo_biloba/leaf_5.webp",
+      "season": "autumn",
+      "author": "Warburg1866",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BE_gingko_fruit.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/ginkgo_biloba/bark_1.webp",
       "author": "H. Zell",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_002.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ginkgo_biloba/bark_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-07-20_08_38_41_Bark_on_a_large_Ginkgo_along_Kings_Highway_at_Pennsylvania_Avenue_in_Dover,_Kent_County,_Delaware.jpg",
       "width": 675,
       "height": 900
     },
@@ -120,6 +223,26 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_007.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ginkgo_biloba/fruit_2.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_005.JPG",
+      "width": 900,
+      "height": 677
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ginkgo_biloba/flower_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ginkgo_biloba_006.JPG",
+      "width": 674,
       "height": 900
     }
   ]

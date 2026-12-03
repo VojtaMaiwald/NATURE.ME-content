@@ -73,6 +73,79 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/crataegus_monogyna/tree_4.webp",
+      "author": "Wald1siedel",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wei%C3%9Fdorn_Niederhofberg_03.JPG",
+      "width": 900,
+      "height": 593
+    },
+    {
+      "kind": "tree",
+      "asset": "images/crataegus_monogyna/tree_5.webp",
+      "season": "spring",
+      "author": "Attaleiv",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_Aub%C3%A9pine_%C3%A0_un_style_en_fleurs.jpg",
+      "width": 900,
+      "height": 685
+    },
+    {
+      "kind": "tree",
+      "asset": "images/crataegus_monogyna/tree_6.webp",
+      "season": "spring",
+      "author": "Johann Jaritz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Winklern_10.-Oktober-Strasse_Crataegus_monogyna_05052014_7062.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "tree",
+      "asset": "images/crataegus_monogyna/tree_7.webp",
+      "season": "autumn",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20131126Crataegus_monogyna10.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/crataegus_monogyna/tree_8.webp",
+      "author": "Ardfern",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murlough_National_Nature_Reserve_(11),_February_2010.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/crataegus_monogyna/tree_9.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_in_Joncret_AR1aJPG.jpg",
+      "width": 593,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/crataegus_monogyna/tree_10.webp",
+      "author": "michael clarke stuff",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burren_Flora_Tree_(3586432120).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/crataegus_monogyna/leaf_1.webp",
       "author": "Sdicke",
@@ -104,6 +177,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/crataegus_monogyna/leaf_4.webp",
+      "author": "Sdicke",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blatt_des_Eingriffeliger_Wei%C3%9Fdorns_in_Hattingen.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/crataegus_monogyna/leaf_5.webp",
+      "author": "Donald Hobern from Copenhagen, Denmark",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_(35671222454).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/crataegus_monogyna/bark_1.webp",
       "author": "Haeferl",
@@ -122,6 +215,37 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_3.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/crataegus_monogyna/fruit_2.webp",
+      "author": "Andrey Butko",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/crataegus_monogyna/fruit_3.webp",
+      "author": "Sdicke",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bl%C3%A4tter_und_Fr%C3%BCchte_des_Eingriffeligen_Wei%C3%9Fdorns_4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/crataegus_monogyna/flower_1.webp",
+      "season": "spring",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crataegus_monogyna_in_Aveyron_01.jpg",
+      "width": 900,
+      "height": 660
     }
   ]
 }

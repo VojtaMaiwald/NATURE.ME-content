@@ -70,6 +70,96 @@
       "height": 596
     },
     {
+      "kind": "bird",
+      "asset": "images/buteo_jamaicensis/bird_4.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-tailed_hawk_(44371).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_jamaicensis/bird_5.webp",
+      "author": "King of Hearts",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buteo_jamaicensis_New_York_September_2019_002.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_jamaicensis/bird_6.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-tailed_hawk_in_Prospect_Park_(05505).jpg",
+      "width": 900,
+      "height": 664
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_jamaicensis/bird_7.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-tailed_hawk_in_GWC_(42417).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_jamaicensis/bird_8.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-tailed_hawk_in_Central_Park_(24841).jpg",
+      "width": 900,
+      "height": 739
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_jamaicensis/bird_9.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-tailed_hawk_in_CP_(41084).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_jamaicensis/bird_10.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240915_red_tailed_hawk_north_meadow_lane_PD205097.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_jamaicensis/bird_11.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-tailed_hawk_in_Prospect_Park_(21258).jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_jamaicensis/bird_12.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-tailed_hawk_(23114).jpg",
+      "width": 877,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/buteo_jamaicensis/flight_1.webp",
       "author": "Virginia State Parks staff",
@@ -78,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buteo_jamaicensis_in_flight_(8365143076).jpg",
       "width": 900,
       "height": 868
+    },
+    {
+      "kind": "flight",
+      "asset": "images/buteo_jamaicensis/flight_2.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buteo_jamaicensis_calurus_in_flight,_Squaw_Valley,_California.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/buteo_jamaicensis/flight_3.webp",
+      "author": "Caleb Putnam",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costaricensis_Red-tailed_Hawk,_San_Gerardo_de_Dota,_Costa_Rica_(38290803696).jpg",
+      "width": 900,
+      "height": 631
     },
     {
       "kind": "juvenile",

@@ -75,6 +75,69 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/robinia_pseudoacacia/tree_4.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villn%C3%B6%C3%9F_Robinie_beim_Mantinghof_Pardell.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/robinia_pseudoacacia/tree_5.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-08-20_14_14_20_Black_Locust_tree_at_a_farm_at_the_north_end_of_Maryland_State_Route_97_(Littlestown_Pike)_in_northern_Carroll_County,_Maryland.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/robinia_pseudoacacia/tree_6.webp",
+      "author": "Dávid Štefan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Se%C4%8Dovce,_Albinov,_Robinia_pseudoacacia_tree.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/robinia_pseudoacacia/tree_7.webp",
+      "season": "spring",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%8F%D0%BB_%D1%81%D0%B0%D0%BB%D0%BA%D1%8A%D0%BC.jpg",
+      "width": 692,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/robinia_pseudoacacia/tree_8.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140430Robinia_pseudoacacia1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/robinia_pseudoacacia/tree_9.webp",
+      "season": "winter",
+      "author": "Dguendel",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strehla,_die_Robinie_im_Schlossvorhof.JPG",
+      "width": 900,
+      "height": 639
+    },
+    {
       "kind": "leaf",
       "asset": "images/robinia_pseudoacacia/leaf_1.webp",
       "author": "Philmarin",
@@ -95,6 +158,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/robinia_pseudoacacia/leaf_3.webp",
+      "author": "Philmarin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ac._pseud.-hoja-4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/robinia_pseudoacacia/leaf_4.webp",
+      "author": "Joanbanjo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Planes,_ac%C3%A0cia_borda_al_m%C3%A1s_de_Savall.jpg",
+      "width": 900,
+      "height": 659
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/robinia_pseudoacacia/leaf_5.webp",
+      "author": "PflanzenVielfalt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bl%C3%A4tter_der_Robinie_-_Vorderseite_und_R%C3%BCckseite.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
       "kind": "bark",
       "asset": "images/robinia_pseudoacacia/bark_1.webp",
       "author": "H. Zell",
@@ -103,6 +196,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robinia_pseudoacacia_002.JPG",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/robinia_pseudoacacia/bark_2.webp",
+      "author": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hortus_Haren_(Groningen)_13-12-2025._(actm.)_25.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "fruit",
@@ -115,6 +218,16 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/robinia_pseudoacacia/fruit_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-01-27_14_40_40_Black_Locust_seed_pods_on_the_grounds_of_the_Mountain_View_Golf_Course_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/robinia_pseudoacacia/flower_1.webp",
       "author": "Екатерина Борисова",
@@ -123,6 +236,17 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA,_%D0%B0%D0%BA%D0%B0%D1%86%D0%B8%D1%8F_%D0%BD%D0%B0_%D1%83%D0%BB%D0%B8%D1%86%D0%B5_%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/robinia_pseudoacacia/flower_2.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130530Robinia_pseudoacacia2.jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

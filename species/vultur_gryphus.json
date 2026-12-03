@@ -70,6 +70,56 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/vultur_gryphus/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andean_condor_(Vultur_gryphus)_male_Farellones.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/vultur_gryphus/bird_5.webp",
+      "author": "Byron Lasluisa Vásquez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%B3ndor_Andino.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/vultur_gryphus/bird_6.webp",
+      "author": "Byron Lasluisa Vásquez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%B3ndor_Andino-2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/vultur_gryphus/bird_7.webp",
+      "author": "Ltshears",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andean_Condor_065.jpg",
+      "width": 900,
+      "height": 611
+    },
+    {
+      "kind": "bird",
+      "asset": "images/vultur_gryphus/bird_8.webp",
+      "author": "Thomas Hartmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andean_Condors.jpg",
+      "width": 768,
+      "height": 900
+    },
+    {
       "kind": "female",
       "asset": "images/vultur_gryphus/female_1.webp",
       "author": "Eric Kilby from USA",
@@ -80,6 +130,16 @@
       "height": 608
     },
     {
+      "kind": "female",
+      "asset": "images/vultur_gryphus/female_2.webp",
+      "author": "Eric Kilby from USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vultur_gryphus_-Franklin_Park_Zoo,_Massachusetts,_USA_-female-8a_(2).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "flight",
       "asset": "images/vultur_gryphus/flight_1.webp",
       "author": "Thomas Fuhrmann",
@@ -88,6 +148,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andean_condor_(Vultur_gryphus)_at_Colca_Canyon.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/vultur_gryphus/flight_2.webp",
+      "author": "Thomas Fuhrmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peru_-_Colca_Canyon_-_Andean_condor_(Vultur_gryphus)_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/vultur_gryphus/flight_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andean_condor_(Vultur_gryphus)_male_in_flight_Farellones.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/vultur_gryphus/flight_4.webp",
+      "author": "Pedro Szekely",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andean_Condor_in_flight.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/vultur_gryphus/flight_5.webp",
+      "author": "Loïc Mermilliod loacfr",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colca_Canyon,_Chivay,_Peru_(Unsplash_zefN7DVCR2M).jpg",
+      "width": 900,
+      "height": 557
     },
     {
       "kind": "juvenile",

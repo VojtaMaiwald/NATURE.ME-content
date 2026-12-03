@@ -70,6 +70,96 @@
       "height": 621
     },
     {
+      "kind": "bird",
+      "asset": "images/cyanocitta_cristata/bird_4.webp",
+      "author": "Shenandoah National Park from Virginia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_in_the_Fall_(22499215286).jpg",
+      "width": 619,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanocitta_cristata/bird_5.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyanocitta_cristata_CT.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanocitta_cristata/bird_6.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_jay_in_Central_Park_(81417).jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanocitta_cristata/bird_7.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20261101_blue_jay_casa_PD07879.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanocitta_cristata/bird_8.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20231108_blue_jay_goodwin_dock_PND09000.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanocitta_cristata/bird_9.webp",
+      "author": "Darren Swim",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bluejay_(Cyanocitta_cristata)_(1547)_-_Relic38.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanocitta_cristata/bird_10.webp",
+      "author": "Letartean",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Jay_2010-05-09.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanocitta_cristata/bird_11.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_jay_in_Central_Park_(81371).jpg",
+      "width": 900,
+      "height": 772
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanocitta_cristata/bird_12.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyanocitta_cristata_(blue_jay)_(Newark,_Ohio,_USA)_3.jpg",
+      "width": 900,
+      "height": 882
+    },
+    {
       "kind": "flight",
       "asset": "images/cyanocitta_cristata/flight_1.webp",
       "author": "Barbara Schelkle",
@@ -78,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Jay_in_flight.jpg",
       "width": 900,
       "height": 564
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cyanocitta_cristata/flight_2.webp",
+      "author": "Willie Lunchmeat",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_jay_flight.jpg",
+      "width": 900,
+      "height": 621
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cyanocitta_cristata/flight_3.webp",
+      "author": "MarkBuckawicki",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bluejay_takeoff.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "juvenile",

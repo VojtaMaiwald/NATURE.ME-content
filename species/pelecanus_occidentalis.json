@@ -71,6 +71,96 @@
       "height": 599
     },
     {
+      "kind": "bird",
+      "asset": "images/pelecanus_occidentalis/bird_4.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pel%C3%ADcano_pardo_de_las_Gal%C3%A1pagos_(Pelecanus_occidentalis_urinator),_Bah%C3%ADa_Tortuga,_isla_Santa_Cruz,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-26,_DD_32.JPG",
+      "width": 900,
+      "height": 543
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_occidentalis/bird_5.webp",
+      "author": "Tomas Castelazo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tres_amigos_-_brown_pelicans_and_Heerman%27s_gull_in_Sonora.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_occidentalis/bird_6.webp",
+      "author": "Terry Foote",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brown_Pelican21K.jpg",
+      "width": 900,
+      "height": 605
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_occidentalis/bird_7.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pel%C3%ADcano_pardo_de_las_Gal%C3%A1pagos_(Pelecanus_occidentalis_urinator),_Las_Bachas,_isla_Santa_Cruz,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-23,_DD_28.jpg",
+      "width": 900,
+      "height": 641
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_occidentalis/bird_8.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pel%C3%ADcano_pardo_de_las_Gal%C3%A1pagos_(Pelecanus_occidentalis_urinator),_Cerro_Brujo,_isla_de_San_Crist%C3%B3bal,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-24,_DD_160.JPG",
+      "width": 900,
+      "height": 773
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_occidentalis/bird_9.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pel%C3%ADcano_pardo_de_las_Gal%C3%A1pagos_(Pelecanus_occidentalis_urinator),_Cerro_Brujo,_isla_de_San_Crist%C3%B3bal,_islas_Gal%C3%A1pagos,_Ecuador,_2015-07-24,_DD_158.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_occidentalis/bird_10.webp",
+      "author": "Tomascastelazo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pelecanus_occidentalis_in_ensenada.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_occidentalis/bird_11.webp",
+      "author": "Channel City Camera Club from Santa Barbara, US",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Brown_Pelican_(51014742425).jpg",
+      "width": 643,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pelecanus_occidentalis/bird_12.webp",
+      "author": "Stuart Woodfin",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pelecanus_occidentalis_-Sarasota,_Florida,_USA-8g.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/pelecanus_occidentalis/flight_1.webp",
       "author": "Frank Schulenburg",
@@ -79,6 +169,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brown_pelican_(pelecanus_occidentalis)_in_flight_at_Rodeo_Lagoon.jpg",
       "width": 900,
       "height": 643
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pelecanus_occidentalis/flight_2.webp",
+      "author": "Alan D. Wilson, www.naturespicsonline.com (original photograph), Papa Lima Whiskey (image edit)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brown_pelican_-_natures_pics.jpg",
+      "width": 900,
+      "height": 609
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pelecanus_occidentalis/flight_3.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brown_Pelican_(51815929835).jpg",
+      "width": 900,
+      "height": 720
     },
     {
       "kind": "juvenile",

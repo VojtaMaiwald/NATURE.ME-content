@@ -72,6 +72,67 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/ulmus_minor/tree_4.webp",
+      "author": "Hassocks5489",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elm_Tree_at_Preston_Park,_Brighton_(August_2013)_(3).JPG",
+      "width": 900,
+      "height": 648
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_minor/tree_5.webp",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rascafr%C3%ADa,_1974_04.jpg",
+      "width": 900,
+      "height": 761
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_minor/tree_6.webp",
+      "author": "Romanian Environmental Partnership Foundation",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_The_Elm_Tree_from_C%C4%83peni_(K%C3%B6pec)_RO.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_minor/tree_7.webp",
+      "author": "CABEZA BUEY COUNCIL",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_of_the_year_test.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_minor/tree_8.webp",
+      "author": "Ulmusenthu65",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edinburgh_RBG-_Ulmus_No.1A.jpg",
+      "width": 614,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_minor/tree_9.webp",
+      "season": "autumn",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_carpinifolia_in_Golden_Valley_Tree_Park,_May_2022_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/ulmus_minor/leaf_1.webp",
       "author": "Sten Porse",
@@ -103,12 +164,52 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/ulmus_minor/leaf_4.webp",
+      "author": "Ronnie Nijboer",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:RN_Ulmus_minor_Schuurhoek_leaves.JPG",
+      "width": 900,
+      "height": 702
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ulmus_minor/leaf_5.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140516Ulmus_minor2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ulmus_minor/leaf_6.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140517Ulmus_minor3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/ulmus_minor/bark_1.webp",
       "author": "AnRo0002",
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140225Hedera_helix_on_Ulmus_minor3.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/ulmus_minor/bark_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140217Ulmus_minor20.jpg",
       "width": 675,
       "height": 900
     },
@@ -120,6 +221,28 @@
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150420Ulmus_minor6.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ulmus_minor/fruit_2.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150420Ulmus_minor4.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ulmus_minor/flower_1.webp",
+      "season": "winter",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140214Ulmus_minor6.jpg",
       "width": 900,
       "height": 675
     }

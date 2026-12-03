@@ -69,6 +69,76 @@
       "height": 760
     },
     {
+      "kind": "bird",
+      "asset": "images/harpia_harpyja/bird_4.webp",
+      "author": "Brian Gratwicke from DC, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harpy_Eagle_(Harpia_harpyja).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/harpia_harpyja/bird_5.webp",
+      "author": "Philipe Zan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harpia_Harpyja.jpg",
+      "width": 900,
+      "height": 602
+    },
+    {
+      "kind": "bird",
+      "asset": "images/harpia_harpyja/bird_6.webp",
+      "author": "Christoph Moning",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harpia_harpyja_-_Christoph_Moning_-_447088675.jpeg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/harpia_harpyja/bird_7.webp",
+      "author": "Christoph Moning",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harpia_harpyja_447085475.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "bird",
+      "asset": "images/harpia_harpyja/bird_8.webp",
+      "author": "Christoph Moning",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harpia_harpyja_447085421.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "bird",
+      "asset": "images/harpia_harpyja/bird_9.webp",
+      "author": "YamidW",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%81guila_Arp%C3%ADa.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/harpia_harpyja/bird_10.webp",
+      "author": "Jonathan Wilkins",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%81guia_Harpia_-_Harpy_Eagle.jpg",
+      "width": 652,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/harpia_harpyja/flight_1.webp",
       "author": "Jitze Couperus",
@@ -79,6 +149,16 @@
       "height": 618
     },
     {
+      "kind": "flight",
+      "asset": "images/harpia_harpyja/flight_2.webp",
+      "author": "Jiang Chunsheng",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harpia_chega_ao_ninho_com_um_macaco-prego.jpg",
+      "width": 900,
+      "height": 575
+    },
+    {
       "kind": "juvenile",
       "asset": "images/harpia_harpyja/juvenile_1.webp",
       "author": "gailhampshire from Cradley, Malvern, U.K",
@@ -87,6 +167,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harpia_harpyja_-_Harpy_Eagle._-_Flickr_-_gailhampshire.jpg",
       "width": 900,
       "height": 718
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/harpia_harpyja/juvenile_2.webp",
+      "author": "Jason Alexander",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harpia_harpyja_414700302.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

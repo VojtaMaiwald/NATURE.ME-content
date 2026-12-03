@@ -71,6 +71,56 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/corylus_colurna/tree_4.webp",
+      "author": "Martinus KE",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corylus_colurna_WOR_-_2021-07-23_-_042a.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/corylus_colurna/tree_5.webp",
+      "author": "IGB-Saar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baumhasel_St_Ingbert.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/corylus_colurna/tree_6.webp",
+      "author": "Tabl-trai",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noisetier_de_Byzance_dans_le_parc_Napol%C3%A9on-III_(Vichy)_2023-06-24.JPG",
+      "width": 602,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/corylus_colurna/tree_7.webp",
+      "author": "Rogalo1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%ADska_na_valech_v_Kostelci_nad_%C4%8Cern%C3%BDmi_lesy.jpg",
+      "width": 661,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/corylus_colurna/tree_8.webp",
+      "author": "Martinus KE",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corylus_colurna_WOR_-_2021-07-23_-_040b.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/corylus_colurna/leaf_1.webp",
       "author": "Hladac",
@@ -112,6 +162,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/corylus_colurna/bark_2.webp",
+      "author": "Spiritia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corylus_colurna_bark_1.jpg",
+      "width": 508,
+      "height": 900
+    },
+    {
       "kind": "fruit",
       "asset": "images/corylus_colurna/fruit_1.webp",
       "author": "hedera.baltica from Wrocław, Poland",
@@ -120,6 +180,47 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turkish_hazelnuts_(52614712433).jpg",
       "width": 900,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/corylus_colurna/fruit_2.webp",
+      "author": "Jozef Kotulič",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Park,_M%C3%A1jov%C3%A9_n%C3%A1mestie._Pre%C5%A1ov_26_Slovakia_9.jpg",
+      "width": 609,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/corylus_colurna/fruit_3.webp",
+      "author": "Roland Nonnenmacher, D-88287 Grünkraut",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haselnuss_mit_H%C3%BCllbl%C3%A4ttern.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/corylus_colurna/flower_1.webp",
+      "season": "winter",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140124Corylus_colurna7.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/corylus_colurna/flower_2.webp",
+      "author": "Gerda Arendt",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hazel_in_bloom_near_Leine,_D%C3%B6hren.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

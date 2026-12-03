@@ -70,6 +70,66 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/pavo_cristatus/bird_4.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pavo_cristatus_-_Maroparque_01.jpg",
+      "width": 900,
+      "height": 653
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_cristatus/bird_5.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_peafowl_(Pavo_cristatus)_male.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_cristatus/bird_6.webp",
+      "author": "T. R. Shankar Raman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IndianPeafowl_DSC_0395.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_cristatus/bird_7.webp",
+      "author": "P maneesha",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peacock_mating_call.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_cristatus/bird_8.webp",
+      "author": "Prasan Shrestha",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_male_peafowl_dancing.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_cristatus/bird_9.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:012_Indian_peafowl_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "female",
       "asset": "images/pavo_cristatus/female_1.webp",
       "author": "Charles J. Sharp",
@@ -80,6 +140,26 @@
       "height": 600
     },
     {
+      "kind": "female",
+      "asset": "images/pavo_cristatus/female_2.webp",
+      "author": "RoyalReader",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peachcik_first_steps_at_ross.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "female",
+      "asset": "images/pavo_cristatus/female_3.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peahens_Walking_Nagarhole_Karnataka_Apr22_D72_24140.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/pavo_cristatus/flight_1.webp",
       "author": "Prasan Shrestha",
@@ -88,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peafowl_flying.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pavo_cristatus/flight_2.webp",
+      "author": "Prasan Shrestha",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Peafowl_in_flight.jpg",
+      "width": 900,
+      "height": 557
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pavo_cristatus/flight_3.webp",
+      "author": "Soumya B",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_Beauty_Peacock.JPG",
+      "width": 900,
+      "height": 696
     },
     {
       "kind": "juvenile",

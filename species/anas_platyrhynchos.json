@@ -73,6 +73,66 @@
       "height": 740
     },
     {
+      "kind": "bird",
+      "asset": "images/anas_platyrhynchos/bird_4.webp",
+      "author": "This picture was realized by Richard Bartz by using a Canon EF 70-300mm f/4-5.6 IS USM Lens",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female.jpg",
+      "width": 900,
+      "height": 552
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anas_platyrhynchos/bird_5.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260504_mallard_drake_beaver_brook_open_space_PD09757.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anas_platyrhynchos/bird_6.webp",
+      "author": "Hubertl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockente,_male,_(Anas_platyrhynchos),_Vienna,_Volksgarten-6173.jpg",
+      "width": 900,
+      "height": 573
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anas_platyrhynchos/bird_7.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260414_mallards_wethersfield_cove_PD04925.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anas_platyrhynchos/bird_8.webp",
+      "author": "Rolf Dietrich Brecher from Germany",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_(mixed_pair)_(32428014687).jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "bird",
+      "asset": "images/anas_platyrhynchos/bird_9.webp",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_mallard_duck;_2008.jpg",
+      "width": 900,
+      "height": 593
+    },
+    {
       "kind": "female",
       "asset": "images/anas_platyrhynchos/female_1.webp",
       "author": "ALAN SCHMIERER",
@@ -83,6 +143,26 @@
       "height": 689
     },
     {
+      "kind": "female",
+      "asset": "images/anas_platyrhynchos/female_2.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:026_Female_mallard_in_the_Camargue_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/anas_platyrhynchos/female_3.webp",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockente_im_Feldsee_(NSG_Feldberg).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/anas_platyrhynchos/flight_1.webp",
       "author": "Dennis G. Jarvis",
@@ -91,6 +171,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drake_mallard_flight_(cropped).jpg",
       "width": 900,
       "height": 575
+    },
+    {
+      "kind": "flight",
+      "asset": "images/anas_platyrhynchos/flight_2.webp",
+      "author": "Mike Wintroath/Arkansas Game and Fish Commission",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Mallard_Flying_in_Arkansas_(50933277111).jpg",
+      "width": 900,
+      "height": 577
+    },
+    {
+      "kind": "flight",
+      "asset": "images/anas_platyrhynchos/flight_3.webp",
+      "author": "Shadowmeld Photography",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_Mallard_Duck_ABDS-DK-MD-4.jpg",
+      "width": 900,
+      "height": 523
     },
     {
       "kind": "juvenile",

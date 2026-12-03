@@ -59,6 +59,87 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/salix_babylonica/tree_3.webp",
+      "author": "Man77",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Friedhof_Oberthalheim_Portal.jpg",
+      "width": 900,
+      "height": 673
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_babylonica/tree_4.webp",
+      "author": "Solijon Solayev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Majnuntol.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_babylonica/tree_5.webp",
+      "author": "Goonie Bagheera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dunavski_park_(9).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_babylonica/tree_6.webp",
+      "author": "Christina Hendricks",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-01-05_Windy_Willow.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_babylonica/tree_7.webp",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salix_babylonica_in_Golden_Valley_Tree_Park,_May_2022.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_babylonica/tree_8.webp",
+      "author": "APictche",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boismont-Pinchefalise,_saule_pleureur.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_babylonica/tree_9.webp",
+      "author": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cornjum,_Martenastate_004.jpg",
+      "width": 900,
+      "height": 541
+    },
+    {
+      "kind": "tree",
+      "asset": "images/salix_babylonica/tree_10.webp",
+      "season": "winter",
+      "author": "5snake5",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salix_babylonica_-_Trauerweide.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
       "kind": "leaf",
       "asset": "images/salix_babylonica/leaf_1.webp",
       "author": "Famartin",
@@ -90,6 +171,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/salix_babylonica/leaf_4.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-07-11_07_55_16_Leaves_in_mid-summer_on_a_Weeping_Willow_along_Tranquility_Court_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/salix_babylonica/leaf_5.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salix_matsudana_Tortuosa_9zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/salix_babylonica/bark_1.webp",
       "author": "Threecharlie",
@@ -97,6 +198,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parco_della_Cittadella_Socio_Sanitaria,_salice_piangente_(Rovigo)_02.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/salix_babylonica/bark_2.webp",
+      "author": "Bob Harvey",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_a_Weeping_Willow_-_geograph.org.uk_-_7245714.jpg",
+      "width": 599,
       "height": 900
     },
     {

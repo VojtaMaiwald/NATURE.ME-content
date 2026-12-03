@@ -70,6 +70,86 @@
       "height": 598
     },
     {
+      "kind": "bird",
+      "asset": "images/spheniscus_magellanicus/bird_4.webp",
+      "author": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strolling_Penguin_(8145694241).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_magellanicus/bird_5.webp",
+      "author": "NASA ICE",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Penguin_Trio_Returning_To_Their_Nests_(8141344994).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_magellanicus/bird_6.webp",
+      "author": "Guglielmo Celata",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spheniscus_magellanicus_-adult_and_chick_by_burrow.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_magellanicus/bird_7.webp",
+      "author": "Stch2022",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_male_Magellanic_penguin_bird_(Spheniscus_magellanicus)_pats_its_mate_on_the_back_with_a_single_flipper.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_magellanicus/bird_8.webp",
+      "author": "Ealdgyth",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magellanicpenguinbeta.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_magellanicus/bird_9.webp",
+      "author": "Daniela Snow from Santiago, Chile",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinguino_de_magallanes_(27189074034).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_magellanicus/bird_10.webp",
+      "author": "Garst, Warren, 1922-2016, photographer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Magellanic_penguins_standing_on_shore_-_DPLA_-_97089718a2ae14f2ab5e30a7b1d69ecb.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/spheniscus_magellanicus/bird_11.webp",
+      "author": "Grandmaster Huon",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magdalena_Island_Penguins_12_58_06_569000.jpeg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "juvenile",
       "asset": "images/spheniscus_magellanicus/juvenile_1.webp",
       "author": "Liam Quinn from Canada",
@@ -78,6 +158,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magellanic_Penguin_with_chicks_(5540907691).jpg",
       "width": 900,
       "height": 867
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/spheniscus_magellanicus/juvenile_2.webp",
+      "author": "Liam Quinn from Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magellanic_Penguin_with_chicks_(5540904637).jpg",
+      "width": 900,
+      "height": 788
     }
   ]
 }

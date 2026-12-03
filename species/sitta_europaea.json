@@ -72,6 +72,106 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/sitta_europaea/bird_4.webp",
+      "author": "Stefan Berndtsson",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sitta_europaea_europaea,_Slottsskogen,_G%C3%B6teborg,_Sweden_3.jpg",
+      "width": 900,
+      "height": 638
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sitta_europaea/bird_5.webp",
+      "author": "ŠJů",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kl%C3%ADnec,_brhl%C3%ADk_lesn%C3%AD_u_dutiny_stromu_(03).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sitta_europaea/bird_6.webp",
+      "author": "Новинская Г.А",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%BF%D0%BE%D0%BB%D0%B7%D0%B5%D0%BD%D1%8C.jpg",
+      "width": 900,
+      "height": 636
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sitta_europaea/bird_7.webp",
+      "author": "Andrey Gulivanov",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nuthatch_(54016237774).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sitta_europaea/bird_8.webp",
+      "author": "Contraix",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sitta_europaea_on_the_bark_of_a_tree_(Pica-soques_blau),_Mollera_d%27Escalarre,_Catalonia.jpg",
+      "width": 900,
+      "height": 764
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sitta_europaea/bird_9.webp",
+      "author": "Contraix",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sitta_europaea_(Pica-soques_blau),_Mollera_d%27Escalarre,_Catalonia.jpg",
+      "width": 900,
+      "height": 764
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sitta_europaea/bird_10.webp",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kleiber_(Sitta_europaea)_im_Garten.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sitta_europaea/bird_11.webp",
+      "author": "Alun Williams333",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sitta_europaea_Delor_y_cnau.jpg",
+      "width": 878,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sitta_europaea/bird_12.webp",
+      "author": "Bene Riobó",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gabeador_azul_07.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/sitta_europaea/bird_13.webp",
+      "author": "Пивовар Павло",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D0%B9_%D0%9F%D0%BE%D0%B2%D0%B7%D0%B8%D0%BA.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/sitta_europaea/flight_1.webp",
       "author": "hedera.baltica from Wrocław, Poland",
@@ -80,6 +180,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_nuthatch_(52439233334).jpg",
       "width": 900,
       "height": 698
+    },
+    {
+      "kind": "flight",
+      "asset": "images/sitta_europaea/flight_2.webp",
+      "author": "Holger Uwe Schmitt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006_war_der_Kleiber_Vogel_des_Jahres_in_Deutschland_und_%C3%96sterreich.._01.jpg",
+      "width": 900,
+      "height": 723
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/sitta_europaea/juvenile_1.webp",
+      "author": "hedera.baltica from Wrocław, Poland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nutty_(18513205810).jpg",
+      "width": 900,
+      "height": 634
     }
   ]
 }

@@ -59,6 +59,60 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/aesculus_carnea/tree_3.webp",
+      "season": "spring",
+      "author": "ManuelB701",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nieder-Olm_-_Rote_Rosskastanien_am_Maler-Metten-Weg_und_Phillip-Faust-Stra%C3%9Fe.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_carnea/tree_4.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-05-17_09_30_23_Red_horse-chestnut_on_Pennington_Road_(New_Jersey_Route_31)_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_carnea/tree_5.webp",
+      "season": "spring",
+      "author": "Juan de Vojníkov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_x_carnea_tree,_May_2008,_Prague,_Czech_Republic.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_carnea/tree_6.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-05-06_16_18_49_Red_Horse-chestnut_blooming_along_Gloucester_County_Route_538_(Coles_Mill_Road)_in_Franklin_Township,_Gloucester_County,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_carnea/tree_7.webp",
+      "season": "spring",
+      "author": "Abraham",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240513_Aesculus_Kasztanowiec_Plac_Widucha_Katowice.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/aesculus_carnea/leaf_1.webp",
       "author": "Gmihail at Serbian Wikipedia",
@@ -76,6 +130,26 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleischrote_Rosskastanie_(Sonnenstra%C3%9Fe,_Neuendettelsau)_20250502_131440.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/aesculus_carnea/leaf_3.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_x_carnea_Briotii_3zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/aesculus_carnea/leaf_4.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_x_carnea_Briotii_9zz.jpg",
+      "width": 600,
       "height": 900
     },
     {
@@ -99,6 +173,16 @@
       "height": 599
     },
     {
+      "kind": "fruit",
+      "asset": "images/aesculus_carnea/fruit_2.webp",
+      "author": "I.Sáček, senior",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_%C3%97_carnea_89.JPG",
+      "width": 900,
+      "height": 599
+    },
+    {
       "kind": "flower",
       "asset": "images/aesculus_carnea/flower_1.webp",
       "author": "Rüdiger Wölk This photo was taken by Rüdiger Wölk . Please credit this photo Rüdiger Wölk, Münster . View all photos...",
@@ -107,6 +191,27 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_carnea_BotGartenMuenster_PurpurKastanie_6685.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/aesculus_carnea/flower_2.webp",
+      "season": "spring",
+      "author": "Rosendahl",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pink_chestnut_tree_flowers.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/aesculus_carnea/flower_3.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-05-06_16_18_59_Red_Horse-chestnut_flowers_along_Gloucester_County_Route_538_(Coles_Mill_Road)_in_Franklin_Township,_Gloucester_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

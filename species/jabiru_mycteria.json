@@ -71,6 +71,86 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/jabiru_mycteria/bird_4.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabiru_(Jabiru_mycteria)_portrait_..._-_Flickr_-_berniedup.jpg",
+      "width": 691,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/jabiru_mycteria/bird_5.webp",
+      "author": "Romerito Pontes from São Carlos",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-2014-09-16-_Bel%C3%A9m_71_(21035655615).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/jabiru_mycteria/bird_6.webp",
+      "author": "Fernando Flores from Caracas, Venezuela",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabiru_-_Garz%C3%B3n_Soldado_(Jabiru_mycteria)_(8576613973).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/jabiru_mycteria/bird_7.webp",
+      "author": "Bernard DUPONT",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabiru_(Jabiru_mycteria).jpg",
+      "width": 823,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/jabiru_mycteria/bird_8.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabiru_(Jabiru_mycteria)_eating_a_Marbled_Swamp_Eel_(Synbranchus_marmoratus)_(28817273891).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/jabiru_mycteria/bird_9.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabiru_(Jabiru_mycteria)_catching_a_Marbled_Swamp_Eel_(Synbranchus_marmoratus)_-_Flickr_-_berniedup.jpg",
+      "width": 827,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/jabiru_mycteria/bird_10.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabiru_(Jabiru_mycteria)_catching_a_Marbled_Swamp_Eel_(Synbranchus_marmoratus)_(28750846422).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/jabiru_mycteria/bird_11.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabiru_(Jabiru_mycteria)_(28811867721).jpg",
+      "width": 657,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/jabiru_mycteria/flight_1.webp",
       "author": "Andreas Trepte",
@@ -79,6 +159,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabiru_Mato_Grosso_Pantanal_Brazil-3.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/jabiru_mycteria/flight_2.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:178_Jabiru_in_flight_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/jabiru_mycteria/flight_3.webp",
+      "author": "Enrique5617",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabir%C3%BA.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "flight",
+      "asset": "images/jabiru_mycteria/flight_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabiru_(Jabiru_mycteria)_in_flight.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/jabiru_mycteria/flight_5.webp",
+      "author": "dany13",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brazil_Pantanal_Jabirou_femelle_en_vol_(15518589849).jpg",
+      "width": 900,
+      "height": 551
     }
   ]
 }

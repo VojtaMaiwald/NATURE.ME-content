@@ -79,6 +79,60 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/alnus_glutinosa/tree_4.webp",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 3.0 NL",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nationaal_Park_Weerribben-Wieden._Vlonderpad_in_de_Wieden.JPG",
+      "width": 695,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/alnus_glutinosa/tree_5.webp",
+      "season": "spring",
+      "author": "Friedrich Haag",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruppertsberg_Marlachwiesen_002_2021_04_24.jpg",
+      "width": 900,
+      "height": 541
+    },
+    {
+      "kind": "tree",
+      "asset": "images/alnus_glutinosa/tree_6.webp",
+      "season": "spring",
+      "author": "W.carter",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lone_tree_in_fog_in_Brastad_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/alnus_glutinosa/tree_7.webp",
+      "season": "spring",
+      "author": "Janusz Krzyżek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w._Park_Bia%C5%82opr%C4%85dnicki_im._T._Ko%C5%9Bciuszki._Pomnik_przyrody_Olsza_czarna_Alnus_glutinosa.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/alnus_glutinosa/tree_8.webp",
+      "season": "winter",
+      "author": "Johann Jaritz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poertschach_Hans-Pruscha-Weg_Parkbaeume_29122015_9873.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/alnus_glutinosa/leaf_1.webp",
       "author": "Michel Langeveld",
@@ -99,6 +153,39 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/alnus_glutinosa/leaf_3.webp",
+      "season": "spring",
+      "author": "Tero Laakso from Hyvinkää, Finland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_(leaf)_(18039513299).jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/alnus_glutinosa/leaf_4.webp",
+      "season": "spring",
+      "author": "Tero Laakso from Hyvinkää, Finland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_(14243275523).jpg",
+      "width": 596,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/alnus_glutinosa/leaf_5.webp",
+      "season": "summer",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130711Grauerle_Marlach5.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/alnus_glutinosa/bark_1.webp",
       "season": "spring",
@@ -106,6 +193,16 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Neulandweg_bei_Theodor-Schmidt-Str._62,_Schwarz-Erle,_Rinde,_Vorfr%C3%BChling,_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/alnus_glutinosa/bark_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%BD%D0%B0_%D0%B5%D0%BB%D1%88%D0%B0_%E2%80%93_%D0%BA%D0%BE%D1%80%D0%B0_4.jpg",
       "width": 675,
       "height": 900
     },
@@ -121,6 +218,28 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/alnus_glutinosa/fruit_2.webp",
+      "season": "winter",
+      "author": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elzenproppen_(kegels_zonder_zaad)._15-01-2021._(actm.)_01.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/alnus_glutinosa/fruit_3.webp",
+      "season": "autumn",
+      "author": "Javier martin",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_femaleFlowers_2009September25_SierraMadrona.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/alnus_glutinosa/flower_1.webp",
       "season": "spring",
@@ -130,6 +249,17 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_glutinosa_kz19.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/alnus_glutinosa/flower_2.webp",
+      "season": "spring",
+      "author": "Anne Burgess",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alder_(Alnus_glutinosa)_Cones_and_Catkins_-_geograph.org.uk_-_7729216.jpg",
+      "width": 900,
+      "height": 642
     }
   ]
 }

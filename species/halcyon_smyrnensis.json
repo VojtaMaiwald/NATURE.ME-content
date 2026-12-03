@@ -70,6 +70,96 @@
       "height": 811
     },
     {
+      "kind": "bird",
+      "asset": "images/halcyon_smyrnensis/bird_4.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halcyon_smyrnensis_-_White-throated_kingfisher_02.jpg",
+      "width": 900,
+      "height": 642
+    },
+    {
+      "kind": "bird",
+      "asset": "images/halcyon_smyrnensis/bird_5.webp",
+      "author": "Hari K Patibanda",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Portrait_of_a_White_Throated_Kingfisher_(50201650883).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/halcyon_smyrnensis/bird_6.webp",
+      "author": "Ghasem bavi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-throated_kingfisher_In_Jahraa_reserve_6.jpg",
+      "width": 672,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/halcyon_smyrnensis/bird_7.webp",
+      "author": "Satdeep Gill",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-throated_kingfisher_(Halcyon_smyrnensis)_at_Roorkee,_Uttarakhand_01.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "bird",
+      "asset": "images/halcyon_smyrnensis/bird_8.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-throated_kingfisher_(Halcyon_smyrnensis_smyrnensis)_Faiyum.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/halcyon_smyrnensis/bird_9.webp",
+      "author": "FaiyazQaque",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-throated_Kingfisher_(Halcyon_smyrnensis)_National_Botanical_Garden,_Bangladesh.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "bird",
+      "asset": "images/halcyon_smyrnensis/bird_10.webp",
+      "author": "GerifalteDelSabana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-throated_Kingfisher_(Halcyon_smyrnensis)_@_Kuala_Lumpur_(2).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/halcyon_smyrnensis/bird_11.webp",
+      "author": "Lisunkhanbd",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-breasted_Kingfisher_%E2%80%93_Halcyon_smyrnensis.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/halcyon_smyrnensis/bird_12.webp",
+      "author": "Timothy A. Gonsalves",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_throat_Kingfisher_Uthandi_TN_Feb21_D72_19860.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/halcyon_smyrnensis/flight_1.webp",
       "author": "Ehsan Ali Biswas",
@@ -78,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_breasted_kingfisher_flying.jpg",
       "width": 900,
       "height": 720
+    },
+    {
+      "kind": "flight",
+      "asset": "images/halcyon_smyrnensis/flight_2.webp",
+      "author": "Bhadraslg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-throated_kingfisher_(flying).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/halcyon_smyrnensis/flight_3.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(5497613527).jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "juvenile",

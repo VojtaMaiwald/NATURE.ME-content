@@ -81,6 +81,67 @@
       "height": 562
     },
     {
+      "kind": "tree",
+      "asset": "images/ulmus_americana/tree_5.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elm_tree_in_Woodstock,_Connecticut_(2020).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_americana/tree_6.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elm_Tree_in_Brattle_Brook_Park,_Pittsfield,_MA_-_August_2020.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_americana/tree_7.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Elm_Tree_in_Greenwich,_CT_-_May_2019.jpg",
+      "width": 900,
+      "height": 703
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_americana/tree_8.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elm_Tree_in_West_Hartford,_Connecticut_-_May_2017.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_americana/tree_9.webp",
+      "season": "autumn",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Grayson_Elm%22_-_American_Elm_Tree_in_Amherst,_MA_(October_2020).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/ulmus_americana/tree_10.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hatfield_Elm_Tree,_Hatfield,_MA_-_May_2020.jpg",
+      "width": 671,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/ulmus_americana/leaf_1.webp",
       "author": "Jean-Pol GRANDMONT",
@@ -101,6 +162,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/ulmus_americana/leaf_3.webp",
+      "author": "Matt Lavin from Bozeman, Montana, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_americana_(5102579562).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ulmus_americana/leaf_4.webp",
+      "author": "Izigabo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lewis_%26_Clark_foliage.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/ulmus_americana/leaf_5.webp",
+      "author": "Ptelea 09:30, 24 June 2010 (UTC)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valley_Forge_leaf_and_Euro_coin.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/ulmus_americana/bark_1.webp",
       "author": "KATHERINE WAGNER-REISS",
@@ -111,6 +202,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/ulmus_americana/bark_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_americana_29zz.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "fruit",
       "asset": "images/ulmus_americana/fruit_1.webp",
       "author": "Ayotte, Gilles, 1948-",
@@ -119,6 +220,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_americana_15-p.bot-ulmu.amer-68.jpg",
       "width": 900,
       "height": 747
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/ulmus_americana/fruit_2.webp",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulmus_americana_-_Flickr_-_treegrow.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/ulmus_americana/flower_1.webp",
+      "author": "Melissa McMasters from Memphis, TN, United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_elm_(25649945402).jpg",
+      "width": 600,
+      "height": 900
     }
   ]
 }

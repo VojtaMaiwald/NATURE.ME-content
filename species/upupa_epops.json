@@ -70,6 +70,106 @@
       "height": 628
     },
     {
+      "kind": "bird",
+      "asset": "images/upupa_epops/bird_4.webp",
+      "author": "Sven Damerow",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiedehopf_mit_Futter_f%C3%BCr_die_Brut.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/upupa_epops/bird_5.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upupa_epops_-_Wilhelma_01.jpg",
+      "width": 900,
+      "height": 811
+    },
+    {
+      "kind": "bird",
+      "asset": "images/upupa_epops/bird_6.webp",
+      "author": "Lisunkhanbd",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%B9%E0%A7%81%E0%A6%A6%E0%A6%B9%E0%A7%81%E0%A6%A6_(Eurasian_Hoopoe).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/upupa_epops/bird_7.webp",
+      "author": "Sanjoykumar99",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Hoopoe_3.jpg",
+      "width": 755,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/upupa_epops/bird_8.webp",
+      "author": "xulescu_g",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upupa_epops_(15146353676).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/upupa_epops/bird_9.webp",
+      "author": "Marie van Dieren",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hop_in_Zoo_Augsburg_(40913887733).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/upupa_epops/bird_10.webp",
+      "author": "Wildmanabhijit",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%A6%AE%E0%A7%8B%E0%A6%B9%E0%A6%A8%E0%A6%9A%E0%A7%82%E0%A6%A1%E0%A6%BC%E0%A6%BE_(Upupa_epops),_Howrah_WB_India._02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/upupa_epops/bird_11.webp",
+      "author": "Sven Damerow",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiedehopf_Landung.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/upupa_epops/bird_12.webp",
+      "author": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upupa_epops.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/upupa_epops/bird_13.webp",
+      "author": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upupa_epops,_SandBath.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/upupa_epops/flight_1.webp",
       "author": "Giles Laurent",
@@ -78,6 +178,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:027_Wild_Eurasian_hoopoe_in_flight_at_Pfyn-Finges_Photo_by_Giles_Laurent.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/upupa_epops/flight_2.webp",
+      "author": "Luckhy86",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dudek_na_p%C5%99%C3%ADletu.jpg",
+      "width": 900,
+      "height": 752
+    },
+    {
+      "kind": "flight",
+      "asset": "images/upupa_epops/flight_3.webp",
+      "author": "Andy Morffew",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoopoe_-_Hungary.jpg",
+      "width": 900,
+      "height": 720
     }
   ]
 }

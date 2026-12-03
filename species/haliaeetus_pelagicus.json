@@ -70,12 +70,102 @@
       "height": 823
     },
     {
+      "kind": "bird",
+      "asset": "images/haliaeetus_pelagicus/bird_4.webp",
+      "author": "Alastair Rae from London, United Kingdom",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steller%27s_Sea-eagle_(5547897846).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_pelagicus/bird_5.webp",
+      "author": "Sammy Sam at Picasa Web Albums",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haliaeetus_pelagicus_Hokkaido.jpg",
+      "width": 900,
+      "height": 597
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_pelagicus/bird_6.webp",
+      "author": "Francesco Veronesi from Italy",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steller%27s_Sea-Eagle_-_Hokkaido_-_Japan.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_pelagicus/bird_7.webp",
+      "author": "Sammy Sam at Picasa Web Albums",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steller%27s_Sea_Eagles_bills_up.jpg",
+      "width": 751,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_pelagicus/bird_8.webp",
+      "author": "Tim",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%AA%E3%82%AA%E3%83%AF%E3%82%B76.jpg",
+      "width": 900,
+      "height": 687
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_pelagicus/bird_9.webp",
+      "author": "Jevgeni Fil",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steller%27s_Sea_Eagle_portrait.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/haliaeetus_pelagicus/flight_1.webp",
       "author": "Sascha Wenninger",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riesenseeadler_(Haliaeetus_pelagicus),_Beute_suchend_(46336701454).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haliaeetus_pelagicus/flight_2.webp",
+      "author": "Lim Yangmook",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steller_Sea_Eagle_(247703295).jpeg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haliaeetus_pelagicus/flight_3.webp",
+      "author": "Sascha Wenninger",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riesenseeadler_(Haliaeetus_pelagicus),_fliegend_(40084543033).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haliaeetus_pelagicus/flight_4.webp",
+      "author": "Julie Edgley",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_Steller%27s_sea_eagle_fishing.jpg",
       "width": 900,
       "height": 600
     }

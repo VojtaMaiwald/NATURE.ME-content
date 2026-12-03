@@ -70,6 +70,96 @@
       "height": 878
     },
     {
+      "kind": "bird",
+      "asset": "images/bucorvus_leadbeateri/bird_4.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Ground_Hornbill_(Bucorvus_leadbeateri)_male,_Kruger_NP_(13606034723).jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bucorvus_leadbeateri/bird_5.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Ground_Hornbill_(Bucorvus_leadbeateri)_male_close-up_(12714672615).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bucorvus_leadbeateri/bird_6.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Ground_Hornbill_(Bucorvus_leadbeateri)_male_(30397098174).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bucorvus_leadbeateri/bird_7.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Ground_Hornbill_(Bucorvus_leadbeateri)_male_(12714625605).jpg",
+      "width": 900,
+      "height": 648
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bucorvus_leadbeateri/bird_8.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Ground_Hornbill_(Bucorvus_leadbeateri)_male_(11451163953).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bucorvus_leadbeateri/bird_9.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Ground_Hornbill_(Bucorvus_leadbeateri)_male_(11451032976).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bucorvus_leadbeateri/bird_10.webp",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bucorvus_leadbeateri_(Mfuwe).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bucorvus_leadbeateri/bird_11.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Ground_Hornbill_(Bucorvus_leadbeateri)_male_(12714625605),_crop.jpg",
+      "width": 900,
+      "height": 784
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bucorvus_leadbeateri/bird_12.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Ground-Hornbill_(Bucorvus_leadbeateri)_female_holding_a_grasshopper_..._(52444392751).jpg",
+      "width": 900,
+      "height": 875
+    },
+    {
       "kind": "flight",
       "asset": "images/bucorvus_leadbeateri/flight_1.webp",
       "author": "Derek Keats from Johannesburg, South Africa",
@@ -78,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ground_Hornbill,_Chobe_National_Park,_Botswana_(36427414050).jpg",
       "width": 900,
       "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bucorvus_leadbeateri/flight_2.webp",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Ground_Hornbill,_Bucorvus_leadbeater,_at_Kruger_National_Park,_high_key._(45736209471).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bucorvus_leadbeateri/flight_3.webp",
+      "author": "dmitry.kaglik",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bird_in_the_fly_(15036975835).jpg",
+      "width": 900,
+      "height": 598
     },
     {
       "kind": "juvenile",

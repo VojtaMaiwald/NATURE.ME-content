@@ -70,6 +70,66 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/meleagris_gallopavo/bird_4.webp",
+      "author": "P. Hughes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strutting_Turkey.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/meleagris_gallopavo/bird_5.webp",
+      "author": "Musicaline",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dindon_DSCF3721.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/meleagris_gallopavo/bird_6.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meleagris_gallopavo_displaying_at_Deer_Island_Open_Space_Preserve.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/meleagris_gallopavo/bird_7.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260428_tom_wild_turkey_matthaei_botanical_gardens_PD08952.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/meleagris_gallopavo/bird_8.webp",
+      "author": "Caleb Putnam",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wild_Turkey,_Creekside_Park,_8_May_2014_(14145843695).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/meleagris_gallopavo/bird_9.webp",
+      "author": "Obsidian Soul",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_turkey.jpg",
+      "width": 880,
+      "height": 900
+    },
+    {
       "kind": "female",
       "asset": "images/meleagris_gallopavo/female_1.webp",
       "author": "Judy Gallagher",
@@ -80,6 +140,26 @@
       "height": 600
     },
     {
+      "kind": "female",
+      "asset": "images/meleagris_gallopavo/female_2.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wild_turkey_crossing_the_road_by_Trustom_Pond_(12584).jpg",
+      "width": 900,
+      "height": 651
+    },
+    {
+      "kind": "female",
+      "asset": "images/meleagris_gallopavo/female_3.webp",
+      "author": "Mykola Swarnyk",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wild_turkey_Point_Pelee_NP_2014.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
       "kind": "flight",
       "asset": "images/meleagris_gallopavo/flight_1.webp",
       "author": "Andy Reago & Chrissy McClarren",
@@ -88,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wild_Turkey_(25473218982).jpg",
       "width": 900,
       "height": 647
+    },
+    {
+      "kind": "flight",
+      "asset": "images/meleagris_gallopavo/flight_2.webp",
+      "author": "Grendelkhan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meleagris_gallopavo_flying_away.gk.jpg",
+      "width": 900,
+      "height": 601
+    },
+    {
+      "kind": "flight",
+      "asset": "images/meleagris_gallopavo/flight_3.webp",
+      "author": "Grendelkhan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meleagris_gallopavo_in_flight.gk.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "juvenile",

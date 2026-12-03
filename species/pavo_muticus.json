@@ -68,6 +68,96 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_Peafowl_-_Baluran_NP_-_East_Java_MG_7995_(29726908551).jpg",
       "width": 900,
       "height": 450
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_muticus/bird_4.webp",
+      "author": "Forest Botial-Jarvis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pavo_muticus_-_Forest_Botial-Jarvis_-_288318148.jpeg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_muticus/bird_5.webp",
+      "author": "Forest Botial-Jarvis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pavo_muticus_-_Forest_Botial-Jarvis_-_288318337.jpeg",
+      "width": 900,
+      "height": 672
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_muticus/bird_6.webp",
+      "author": "Forest Botial-Jarvis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pavo_muticus_-_Forest_Botial-Jarvis_-_288318096.jpeg",
+      "width": 900,
+      "height": 651
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_muticus/bird_7.webp",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pavo_muticus_119451690.jpg",
+      "width": 806,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_muticus/bird_8.webp",
+      "author": "Ari hidayat11",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gerombolan_Merak.jpg",
+      "width": 900,
+      "height": 683
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_muticus/bird_9.webp",
+      "author": "Badroe Zaman from Semarang, Central Java, Indonesia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_peafowl_in_Java,_Indonesia.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_muticus/bird_10.webp",
+      "author": "Clément Bardot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_peafowl_(female).jpg",
+      "width": 658,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_muticus/bird_11.webp",
+      "author": "Christoph Moning",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pavo_muticus_103486997.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pavo_muticus/bird_12.webp",
+      "author": "James Jolokia",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pavo_muticus_258213951.jpg",
+      "width": 900,
+      "height": 643
     }
   ]
 }

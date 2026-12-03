@@ -70,6 +70,86 @@
       "height": 593
     },
     {
+      "kind": "bird",
+      "asset": "images/trichoglossus_moluccanus/bird_4.webp",
+      "author": "Andrew Mercer (www.baldwhiteguy.co.nz)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Lorikeet_-_AndrewMercer_IMG22871.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/trichoglossus_moluccanus/bird_5.webp",
+      "author": "Tuxyso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gebirgslori-Zoo-Muenster-2013-02.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "bird",
+      "asset": "images/trichoglossus_moluccanus/bird_6.webp",
+      "author": "User:Peripitus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trichoglossus_moluccanus_eating_plums.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/trichoglossus_moluccanus/bird_7.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_lorikeet_(Trichoglossus_moluccanus_moluccanus)_Adelaide_2.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/trichoglossus_moluccanus/bird_8.webp",
+      "author": "Sheba_Also 43,000 photos",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Lorikeet,_Bramble_Bay,_Queensland_(328617162).jpg",
+      "width": 612,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/trichoglossus_moluccanus/bird_9.webp",
+      "author": "Public domain Public domain false false This work has been released into the public domain by its author, Cygnis insi...",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trichoglossus_moluccanus,_flowering_Xanthorrhoea.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/trichoglossus_moluccanus/bird_10.webp",
+      "author": "Tournasol7",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trichoglossus_moluccanus_in_Jardin_botanique_de_Deshaies_(5).jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/trichoglossus_moluccanus/bird_11.webp",
+      "author": "Sue Allen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Lorikeet_flock_west_of_Gympie,_Queensland.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/trichoglossus_moluccanus/flight_1.webp",
       "author": "Caroline Jones",
@@ -78,6 +158,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Regenbogenlori_(Trichoglossus_moluccanus),_fliegend.jpg",
       "width": 900,
       "height": 497
+    },
+    {
+      "kind": "flight",
+      "asset": "images/trichoglossus_moluccanus/flight_2.webp",
+      "author": "Jim Bendon from Karratha, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_lorikeet_2_(14801785739).jpg",
+      "width": 900,
+      "height": 653
+    },
+    {
+      "kind": "flight",
+      "asset": "images/trichoglossus_moluccanus/flight_3.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(45289465845).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

@@ -82,6 +82,68 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/betula_pubescens/tree_5.webp",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solitaire_berk_(Betula)_in_open_landschap._Locatie,_natuurgebied_Delleboersterheide_%E2%80%93_Catspoele_01.jpg",
+      "width": 900,
+      "height": 577
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pubescens/tree_6.webp",
+      "author": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Natuurgebied_Petgatten_De_Feanhoop._19-10-2020._(actm.)_17.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pubescens/tree_7.webp",
+      "season": "spring",
+      "author": "Fons Heijnsbroek",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_close-up_view_on_the_wide-grown_canopy_of_a_large_birch_tree_on_the_peat_in_North_Netherland,_2012.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pubescens/tree_8.webp",
+      "author": "Rufus46",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moorbirke_Betula_pubescens_Flaucher_Muenchen-9.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pubescens/tree_9.webp",
+      "author": "Rufus46",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moorbirke_Betula_pubescens_Flaucher_Muenchen-7.jpg",
+      "width": 635,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_pubescens/tree_10.webp",
+      "season": "winter",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wandeling_over_het_Hulshorsterzand_15.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/betula_pubescens/leaf_1.webp",
       "author": "Stefan.lefnaer",
@@ -102,6 +164,36 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/betula_pubescens/leaf_3.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pubescens_in_Eastwoodhill_Arboretum_(2).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_pubescens/leaf_4.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pubescens_sl83.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_pubescens/leaf_5.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pubescens_sl80.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/betula_pubescens/bark_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -112,12 +204,42 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/betula_pubescens/bark_2.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stamm_einer_Birke.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/betula_pubescens/flower_1.webp",
       "author": "Jojoo64",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abisko_naturvetenskapliga_station_Betula_pubescens_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/betula_pubescens/flower_2.webp",
+      "author": "Robert Flogaus-Faust",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pubescens_RF.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/betula_pubescens/flower_3.webp",
+      "author": "Jojoo64",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abisko_naturvetenskapliga_station_Betula_pubescens_1.jpg",
       "width": 900,
       "height": 600
     }

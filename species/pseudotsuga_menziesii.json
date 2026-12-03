@@ -63,6 +63,47 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/pseudotsuga_menziesii/tree_3.webp",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudotsuga_menziesii_big_tree_Marki.jpg",
+      "width": 567,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pseudotsuga_menziesii/tree_4.webp",
+      "author": "Unknown author Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conifer_tree_in_park.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pseudotsuga_menziesii/tree_5.webp",
+      "author": "Titus Tscharntke",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_trunk_in_woods.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pseudotsuga_menziesii/tree_6.webp",
+      "season": "winter",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nadelbaum_unter_Schneelast.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pseudotsuga_menziesii/leaf_1.webp",
       "author": "Famartin",
@@ -83,12 +124,52 @@
       "height": 603
     },
     {
+      "kind": "leaf",
+      "asset": "images/pseudotsuga_menziesii/leaf_3.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013-07-14_10_27_54_Douglas-fir_foliage_near_9000_fett_along_Wheeler_Peak_Scenic_Drive.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pseudotsuga_menziesii/leaf_4.webp",
+      "author": "Gilles San Martin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudotsuga_contarinia_needles_drop.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pseudotsuga_menziesii/leaf_5.webp",
+      "author": "cogdogblog",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Many_Small_Worlds_(15397405893).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/pseudotsuga_menziesii/bark_1.webp",
       "author": "Chris Light",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trunk_3449.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pseudotsuga_menziesii/bark_2.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_3680.jpg",
       "width": 600,
       "height": 900
     },
@@ -109,6 +190,36 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Douglas_fir_cone_white_background.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pseudotsuga_menziesii/fruit_3.webp",
+      "author": "capt_tain Tom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Douglas_fir_cone_(9395784721).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pseudotsuga_menziesii/fruit_4.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:D_Fir_cone_6856.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pseudotsuga_menziesii/flower_1.webp",
+      "author": "Matt Lavin",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudotsuga_menziesii_-_23940333592.jpg",
       "width": 900,
       "height": 675
     }

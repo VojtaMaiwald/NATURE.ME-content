@@ -70,6 +70,76 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/ara_ararauna/bird_4.webp",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ara_ararauna_(Costa_Rica).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ara_ararauna/bird_5.webp",
+      "author": "Diego Delso",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ara_ararauna-Canaima,_Venezuela-6.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ara_ararauna/bird_6.webp",
+      "author": "Brian Holsclaw",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ara_ararauna_-Mexico-8a.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ara_ararauna/bird_7.webp",
+      "author": "Hstiebe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arara_Caninde_MS.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ara_ararauna/bird_8.webp",
+      "author": "Renato Augusto Martins",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arara_canind%C3%A9_-_Ara_ararauna.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ara_ararauna/bird_9.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ara_ararauna_-_Vogelburg_Weilrod_02.jpg",
+      "width": 900,
+      "height": 719
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ara_ararauna/bird_10.webp",
+      "author": "Petyson Antonio",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arara_Canind%C3%A9_comendo_manga_verde.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
       "kind": "flight",
       "asset": "images/ara_ararauna/flight_1.webp",
       "author": "Mutaz Albar",
@@ -78,6 +148,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Take_Off_(60056882).jpeg",
       "width": 900,
       "height": 622
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ara_ararauna/flight_2.webp",
+      "author": "Luc Viatour",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ara_ararauna_Luc_Viatour.jpg",
+      "width": 900,
+      "height": 695
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ara_ararauna/flight_3.webp",
+      "author": "Jar0d",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ara_arara_-Diergaarde_Blijdorp_-two_flying-8a.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ara_ararauna/flight_4.webp",
+      "author": "Dario Sanches from São Paulo, Brazil",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ara_ararauna_-Bonito,_Mato_Grosso_do_Sul,_Brazil_-flying-8.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ara_ararauna/flight_5.webp",
+      "author": "Teca Sobreira",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unidade_de_Conserva%C3%A7%C3%A3o_Federal-TecaSobreira_(7).jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

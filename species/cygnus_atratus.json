@@ -70,6 +70,76 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/cygnus_atratus/bird_4.webp",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mustluik_Luigetiigis.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_atratus/bird_5.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_swan_swimming_with_three_cygnets.jpg",
+      "width": 900,
+      "height": 570
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_atratus/bird_6.webp",
+      "author": "Susanne Nilsson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_swan_up_close_(25578387285).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_atratus/bird_7.webp",
+      "author": "Michal Klajban",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_swan_on_Avon_River,_Christchurch,_New_Zealand_04.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_atratus/bird_8.webp",
+      "author": "Michal Klajban",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_swan_on_Avon_River,_Christchurch,_New_Zealand_03.jpg",
+      "width": 900,
+      "height": 708
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_atratus/bird_9.webp",
+      "author": "Another one of my pictures: This photograph was taken by Medium69 (William Crochot) and released under the license st...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cygnus_atratus_(Cygne_noir)_-_20150806_12h47_(11043).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cygnus_atratus/bird_10.webp",
+      "author": "星外之神",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wingspan_of_female_black_swan.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/cygnus_atratus/flight_1.webp",
       "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
@@ -80,6 +150,26 @@
       "height": 601
     },
     {
+      "kind": "flight",
+      "asset": "images/cygnus_atratus/flight_2.webp",
+      "author": "Ralf Hüsges",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trauerschwan_-_Cygnus_atratus.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cygnus_atratus/flight_3.webp",
+      "author": "Karora",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cygnus_atratus_in_flight-1.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
       "kind": "juvenile",
       "asset": "images/cygnus_atratus/juvenile_1.webp",
       "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
@@ -88,6 +178,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cygnets._(8899996926).jpg",
       "width": 900,
       "height": 564
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/cygnus_atratus/juvenile_2.webp",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_swan._Cygnet._(Cygnus_atratus)_(30058484021).jpg",
+      "width": 900,
+      "height": 598
     }
   ]
 }

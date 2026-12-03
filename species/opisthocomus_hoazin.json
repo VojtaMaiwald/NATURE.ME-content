@@ -68,6 +68,86 @@
       "height": 609
     },
     {
+      "kind": "bird",
+      "asset": "images/opisthocomus_hoazin/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoatzin_(Opisthocomus_hoazin)_head_Rio_Napo.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/opisthocomus_hoazin/bird_5.webp",
+      "author": "Martinshields",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoatzin_bird_Amazon_jungle.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/opisthocomus_hoazin/bird_6.webp",
+      "author": "Luz Natalia Mercado Callau",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoatzin_Rio_Yata.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/opisthocomus_hoazin/bird_7.webp",
+      "author": "Judy Gallagher",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoatzin_-_Ophisthocomus_hoazin,_Cuyabeno_Wildlife_Reserve,_Ecuador_(48703661312).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/opisthocomus_hoazin/bird_8.webp",
+      "author": "SIHYTA COL",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_hoacin_(Opisthocomus_hoazin).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/opisthocomus_hoazin/bird_9.webp",
+      "author": "Murray Foubister",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:4_day_trip_to_La_Selva_Lodge_on_the_Napo_River_in_the_Amazon_jungle_of_E._Ecuador_-_Hoatzin_(Opisthocomus_hoazin)_-_(26592958760).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/opisthocomus_hoazin/bird_10.webp",
+      "author": "Rodrigo Mariaca",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoatzin_(Chalalan).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/opisthocomus_hoazin/bird_11.webp",
+      "author": "Murray Foubister",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:On_the_Rio_Tambopata%E2%80%A6the_Hoatzin,_the_world%27s_weirdest_bird_(8445839364).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/opisthocomus_hoazin/flight_1.webp",
       "author": "Adrisub",
@@ -76,6 +156,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserva_de_Desenvolvimento_Sustent%C3%A1vel_Mamirau%C3%A1_Adriana_Brandao_(06).jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/opisthocomus_hoazin/flight_2.webp",
+      "author": "AISSE GAERTNER",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cigana_(Opisthocomus_hoazin).jpg",
+      "width": 900,
+      "height": 570
+    },
+    {
+      "kind": "flight",
+      "asset": "images/opisthocomus_hoazin/flight_3.webp",
+      "author": "Warren H",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rurrenabaque_Bolivia_-_The_Amazon.jpg",
+      "width": 900,
+      "height": 695
     }
   ]
 }

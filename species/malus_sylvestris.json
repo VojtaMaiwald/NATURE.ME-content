@@ -59,6 +59,37 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/malus_sylvestris/tree_3.webp",
+      "season": "spring",
+      "author": "Per Arvid Åsen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malus_sylvestris_(villeple)_tre.jpg",
+      "width": 900,
+      "height": 631
+    },
+    {
+      "kind": "tree",
+      "asset": "images/malus_sylvestris/tree_4.webp",
+      "author": "Лобачев Владимир",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%B1%D0%BB%D0%BE%D0%BD%D1%8F_Lob.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "tree",
+      "asset": "images/malus_sylvestris/tree_5.webp",
+      "author": "Doris Antony , Berlin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stubbendorf_Wildapfelbaum.jpg",
+      "width": 900,
+      "height": 679
+    },
+    {
       "kind": "leaf",
       "asset": "images/malus_sylvestris/leaf_1.webp",
       "author": "Димитър Найденов / Dimìtar Nàydenov",
@@ -110,6 +141,26 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/malus_sylvestris/fruit_2.webp",
+      "author": "Sten",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abild.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/malus_sylvestris/fruit_3.webp",
+      "author": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of th...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-2018-07-13_Fruit_on_a_Crab-apple_tree,_Trimingham.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/malus_sylvestris/flower_1.webp",
       "season": "spring",
@@ -119,6 +170,17 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flower_from_a_Malus_sylvestris_(Crab_apple)_tree.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/malus_sylvestris/flower_2.webp",
+      "season": "spring",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malus_sylvestris_kz04.jpg",
+      "width": 900,
+      "height": 643
     }
   ]
 }

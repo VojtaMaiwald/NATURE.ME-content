@@ -71,6 +71,86 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/pyrrhocorax_graculus/bird_4.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curnacin_J%C3%ABuf_de_Cir.jpg",
+      "width": 900,
+      "height": 890
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhocorax_graculus/bird_5.webp",
+      "author": "Jim Higham from UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpine_Chough_by_Jim_Higham.jpg",
+      "width": 662,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhocorax_graculus/bird_6.webp",
+      "author": "Michal Klajban",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpine_chough_on_Veliki_Vrh,_Karawanks,_Slovenia_10.jpg",
+      "width": 696,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhocorax_graculus/bird_7.webp",
+      "author": "Böhringer Friedrich",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpendohle,_Pyrrhocorax_graculus_4.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhocorax_graculus/bird_8.webp",
+      "author": "Björn S",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpine_chough_-_Pyrrhocorax_graculus_-_panoramio_(1).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhocorax_graculus/bird_9.webp",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpine_chough_(Chocard_%C3%A0_bec_jaune)_@_Hike_to_T%C3%AAte_du_Parmelan_%26_Grotte_de_l%27Enfer_(15328367335).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhocorax_graculus/bird_10.webp",
+      "author": "Guilhem Vellut from Annecy, France",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpine_chough_(Chocard_%C3%A0_bec_jaune)_@_Hike_to_T%C3%AAte_du_Parmelan_%26_Grotte_de_l%27Enfer_(15141601129).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pyrrhocorax_graculus/bird_11.webp",
+      "author": "Pierre-Marie Epiney",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-01-03_(28)p_(46138983245).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/pyrrhocorax_graculus/flight_1.webp",
       "author": "Ken Billington",
@@ -79,6 +159,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpine_Chough_(Pyrrhocorax_graculus)_(8).jpg",
       "width": 900,
       "height": 541
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pyrrhocorax_graculus/flight_2.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:013_Wild_Alpine_chough_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pyrrhocorax_graculus/flight_3.webp",
+      "author": "Timothy Gonsalves",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellow-billed_chough_Pin_Valley_Spiti_Himachal_Jun18_D72_7201.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pyrrhocorax_graculus/flight_4.webp",
+      "author": "Michael Burgholzer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpendohle_im_Flug_auf_der_Scheibenkaseralm_am_10.5.2025_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pyrrhocorax_graculus/flight_5.webp",
+      "author": "Michael Burgholzer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpendohle_beim_Landeanflug_auf_die_Scheibenkaseralm_am_1.5.2025.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

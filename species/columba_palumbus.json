@@ -72,6 +72,96 @@
       "height": 655
     },
     {
+      "kind": "bird",
+      "asset": "images/columba_palumbus/bird_4.webp",
+      "author": "Ryzhkov Sergey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B8%D0%BF%D1%83%D1%82%D0%B5%D0%BD%D1%8C_(Columba_palumbus).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/columba_palumbus/bird_5.webp",
+      "author": "This image is created by user B. Schoenmakers at Waarneming.nl , a source of nature observations in the Netherlands",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Columba_palumbus_(Columbidae)_-_(adult),_Elst_(Gld),_the_Netherlands.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/columba_palumbus/bird_6.webp",
+      "author": "Rob Mitchell",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_pigeon_(16488769284).jpg",
+      "width": 900,
+      "height": 700
+    },
+    {
+      "kind": "bird",
+      "asset": "images/columba_palumbus/bird_7.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_pigeon_(Columba_palumbus).JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/columba_palumbus/bird_8.webp",
+      "author": "Alexey V. Kurochkin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_pigeon_(Columba_palumbus)_near_Yakhroma_(IMGP6113).jpg",
+      "width": 900,
+      "height": 622
+    },
+    {
+      "kind": "bird",
+      "asset": "images/columba_palumbus/bird_9.webp",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ringeltaube_auf_Norderney_03.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/columba_palumbus/bird_10.webp",
+      "author": "Romzig",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ringeltaube_(Juni_2026)_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/columba_palumbus/bird_11.webp",
+      "author": "Gzen92",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigeon_ramier_(Columba_palumbus),_Colmar,_Haut-Rhin,_France_(2).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/columba_palumbus/bird_12.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_wood-pigeon_(05913).jpg",
+      "width": 900,
+      "height": 638
+    },
+    {
       "kind": "flight",
       "asset": "images/columba_palumbus/flight_1.webp",
       "author": "Alexis Lours",
@@ -80,6 +170,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Wood_Pigeon_2025_05_23.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/columba_palumbus/flight_2.webp",
+      "author": "Jacob Spinks from Northamptonshire, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_pigeon_in_flight_(E)_(2)_(9044214258).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/columba_palumbus/flight_3.webp",
+      "author": "hedera.baltica from Wrocław, Poland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takeoff_(19323506225).jpg",
+      "width": 900,
+      "height": 596
     },
     {
       "kind": "juvenile",

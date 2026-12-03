@@ -86,6 +86,69 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/aesculus_hippocastanum/tree_5.webp",
+      "author": "Christine Johnstone",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horse_chestnut_tree_-_geograph.org.uk_-_1963941.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_hippocastanum/tree_6.webp",
+      "author": "APictche",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Incheville_(Seine-Maritime)_France_(5).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_hippocastanum/tree_7.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-05-15_13_53_03_Horse-chestnut_tree_within_Riverview_Cemetery_in_Trenton,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_hippocastanum/tree_8.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casta%C3%B1o_de_Indias_(Aesculus_hippocastanum),_Sopot,_Polonia,_2013-05-22,_DD_01.jpg",
+      "width": 645,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_hippocastanum/tree_9.webp",
+      "season": "spring",
+      "author": "APictche",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint-Val-80-_marronnier_de_la_gare-canal.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/aesculus_hippocastanum/tree_10.webp",
+      "season": "spring",
+      "author": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of th...",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-05-09_Horse_chestnut_tree_in_blossom,_The_Driftway,_Felbrigg.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/aesculus_hippocastanum/leaf_1.webp",
       "author": "McZusatz",
@@ -106,12 +169,54 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/aesculus_hippocastanum/leaf_3.webp",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasztanowieclisc.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/aesculus_hippocastanum/leaf_4.webp",
+      "season": "autumn",
+      "author": "Tsyganov Sergey",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_%D0%9A%D0%B0%D1%88%D1%82%D0%B0%D0%BD_%D0%BA%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%9B%D0%B8%D1%81%D1%82%D1%8C%D1%8F_%D0%BE%D1%81%D0%B5%D0%BD%D0%BD%D0%B8%D0%B5.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/aesculus_hippocastanum/leaf_5.webp",
+      "season": "spring",
+      "author": "NobbiP",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosskastanie_Aesculus_hippocastanum_8430.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/aesculus_hippocastanum/bark_1.webp",
       "author": "Adrian Tync",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_bark_Siemianowice.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/aesculus_hippocastanum/bark_2.webp",
+      "author": "Adrian Tync",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_bark_Siemianowice_2.jpg",
       "width": 900,
       "height": 600
     },
@@ -124,6 +229,28 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_-_2_fruits.JPG",
       "width": 900,
       "height": 603
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/aesculus_hippocastanum/fruit_2.webp",
+      "season": "autumn",
+      "author": "böhringer friedrich",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gew%C3%B6hnliche_Rosskastanie,_Aesculus_hippocastanum_01.JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "flower",
+      "asset": "images/aesculus_hippocastanum/flower_1.webp",
+      "season": "spring",
+      "author": "Ввласенко",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chestnut_inflorescences_(A%C3%A9sculus_hippoc%C3%A1stanum).jpg",
+      "width": 682,
+      "height": 900
     }
   ]
 }

@@ -72,6 +72,79 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/larix_decidua/tree_4.webp",
+      "season": "summer",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europese_lariks_(Larix_decidua)_langs_het_voetpad_tussen_Grimentz_en_Vercorin.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_decidua/tree_5.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juac_y_Odles.jpg",
+      "width": 900,
+      "height": 551
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_decidua/tree_6.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juac_zirmes_leresc_y_Saslonch.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_decidua/tree_7.webp",
+      "author": "Jacek Halicki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Modrzew_europejski_w_G%C3%B3rach_Bystrzyckich,_w_Sudetach_1.jpg",
+      "width": 900,
+      "height": 672
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_decidua/tree_8.webp",
+      "author": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_in_Cortina.jpg",
+      "width": 550,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_decidua/tree_9.webp",
+      "season": "autumn",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_decidua_trunk_Wilan%C3%B3w.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_decidua/tree_10.webp",
+      "season": "winter",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_decidua_Marki_7.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/larix_decidua/leaf_1.webp",
       "author": "Hans Gasperl ( Gaha )",
@@ -103,12 +176,42 @@
       "height": 598
     },
     {
+      "kind": "leaf",
+      "asset": "images/larix_decidua/leaf_4.webp",
+      "author": "Salicyna",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_decidua_2022-04-16_6606.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/larix_decidua/leaf_5.webp",
+      "author": "Nahid V from Göteborg, Sweden",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Spring_day_(34831869540).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/larix_decidua/bark_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_decidua_Modrzew_europejski_2022-08-10_Rezerwat_Dziki_Staw_08.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/larix_decidua/bark_2.webp",
+      "author": "Kai Kemmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rinde_einer_L%C3%A4rche,_links_im_Hintergrund_weitere_L%C3%A4rchen,_rechts_eine_Rotbuche,_Schlosspark_Belvedere,_Weimar,_Th%C3%BCringen.jpg",
       "width": 675,
       "height": 900
     },
@@ -121,6 +224,27 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_decidua_-_cones_-_Kroton_001.jpg",
       "width": 600,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/larix_decidua/fruit_2.webp",
+      "author": "Jérôme Bon from Paris, France",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_decidua_cone_Embrun.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/larix_decidua/flower_1.webp",
+      "season": "spring",
+      "author": "Daniel Baránek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Praha,_Veleslav%C3%ADn,_Veleslav%C3%ADnsk%C3%BD_les,_mod%C5%99%C3%ADn_02.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

@@ -72,6 +72,76 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/gyps_fulvus/bird_4.webp",
+      "author": "Clément Bardot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vautour_fauve_(Gyps_fulvus).jpg",
+      "width": 900,
+      "height": 584
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gyps_fulvus/bird_5.webp",
+      "author": "Kora27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geier_im_Adlerhof_an_der_Schlosslinde_in_Augustusburg_Sachsen2H1A8440%D0%9E%D0%92.jpg",
+      "width": 900,
+      "height": 597
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gyps_fulvus/bird_6.webp",
+      "author": "Carlos Delgado",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus_-_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gyps_fulvus/bird_7.webp",
+      "author": "Thermos",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vulture_beak_sideview_A.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gyps_fulvus/bird_8.webp",
+      "author": "Prasan Shrestha",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Griffion_vulture_fighting.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gyps_fulvus/bird_9.webp",
+      "author": "HACERCANDOME",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSCF9815_BUITRES_LEONADOS.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gyps_fulvus/bird_10.webp",
+      "author": "Eric Carrasco",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus,_Hablizl_1783.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/gyps_fulvus/flight_1.webp",
       "author": "Diego Delso",
@@ -82,12 +152,52 @@
       "height": 600
     },
     {
+      "kind": "flight",
+      "asset": "images/gyps_fulvus/flight_2.webp",
+      "author": "Pierre Dalous",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus_in_flight_-_Spain.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gyps_fulvus/flight_3.webp",
+      "author": "Stefan Krause, Germany",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus_in_flight.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gyps_fulvus/flight_4.webp",
+      "author": "Luc Viatour",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus_1_Luc_Viatour.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "juvenile",
       "asset": "images/gyps_fulvus/juvenile_1.webp",
       "author": "Juan Lacruz",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus_3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/gyps_fulvus/juvenile_2.webp",
+      "author": "Ghasem bavi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_griffon_vulture_Kuwait.jpg",
       "width": 900,
       "height": 600
     }

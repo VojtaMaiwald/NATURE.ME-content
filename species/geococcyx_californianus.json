@@ -66,6 +66,126 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Correcaminos_Norte%C3%B1o_-_panoramio_(1).jpg",
       "width": 900,
       "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_4.webp",
+      "author": "Dennis Desmond",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geococcyx_californianus_090628_06_cw.png",
+      "width": 900,
+      "height": 698
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_5.webp",
+      "author": "Susanne Nilsson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greater_roadrunner_(28666518116).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_6.webp",
+      "author": "panza-rayada",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Correcaminos_Norte%C3%B1o_-_panoramio.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_7.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Eye_Shadow_(15594889100).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_8.webp",
+      "author": "Nandaro",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140322-0062_La_Quinta_CA.JPG",
+      "width": 900,
+      "height": 650
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_9.webp",
+      "author": "Nandaro",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140322-0054_La_Quinta_CA.JPG",
+      "width": 900,
+      "height": 760
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_10.webp",
+      "author": "ALAN SCHMIERER",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:446_-_GREATER_ROADRUNNER_(5-2-2015)_78_circulo_montana,_patagonia_lake_ranch_estates,_scc,_az_-02_(17427024806).jpg",
+      "width": 900,
+      "height": 622
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_11.webp",
+      "author": "PhreddieH3 at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roadrunner2007.jpg",
+      "width": 900,
+      "height": 701
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_12.webp",
+      "author": "National Park Service Digital Image Archives",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Big_Bend_National_Park_P9082702.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_13.webp",
+      "author": "Rolf Dietrich Brecher from Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:To_cold_for_running_(24168049504).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_14.webp",
+      "author": "Garst, Warren, 1922-2016, photographer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greater_roadrunner_standing_on_ground_-_DPLA_-_fce4801c4943a6b587a5a75173a7dd0e.jpg",
+      "width": 900,
+      "height": 610
+    },
+    {
+      "kind": "bird",
+      "asset": "images/geococcyx_californianus/bird_15.webp",
+      "author": "Kaaren Perry",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greater_Roadrunner_-_female_-_Flickr_-_Kaaren_Perry.jpg",
+      "width": 900,
+      "height": 823
     }
   ]
 }

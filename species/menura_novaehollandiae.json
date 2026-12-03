@@ -68,6 +68,66 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lyrebird_(142179671).jpeg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/menura_novaehollandiae/bird_4.webp",
+      "author": "chujoslaw",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_sdfdfgf.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/menura_novaehollandiae/bird_5.webp",
+      "author": "John Manger, CSIRO",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10356_Superb_Lyrebird.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/menura_novaehollandiae/bird_6.webp",
+      "author": "Dominic Sherony",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Superb_Lyrebird_(Menura_novaehollandiae)_(30571971863).jpg",
+      "width": 900,
+      "height": 534
+    },
+    {
+      "kind": "bird",
+      "asset": "images/menura_novaehollandiae/bird_7.webp",
+      "author": "Greg Tasney",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Menura_novaehollandiae_-_Greg_Tasney_-_600843311.jpeg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/menura_novaehollandiae/bird_8.webp",
+      "author": "Greg Tasney",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Menura_novaehollandiae_-_Greg_Tasney_-_600843215.jpeg",
+      "width": 900,
+      "height": 518
+    },
+    {
+      "kind": "bird",
+      "asset": "images/menura_novaehollandiae/bird_9.webp",
+      "author": "Melburnian",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lyrebird.jpg",
+      "width": 900,
+      "height": 827
     }
   ]
 }

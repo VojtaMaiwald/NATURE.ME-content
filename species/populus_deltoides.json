@@ -60,6 +60,79 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/populus_deltoides/tree_3.webp",
+      "season": "winter",
+      "author": "Royalbroil",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wisconsins_Tallest_Tree_Cottonwood_Montello_Wisconsin_Populus_deltoides.jpg",
+      "width": 744,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_deltoides/tree_4.webp",
+      "author": "NPS Photo",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_-_native;_(93641db7-155d-4519-3e03-9de5a95f667a).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_deltoides/tree_5.webp",
+      "season": "autumn",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_in_Golden_Valley_Tree_Park,_May_2022_03.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_deltoides/tree_6.webp",
+      "author": "Arlington National Cemetery",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Medal_of_Honor_Trees_at_Arlington_National_Cemetery,_Arlington,_Virginia,_June_18,_2024_-_27.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_deltoides/tree_7.webp",
+      "season": "winter",
+      "author": "USFWS Mountain-Prairie",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biting_off_plenty_to_chew_(32903707522).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_deltoides/tree_8.webp",
+      "author": "Dave Powell, USDA Forest Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_monilifera_USDA.jpg",
+      "width": 900,
+      "height": 541
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_deltoides/tree_9.webp",
+      "author": "Ryan Hodnett",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_-_Guelph,_Ontario_2020-06-07_(03).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/populus_deltoides/leaf_1.webp",
       "author": "R. A. Nonenmacher",
@@ -91,6 +164,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/populus_deltoides/leaf_4.webp",
+      "author": "Matt Lavin from Bozeman, Montana, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_(4016116014).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_deltoides/leaf_5.webp",
+      "author": "Matt Lavin from Bozeman, Montana, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_(5027342562).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/populus_deltoides/bark_1.webp",
       "author": "Cohee",
@@ -98,6 +191,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_on_bole_of_mature_Eastern_Cottonwood.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/populus_deltoides/bark_2.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eastern_Cottonwood_2635.jpg",
+      "width": 600,
       "height": 900
     },
     {
@@ -109,6 +212,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_seeds_pode3_015_php.jpg",
       "width": 900,
       "height": 598
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/populus_deltoides/fruit_2.webp",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_15-p.bot-popu.deltoid-22.jpg",
+      "width": 696,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/populus_deltoides/fruit_3.webp",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_15-p.bot-popu.deltoid-21.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/populus_deltoides/flower_1.webp",
+      "author": "Dave Powell, USDA Forest Service",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_deltoides_monilifera_malecatkins.jpg",
+      "width": 885,
+      "height": 900
     }
   ]
 }

@@ -70,6 +70,76 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/aix_galericulata/bird_4.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandarin_duck_(Aix_galericulata).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_galericulata/bird_5.webp",
+      "author": "Francis C. Franklin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aix_galericulata_male_portrait.jpg",
+      "width": 900,
+      "height": 800
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_galericulata/bird_6.webp",
+      "author": "Lviatour",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aix_galericulata_Luc_Viatour.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_galericulata/bird_7.webp",
+      "author": "Isana Chiba",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandarin_duck_male.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_galericulata/bird_8.webp",
+      "author": "DoritosRSpicy",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandarin_drake_at_Jacksonville_Zoo.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_galericulata/bird_9.webp",
+      "author": "Stephen Heron",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colorful_swimming_Mandarin_drake_at_Bushy_Park.jpg",
+      "width": 900,
+      "height": 770
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aix_galericulata/bird_10.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aix_galericulata_001.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "female",
       "asset": "images/aix_galericulata/female_1.webp",
       "author": "Diliff",
@@ -80,6 +150,26 @@
       "height": 584
     },
     {
+      "kind": "female",
+      "asset": "images/aix_galericulata/female_2.webp",
+      "author": "Alorin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_mandarin_duck.png",
+      "width": 900,
+      "height": 653
+    },
+    {
+      "kind": "female",
+      "asset": "images/aix_galericulata/female_3.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandarin_duck_(21926).jpg",
+      "width": 900,
+      "height": 664
+    },
+    {
       "kind": "flight",
       "asset": "images/aix_galericulata/flight_1.webp",
       "author": "Stephen Heron",
@@ -88,6 +178,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aix_galericulata_-Bushy_Park,_Terenure,_Dublin,_Ireland_-male-8.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/aix_galericulata/flight_2.webp",
+      "author": "Stephen Heron",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aix_galericulata_-Bushy_Park,_Terenure,_Dublin,_Ireland_-male-8_(1).jpg",
+      "width": 900,
+      "height": 593
     },
     {
       "kind": "juvenile",

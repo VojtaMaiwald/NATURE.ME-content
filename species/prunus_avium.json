@@ -78,6 +78,80 @@
       "height": 601
     },
     {
+      "kind": "tree",
+      "asset": "images/prunus_avium/tree_4.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%C3%B6ls_am_Schlern_Kirschbaum_St._Konstantin_Schlern.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_avium/tree_5.webp",
+      "season": "spring",
+      "author": "Cherubino",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirsche_am_Eichelberg_(Blofeld)_17.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_avium/tree_6.webp",
+      "season": "spring",
+      "author": "Cherubino",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kirsche_am_Eichelberg_(Blofeld)_01.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_avium/tree_7.webp",
+      "season": "spring",
+      "author": "Roman Eisele",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heilbronn_-_Klingenberg_-_Weilerweingart_-_bl%C3%BChender_Kirschbaum_(1).jpg",
+      "width": 900,
+      "height": 602
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_avium/tree_8.webp",
+      "author": "Ivanbranco",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bialbero_di_Casorzo_(33491).jpg",
+      "width": 900,
+      "height": 657
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_avium/tree_9.webp",
+      "author": "Vhorvat",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherry_tree_Remete_20230523_151420.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/prunus_avium/tree_10.webp",
+      "season": "autumn",
+      "author": "Johann Jaritz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Bahnhofplatz_Kirschbaum_14112020_0124.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/prunus_avium/leaf_1.webp",
       "author": "Rosser1954",
@@ -109,6 +183,26 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/prunus_avium/leaf_4.webp",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sweet_Cherry_(31193374521).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/prunus_avium/leaf_5.webp",
+      "author": "Eiku",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_avium_-_p%C3%A9tiole_de_feuille_de_merisier.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/prunus_avium/bark_1.webp",
       "author": "Sciencia58",
@@ -116,6 +210,16 @@
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_avium_-_Kirschbaum_Rinde.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/prunus_avium/bark_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prunus_avium_in_Eastwoodhill_Arboretum_(1).jpg",
+      "width": 600,
       "height": 900
     },
     {
@@ -127,6 +231,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A3os_Walk_08_(18233517831).jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/prunus_avium/fruit_2.webp",
+      "author": "Ermell",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsel_im_Kirschbaum_P1110124.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/prunus_avium/flower_1.webp",
+      "author": "Ad Meskens",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherry_blossoms_outside_vitra_6.JPG",
+      "width": 900,
+      "height": 675
     }
   ]
 }

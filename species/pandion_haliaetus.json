@@ -75,6 +75,86 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/pandion_haliaetus/bird_4.webp",
+      "author": "Chuck Homler / Focus On Wildlife",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osprey_Perched_Snag_Heislerville.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pandion_haliaetus/bird_5.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osprey_Perched_Fish_Flesh_Beak_Nagarhole_Dec21_D72_21413.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pandion_haliaetus/bird_6.webp",
+      "author": "מינוזיג - MinoZig",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pandion_haliaetus_(Osprey).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pandion_haliaetus/bird_7.webp",
+      "author": "מינוזיג",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osprey._(Pandion_haliaetus).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pandion_haliaetus/bird_8.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osprey_on_Sandy_Hook_(70304).jpg",
+      "width": 900,
+      "height": 658
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pandion_haliaetus/bird_9.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240603_osprey_south_meadows_PD208705.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pandion_haliaetus/bird_10.webp",
+      "author": "Chuck Homler / Focus On Wildlife",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osprey_Fish_Eye.png",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/pandion_haliaetus/bird_11.webp",
+      "author": "Psylexic",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Pandion.jpg",
+      "width": 900,
+      "height": 702
+    },
+    {
       "kind": "flight",
       "asset": "images/pandion_haliaetus/flight_1.webp",
       "author": "Paul Danese",
@@ -83,6 +163,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260411_osprey_wethersfield_cove_PD04100.jpg",
       "width": 900,
       "height": 506
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pandion_haliaetus/flight_2.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250724_osprey_wethersfield_cove201445.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pandion_haliaetus/flight_3.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260411_osprey_wethersfield_cove_PD03911.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/pandion_haliaetus/flight_4.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260411_osprey_wethersfield_cove_PD03910.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "juvenile",

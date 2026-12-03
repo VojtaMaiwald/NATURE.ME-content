@@ -85,6 +85,68 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/fraxinus_excelsior/tree_5.webp",
+      "author": "John Erling Blad",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Navnl%C3%B8st_tre_i_%C3%A5ker.jpg",
+      "width": 900,
+      "height": 687
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fraxinus_excelsior/tree_6.webp",
+      "season": "summer",
+      "author": "Thiotrix",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esche_Kappel_ND_83150680065.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fraxinus_excelsior/tree_7.webp",
+      "author": "Maoileann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ash_Tree-1011719,_Dingle_Peninsula,_Co._Kerry,_Ireland.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fraxinus_excelsior/tree_8.webp",
+      "author": "michael clarke stuff",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burren_Flora,_Tree_%26_wall_(3586440182).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fraxinus_excelsior/tree_9.webp",
+      "author": "Notafly",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AshIreland.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fraxinus_excelsior/tree_10.webp",
+      "season": "winter",
+      "author": "Zygmunt Put",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_ash_(Fraxinus_excelsior_L.),_14_Straszewskiego_street,_Krak%C3%B3w,_Poland.jpg",
+      "width": 589,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/fraxinus_excelsior/leaf_1.webp",
       "author": "AnRo0002",
@@ -105,6 +167,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/fraxinus_excelsior/leaf_3.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120901Park_Wasserturm_Hockenheim6_(cropped).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fraxinus_excelsior/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraxinus_excelsior_kz11.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/fraxinus_excelsior/bark_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -112,6 +194,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraxinus_excelsior_Jesion_wynios%C5%82y_2023-08-02_01.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/fraxinus_excelsior/bark_2.webp",
+      "author": "Lupus in Saxonia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Esche_in_der_Parkanlage_des_Krankenhaus_in_Dresden-Friedrichstadt,_Friedrichstra%C3%9Fe_41_-_Oktober_2023_-_Stamm_mit_Baumkrone_II_-_Verbreitung_Europa_und_Kleinasien.jpg",
+      "width": 505,
       "height": 900
     },
     {
@@ -123,6 +215,37 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gemeine_Esche_(Fraxinus_excelsior)_-_Fruchtstand_02.JPG",
       "width": 900,
       "height": 603
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/fraxinus_excelsior/fruit_2.webp",
+      "author": "Kieran Roy Powell",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraxinus_excelsior_Lincolnshire_2026_Samara.jpg",
+      "width": 900,
+      "height": 766
+    },
+    {
+      "kind": "flower",
+      "asset": "images/fraxinus_excelsior/flower_1.webp",
+      "author": "Rosser1954",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ash_tree_male_flowers,_North_Ayrshire.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flower",
+      "asset": "images/fraxinus_excelsior/flower_2.webp",
+      "season": "spring",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140207Fraxinus_excelsior4.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

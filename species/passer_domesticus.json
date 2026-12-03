@@ -72,6 +72,76 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/passer_domesticus/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_sparrow_(Passer_domesticus)_male_Matsapha.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/passer_domesticus/bird_5.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_sparrow_in_CP_(40190).jpg",
+      "width": 900,
+      "height": 653
+    },
+    {
+      "kind": "bird",
+      "asset": "images/passer_domesticus/bird_6.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_sparrow_in_CP_(40176).jpg",
+      "width": 900,
+      "height": 648
+    },
+    {
+      "kind": "bird",
+      "asset": "images/passer_domesticus/bird_7.webp",
+      "author": "Timothy A",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Underside_Passer_Domesticus_Fumba_Zanzibar_Nov26_A7CR_17595.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/passer_domesticus/bird_8.webp",
+      "author": "Sameer sharma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_Sparrow_preening,_Jim_Corbett_NP,_Uttrakhand.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/passer_domesticus/bird_9.webp",
+      "author": "Ludovic Lubeigt from Taiwan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D1%80%D0%BE%D0%B1%D0%B5%D0%B9_(21347562634).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/passer_domesticus/bird_10.webp",
+      "author": "Andrew Smith",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passer_domesticus_-Orakei_Korako,_New_Zealand_-male-8a.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "female",
       "asset": "images/passer_domesticus/female_1.webp",
       "author": "Diliff",
@@ -82,6 +152,26 @@
       "height": 757
     },
     {
+      "kind": "female",
+      "asset": "images/passer_domesticus/female_2.webp",
+      "author": "Terragio67",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Passer_domesticus_(female),_Geneve,_Switzerland.jpg",
+      "width": 900,
+      "height": 636
+    },
+    {
+      "kind": "female",
+      "asset": "images/passer_domesticus/female_3.webp",
+      "author": "Sander van der Wel from Netherlands",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_world_(13639017285).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/passer_domesticus/flight_1.webp",
       "author": "Dasrath Shrestha Beejukchhen (Bablu)",
@@ -90,6 +180,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_sparrow_Nepal.jpg",
       "width": 900,
       "height": 599
+    },
+    {
+      "kind": "flight",
+      "asset": "images/passer_domesticus/flight_2.webp",
+      "author": "Bengt Nyman from Vaxholm, Sweden",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NZ7_5624_(51829093348).jpg",
+      "width": 900,
+      "height": 838
+    },
+    {
+      "kind": "flight",
+      "asset": "images/passer_domesticus/flight_3.webp",
+      "author": "Dawn Huczek from USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evil_Knievel_(5040286376).jpg",
+      "width": 900,
+      "height": 712
     }
   ]
 }

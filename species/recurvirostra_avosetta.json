@@ -72,6 +72,76 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/recurvirostra_avosetta/bird_4.webp",
+      "author": "Mituxy",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%A4belschn%C3%A4bler-Zoo-Berlin-2026.jpg",
+      "width": 900,
+      "height": 797
+    },
+    {
+      "kind": "bird",
+      "asset": "images/recurvirostra_avosetta/bird_5.webp",
+      "author": "larsjuh",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Recurvirostra_avosetta_(7229401956).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/recurvirostra_avosetta/bird_6.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pied_avocet_(Recurvirostra_avosetta)_2.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/recurvirostra_avosetta/bird_7.webp",
+      "author": "El Golli Mohamed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avocette_%C3%A9l%C3%A9gante098_Thyna.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/recurvirostra_avosetta/bird_8.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:031_Pied_avocet_in_the_Camargue_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/recurvirostra_avosetta/bird_9.webp",
+      "author": "Bcsarker",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pied_avocet_(2021-12-15).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/recurvirostra_avosetta/bird_10.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pied_avocet_(Recurvirostra_avosetta)_Faiyum_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/recurvirostra_avosetta/flight_1.webp",
       "author": "Charles Lam from Hong Kong, China",
@@ -82,12 +152,52 @@
       "height": 637
     },
     {
+      "kind": "flight",
+      "asset": "images/recurvirostra_avosetta/flight_2.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(5493149444).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/recurvirostra_avosetta/flight_3.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pied_avocet_(Recurvirostra_avosetta)_landing.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/recurvirostra_avosetta/flight_4.webp",
+      "author": "Charles Lam from Hong Kong, China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flying_(39394021055).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "juvenile",
       "asset": "images/recurvirostra_avosetta/juvenile_1.webp",
       "author": "Andreas Trepte",
       "license": "CC BY-SA 2.5",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pied_Avocet_chick.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/recurvirostra_avosetta/juvenile_2.webp",
+      "author": "Ralf Hüsges",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C3%A4belschn%C3%A4bler_(54572867014).jpg",
       "width": 900,
       "height": 600
     }

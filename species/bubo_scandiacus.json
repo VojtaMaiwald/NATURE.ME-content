@@ -72,6 +72,66 @@
       "height": 660
     },
     {
+      "kind": "bird",
+      "asset": "images/bubo_scandiacus/bird_4.webp",
+      "author": "David Syzdek",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_Delta_3.jpg",
+      "width": 900,
+      "height": 683
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_scandiacus/bird_5.webp",
+      "author": "GT1976",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-09-09_(139)_Bubo_scandiacus_(Snowy_owl)_at_castle_Oberkapfenberg.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_scandiacus/bird_6.webp",
+      "author": "USFWS Mountain-Prairie",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy_Owl_(15804759224).jpg",
+      "width": 900,
+      "height": 700
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_scandiacus/bird_7.webp",
+      "author": "David Syzdek",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_Delta_7.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_scandiacus/bird_8.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_-_Karlsruhe_Zoo.jpg",
+      "width": 900,
+      "height": 729
+    },
+    {
+      "kind": "bird",
+      "asset": "images/bubo_scandiacus/bird_9.webp",
+      "author": "Chuck Homler d/b/a Focus On Wildlife",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "female",
       "asset": "images/bubo_scandiacus/female_1.webp",
       "author": "Анастасия Игоревна Петухова",
@@ -82,12 +142,52 @@
       "height": 675
     },
     {
+      "kind": "female",
+      "asset": "images/bubo_scandiacus/female_2.webp",
+      "author": "Frank Vassen",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy_owl_(Bubo_scandiacus),_Vlieland,_Netherlands.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/bubo_scandiacus/female_3.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy_owl_at_Jones_Beach_(04896).jpg",
+      "width": 900,
+      "height": 639
+    },
+    {
       "kind": "flight",
       "asset": "images/bubo_scandiacus/flight_1.webp",
       "author": "Bert de Tilly",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy_owl_landing.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bubo_scandiacus/flight_2.webp",
+      "author": "Russ",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowy_owl_on_wing,_cupsogue_beach_(32631855931).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/bubo_scandiacus/flight_3.webp",
+      "author": "David Syzdek",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_Delta_2.jpg",
       "width": 900,
       "height": 600
     },

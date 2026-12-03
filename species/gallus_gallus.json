@@ -70,6 +70,76 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/gallus_gallus/bird_4.webp",
+      "author": "Brian Gratwicke",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_Bandhavgarh.jpg",
+      "width": 900,
+      "height": 744
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gallus_gallus/bird_5.webp",
+      "author": "Chris Oldnall",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_474907478.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gallus_gallus/bird_6.webp",
+      "author": "Md shahanshah bappy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jungle_fowl_bd.jpg",
+      "width": 639,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gallus_gallus/bird_7.webp",
+      "author": "dhfischer",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallus_gallus,_Khao_Yai_Lam_Ta_Khong,_Thailand_477443283.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gallus_gallus/bird_8.webp",
+      "author": "Luciano Massa",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_486733918.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gallus_gallus/bird_9.webp",
+      "author": "Doreen",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_480273169.jpg",
+      "width": 701,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/gallus_gallus/bird_10.webp",
+      "author": "Luciano Massa",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_486732477.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "female",
       "asset": "images/gallus_gallus/female_1.webp",
       "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
@@ -78,6 +148,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_female_-_Kaeng_Krachan.jpg",
       "width": 900,
       "height": 638
+    },
+    {
+      "kind": "female",
+      "asset": "images/gallus_gallus/female_2.webp",
+      "author": "Yuan Zhuang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_482651108.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/gallus_gallus/female_3.webp",
+      "author": "Yuan Zhuang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_482646984.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/gallus_gallus/female_4.webp",
+      "author": "christoph_moning",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_gallus,_female,_C%C3%A1t_Ti%C3%AAn_NP,_T%C3%A2n_Ph%C3%BA_District,_%C4%90%E1%BB%93ng_Nai,_Vietnam.jpg",
+      "width": 900,
+      "height": 563
+    },
+    {
+      "kind": "flight",
+      "asset": "images/gallus_gallus/flight_1.webp",
+      "author": "Luciano Massa",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gallus_gallus_486732693.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

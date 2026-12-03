@@ -68,6 +68,96 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/larosterna_inca/bird_4.webp",
+      "author": "H.dav.are",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Inca_tern_at_Pimentel_Pier,_Lambayeque,_Peru.jpg",
+      "width": 900,
+      "height": 899
+    },
+    {
+      "kind": "bird",
+      "asset": "images/larosterna_inca/bird_5.webp",
+      "author": "Rolf Dietrich Brecher from Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inca_Tern_male_(15666074020).jpg",
+      "width": 900,
+      "height": 589
+    },
+    {
+      "kind": "bird",
+      "asset": "images/larosterna_inca/bird_6.webp",
+      "author": "Rolf Dietrich Brecher from Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wer_war_das_da_oben%3F%3F%3F_(25438336345).jpg",
+      "width": 900,
+      "height": 671
+    },
+    {
+      "kind": "bird",
+      "asset": "images/larosterna_inca/bird_7.webp",
+      "author": "Cristóbal Alvarado Minic from Cagua, Venezuela",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larosterna_inca_-Lima,_Peru_-adult-8_(2).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/larosterna_inca/bird_8.webp",
+      "author": "Josue Hermoza",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larosterna_inca2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/larosterna_inca/bird_9.webp",
+      "author": "Mosmas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larosterna_inca.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/larosterna_inca/bird_10.webp",
+      "author": "David Berkowitz from New York, NY, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larosterna_inca_Miraflores,_Peru_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/larosterna_inca/bird_11.webp",
+      "author": "Cristóbal Alvarado Minic from Cagua, Venezuela",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larosterna_inca_Lima,_Peru_1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/larosterna_inca/bird_12.webp",
+      "author": "Kora27",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inkaseeschwalbe_(Larosterna_inca)_im_Weltvogelpark_Walsrode,_Deutschland_2H1A7729WI.jpg",
+      "width": 900,
+      "height": 593
+    },
+    {
       "kind": "flight",
       "asset": "images/larosterna_inca/flight_1.webp",
       "author": "Cristóbal Alvarado Minic from Cagua, Venezuela",
@@ -76,6 +166,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larosterna_inca_-Lima,_Peru_-flying-8.jpg",
       "width": 900,
       "height": 677
+    },
+    {
+      "kind": "flight",
+      "asset": "images/larosterna_inca/flight_2.webp",
+      "author": "David Berkowitz from New York, NY, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inca_tern_bird_-_Rosa_Nautica_restaurant_-_Miraflores_-_Lima,_Peru_(4870140418).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/larosterna_inca/juvenile_1.webp",
+      "author": "Rolf Dietrich Brecher from Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inca_Tern,_immature,_captive_(15851842441).jpg",
+      "width": 900,
+      "height": 635
     }
   ]
 }

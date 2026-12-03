@@ -70,12 +70,102 @@
       "height": 810
     },
     {
+      "kind": "bird",
+      "asset": "images/cacatua_galerita/bird_4.webp",
+      "author": "Grace Kat",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_-garden_-Australia-6.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cacatua_galerita/bird_5.webp",
+      "author": "Sarah Ackerman",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_-Hayman_Island_-perching_on_balcony-8.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cacatua_galerita/bird_6.webp",
+      "author": "Christopher Neugebauer from Hobart, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birds_Strutting_at_Beacon_Point_(near_Apollo_Bay),_Victoria_(6710003797).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cacatua_galerita/bird_7.webp",
+      "author": "Canley",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_sulphur-crested_cockatoos_at_Australia_Zoo.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cacatua_galerita/bird_8.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_-_Vogelburg_Weilrod_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cacatua_galerita/bird_9.webp",
+      "author": "David Edwards",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hello%5E_(For_Marion)_-_panoramio.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cacatua_galerita/bird_10.webp",
+      "author": "Sardaka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1)Sulphur_crested_cockatoo_Centennial_Park_145.jpg",
+      "width": 900,
+      "height": 669
+    },
+    {
       "kind": "flight",
       "asset": "images/cacatua_galerita/flight_1.webp",
       "author": "Sascha Wenninger",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_-Hanging_Rock,_Victoria,_Australia_-flying-8b.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cacatua_galerita/flight_2.webp",
+      "author": "Sascha Wenninger",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_-Hanging_Rock,_Victoria,_Australia_-flying-8.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cacatua_galerita/flight_3.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_in_flight_-_Austin%27s_Ferry.jpg",
       "width": 900,
       "height": 600
     }

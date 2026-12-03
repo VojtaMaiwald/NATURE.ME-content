@@ -70,6 +70,86 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/turdus_migratorius/bird_4.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_robin_squeaking_(30126).jpg",
+      "width": 900,
+      "height": 688
+    },
+    {
+      "kind": "bird",
+      "asset": "images/turdus_migratorius/bird_5.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_robin_in_Central_Park_(52526).jpg",
+      "width": 900,
+      "height": 636
+    },
+    {
+      "kind": "bird",
+      "asset": "images/turdus_migratorius/bird_6.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250127_american_robin_hockanum_river_linear_trail_PD204371.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/turdus_migratorius/bird_7.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_robin_(Turdus_migratorius_caurinus)_Tofino.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/turdus_migratorius/bird_8.webp",
+      "author": "Jakub Hałun",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turdus_migratorius_in_Central_Park,_New_York_City,_20231004_1547_2083.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/turdus_migratorius/bird_9.webp",
+      "author": "Dori",
+      "license": "CC BY-SA 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turdus_migratorius_4494.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/turdus_migratorius/bird_10.webp",
+      "author": "PierreSelim",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turdus_migratorius_-_Washington_-_2012-07-11.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/turdus_migratorius/bird_11.webp",
+      "author": "USFWS Mountain Prairie",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Robin_(49882862666).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/turdus_migratorius/flight_1.webp",
       "author": "Mykola Swarnyk",
@@ -80,6 +160,26 @@
       "height": 797
     },
     {
+      "kind": "flight",
+      "asset": "images/turdus_migratorius/flight_2.webp",
+      "author": "David Levine from Portland, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sky_above_(5928566936).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/turdus_migratorius/flight_3.webp",
+      "author": "Eddie joan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:008A2632-1.jpg",
+      "width": 900,
+      "height": 518
+    },
+    {
       "kind": "juvenile",
       "asset": "images/turdus_migratorius/juvenile_1.webp",
       "author": "Paul Danese",
@@ -87,6 +187,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240627_juvenile_american_robin_south_meadows_PD202566.jpg",
       "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/turdus_migratorius/juvenile_2.webp",
+      "author": "SaltySemanticSchmuck",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Robin_Fledgling.jpg",
+      "width": 675,
       "height": 900
     }
   ]

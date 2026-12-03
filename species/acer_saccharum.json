@@ -71,6 +71,68 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/acer_saccharum/tree_4.webp",
+      "author": "Aethonatic",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_saccharum_-_30_April_2026.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_saccharum/tree_5.webp",
+      "author": "Bruce Marlin",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_saccharum.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_saccharum/tree_6.webp",
+      "author": "Grand'mere Eugene",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commemorative_tree_recognizing_Barbara_Corrado_Pope.jpg",
+      "width": 653,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_saccharum/tree_7.webp",
+      "season": "autumn",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sugar_maple_tree_in_Prospect_Park_(92375p).jpg",
+      "width": 900,
+      "height": 889
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_saccharum/tree_8.webp",
+      "season": "autumn",
+      "author": "Corey Coyle",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_saccharum_Tree_-_panoramio.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_saccharum/tree_9.webp",
+      "author": "Kyle Lawrence",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sugar_Maple_Tree.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/acer_saccharum/leaf_1.webp",
       "author": "Ayotte, Gilles, 1948-",
@@ -89,6 +151,27 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_saccharum_in_Eastwoodhill_Arboretum_(2).jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_saccharum/leaf_3.webp",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_saccharum_15-p.bot-sac.charum-11.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_saccharum/leaf_4.webp",
+      "season": "winter",
+      "author": "Cephas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_saccharum_UL_13.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "bark",
@@ -119,6 +202,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_saccharum_kz02.jpg",
       "width": 900,
       "height": 643
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acer_saccharum/flower_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_saccharum_kz04.jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

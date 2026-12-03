@@ -70,6 +70,66 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/eudynamys_scolopaceus/bird_4.webp",
+      "author": "Raj29",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_male_Koel.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudynamys_scolopaceus/bird_5.webp",
+      "author": "Rakshita Ukesh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Koel_(Male).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudynamys_scolopaceus/bird_6.webp",
+      "author": "Jason Thompson",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Koel.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudynamys_scolopaceus/bird_7.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Koel_by_Tisha_Mukherjee_08.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudynamys_scolopaceus/bird_8.webp",
+      "author": "Devilal",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_koel_IMG_9693.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/eudynamys_scolopaceus/bird_9.webp",
+      "author": "Yiwenyiwen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AsianKoel.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "female",
       "asset": "images/eudynamys_scolopaceus/female_1.webp",
       "author": "Swamy HKM",
@@ -78,6 +138,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Koel_Female.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "female",
+      "asset": "images/eudynamys_scolopaceus/female_2.webp",
+      "author": "Savi.odl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AsiankoelDSC_1161_030912_pusa.jpg",
+      "width": 900,
+      "height": 844
+    },
+    {
+      "kind": "female",
+      "asset": "images/eudynamys_scolopaceus/female_3.webp",
+      "author": "Primejyothi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AsianKoel_8574.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/eudynamys_scolopaceus/female_4.webp",
+      "author": "Drsssuresh1961",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_Koel_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/eudynamys_scolopaceus/female_5.webp",
+      "author": "AntanO",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asian_koel_(close-up).jpg",
+      "width": 900,
+      "height": 643
     },
     {
       "kind": "juvenile",

@@ -71,6 +71,86 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/haematopus_ostralegus/bird_4.webp",
+      "author": "Kristian Pikner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merisk_-_Eurasian_oystercatcher_-_Haematopus_ostralegus_(1)_copy.jpg",
+      "width": 900,
+      "height": 559
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haematopus_ostralegus/bird_5.webp",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juveniler_Austernfischer_auf_Norderney_06.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haematopus_ostralegus/bird_6.webp",
+      "author": "Hobbyfotowiki",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_oystercatcher_(Haematopus_ostralegus).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haematopus_ostralegus/bird_7.webp",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austernfischer_br%C3%BCtend_in_Strand-Grasnelken.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haematopus_ostralegus/bird_8.webp",
+      "author": "Hobbyfotowiki",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_oystercatcher_(Haematopus_ostralegus)_at_Amrum.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haematopus_ostralegus/bird_9.webp",
+      "author": "MPF",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haematopus_ostralegus0.jpg",
+      "width": 900,
+      "height": 700
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haematopus_ostralegus/bird_10.webp",
+      "author": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austernfischer_an_einem_Strand_von_Walcheren,_Niederlande_02.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haematopus_ostralegus/bird_11.webp",
+      "author": "Ringwoodit",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austernfischer_am_Ellenbogen.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/haematopus_ostralegus/flight_1.webp",
       "author": "TeKappa",
@@ -79,6 +159,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haematopus_ostralegus_in_volo.jpg",
       "width": 900,
       "height": 596
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haematopus_ostralegus/flight_2.webp",
+      "author": "Sam Sam",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haematopus_ostralegus_-Flat_Holm,_Cardiff,_Wales_-flying-8.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haematopus_ostralegus/flight_3.webp",
+      "author": "caroline legg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flight_of_the_Oystercatchers_-_Haematopus_ostralegus_(50260059472).jpg",
+      "width": 900,
+      "height": 560
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haematopus_ostralegus/flight_4.webp",
+      "author": "Savithri Singh",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_Oyster-catchers_in_flight_at_Balachadi,_Jamnagar,_Gujarat._AMSM7179.jpg",
+      "width": 900,
+      "height": 729
     },
     {
       "kind": "juvenile",

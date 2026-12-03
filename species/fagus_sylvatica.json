@@ -83,6 +83,71 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/fagus_sylvatica/tree_5.webp",
+      "season": "winter",
+      "author": "ChristianSW",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baum_bei_Bockheber.jpg",
+      "width": 900,
+      "height": 595
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_sylvatica/tree_6.webp",
+      "author": "Malene Thyssen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grib_skov.jpg",
+      "width": 900,
+      "height": 845
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_sylvatica/tree_7.webp",
+      "season": "autumn",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beuk_(Fagus_sylvatica)._Locatie,_Hortus_(Haren,_Groningen).JPG",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_sylvatica/tree_8.webp",
+      "season": "spring",
+      "author": "Johann Jaritz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C3%B6rtschach_Hans-Pruscha-Weg_Buchen_15042020_8738.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_sylvatica/tree_9.webp",
+      "season": "spring",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Hohe_Mark,_Naturschutzgebiet_%22Hohemarkenbusch%22_--_2022_--_0902.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/fagus_sylvatica/tree_10.webp",
+      "season": "winter",
+      "author": "Richardfabi",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Windbuchencom.jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
       "kind": "leaf",
       "asset": "images/fagus_sylvatica/leaf_1.webp",
       "author": "Abraham",
@@ -104,6 +169,37 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/fagus_sylvatica/leaf_3.webp",
+      "author": "Dr. Hans-Günter Wagner",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beech_leaves_in_early_Spring_(51241711162).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fagus_sylvatica/leaf_4.webp",
+      "author": "Mikkel Houmøller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beech_leaves.jpg",
+      "width": 900,
+      "height": 581
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/fagus_sylvatica/leaf_5.webp",
+      "season": "autumn",
+      "author": "Dominicus Johannes Bergsma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dor_blad_van_beuk_(Fagus_sylvatica)_na_langdurige_motregen_in_maart_03.jpg",
+      "width": 900,
+      "height": 668
+    },
+    {
       "kind": "bark",
       "asset": "images/fagus_sylvatica/bark_1.webp",
       "author": "Jules Verne Times Two",
@@ -114,6 +210,16 @@
       "height": 607
     },
     {
+      "kind": "bark",
+      "asset": "images/fagus_sylvatica/bark_2.webp",
+      "author": "Rosser1954",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burrs_on_beech_tree_bark,_Kingencleugh.JPG",
+      "width": 900,
+      "height": 726
+    },
+    {
       "kind": "fruit",
       "asset": "images/fagus_sylvatica/fruit_1.webp",
       "author": "W. Bulach",
@@ -122,6 +228,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:00_5171_Fagus_sylvatica_(fruit)_-_Rotbuche.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/fagus_sylvatica/fruit_2.webp",
+      "author": "Appaloosa",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_Fruits.jpg",
+      "width": 900,
+      "height": 775
+    },
+    {
+      "kind": "flower",
+      "asset": "images/fagus_sylvatica/flower_1.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fagus_sylvatica_Buk_pospolity_2022-05-03_03.jpg",
+      "width": 675,
+      "height": 900
     }
   ]
 }

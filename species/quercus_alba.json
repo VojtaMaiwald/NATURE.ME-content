@@ -81,6 +81,66 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/quercus_alba/tree_5.webp",
+      "author": "Marty Aligata at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keeler_Oak_Tree_-_distance_photo,_May_2013.jpg",
+      "width": 900,
+      "height": 724
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_alba/tree_6.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Hartford_White_Oak_Tree_October_2023.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_alba/tree_7.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:UConn_West_Hartford_Oak_-_June_2020.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_alba/tree_8.webp",
+      "author": "TwoScarsUp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TravilahOak2020.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_alba/tree_9.webp",
+      "author": "Msact",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basking_Ridge_Oak_Tree_-_Basking_Ridge,_NJ_-_November_2012.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_alba/tree_10.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-04-24_16_26_19_White_Oak_along_Davis_Drive_at_Sterling_Boulevard_(Virginia_State_Secondary_Route_846)_in_Sterling,_Virginia.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/quercus_alba/leaf_1.webp",
       "author": "Krzysztof Golik",
@@ -102,6 +162,36 @@
       "height": 574
     },
     {
+      "kind": "leaf",
+      "asset": "images/quercus_alba/leaf_3.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_alba_22zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_alba/leaf_4.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oak_leaf_P8190046.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_alba/leaf_5.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_alba_in_Hackfalls_Arboretum_(3).jpg",
+      "width": 900,
+      "height": 710
+    },
+    {
       "kind": "bark",
       "asset": "images/quercus_alba/bark_1.webp",
       "author": "Famartin",
@@ -112,6 +202,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/quercus_alba/bark_2.webp",
+      "author": "and (c)2006 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Oak_Quercus_alba_Tree_Bark_3264px.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "fruit",
       "asset": "images/quercus_alba/fruit_1.webp",
       "author": "Dcrjsr",
@@ -120,6 +220,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_alba_2-acorn_branch.jpg",
       "width": 900,
       "height": 694
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/quercus_alba/fruit_2.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oak_Acorn_P8190045.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

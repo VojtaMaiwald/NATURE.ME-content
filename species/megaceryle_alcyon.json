@@ -70,6 +70,76 @@
       "height": 720
     },
     {
+      "kind": "bird",
+      "asset": "images/megaceryle_alcyon/bird_4.webp",
+      "author": "Channel City Camera Club from Santa Barbara, US",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_Kingfisher_(53398022655).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/megaceryle_alcyon/bird_5.webp",
+      "author": "Channel City Camera Club from Santa Barbara, US",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_Kingfisher_(53103171717).jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "bird",
+      "asset": "images/megaceryle_alcyon/bird_6.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_Kingfisher_(15810301728).jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "bird",
+      "asset": "images/megaceryle_alcyon/bird_7.webp",
+      "author": "Clinton & Charles Robertson from RAF Lakenheath, UK & San Marcos, TX, USA & UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_Kingfisher_(73165402).jpg",
+      "width": 900,
+      "height": 660
+    },
+    {
+      "kind": "bird",
+      "asset": "images/megaceryle_alcyon/bird_8.webp",
+      "author": "USFWSmidwest",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_Kingfisher_(15868463055).jpg",
+      "width": 900,
+      "height": 649
+    },
+    {
+      "kind": "bird",
+      "asset": "images/megaceryle_alcyon/bird_9.webp",
+      "author": "USFWSmidwest",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_Kingfisher_(26483024326).jpg",
+      "width": 900,
+      "height": 671
+    },
+    {
+      "kind": "bird",
+      "asset": "images/megaceryle_alcyon/bird_10.webp",
+      "author": "USFWS Midwest Region from Midwest Region, United States",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_kingfisher_(53267654093).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "female",
       "asset": "images/megaceryle_alcyon/female_1.webp",
       "author": "mikebaird",
@@ -80,6 +150,26 @@
       "height": 675
     },
     {
+      "kind": "female",
+      "asset": "images/megaceryle_alcyon/female_2.webp",
+      "author": "Channel City Camera Club from Santa Barbara, US",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_Kingfisher_(53093876738).jpg",
+      "width": 900,
+      "height": 721
+    },
+    {
+      "kind": "female",
+      "asset": "images/megaceryle_alcyon/female_3.webp",
+      "author": "USFWSmidwest",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_Kingfisher_(36230682500).jpg",
+      "width": 900,
+      "height": 645
+    },
+    {
       "kind": "flight",
       "asset": "images/megaceryle_alcyon/flight_1.webp",
       "author": "Mister Pingo",
@@ -88,6 +178,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_kingfisher_in_flight.jpg",
       "width": 900,
       "height": 720
+    },
+    {
+      "kind": "flight",
+      "asset": "images/megaceryle_alcyon/flight_2.webp",
+      "author": "Russ",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_kingfisher_in_flight_dawn_sept_little_bay_enhanced_(14104781269).jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "flight",
+      "asset": "images/megaceryle_alcyon/flight_3.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_kingfisher_in_flight_(83157).jpg",
+      "width": 900,
+      "height": 653
     }
   ]
 }

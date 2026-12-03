@@ -71,6 +71,86 @@
       "height": 682
     },
     {
+      "kind": "bird",
+      "asset": "images/tetrao_urogallus/bird_4.webp",
+      "author": "David Palmer",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_Palmer_Capercaillie.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tetrao_urogallus/bird_5.webp",
+      "author": "Ida Brennodden",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capercaillie_-_Ida_Brennodden.png",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tetrao_urogallus/bird_6.webp",
+      "author": "Rosa-Maria Rinkl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auerhahn_mit_Henne.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tetrao_urogallus/bird_7.webp",
+      "author": "Rufus46",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auerhahn_Tetrao_urogallus_Kiefersfelden-1.jpg",
+      "width": 900,
+      "height": 781
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tetrao_urogallus/bird_8.webp",
+      "author": "Majsan02",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_bird_searching_for_something.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tetrao_urogallus/bird_9.webp",
+      "author": "Zwerger-r-leben",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auerhahnbalz_im_Schnee.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tetrao_urogallus/bird_10.webp",
+      "author": "Honza Sterba from Prague, Czech Republic",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetrao_urogallus_-Bayerischer_Wald,_Europe_-male-8a.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/tetrao_urogallus/bird_11.webp",
+      "author": "Rufus46",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auerhahn_Tetrao_urogallus_Kiefersfelden-2.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "female",
       "asset": "images/tetrao_urogallus/female_1.webp",
       "author": "Honza Sterba from Prague, Czech Republic",
@@ -79,6 +159,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetrao_urogallus_-Bayerischer_Wald,_Europe_-female-8a_(4).jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "female",
+      "asset": "images/tetrao_urogallus/female_2.webp",
+      "author": "Motopark",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naarasmetso_(cropped).jpg",
+      "width": 900,
+      "height": 654
+    },
+    {
+      "kind": "female",
+      "asset": "images/tetrao_urogallus/female_3.webp",
+      "author": "DickDaniels ( http://theworldbirds.org/ )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_Capercaillie_female_RWD.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "female",
+      "asset": "images/tetrao_urogallus/female_4.webp",
+      "author": "Farbror",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tjader_hona.jpg",
+      "width": 900,
+      "height": 599
     }
   ]
 }

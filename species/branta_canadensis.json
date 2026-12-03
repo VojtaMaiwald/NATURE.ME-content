@@ -71,6 +71,96 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/branta_canadensis/bird_4.webp",
+      "author": "Lucy from manchester, uk",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mother_shelters_goslings.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/branta_canadensis/bird_5.webp",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barnacla_canadiense_(Branta_canadensis),_Tierpark_Hellabrunn,_M%C3%BAnich,_Alemania,_2012-06-17,_DD_01.JPG",
+      "width": 713,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/branta_canadensis/bird_6.webp",
+      "author": "Anil Öztas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branta_canadensis,_Neuss_(DE)_--_2022_--_2857.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/branta_canadensis/bird_7.webp",
+      "author": "The High Fin Sperm Whale",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canada_Goose_(Branta_canadensis)_with_goslings.JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/branta_canadensis/bird_8.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260511_canada_geese_beaver_brook_open_space_PD00573.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/branta_canadensis/bird_9.webp",
+      "author": "Fabian Roudra Baroi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canada_Goose_at_Downsview_Park_34.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/branta_canadensis/bird_10.webp",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canada_Geese_-_Flickr_-_treegrow.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/branta_canadensis/bird_11.webp",
+      "author": "jo.filler1998",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_tranquil_portrait_of_a_Canada_goose_gliding_through_calm_water,_highlighting_its_graceful_movement_and_the_serene_reflection_on_the_surface._-_Flickr_-_jo.filler1998.jpg",
+      "width": 900,
+      "height": 743
+    },
+    {
+      "kind": "bird",
+      "asset": "images/branta_canadensis/bird_12.webp",
+      "author": "Aethonatic",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branta_canadensis,_Markeaton_Park_(1)_-_1_May_2026.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flight",
       "asset": "images/branta_canadensis/flight_1.webp",
       "author": "Frank Schulenburg",
@@ -79,6 +169,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canada_goose_in_flight_at_Llano_Seco-8834.jpg",
       "width": 900,
       "height": 695
+    },
+    {
+      "kind": "flight",
+      "asset": "images/branta_canadensis/flight_2.webp",
+      "author": "Nathan Siemers",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branta_canadensis_-New_Jersey_-USA_-flying-8.jpg",
+      "width": 900,
+      "height": 597
+    },
+    {
+      "kind": "flight",
+      "asset": "images/branta_canadensis/flight_3.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branta_canadensis,_taking_off_at_Las_Gallinas_Wildlife_Ponds.jpg",
+      "width": 900,
+      "height": 428
     },
     {
       "kind": "juvenile",

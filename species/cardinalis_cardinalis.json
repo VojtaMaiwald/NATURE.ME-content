@@ -70,6 +70,66 @@
       "height": 506
     },
     {
+      "kind": "bird",
+      "asset": "images/cardinalis_cardinalis/bird_4.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_cardinal_male_(84909).jpg",
+      "width": 666,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cardinalis_cardinalis/bird_5.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_northern_cardinal_(85636).jpg",
+      "width": 607,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cardinalis_cardinalis/bird_6.webp",
+      "author": "lwolfartist",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bentsen_rio_sp_4.7.23_DSC_6437-topaz-denoiseraw-sharpen.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cardinalis_cardinalis/bird_7.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_cardinal_in_Prospect_Park_(60690).jpg",
+      "width": 900,
+      "height": 715
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cardinalis_cardinalis/bird_8.webp",
+      "author": "The Cosmonaut",
+      "license": "CC BY-SA 2.5 CA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cardinalis_cardinalis1.jpg",
+      "width": 900,
+      "height": 662
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cardinalis_cardinalis/bird_9.webp",
+      "author": "The Cosmonaut",
+      "license": "CC BY-SA 2.5 CA",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cardinalis_cardinalis.jpg",
+      "width": 900,
+      "height": 591
+    },
+    {
       "kind": "female",
       "asset": "images/cardinalis_cardinalis/female_1.webp",
       "author": "Paul Danese",
@@ -80,6 +140,26 @@
       "height": 900
     },
     {
+      "kind": "female",
+      "asset": "images/cardinalis_cardinalis/female_2.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_northern_cardinal_in_Central_Park_(86755).jpg",
+      "width": 900,
+      "height": 597
+    },
+    {
+      "kind": "female",
+      "asset": "images/cardinalis_cardinalis/female_3.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Northern_cardinal_(50911).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/cardinalis_cardinalis/flight_1.webp",
       "author": "Andy Morffew",
@@ -88,6 +168,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cardinal_landing_-_Texas_(55088178980).jpg",
       "width": 900,
       "height": 720
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cardinalis_cardinalis/flight_2.webp",
+      "author": "BobMacInnes",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cardinal_doing_the_angel_wing.jpg",
+      "width": 776,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cardinalis_cardinalis/flight_3.webp",
+      "author": "C H Apperson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P5219339cehdr_(Custom).jpg",
+      "width": 900,
+      "height": 900
     },
     {
       "kind": "juvenile",

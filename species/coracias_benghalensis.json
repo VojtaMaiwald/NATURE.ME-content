@@ -70,6 +70,96 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/coracias_benghalensis/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_roller_(Coracias_benghalensis_benghalensis).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_benghalensis/bird_5.webp",
+      "author": "T. R. Shankar Raman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IndianRoller_DSC_0202.jpg",
+      "width": 900,
+      "height": 638
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_benghalensis/bird_6.webp",
+      "author": "Hari K Patibanda",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Indian_Roller_Perched_on_a_Wire_(49570052707).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_benghalensis/bird_7.webp",
+      "author": "Rison Thumboor from Thrissur, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_roller_(16129583873).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_benghalensis/bird_8.webp",
+      "author": "Kandukuru Nagarjun from Bangalore, India",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:India_roller,_Karnataka%27s_state_bird_(52076858513).jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_benghalensis/bird_9.webp",
+      "author": "Prajakta Bhatkar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Got_the_sun_in_my_eye.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_benghalensis/bird_10.webp",
+      "author": "Prajakta Bhatkar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Every_possible_shade_of_Blue.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_benghalensis/bird_11.webp",
+      "author": "Navyamittal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Candid_moments.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/coracias_benghalensis/bird_12.webp",
+      "author": "Divyansh8824",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BIRD_LIKE_A_CROWN.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/coracias_benghalensis/flight_1.webp",
       "author": "soumikbiswas",
@@ -78,6 +168,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Roller_Flight_(cropped).jpg",
       "width": 900,
       "height": 693
+    },
+    {
+      "kind": "flight",
+      "asset": "images/coracias_benghalensis/flight_2.webp",
+      "author": "Timothy A. Gonsalves",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_roller_flight_Mudumalai_Mar21_DSC01270.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flight",
+      "asset": "images/coracias_benghalensis/flight_3.webp",
+      "author": "Hari K Patibanda",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Indian_Roller_taking_flight!_(49569824141).jpg",
+      "width": 900,
+      "height": 604
+    },
+    {
+      "kind": "flight",
+      "asset": "images/coracias_benghalensis/flight_4.webp",
+      "author": "Shaji.theertham",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Roller_bird.jpg",
+      "width": 900,
+      "height": 610
     }
   ]
 }

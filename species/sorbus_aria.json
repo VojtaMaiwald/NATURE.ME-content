@@ -70,6 +70,26 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/sorbus_aria/tree_4.webp",
+      "author": "Florian Pépellin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbier_des_Alpes_sur_Pas-du-Roc_en_Maurienne_(avril_2026).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sorbus_aria/tree_5.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_aria_sl5.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/sorbus_aria/leaf_1.webp",
       "author": "No machine-readable author provided. Kryp assumed (based on copyright claims)",
@@ -89,6 +109,46 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Sorbus_aria_6.jpg",
       "width": 900,
       "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_aria/leaf_3.webp",
+      "author": "Unai.mdldm",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_aria_detalle_hoja_haz_y_env%C3%A9s.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_aria/leaf_4.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_aria_WF3_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_aria/leaf_5.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_aria_WF3_(5).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sorbus_aria/leaf_6.webp",
+      "author": "No machine-readable author provided. Kryp assumed (based on copyright claims)",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus-aria-goe05.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "bark",
@@ -111,6 +171,26 @@
       "height": 721
     },
     {
+      "kind": "fruit",
+      "asset": "images/sorbus_aria/fruit_2.webp",
+      "author": "Julie Anne Workman",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_aria-3420.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sorbus_aria/fruit_3.webp",
+      "author": "gbohne from Berlin, Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Echte_Mehlbeere_-_Whitebeam_(7330270808).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flower",
       "asset": "images/sorbus_aria/flower_1.webp",
       "season": "spring",
@@ -120,6 +200,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fleurs_Sorbier_des_Alpes_au_Pas-du-Roc_en_Maurienne_(avril_2026).JPG",
       "width": 900,
       "height": 686
+    },
+    {
+      "kind": "flower",
+      "asset": "images/sorbus_aria/flower_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sorbus_aria_kz04.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

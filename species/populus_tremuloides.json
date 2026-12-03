@@ -70,6 +70,81 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/populus_tremuloides/tree_4.webp",
+      "author": "Daniel Schwen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aspen_trees_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_tremuloides/tree_5.webp",
+      "season": "autumn",
+      "author": "Intermountain Forest Service, USDA Region 4 Photography",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pando_in_the_Fall_(11937950814).jpg",
+      "width": 596,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_tremuloides/tree_6.webp",
+      "season": "spring",
+      "author": "MONGO",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aspen_tree_grove_in_Shoshone_National_Forest.jpg",
+      "width": 900,
+      "height": 623
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_tremuloides/tree_7.webp",
+      "author": "Tewy",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aspen_(Populus_tremuloides)_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_tremuloides/tree_8.webp",
+      "season": "autumn",
+      "author": "Scott Catron",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:QuakiesSEP2005.JPG",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_tremuloides/tree_9.webp",
+      "season": "autumn",
+      "author": "Mshuang2",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellow_Aspen_trees_in_Fall.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_tremuloides/tree_10.webp",
+      "season": "winter",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aspen_Mountain_ski_area_aspen_trees_FIS_chair_detail.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/populus_tremuloides/leaf_1.webp",
       "author": "Jason Hollinger",
@@ -101,6 +176,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/populus_tremuloides/leaf_4.webp",
+      "author": "Satoru Kikuchi on Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_tremuloides_foliage.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_tremuloides/leaf_5.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_tremuloides_(quaking_aspen)_(central_Alaska,_USA)_(15788310861).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/populus_tremuloides/bark_1.webp",
       "author": "Daniel Schwen",
@@ -111,6 +206,16 @@
       "height": 600
     },
     {
+      "kind": "bark",
+      "asset": "images/populus_tremuloides/bark_2.webp",
+      "author": "Dcrjsr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quaking_aspen_Populus_tremuloides_trunk.jpg",
+      "width": 627,
+      "height": 900
+    },
+    {
       "kind": "fruit",
       "asset": "images/populus_tremuloides/fruit_1.webp",
       "author": "Ayotte, Gilles, 1948-",
@@ -119,6 +224,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_tremuloides_15-p.bot-popu.tremul-30.jpg",
       "width": 900,
       "height": 840
+    },
+    {
+      "kind": "flower",
+      "asset": "images/populus_tremuloides/flower_1.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-03-27_15_47_17_Quaking_Aspen_catkins_at_Great_Basin_College_in_Elko,_Nevada.JPG",
+      "width": 900,
+      "height": 675
     }
   ]
 }

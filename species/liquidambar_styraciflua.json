@@ -60,6 +60,61 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/liquidambar_styraciflua/tree_3.webp",
+      "season": "autumn",
+      "author": "Gabriel Collares",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquid%C3%A2mbar_(Liquidambar_styraciflua),_no_dia_12_de_maio,_em_Bag%C3%A9,_RS,_Brasil.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/liquidambar_styraciflua/tree_4.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-11-02_11_20_01_Sweet_Gum_during_autumn_along_Lanning_Street_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/liquidambar_styraciflua/tree_5.webp",
+      "season": "autumn",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_in_Golden_Valley_Tree_Park,_May_2022_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/liquidambar_styraciflua/tree_6.webp",
+      "season": "autumn",
+      "author": "Luis Fernández García",
+      "license": "CC BY-SA 2.5 ES",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/es/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar-otonno-20071028-1.jpg",
+      "width": 900,
+      "height": 648
+    },
+    {
+      "kind": "tree",
+      "asset": "images/liquidambar_styraciflua/tree_7.webp",
+      "season": "autumn",
+      "author": "あじさか",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%83%95%E3%82%A6_%E9%B9%BF%E5%85%90%E5%B3%B6%E5%B8%82%E7%94%B2%E7%AA%81%E7%94%BA.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/liquidambar_styraciflua/leaf_1.webp",
       "author": "David J. Stang",
@@ -91,6 +146,37 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/liquidambar_styraciflua/leaf_4.webp",
+      "season": "spring",
+      "author": "JLPC",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_feuilles_FR_2013.jpg",
+      "width": 900,
+      "height": 617
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/liquidambar_styraciflua/leaf_5.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_17zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/liquidambar_styraciflua/leaf_6.webp",
+      "author": "SAplants",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_5Dsr_1-0448.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/liquidambar_styraciflua/bark_1.webp",
       "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
@@ -99,6 +185,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Sweetgum_Liquidambar_styraciflua_Bark_Closeup.JPG",
       "width": 596,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/liquidambar_styraciflua/bark_2.webp",
+      "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Sweetgum_Liquidambar_styraciflua_Bark_Horizontal.JPG",
+      "width": 900,
+      "height": 596
     },
     {
       "kind": "fruit",
@@ -111,6 +207,28 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/liquidambar_styraciflua/fruit_2.webp",
+      "season": "winter",
+      "author": "Dan Murtha",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sweetgum_tree_seed_pods.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/liquidambar_styraciflua/fruit_3.webp",
+      "season": "winter",
+      "author": "Adellefrank",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_early_spring_flowers_and_winter_fruits.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/liquidambar_styraciflua/flower_1.webp",
       "author": "Gmihail at Serbian Wikipedia",
@@ -119,6 +237,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_male_and_female_inflorescence_(cropped).jpg",
       "width": 724,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/liquidambar_styraciflua/flower_2.webp",
+      "author": "Shane Vaughn",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liquidambar_styraciflua_bloom.JPG",
+      "width": 900,
+      "height": 598
     }
   ]
 }

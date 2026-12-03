@@ -71,6 +71,50 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/acer_rubrum/tree_4.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016-04-16_15_00_08_A_Red_Maple_full_of_immature_seeds_during_spring_along_Stratford_Avenue_in_Ewing,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_rubrum/tree_5.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-10-26_13_56_29_Red_Maple_changing_color_in_autumn_in_the_forest_along_a_tributary_of_the_West_Branch_Shabakunk_Creek_adjacent_to_the_Delaware_and_Bound_Brook_(Reading)_Railroad_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_rubrum/tree_6.webp",
+      "season": "autumn",
+      "author": "Brady Smith; Coconino National Forest",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_and_green_Maple_Tree_(3972416112).jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_rubrum/tree_7.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-03-16_11_04_18_A_Red_Maple_blooming_along_Terrace_Boulevard_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/acer_rubrum/leaf_1.webp",
       "author": "Katja Schulz from Washington, D. C., USA",
@@ -91,6 +135,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/acer_rubrum/leaf_3.webp",
+      "author": "Dcrjsr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_rubrum_young_leaves.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_rubrum/leaf_4.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_rubrum_27zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_rubrum/leaf_5.webp",
+      "author": "Katja Schulz from Washington, D. C., USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maple_(48192940827).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/acer_rubrum/bark_1.webp",
       "author": "Cody Hough",
@@ -99,6 +173,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_rubrum(Bark).JPG",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/acer_rubrum/bark_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_rubrum_28zz.jpg",
+      "width": 600,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -119,6 +203,17 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_maple,_seeds_2013-04-11-15.11.33_ZS_PMax_(8643615043).jpg",
       "width": 900,
       "height": 622
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acer_rubrum/flower_1.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-04-10_15_58_10_Developing_Red_Maple_seeds_in_South_Riding,_Virginia.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

@@ -70,6 +70,106 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/porphyrio_hochstetteri/bird_4.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_and_juvenile_takahe_interacting.jpg",
+      "width": 900,
+      "height": 630
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_hochstetteri/bird_5.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_and_juvenile_takahe_drinking_in_shallow_pond.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_hochstetteri/bird_6.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_takahe_walking_on_grass.jpg",
+      "width": 900,
+      "height": 884
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_hochstetteri/bird_7.webp",
+      "author": "JJ Harrison",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Island_Takah%C4%93_0A2A9204.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_hochstetteri/bird_8.webp",
+      "author": "Basar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porphyrio_hochstetteri.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_hochstetteri/bird_9.webp",
+      "author": "Chris Burgess",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greg_the_Naughty_Takahe_on_Tiritiri_Matangi.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_hochstetteri/bird_10.webp",
+      "author": "Sandy Austin from Auckland, New Zealand",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porphyrio_hochstetteri_-Tiritiri_Matangi_Island-8.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_hochstetteri/bird_11.webp",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:South_Island_Takahe._(Porphyrio_hochstetteri)_(8177479445).jpg",
+      "width": 900,
+      "height": 662
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_hochstetteri/bird_12.webp",
+      "author": "Wouter Koch",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porphyrio_hochstetteri_23982582.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_hochstetteri/bird_13.webp",
+      "author": "Judi Lapsley Miller",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allopreening_takah%C4%93.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
       "kind": "juvenile",
       "asset": "images/porphyrio_hochstetteri/juvenile_1.webp",
       "author": "Peter Harrison",
@@ -78,6 +178,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_Takahe.jpg",
       "width": 900,
       "height": 598
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/porphyrio_hochstetteri/juvenile_2.webp",
+      "author": "Pseudopanax at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_takahe_walking_across_lawn.jpg",
+      "width": 900,
+      "height": 720
     }
   ]
 }

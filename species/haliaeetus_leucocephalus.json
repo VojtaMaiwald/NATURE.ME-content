@@ -70,6 +70,86 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/haliaeetus_leucocephalus/bird_4.webp",
+      "author": "Lewis Hulbert",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bald_eagle_at_the_Hawk_Conservancy_Trust_2-2.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_leucocephalus/bird_5.webp",
+      "author": "USFWS/Southeast",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_bald_eagle_(19175061712).jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_leucocephalus/bird_6.webp",
+      "author": "Pacific Southwest Region USFWS from Sacramento, US",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:An_Adult_Bald_Eagle_(5657711575).jpg",
+      "width": 900,
+      "height": 602
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_leucocephalus/bird_7.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bald_eagle_(Haliaeetus_leucocephalus_washingtoniensis)_mobbed_by_crow(s)_Tofino.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_leucocephalus/bird_8.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bald_eagle_(Haliaeetus_leucocephalus_washingtoniensis)_Columbia_River.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_leucocephalus/bird_9.webp",
+      "author": "Gzen92",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pygargue_%C3%A0_t%C3%AAte_blanche_(Haliaeetus_leucocephalus)_-_t%C3%AAte.jpg",
+      "width": 900,
+      "height": 780
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_leucocephalus/bird_10.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bald_Eagle_(20089343070).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/haliaeetus_leucocephalus/bird_11.webp",
+      "author": "Paul Friel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bald_Eagle_-_%22Helga%22_-_Haliaeetus_leucocephalus2.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/haliaeetus_leucocephalus/flight_1.webp",
       "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
@@ -80,6 +160,26 @@
       "height": 720
     },
     {
+      "kind": "flight",
+      "asset": "images/haliaeetus_leucocephalus/flight_2.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Looking_for_Fish_(25860108902).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "flight",
+      "asset": "images/haliaeetus_leucocephalus/flight_3.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Incoming!_(26410976802).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "juvenile",
       "asset": "images/haliaeetus_leucocephalus/juvenile_1.webp",
       "author": "KetaDesign",
@@ -88,6 +188,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juvenile_Bald_Eagle_Wet.jpg",
       "width": 900,
       "height": 719
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/haliaeetus_leucocephalus/juvenile_2.webp",
+      "author": "USFWS Mountain-Prairie",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Immature_Bald_Eagle_Landing_(4819447566).jpg",
+      "width": 900,
+      "height": 658
     }
   ]
 }

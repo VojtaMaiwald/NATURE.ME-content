@@ -75,6 +75,80 @@
       "height": 615
     },
     {
+      "kind": "tree",
+      "asset": "images/platanus_hispanica/tree_4.webp",
+      "season": "winter",
+      "author": "Claude Humbert",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:54._Jarny._Square_Toussaint._Arbre_remarquable._Platanus_orientalis_x_acerifolia_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_hispanica/tree_5.webp",
+      "season": "autumn",
+      "author": "Bärwinkel,Klaus",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hohenlimburg,_Platane_am_Rathaus.JPG",
+      "width": 691,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_hispanica/tree_6.webp",
+      "author": "Bärwinkel,Klaus",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hagen-Delstern,_Platane.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_hispanica/tree_7.webp",
+      "season": "spring",
+      "author": "Balise42",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_B%C3%A4ckeranlage_plane_tree.jpg",
+      "width": 791,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_hispanica/tree_8.webp",
+      "author": "Globetrotter19",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baum_der_Wissenschaft,_2026_Margareteninsel.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_hispanica/tree_9.webp",
+      "author": "Mundartpoet at German Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006_Dirmstein-Dicker-Baum.jpg",
+      "width": 676,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platanus_hispanica/tree_10.webp",
+      "season": "autumn",
+      "author": "Bärwinkel,Klaus",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hagen,_Bahnhofstra%C3%9Fe_30.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/platanus_hispanica/leaf_1.webp",
       "author": "Lestat (Jan Mehlich)",
@@ -106,6 +180,27 @@
       "height": 708
     },
     {
+      "kind": "leaf",
+      "asset": "images/platanus_hispanica/leaf_4.webp",
+      "author": "We25-nata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brown_and_green_leaf.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platanus_hispanica/leaf_5.webp",
+      "season": "spring",
+      "author": "MONGO",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_Planetree_spring_leaves.jpg",
+      "width": 900,
+      "height": 712
+    },
+    {
       "kind": "bark",
       "asset": "images/platanus_hispanica/bark_1.webp",
       "season": "spring",
@@ -117,6 +212,16 @@
       "height": 600
     },
     {
+      "kind": "bark",
+      "asset": "images/platanus_hispanica/bark_2.webp",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_plane_tree_(Platanus_%C3%97_hispanica)_bark,_Jardim_Marqu%C3%AAs_de_Marialva,_Lisbon,_Portugal_julesvernex2.jpg",
+      "width": 560,
+      "height": 900
+    },
+    {
       "kind": "fruit",
       "asset": "images/platanus_hispanica/fruit_1.webp",
       "author": "graph by Mike Peel ( www.mikepeel.net )",
@@ -125,6 +230,27 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annecy_2011_03.jpg",
       "width": 617,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/platanus_hispanica/fruit_2.webp",
+      "season": "winter",
+      "author": "Ragnar1904",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naturschutzgebiet_Lange_Dreisch_und_Osterberg_-_Plantanen-Samenkugeln.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/platanus_hispanica/fruit_3.webp",
+      "author": "jacilluch",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PLATANO_DE_SOMBRA_-_Flores_(7226779200).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

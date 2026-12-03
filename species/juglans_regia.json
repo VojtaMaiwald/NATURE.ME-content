@@ -87,6 +87,71 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/juglans_regia/tree_5.webp",
+      "author": "Arghiyan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%AF%D8%B1%D8%AE%D8%AA%D8%A7%D9%86_%DA%A9%D9%87%D9%86%D8%B3%D8%A7%D9%84_%DA%AF%D8%B1%D8%AF%D9%88_%D8%AF%D8%B1_%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C_%D8%AC%D9%87%D8%A7%D9%86_%D8%B9%DA%A9%D8%B3_%D8%A7%D8%B2_%D8%A7%D8%AD%D9%85%D8%AF_%D9%86%DB%8C%DA%A9_%DA%AF%D9%81%D8%AA%D8%A7%D8%B1_1391.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juglans_regia/tree_6.webp",
+      "season": "spring",
+      "author": "Gliessecke",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ladenburg_Walnu%C3%9Fbaum_Gew._Kr%C3%B6tlach_S%C3%BCd.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juglans_regia/tree_7.webp",
+      "season": "spring",
+      "author": "Roman Eisele",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C3%B6rzbach_-_Jagst-Nordhang_zwischen_D%C3%B6rzbach_und_Hohebach_-_Walnussbaum.jpg",
+      "width": 659,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juglans_regia/tree_8.webp",
+      "season": "spring",
+      "author": "Joanbanjo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noguers_per_Barxell,_Alcoi.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juglans_regia/tree_9.webp",
+      "season": "spring",
+      "author": "Andreas Schwarzkopf",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walnussbaum_im_Landschaftsschutzgebiet_in_Merzhausen_am_Sch%C3%B6nberg.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juglans_regia/tree_10.webp",
+      "season": "winter",
+      "author": "Моходу Хеу",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%B1%D0%B8%D0%BA%D0%BD%D0%BE%D0%B2%D0%B5%D0%BD_%D0%BE%D1%80%D0%B5%D1%85_200%D0%B3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/juglans_regia/leaf_1.webp",
       "author": "Sdicke",
@@ -107,6 +172,28 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/juglans_regia/leaf_3.webp",
+      "season": "autumn",
+      "author": "Friedrich Haag",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:003_2011_04_18_Blattadern.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/juglans_regia/leaf_4.webp",
+      "season": "summer",
+      "author": "UuMUfQ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Herbstein_Lanzenhain_Juglans_regia_Jul_2022.png",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/juglans_regia/bark_1.webp",
       "author": "H. Zell",
@@ -117,6 +204,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/juglans_regia/bark_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_Juglans_regia_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "fruit",
       "asset": "images/juglans_regia/fruit_1.webp",
       "author": "Dguendel",
@@ -125,6 +222,38 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hedersleben_(MSH),_Walnussbaum.jpg",
       "width": 600,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/juglans_regia/fruit_2.webp",
+      "season": "autumn",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juglans_regia_011.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/juglans_regia/fruit_3.webp",
+      "season": "summer",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juglans_regia_006.JPG",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "flower",
+      "asset": "images/juglans_regia/flower_1.webp",
+      "author": "Martin Ehrensberger",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juglans_regia_(flowering).jpg",
+      "width": 900,
+      "height": 688
     }
   ]
 }

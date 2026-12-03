@@ -70,6 +70,116 @@
       "height": 654
     },
     {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_4.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mourning_dove_in_CP_(65232).jpg",
+      "width": 900,
+      "height": 653
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_5.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dove_on_barbed_wire_on_Angel_Island_(40067).jpg",
+      "width": 900,
+      "height": 555
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_6.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20241102_mourning_dove_hockanum_river_linear_trail_PD201371.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_7.webp",
+      "author": "Aitor",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zenaida_macroura_macroura,_Santo_Domingo,_Dominican_Republic.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_8.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240405_mourning_dove_casa_PD207113.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_9.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240525_mourning_dove_major_donnelly_park_PD206323.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_10.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240620_mourning_dove_south_meadows_PD201559.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_11.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240327_mourning_dove_casa_PD206232.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_12.webp",
+      "author": "ADJ82",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MourningDove-24JAN2017.jpg",
+      "width": 900,
+      "height": 536
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_13.webp",
+      "author": "lwolfartist",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mourning_dove_patuxent_research_refuge_north_tract_3.18.23_DSC_5882-topaz-denoiseraw-sharpen.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/zenaida_macroura/bird_14.webp",
+      "author": "U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mourning_dove_(1).jpg",
+      "width": 900,
+      "height": 602
+    },
+    {
       "kind": "flight",
       "asset": "images/zenaida_macroura/flight_1.webp",
       "author": "Robert Taylor from Stirling, ON, Canada",

@@ -72,6 +72,48 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/quercus_cerris/tree_4.webp",
+      "author": "Traumrune",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Montagnac-Quercus-cerris_01.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_cerris/tree_5.webp",
+      "author": "Wlodzimierz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lunjevac,_Lunjeva%C4%8Dka_%C5%A1uma,_06.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_cerris/tree_6.webp",
+      "season": "autumn",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80_1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_cerris/tree_7.webp",
+      "season": "autumn",
+      "author": "PROPOLI87",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_cerris_in_autunno.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/quercus_cerris/leaf_1.webp",
       "author": "Димитър Найденов / Dimìtar Nàydenov",
@@ -92,12 +134,75 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/quercus_cerris/leaf_3.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80_-_%D0%BB%D0%B8%D1%81%D1%82%D0%B0.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_cerris/leaf_4.webp",
+      "season": "autumn",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82%D0%B0_%D0%B8_%D0%B6%D1%8A%D0%BB%D1%8A%D0%B4%D0%B8_3.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_cerris/leaf_5.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82%D0%B0_7.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_cerris/leaf_6.webp",
+      "season": "autumn",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80_%E2%80%93_%D0%BB%D0%B8%D1%81%D1%82_(%D0%B5%D1%81%D0%B5%D0%BD).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_cerris/leaf_7.webp",
+      "season": "spring",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80_%E2%80%93_%D0%BD%D0%BE%D0%B2%D0%B8_%D0%BB%D0%B8%D1%81%D1%82%D0%B0.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/quercus_cerris/bark_1.webp",
       "author": "Stefan.lefnaer",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_cerris_sl2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/quercus_cerris/bark_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_cerris_bark_BG_2.jpg",
       "width": 675,
       "height": 900
     },
@@ -110,6 +215,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_cerris_acorn_BG_2.jpg",
       "width": 900,
       "height": 667
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/quercus_cerris/fruit_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_cerris_acorn_BG.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/quercus_cerris/fruit_3.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80_%E2%80%93_%D0%B6%D1%8A%D0%BB%D1%8A%D0%B4%D0%B8.jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "flower",

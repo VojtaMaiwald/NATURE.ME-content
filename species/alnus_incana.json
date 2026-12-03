@@ -71,6 +71,46 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/alnus_incana/tree_4.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_incana_sl32.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/alnus_incana/tree_5.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_incana_sl40.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/alnus_incana/tree_6.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_incana_sl31.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/alnus_incana/tree_7.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_incana_sl29.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/alnus_incana/leaf_1.webp",
       "author": "DouglasGoldman",
@@ -91,6 +131,46 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/alnus_incana/leaf_3.webp",
+      "author": "Hladac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Alnus_incana_3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/alnus_incana/leaf_4.webp",
+      "author": "Hedwig Storch",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grau-Erle_(Alnus_incana)_6215.JPG",
+      "width": 900,
+      "height": 726
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/alnus_incana/leaf_5.webp",
+      "author": "Stefan.lefnaer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_incana_sl2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/alnus_incana/leaf_6.webp",
+      "author": "Vassil",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_incana_010701.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/alnus_incana/bark_1.webp",
       "author": "AnRo0002",
@@ -98,6 +178,16 @@
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150309Alnus_incana4.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/alnus_incana/bark_2.webp",
+      "author": "Hladac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Alnus_incana_9.jpg",
+      "width": 900,
       "height": 900
     },
     {
@@ -111,6 +201,27 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/alnus_incana/fruit_2.webp",
+      "author": "Matt Lavin",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alnus_incana_-_grey_alder_-_52356231862.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/alnus_incana/fruit_3.webp",
+      "season": "autumn",
+      "author": "Hladac",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(ms)_Alnus_incana_7.jpg",
+      "width": 899,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/alnus_incana/flower_1.webp",
       "author": "Axel Kristinsson from Reykjavík, Iceland",
@@ -119,6 +230,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alder_Catkins_(6786125042).jpg",
       "width": 900,
       "height": 563
+    },
+    {
+      "kind": "flower",
+      "asset": "images/alnus_incana/flower_2.webp",
+      "author": "Randi Hausken from Bærum, Norway",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catkins_close_up_(2331636426).jpg",
+      "width": 710,
+      "height": 900
     }
   ]
 }

@@ -60,6 +60,66 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/arbutus_unedo/tree_3.webp",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo_in_Golden_Valley_Tree_Park,_May_2022_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/arbutus_unedo/tree_4.webp",
+      "author": "Luis Fernández García",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus-unedo-201981004a.jpg",
+      "width": 900,
+      "height": 650
+    },
+    {
+      "kind": "tree",
+      "asset": "images/arbutus_unedo/tree_5.webp",
+      "author": "Dinkum",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_in_botanic_garden_Adelaide.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/arbutus_unedo/tree_6.webp",
+      "author": "Javier martin",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo_habitus_2009November15_SierraMadrona.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/arbutus_unedo/tree_7.webp",
+      "author": "Fab5669",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Angers_-_Terra_Botanica_en_automne_063.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/arbutus_unedo/tree_8.webp",
+      "author": "Carloferrari",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo_-_Albero_(Liguria).JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/arbutus_unedo/leaf_1.webp",
       "author": "Krzysztof Golik",
@@ -80,6 +140,36 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/arbutus_unedo/leaf_3.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo_14zz.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/arbutus_unedo/leaf_4.webp",
+      "author": "JMK",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo,_loof,_La_Montagne,_a.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/arbutus_unedo/leaf_5.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo_in_Tarn_(2).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/arbutus_unedo/bark_1.webp",
       "author": "JMK",
@@ -88,6 +178,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arbutus_unedo,_bas,_La_Montagne,_a.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/arbutus_unedo/bark_2.webp",
+      "author": "Ariesaada",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D7%A7%D7%98%D7%9C%D7%91_%D7%9E%D7%A9%D7%95%D7%A0%D7%9F_%D7%92%D7%96%D7%A2_%D7%9E%D7%AA%D7%A7%D7%9C%D7%A3.jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -101,6 +201,26 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/arbutus_unedo/fruit_2.webp",
+      "author": "graph by Mike Peel ( www.mikepeel.net )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strawberry_Tree_fruit_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/arbutus_unedo/fruit_3.webp",
+      "author": "muffinn from Worcester, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ameixial_-_strawberry_tree_Arbutus_unedo_fruit_(13532184725).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/arbutus_unedo/flower_1.webp",
       "author": "Bernard DUPONT from FRANCE",
@@ -109,6 +229,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strawberry_Tree_(Arbutus_unedo)_flowers_(15284202444).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/arbutus_unedo/flower_2.webp",
+      "author": "Basotxerri",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Badaia_-_Barranco_de_los_Goros_-_Madro%C3%B1o_02.jpg",
+      "width": 900,
+      "height": 674
     }
   ]
 }

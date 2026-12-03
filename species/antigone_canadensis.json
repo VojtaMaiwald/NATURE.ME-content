@@ -71,6 +71,76 @@
       "height": 643
     },
     {
+      "kind": "bird",
+      "asset": "images/antigone_canadensis/bird_4.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandhill_crane_family_(89819).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_canadensis/bird_5.webp",
+      "author": "Mikul from canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandhill_crane.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_canadensis/bird_6.webp",
+      "author": "Rhododendrites",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandhill_crane_(89069).jpg",
+      "width": 900,
+      "height": 666
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_canadensis/bird_7.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandhill_crane_in_a_flooded_field_in_Butte_County-1850.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_canadensis/bird_8.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandhill_crane_at_Llano_Seco-7097.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_canadensis/bird_9.webp",
+      "author": "Paul Danese",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260428_sandhill_crane_matthaei_botanical_gardens_PD09042.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/antigone_canadensis/bird_10.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banded_sandhill_crane_(Grus_canadensis)_at_Llano_Seco-9397.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/antigone_canadensis/flight_1.webp",
       "author": "Frank Schulenburg",
@@ -81,12 +151,52 @@
       "height": 506
     },
     {
+      "kind": "flight",
+      "asset": "images/antigone_canadensis/flight_2.webp",
+      "author": "Manjith Kainickara from Dallas, Texas, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grus_canadensis_-Bosque_del_Apache_National_Wildlife_Refuge,_New_Mexico,_USA_-flying-8a_(1).jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "flight",
+      "asset": "images/antigone_canadensis/flight_3.webp",
+      "author": "Steve Emmons of Pacific Southwest Region U.S. Fish and Wildlife Service from Sacramento, US",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grus_canadensis_-Sacramento_River_National_Wildlife_Refuge,_Dayton,_California,_USA_-flying-8.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "flight",
+      "asset": "images/antigone_canadensis/flight_4.webp",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandhill_crane_in_flight-1377.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "juvenile",
       "asset": "images/antigone_canadensis/juvenile_1.webp",
       "author": "Russ",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandhill_crane_chick_iii,_harns_marsh_(32693737714).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/antigone_canadensis/juvenile_2.webp",
+      "author": "HblairH",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Immature_Florida_Sandhill.jpg",
       "width": 900,
       "height": 600
     }

@@ -71,12 +71,92 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/ramphastos_sulfuratus/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keel-billed_toucan_(Ramphastos_sulfuratus_sulfuratus)_Peten.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ramphastos_sulfuratus/bird_5.webp",
+      "author": "Daniel Borman",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramphastos_sulfuratus_brevicarinatus.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ramphastos_sulfuratus/bird_6.webp",
+      "author": "Gabriela Vega",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tucan_Veracruzano.JPG",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ramphastos_sulfuratus/bird_7.webp",
+      "author": "cuatrok77",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keel-billed_Toucan_(7422589178).jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ramphastos_sulfuratus/bird_8.webp",
+      "author": "cuatrok77",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keel-billed_Toucan_(7223039148).jpg",
+      "width": 900,
+      "height": 766
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ramphastos_sulfuratus/bird_9.webp",
+      "author": "cuatrok77",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keel-billed_Toucan_(7422585356).jpg",
+      "width": 900,
+      "height": 690
+    },
+    {
       "kind": "flight",
       "asset": "images/ramphastos_sulfuratus/flight_1.webp",
       "author": "john norton from Salt Lake City, USA",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramphastos_sulfuratus_-Belize_-flying-8.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ramphastos_sulfuratus/flight_2.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keel-billed_toucan_(Ramphastos_sulfuratus_sulfuratus)_in_flight_Peten.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ramphastos_sulfuratus/flight_3.webp",
+      "author": "brian.gratwicke",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keel-billed_toucan_flying.jpg",
       "width": 900,
       "height": 600
     }

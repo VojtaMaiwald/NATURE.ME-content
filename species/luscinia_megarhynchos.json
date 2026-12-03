@@ -70,6 +70,96 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_Common_nightingale_-_Nachtegaal.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/luscinia_megarhynchos/bird_4.webp",
+      "author": "Romzig",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nachtigall_(April_2025)_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/luscinia_megarhynchos/bird_5.webp",
+      "author": "Carlos Delgado",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_01.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/luscinia_megarhynchos/bird_6.webp",
+      "author": "james_birdtourasia",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_golzii,_Khorog,_Tajikistan_1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/luscinia_megarhynchos/bird_7.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Nightingale_(Luscinia_megarhynchos)_(26460869366).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/luscinia_megarhynchos/bird_8.webp",
+      "author": "Warrieboy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_Common_nightingale_-_Nachtegaal_(cropped).jpg",
+      "width": 900,
+      "height": 750
+    },
+    {
+      "kind": "bird",
+      "asset": "images/luscinia_megarhynchos/bird_9.webp",
+      "author": "Pierre-Marie Epiney",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DSC_0745_Rossignol_philom%C3%A8le_Luscinia_megarhynchos_(50006407907).jpg",
+      "width": 900,
+      "height": 617
+    },
+    {
+      "kind": "bird",
+      "asset": "images/luscinia_megarhynchos/bird_10.webp",
+      "author": "tcager",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_africana,_Buynakskiy,_Dagestan_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/luscinia_megarhynchos/bird_11.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_badend_in_Feldrandn%C3%A4he_crop.jpg",
+      "width": 900,
+      "height": 664
+    },
+    {
+      "kind": "bird",
+      "asset": "images/luscinia_megarhynchos/bird_12.webp",
+      "author": "Evas-naturfotografie",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Nightingale_in_the_Botanischer_Garten,_Berlin-Dahlem.jpg",
+      "width": 900,
+      "height": 674
     }
   ]
 }

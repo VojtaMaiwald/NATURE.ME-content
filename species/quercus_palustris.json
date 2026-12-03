@@ -81,6 +81,70 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/quercus_palustris/tree_5.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-05-11_19_04_00_Pin_Oak_in_mid-late_spring_along_Ladybank_Lane_in_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_palustris/tree_6.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-05-29_18_40_34_Topped_Pin_Oak_along_U.S._Route_202_(Main_Street)_in_Far_Hills,_Somerset_County,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_palustris/tree_7.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013-05-04_14_07_38_Large_Pin_Oak_(Quercus_palustris)_stricken_with_bacterial_leaf_scorch_during_leaf-out_near_the_house_at_988_Terrace_Boulevard_in_Ewing,_New_Jersey.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_palustris/tree_8.webp",
+      "season": "spring",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-05-09_17_35_08_Pin_Oak_in_mid-late_spring_along_Thorngate_Drive_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_palustris/tree_9.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-11-15_10_06_57_A_Pin_Oak_with_yellowish_autumn_foliage_along_Terrace_Boulevard_in_Ewing,_New_Jersey.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/quercus_palustris/tree_10.webp",
+      "season": "winter",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-30_13_14_58_Pin_Oak_on_Crown_Road_in_Ewing,_New_Jersey.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/quercus_palustris/leaf_1.webp",
       "author": "Tournasol7",
@@ -101,6 +165,37 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/quercus_palustris/leaf_3.webp",
+      "author": "Tournasol7",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_palustris_leaf_(white_background).jpg",
+      "width": 900,
+      "height": 557
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_palustris/leaf_4.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_palustris_D%C4%85b_b%C5%82otny_2018-10-06_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/quercus_palustris/leaf_5.webp",
+      "season": "autumn",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_palustris_leaves,_Pionirski_park,_Belgrade.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/quercus_palustris/bark_1.webp",
       "author": "Krzysztof Golik",
@@ -111,6 +206,16 @@
       "height": 600
     },
     {
+      "kind": "bark",
+      "asset": "images/quercus_palustris/bark_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quercus_palustris_D%C4%85b_b%C5%82otny_2017-05-14_01.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "fruit",
       "asset": "images/quercus_palustris/fruit_1.webp",
       "author": "DouglasGoldman",
@@ -119,6 +224,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:QuercusPalustris17.jpg",
       "width": 900,
       "height": 603
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/quercus_palustris/fruit_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-07-05_13_42_26_Immature_acorns_on_a_Pin_Oak_along_Terrace_Boulevard_in_Ewing,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

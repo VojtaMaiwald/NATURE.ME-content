@@ -70,6 +70,96 @@
       "height": 600
     },
     {
+      "kind": "bird",
+      "asset": "images/aethopyga_gouldiae/bird_4.webp",
+      "author": "Dr. Raju Kasambe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Gould%27s_Sunbird_Aethopyga_gouldiae_Male_by_Raju_Kasambe_DSC_1567_(9).jpg",
+      "width": 900,
+      "height": 621
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aethopyga_gouldiae/bird_5.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Gould%27s_Sunbird_by_Tisha_Mukherjee_12.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aethopyga_gouldiae/bird_6.webp",
+      "author": "Rajkimar99",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MRS_GOULD%27S-SUNBIRD.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aethopyga_gouldiae/bird_7.webp",
+      "author": "Jason Thompson",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Gould%27s_Sunbird_Thailand.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aethopyga_gouldiae/bird_8.webp",
+      "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aethopyga_gouldiae_-_Doi_Ang_Khang.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aethopyga_gouldiae/bird_9.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Gould%27s_Sunbird_by_Tisha_Mukherjee_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aethopyga_gouldiae/bird_10.webp",
+      "author": "Dr. Raju Kasambe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs_Gould%27s_Sunbird_Aethopyga_gouldiae_Bhutan_by_Dr._Raju_Kasambe_DSC_4609_(1).jpg",
+      "width": 900,
+      "height": 567
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aethopyga_gouldiae/bird_11.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Gould%27s_Sunbird_by_Tisha_Mukherjee_13.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aethopyga_gouldiae/bird_12.webp",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Gould%27s_Sunbird_by_Tisha_Mukherjee_04.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "female",
       "asset": "images/aethopyga_gouldiae/female_1.webp",
       "author": "Jason Thompson",

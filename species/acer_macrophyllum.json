@@ -59,6 +59,67 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/acer_macrophyllum/tree_3.webp",
+      "author": "pfly",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_Garden-Ferns_on_a_tree.jpg",
+      "width": 893,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_macrophyllum/tree_4.webp",
+      "author": "User:Doug Dolde",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BIG_LEAF_MAPLES_HOH.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_macrophyllum/tree_5.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maple_4055.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_macrophyllum/tree_6.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-08-10_11_30_05_A_Bigleaf_Maple_along_Bear_Creek_Road_on_the_outskirts_of_Boulder_Creek_in_Santa_Cruz_County,_California.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_macrophyllum/tree_7.webp",
+      "author": "Caitriana Nicholson from 北京 ~ Beijing, 中国 ~ China",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stanley_Park_trees_(1360277080).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/acer_macrophyllum/tree_8.webp",
+      "season": "winter",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amacrophyl.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/acer_macrophyllum/leaf_1.webp",
       "author": "Jesse Tayor",
@@ -90,6 +151,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/acer_macrophyllum/leaf_4.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-08-11_09_25_58_Bigleaf_Maple_leaf_along_Bear_Creek_Road_on_the_outskirts_of_Boulder_Creek_in_Santa_Cruz_County,_California.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/acer_macrophyllum/leaf_5.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-08-10_11_30_17_Bigleaf_Maple_leaves_along_Bear_Creek_Road_on_the_outskirts_of_Boulder_Creek_in_Santa_Cruz_County,_California.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/acer_macrophyllum/bark_1.webp",
       "author": "Famartin",
@@ -98,6 +179,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-08-11_09_26_24_Bigleaf_Maple_bark_along_Bear_Creek_Road_on_the_outskirts_of_Boulder_Creek_in_Santa_Cruz_County,_California.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/acer_macrophyllum/bark_2.webp",
+      "author": "Walter Siegmund",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_macrophyllum_bark_7532.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "fruit",
@@ -110,6 +201,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/acer_macrophyllum/fruit_2.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maple_seed_2892.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/acer_macrophyllum/flower_1.webp",
       "author": "Peter Stevens from Seattle",
@@ -117,6 +218,26 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_macrophyllum_flowers.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acer_macrophyllum/flower_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_macrophyllum_kz05.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "flower",
+      "asset": "images/acer_macrophyllum/flower_3.webp",
+      "author": "Thayne Tuason",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acer_macrophyllum_2.jpg",
+      "width": 594,
       "height": 900
     }
   ]

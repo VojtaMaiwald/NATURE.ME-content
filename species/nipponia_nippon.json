@@ -66,6 +66,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zhuhuan2_xi%27an.jpg",
       "width": 900,
       "height": 650
+    },
+    {
+      "kind": "bird",
+      "asset": "images/nipponia_nippon/bird_4.webp",
+      "author": "Totti",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nipponia_nippon_Sado_Toki_Hogo_Center_3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/nipponia_nippon/bird_5.webp",
+      "author": "rhodnite",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nipponia_Nippon_in_Sado_Ibis_Conservation_Center.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

@@ -72,6 +72,96 @@
       "height": 631
     },
     {
+      "kind": "bird",
+      "asset": "images/cyanistes_caeruleus/bird_4.webp",
+      "author": "Luc Viatour",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_3_Luc_Viatour.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanistes_caeruleus/bird_5.webp",
+      "author": "Maximilian Dorsch",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ParusCaeruleus.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanistes_caeruleus/bird_6.webp",
+      "author": "Ari Helminen",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Tit_in_Finland.jpg",
+      "width": 900,
+      "height": 485
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanistes_caeruleus/bird_7.webp",
+      "author": "AnemoneProjectors",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Tit_(Cyanistes_caeruleus)_(5555145795).jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanistes_caeruleus/bird_8.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Tit_(Cyanistes_caeruleus)_portrait.jpg",
+      "width": 767,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanistes_caeruleus/bird_9.webp",
+      "author": "Janek Pärn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sinitihane_(Parus_caeruleus).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanistes_caeruleus/bird_10.webp",
+      "author": "Bene Riobó",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferreiri%C3%B1o_bacach%C3%ADs_12.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanistes_caeruleus/bird_11.webp",
+      "author": "Alexis Lours",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_blue_tit_2022_04_30.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/cyanistes_caeruleus/bird_12.webp",
+      "author": "Francis C. Franklin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_tit_three-quarter_close-up.jpg",
+      "width": 900,
+      "height": 608
+    },
+    {
       "kind": "flight",
       "asset": "images/cyanistes_caeruleus/flight_1.webp",
       "author": "Joe Dyer from Buckhurst Hill, England",
@@ -80,6 +170,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Tit_in_flight_withe_seed_(8392771124).jpg",
       "width": 900,
       "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cyanistes_caeruleus/flight_2.webp",
+      "author": "Musicaline",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A9sange_bleue_DSCF6722.jpg",
+      "width": 900,
+      "height": 641
+    },
+    {
+      "kind": "flight",
+      "asset": "images/cyanistes_caeruleus/flight_3.webp",
+      "author": "Jacob Spinks from Northamptonshire, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Tit_or_Cyanistes_Caeruleus_in_Flight_(9954861305).jpg",
+      "width": 900,
+      "height": 638
     },
     {
       "kind": "juvenile",

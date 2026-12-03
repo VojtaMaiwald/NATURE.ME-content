@@ -83,6 +83,57 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/populus_canadensis/tree_5.webp",
+      "author": "Francisco Welter-Schultes",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_%C3%97_canadensis_02-fws.jpg",
+      "width": 900,
+      "height": 636
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_canadensis/tree_6.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120903Populus_x_canadensis04.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_canadensis/tree_7.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120920Populus_x_canadensis01.jpg",
+      "width": 900,
+      "height": 663
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_canadensis/tree_8.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120920Populus_x_canadensis08.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/populus_canadensis/tree_9.webp",
+      "season": "winter",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150316Populus_x_canadensis.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/populus_canadensis/leaf_1.webp",
       "author": "Pologodef",
@@ -103,6 +154,37 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/populus_canadensis/leaf_3.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20120920Populus_x_canadensis05.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_canadensis/leaf_4.webp",
+      "author": "Rudolphous",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Populus_x_canadensis_(P._nigra_x_deltoides)_(Canadapopulier)_-_Katwijk,_South_Holland.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/populus_canadensis/leaf_5.webp",
+      "season": "autumn",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A5%D0%B8%D0%B1%D1%80%D0%B8%D0%B4%D0%BD%D0%B0_%D0%B5%D0%B2%D1%80%D0%BE%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/populus_canadensis/bark_1.webp",
       "author": "Adrian Tync",
@@ -113,6 +195,36 @@
       "height": 720
     },
     {
+      "kind": "bark",
+      "asset": "images/populus_canadensis/bark_2.webp",
+      "author": "Димитър Найденов / Dimìtar Nàydenov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poplar_bark.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/populus_canadensis/fruit_1.webp",
+      "author": "Mussklprozz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AltneckarBastardSchwarzpappel_2011-04.jpg",
+      "width": 900,
+      "height": 556
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/populus_canadensis/fruit_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140518Populus_x_canadensis2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/populus_canadensis/flower_1.webp",
       "author": "Ursula Jaeger",
@@ -121,6 +233,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bastard-Schwarz-Pappel_knospender_Bl%C3%BCtenstand_3.jpg",
       "width": 900,
       "height": 593
+    },
+    {
+      "kind": "flower",
+      "asset": "images/populus_canadensis/flower_2.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20140316Pappel2.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

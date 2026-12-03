@@ -72,6 +72,96 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/buteo_buteo/bird_4.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steppe_buzzard_(Buteo_buteo_vulpinus).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_buteo/bird_5.webp",
+      "author": "Byrdyak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%AF%D1%81%D1%82%D1%80%D1%83%D0%B1.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_buteo/bird_6.webp",
+      "author": "Susanne Nilsson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buzzard_(24113283865).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_buteo/bird_7.webp",
+      "author": "Fischer.H",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bussard_IMG_9541.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_buteo/bird_8.webp",
+      "author": "Laurens R. Krol",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-05-08_Germany,_Berlin_DSC_1848_DxO.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_buteo/bird_9.webp",
+      "author": "RonaldHuijssen",
+      "license": "CC BY-SA 3.0 NL",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buizerd-rh_20091021_002_(cropped).jpg",
+      "width": 900,
+      "height": 622
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_buteo/bird_10.webp",
+      "author": "Loz (L. B. Tettenborn)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buteo_2(loz).JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_buteo/bird_11.webp",
+      "author": "Byrdyak",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%AF%D1%81%D1%82%D1%80%D1%83%D0%B1_%D0%B2%D0%B7%D0%B8%D0%BC%D0%BA%D1%83.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/buteo_buteo/bird_12.webp",
+      "author": "Loz (L. B. Tettenborn)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buteo_5(loz).JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/buteo_buteo/flight_1.webp",
       "author": "Jac. Janssen from Baarlo lb, NL",
@@ -80,6 +170,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:20150726_033_Kessel_Weerdbeemden_(20022894445).jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/buteo_buteo/flight_2.webp",
+      "author": "Fischer.H",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A4usebussard_IMG_4269.jpg",
+      "width": 900,
+      "height": 813
+    },
+    {
+      "kind": "flight",
+      "asset": "images/buteo_buteo/flight_3.webp",
+      "author": "Fischer.H",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A4usebussard_IMG_4295.jpg",
+      "width": 900,
+      "height": 645
     },
     {
       "kind": "juvenile",

@@ -70,6 +70,86 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/porphyrio_melanotus/bird_4.webp",
+      "author": "Toby Hudson",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PurpleSwamphen.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_melanotus/bird_5.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australasian_swamphen_(Porphyrio_melanotus)_Tiritiri_Matangi.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_melanotus/bird_6.webp",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australasian_swamphen_(Porphyrio_melanotus_melanotus)_Sydney.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_melanotus/bird_7.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porphyrio_melanotus_in_Paparoa_NP_02.jpg",
+      "width": 900,
+      "height": 754
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_melanotus/bird_8.webp",
+      "author": "leosaumurejr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porphyrio_melanotus,_adult,_Rotorua,_North_Island,_New_Zealand.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_melanotus/bird_9.webp",
+      "author": "Daderot",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porphyrio_melanotus_-_Willowbank_Wildlife_Reserve_-_Christchurch,_NZ_-_DSC01490.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_melanotus/bird_10.webp",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pukako.swamphen_(Porphyrio_melanotus)_NZ_(13962569337).jpg",
+      "width": 900,
+      "height": 630
+    },
+    {
+      "kind": "bird",
+      "asset": "images/porphyrio_melanotus/bird_11.webp",
+      "author": "Sardaka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1)Swamphen_bathing-4.jpg",
+      "width": 900,
+      "height": 624
+    },
+    {
       "kind": "flight",
       "asset": "images/porphyrio_melanotus/flight_1.webp",
       "author": "I Am birdsaspoetry.com  from Melbourne, Australia",
@@ -78,6 +158,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australasian_Swamphen%E2%80%A6Landing_Speed_-_Flickr_-_birdsaspoetry.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/porphyrio_melanotus/flight_2.webp",
+      "author": "Ed Dunens",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Purple_Swamphens_(27377843713).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/porphyrio_melanotus/flight_3.webp",
+      "author": "Tony Wills",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pukeko_01.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "juvenile",

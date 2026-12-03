@@ -68,12 +68,112 @@
       "height": 638
     },
     {
+      "kind": "bird",
+      "asset": "images/aquila_audax/bird_4.webp",
+      "author": "Francesco Veronesi from Italy",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedge-tailed_Eagle_-_Australia_01_(15527144985).jpg",
+      "width": 900,
+      "height": 615
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aquila_audax/bird_5.webp",
+      "author": "L. J. LaBarthe",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Wedge-Tailed_Eagle_on_the_Ground.jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aquila_audax/bird_6.webp",
+      "author": "Thomas Schoch",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedge_Tailed_Eagle.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aquila_audax/bird_7.webp",
+      "author": "Sardaka",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(1)Wedge_tailed_eagle-2.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aquila_audax/bird_8.webp",
+      "author": "Christopher Watson ( http://www.comebirdwatching.blogspot.com/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aquila_audax_launch_-_Christopher_Watson.jpg",
+      "width": 814,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aquila_audax/bird_9.webp",
+      "author": "Ed Dunens",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedge-tailed_Eagle_(24689911341).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/aquila_audax/bird_10.webp",
+      "author": "Rod Waddington",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedge-tailed_Eagles,_Australia_(16094000805).jpg",
+      "width": 900,
+      "height": 666
+    },
+    {
       "kind": "flight",
       "asset": "images/aquila_audax/flight_1.webp",
       "author": "Ed Dunens",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedge-tailed_Eagle_(34944188853).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/aquila_audax/flight_2.webp",
+      "author": "Jim Bendon from Karratha, Australia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedge_tail_30_(7472713034).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/aquila_audax/flight_3.webp",
+      "author": "Christopher Watson ( http://www.comebirdwatching.blogspot.com/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aquila_audax_in_flight2_-_Christopher_Watson.jpg",
+      "width": 840,
+      "height": 900
+    },
+    {
+      "kind": "flight",
+      "asset": "images/aquila_audax/flight_4.webp",
+      "author": "Ed Dunens",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wedge-tailed_Eagle_(33452371704).jpg",
       "width": 900,
       "height": 600
     },

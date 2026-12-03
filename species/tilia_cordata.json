@@ -87,6 +87,57 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/tilia_cordata/tree_5.webp",
+      "author": "Юрий Д.К",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow_-_Linden_tree_in_Kolomenskoe_Park.jpg",
+      "width": 684,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_cordata/tree_6.webp",
+      "author": "Юрий Д.К",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Efremov_-_Oct_2025_-_Linden_tree_on_Krasnoarmeyskaya_street.jpg",
+      "width": 605,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_cordata/tree_7.webp",
+      "author": "Bycro",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucheux,_arbre_des_%C3%A9pousailles_06.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_cordata/tree_8.webp",
+      "author": "Bob Harvey",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:-2021-06-09_Small_leaved_lime_tree,_Bourne_Lincolnshire.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tilia_cordata/tree_9.webp",
+      "season": "autumn",
+      "author": "Ekopolis Foundation",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Lime_Tree_in_Lipany_SK.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
       "kind": "leaf",
       "asset": "images/tilia_cordata/leaf_1.webp",
       "author": "AnRo0002",
@@ -107,6 +158,47 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/tilia_cordata/leaf_3.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130705Tilia_cordata3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_cordata/leaf_4.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130705Tilia_cordata4.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_cordata/leaf_5.webp",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20130617Tilia_cordata4.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tilia_cordata/leaf_6.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-10-23_12_35_39_Little-leaf_Linden_leaf_in_autumn_at_the_McLearen_Square_Shopping_Center_in_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/tilia_cordata/bark_1.webp",
       "author": "Duke of W4",
@@ -115,6 +207,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterlindengruppe_Friedhof_Trabenreith_Stamm_NDM_HO-074_2015-09.jpg",
       "width": 600,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/tilia_cordata/bark_2.webp",
+      "author": "Duke of W4",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Winterlinde_in_Siebenh%C3%B6f_Stamm_2015-05_NDM_ZT-063.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tilia_cordata/fruit_1.webp",
+      "author": "Alreadyexist",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lime_tree_fruits.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tilia_cordata/fruit_2.webp",
+      "author": "hedera.baltica from Wrocław, Poland",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Linden_nuts_(explored)_-_Flickr_-_hedera.baltica.jpg",
+      "width": 900,
+      "height": 682
     },
     {
       "kind": "flower",

@@ -81,6 +81,68 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/betula_papyrifera/tree_5.webp",
+      "author": "Wing-Chi Poon",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_Betula_papyrifera_by_McDonald_Lake.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_papyrifera/tree_6.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-09-28_12_45_42_Paper_Birch_along_Ridge_Road_near_Spring_Lake_in_Berlin,_Rensselaer_County,_New_York.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_papyrifera/tree_7.webp",
+      "author": "SriMesh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PaperBirchBark.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_papyrifera/tree_8.webp",
+      "author": "Billy Hathorn",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_birch_at_Acadia_National_Park,_ME_IMG_2177.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_papyrifera/tree_9.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-10-17_15_05_31_Paper_Birch_leaves_in_autumn_at_about_1300_feet_above_sea_level_along_Sky_Line_Drive_on_Equinox_Mountain_in_Manchester,_Bennington_County,_Vermont.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/betula_papyrifera/tree_10.webp",
+      "season": "winter",
+      "author": "Nicholas A. Tonelli from Northeast Pennsylvania, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riverview_Park_(4)_(12735034203).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "leaf",
       "asset": "images/betula_papyrifera/leaf_1.webp",
       "author": "Cephas",
@@ -101,6 +163,36 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/betula_papyrifera/leaf_3.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_papyrifera_PrRM_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_papyrifera/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_papyrifera_kz1.JPG",
+      "width": 679,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/betula_papyrifera/leaf_5.webp",
+      "author": "Mohamed Rezk",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A14-2-Betula_papyrifera_(Paper_Birch).JPG",
+      "width": 900,
+      "height": 672
+    },
+    {
       "kind": "bark",
       "asset": "images/betula_papyrifera/bark_1.webp",
       "author": "Famartin",
@@ -111,6 +203,26 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/betula_papyrifera/bark_2.webp",
+      "author": "Kritzolina",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birkenrinde_im_botanischen_Garten_M%C3%BCnchen-Nymphenburg_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/betula_papyrifera/fruit_1.webp",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_papyrifera_15-p.bot-bet.papyr-015.jpg",
+      "width": 900,
+      "height": 671
+    },
+    {
       "kind": "flower",
       "asset": "images/betula_papyrifera/flower_1.webp",
       "author": "阿橋 HQ",
@@ -119,6 +231,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E7%BE%8E%E7%99%BD%E6%A8%BA_Betula_papyrifera_-%E7%BE%8E%E5%9C%8B%E9%98%BF%E6%8B%89%E6%96%AF%E5%8A%A0_Juneau_Mendenhall_Glacier,_Alaska-_(26914826268).jpg",
       "width": 900,
       "height": 631
+    },
+    {
+      "kind": "flower",
+      "asset": "images/betula_papyrifera/flower_2.webp",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_papyrifera_15-p.bot-bet.papyr-002.jpg",
+      "width": 900,
+      "height": 769
     }
   ]
 }

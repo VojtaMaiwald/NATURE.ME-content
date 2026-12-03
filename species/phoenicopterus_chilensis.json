@@ -70,6 +70,76 @@
       "height": 675
     },
     {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_chilensis/bird_4.webp",
+      "author": "Satdeep Gill",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilean_Flamingo_at_Chungara_Lake_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_chilensis/bird_5.webp",
+      "author": "Rjcastillo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamenco_chileno.jpg",
+      "width": 900,
+      "height": 634
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_chilensis/bird_6.webp",
+      "author": "Ariel Eberle 1",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamenco_1.jpg",
+      "width": 900,
+      "height": 507
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_chilensis/bird_7.webp",
+      "author": "Kathy Büscher from Rinteln, Deutschland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamingo_(1)_(34896687311).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_chilensis/bird_8.webp",
+      "author": "Rene Cortin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilean_flamingo_-_Rene_Cortin_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_chilensis/bird_9.webp",
+      "author": "Manuel Ramos Inostroza",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilean_Flamingo_at_Los_Flamencos_National_Reserve,_Chile.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/phoenicopterus_chilensis/bird_10.webp",
+      "author": "Liam Quinn from Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilean_Flamingos_(5479394951).jpg",
+      "width": 877,
+      "height": 900
+    },
+    {
       "kind": "flight",
       "asset": "images/phoenicopterus_chilensis/flight_1.webp",
       "author": "Cláudio Dias Timm from Rio Grande do Sul",
@@ -78,6 +148,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_chilensis_-Tavares,_Rio_Grande_do_Sul,_Brazil_-flying-8.jpg",
       "width": 900,
       "height": 598
+    },
+    {
+      "kind": "flight",
+      "asset": "images/phoenicopterus_chilensis/flight_2.webp",
+      "author": "Murray Foubister",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wildlife_in_and_around_Reserva_Laguna_Nimez_in_El_Calafate,_Argentina_-_Chilaen_Flamingo_(Phoenicopterus_chilensis)_-_(25186840775).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/phoenicopterus_chilensis/flight_3.webp",
+      "author": "Jorge Lansarin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamingo_in_Parque_Nacional_da_Lagoa_do_Peixe.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/phoenicopterus_chilensis/flight_4.webp",
+      "author": "Thomas Fuhrmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilean_Flamingo_(Phoenicopterus_chilensis)_-_Torres_del_Paine_National_Park_03.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "juvenile",

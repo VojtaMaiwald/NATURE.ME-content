@@ -72,12 +72,112 @@
       "height": 586
     },
     {
+      "kind": "bird",
+      "asset": "images/merops_apiaster/bird_4.webp",
+      "author": "Andy Morffew",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merops_apiaster_pair_(Hungary).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "bird",
+      "asset": "images/merops_apiaster/bird_5.webp",
+      "author": "Maurizio Carlini",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gruccione_con_cetonia_dorata.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/merops_apiaster/bird_6.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merops_apiaster_-_Wilhelma_02.jpg",
+      "width": 838,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/merops_apiaster/bird_7.webp",
+      "author": "William Kreijkes",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merops-apiaster.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/merops_apiaster/bird_8.webp",
+      "author": "Dûrzan cîrano",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C5%9Eahl%C3%BBr-33.jpg",
+      "width": 900,
+      "height": 579
+    },
+    {
+      "kind": "bird",
+      "asset": "images/merops_apiaster/bird_9.webp",
+      "author": "El Golli Mohamed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gu%C3%AApier_d%27Europe_Merops_apiaster_-_European_Bee-eater_(parc_national_de_l%27Ichkeul).jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "bird",
+      "asset": "images/merops_apiaster/bird_10.webp",
+      "author": "El Golli Mohamed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gu%C3%AApier_d%27Europe_Merops_apiaster_-_European_Bee-eater_(parc_national_de_l%27Ichkeul)_05.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flight",
       "asset": "images/merops_apiaster/flight_1.webp",
       "author": "Giles Laurent",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:019_European_bee-eater_in_flight_in_in_Pfyn-Finges_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/merops_apiaster/flight_2.webp",
+      "author": "El Golli Mohamed",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guepier_d%27Europe_en_vol_Ichkeul.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/merops_apiaster/flight_3.webp",
+      "author": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:020c_European_bee-eater_flight_aerodynamics_Photo_by_Giles_Laurent.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/merops_apiaster/flight_4.webp",
+      "author": "Hwbund",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bienenfresser_im_Flug_im_Naturschutzgebiet_Badberg.jpg",
       "width": 900,
       "height": 600
     },
@@ -90,6 +190,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:European_Bee-eater_(Merops_apiaster)_juvenile_(33338324465).jpg",
       "width": 900,
       "height": 648
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/merops_apiaster/juvenile_2.webp",
+      "author": "מינוזיג - MinoZig",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merops_apiaster,_Israel_1.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

@@ -70,14 +70,64 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/chrysolophus_pictus/bird_4.webp",
+      "author": "Shadow Ayush",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Pheasant_male.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chrysolophus_pictus/bird_5.webp",
+      "author": "Jmhullot",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Pheasant,_courtship_display,_Tangjiahe_Nature_Reserve,_Sichuan,_China.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chrysolophus_pictus/bird_6.webp",
+      "author": "Jmhullot",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Pheasant,_Tangjiahe_Nature_Reserve.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chrysolophus_pictus/bird_7.webp",
+      "author": "Bhullargraphic",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_male_Golden_Pheasant_(Chrysolophus_pictus)_showing_its_colorful_plumage.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/chrysolophus_pictus/bird_8.webp",
+      "author": "Ronaldo Morgado Segundo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C3%A1ssaro_do_Rio_Grande_do_Sul.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "female",
       "asset": "images/chrysolophus_pictus/female_1.webp",
-      "author": "DickDaniels ( http://theworldbirds.org/ )",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Pheasant_female_RWD2.jpg",
+      "author": "Emőke Dénes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ma_-_Female_Chrysolophus_pictus_-_1.jpg",
       "width": 900,
-      "height": 675
+      "height": 600
     }
   ]
 }

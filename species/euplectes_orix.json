@@ -70,6 +70,104 @@
       "height": 900
     },
     {
+      "kind": "bird",
+      "asset": "images/euplectes_orix/bird_4.webp",
+      "focus": [
+        0.72,
+        0.5
+      ],
+      "author": "graph by Mike Peel ( www.mikepeel.net )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Euplectes_orix_at_Pilanesberg_National_Park_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/euplectes_orix/bird_5.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Day_72_Southern_Red_Bishop_(Euplectes_orix)_male_..._(53366245686).jpg",
+      "width": 711,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/euplectes_orix/bird_6.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Euplectes_orix_1zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/euplectes_orix/bird_7.webp",
+      "author": "Wayne77",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Johannesburg-01.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/euplectes_orix/bird_8.webp",
+      "author": "Wayne77",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Durban_Botanic_Gardens-04.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/euplectes_orix/bird_9.webp",
+      "author": "A G",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Euplectes_orix.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/euplectes_orix/bird_10.webp",
+      "author": "graph by Mike Peel ( www.mikepeel.net )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Euplectes_orix_at_Pilanesberg_National_Park_2.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "bird",
+      "asset": "images/euplectes_orix/bird_11.webp",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Southern_Red_Bishop,_or_Red_Bishop,_Euplectes_orix_at_Rietvlei_Nature_Reserve,_South_Africa,_-bird_-picture_(6882621361).jpg",
+      "width": 900,
+      "height": 546
+    },
+    {
+      "kind": "bird",
+      "asset": "images/euplectes_orix/bird_12.webp",
+      "focus": [
+        0.7,
+        0.5
+      ],
+      "author": "graph by Mike Peel ( www.mikepeel.net )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Euplectes_orix_at_Pilanesberg_National_Park_3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "female",
       "asset": "images/euplectes_orix/female_1.webp",
       "author": "Derek Keats from Johannesburg, South Africa",
@@ -78,6 +176,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Southern_Red_Bishop,_or_Red_Bishop,_Euplectes_orix_at_Rietvlei_Nature_Reserve,_South_Africa,_-bird_-picture_(6882619639).jpg",
       "width": 900,
       "height": 590
+    },
+    {
+      "kind": "female",
+      "asset": "images/euplectes_orix/female_2.webp",
+      "author": "Derek Keats from Johannesburg, South Africa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Female_Southern_Red_Bishop,_or_Red_Bishop,_Euplectes_orix_at_Rietvlei_Nature_Reserve,_South_Africa,_-bird_-picture_(6882617493).jpg",
+      "width": 900,
+      "height": 627
+    },
+    {
+      "kind": "female",
+      "asset": "images/euplectes_orix/female_3.webp",
+      "author": "Jens N. Lallensack",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Euplectes_orix_230465010.jpg",
+      "width": 799,
+      "height": 900
     }
   ]
 }

@@ -61,6 +61,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/abies_alba/tree_3.webp",
+      "author": "Radim Holiš",
+      "license": "CC BY-SA 3.0 CZ",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/cz/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jedle_u_Baribala_(04).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_alba/tree_4.webp",
+      "author": "Jiří Komárek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jedle_u_Baribala,_okres_Zl%C3%ADn.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_alba/tree_5.webp",
+      "author": "Herzi Pinki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himmelsto%C3%9F-Tanne_03.jpg",
+      "width": 596,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_alba/tree_6.webp",
+      "author": "Steve & Jemma Copley on Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_alba_Pyrenees-Orientales.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_alba/tree_7.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_alba_Wis%C5%82a_2.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_alba/tree_8.webp",
+      "author": "Meneerke bloem",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_alba_young_tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_alba/tree_9.webp",
+      "author": "Mathieu Rodriguez",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gravitropism_tree.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/abies_alba/leaf_1.webp",
       "author": "Gmihail at Serbian Wikipedia",
@@ -81,6 +151,36 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/abies_alba/leaf_3.webp",
+      "author": "Mars 2002",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies-alba_Nadeln-1531.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_alba/leaf_4.webp",
+      "author": "Nefronus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_alba_leaf_underside.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_alba/leaf_5.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_alba_Jod%C5%82a_pospolita_2024-05-26_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/abies_alba/bark_1.webp",
       "author": "T. Kebert",
@@ -91,6 +191,16 @@
       "height": 600
     },
     {
+      "kind": "bark",
+      "asset": "images/abies_alba/bark_2.webp",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_alba_bark.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "fruit",
       "asset": "images/abies_alba/fruit_1.webp",
       "author": "Gmihail at Serbian Wikipedia",
@@ -99,6 +209,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_alba_cones_Goc.jpg",
       "width": 900,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/abies_alba/fruit_2.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_alba_P26.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/abies_alba/fruit_3.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_alba_R1.JPG",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "flower",
