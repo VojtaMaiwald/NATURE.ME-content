@@ -59,6 +59,56 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_obtusa/tree_3.webp",
+      "author": "Σ64",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_obtusa_01.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_obtusa/tree_4.webp",
+      "author": "STA3816",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kagami-jinja_Goho-Hinoki.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_obtusa/tree_5.webp",
+      "author": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_obtusa5.jpg",
+      "width": 669,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_obtusa/tree_6.webp",
+      "author": "lumoplank",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alishan,_Part_I_-_Alishan5364.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/chamaecyparis_obtusa/tree_7.webp",
+      "author": "松岡明芳",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_obtusa%26Hedera_rhombea%E3%80%81%E3%82%AD%E3%83%85%E3%82%BF%E3%80%81%E6%9C%A8%E8%94%A6_DSCF6228.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/chamaecyparis_obtusa/leaf_1.webp",
       "author": "Σ64",
@@ -79,6 +129,26 @@
       "height": 643
     },
     {
+      "kind": "leaf",
+      "asset": "images/chamaecyparis_obtusa/leaf_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_obtusa_kz05.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/chamaecyparis_obtusa/leaf_4.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_obtusa_foliage_Rog%C3%B3w.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/chamaecyparis_obtusa/bark_1.webp",
       "author": "Roland zh",
@@ -97,6 +167,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hafen_Riesbach_2012-11-23_14-12-11_(P7700).JPG",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/chamaecyparis_obtusa/fruit_2.webp",
+      "author": "Σ64",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chamaecyparis_obtusa_04.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

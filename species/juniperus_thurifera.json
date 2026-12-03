@@ -71,6 +71,87 @@
       "height": 649
     },
     {
+      "kind": "tree",
+      "asset": "images/juniperus_thurifera/tree_4.webp",
+      "author": "Javialji",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabinote_01.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_thurifera/tree_5.webp",
+      "author": "::ErWin",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniper_Trees,_Morocco_2017_(36307317062).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_thurifera/tree_6.webp",
+      "author": "Lucyin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scoxh%C3%AE_pect%C3%AE_camionete_ABG_inte_Ayt_Wanougdal_et_Ifrane.jpg",
+      "width": 900,
+      "height": 597
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_thurifera/tree_7.webp",
+      "author": "Agbpress",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabina_Villamayor_11.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_thurifera/tree_8.webp",
+      "author": "Agbpress",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabina_Villamayor_02.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_thurifera/tree_9.webp",
+      "author": "Francisco rodriguez iglesias",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EL_SABINAR.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_thurifera/tree_10.webp",
+      "author": "Basotxerri",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_Olarizu_10.jpg",
+      "width": 900,
+      "height": 748
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_thurifera/tree_11.webp",
+      "season": "winter",
+      "author": "Basotxerri",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_Bot%C3%A1nico_Olarizu_24.jpg",
+      "width": 900,
+      "height": 628
+    },
+    {
       "kind": "leaf",
       "asset": "images/juniperus_thurifera/leaf_1.webp",
       "author": "Agbpress",
@@ -91,6 +172,16 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/juniperus_thurifera/leaf_3.webp",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_thurifera_(Spanish_Juniper)_(31150334302).jpg",
+      "width": 900,
+      "height": 667
+    },
+    {
       "kind": "bark",
       "asset": "images/juniperus_thurifera/bark_1.webp",
       "author": "Agbpress",
@@ -101,12 +192,32 @@
       "height": 675
     },
     {
+      "kind": "bark",
+      "asset": "images/juniperus_thurifera/bark_2.webp",
+      "author": "Nourelhoudader",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%B0%D8%B9_%D8%B4%D8%AC%D8%B1%D8%A9_%D8%A3%D9%8A%D9%88%D8%A7%D9%84.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "fruit",
       "asset": "images/juniperus_thurifera/fruit_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asni_(Marrakesh-Safi,_Morocco)_291.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/juniperus_thurifera/fruit_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azgour_(Marrakesh-Safi,_Morocco)_116.jpg",
       "width": 900,
       "height": 600
     }

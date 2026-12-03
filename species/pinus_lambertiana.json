@@ -59,6 +59,86 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_lambertiana/tree_3.webp",
+      "author": "BLM",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_BLM1.jpg",
+      "width": 580,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_lambertiana/tree_4.webp",
+      "author": "Laura Camp",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_and_Mt._San_Antonio.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_lambertiana/tree_5.webp",
+      "author": "Sandy Rae",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_(Sugar_Pines).JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_lambertiana/tree_6.webp",
+      "author": "Orfeo 07",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_Mountain_Station.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_lambertiana/tree_7.webp",
+      "author": "Mitch Barrie from Costa Mesa, CA, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_San_Gorgonio_Wilderness_2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_lambertiana/tree_8.webp",
+      "author": "301man",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Idyllwild_CA.JPG",
+      "width": 672,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_lambertiana/tree_9.webp",
+      "author": "Mitch Barrie from Costa Mesa, CA, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_near_Icehouse_Canyon.jpg",
+      "width": 640,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_lambertiana/tree_10.webp",
+      "author": "Aaron Liston",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_tree_(01).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_lambertiana/leaf_1.webp",
       "author": "S. Rae from Scotland, UK",
@@ -79,12 +159,32 @@
       "height": 883
     },
     {
+      "kind": "leaf",
+      "asset": "images/pinus_lambertiana/leaf_3.webp",
+      "author": "Jason Hollinger",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_cones_Baden-Powell.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
       "kind": "bark",
       "asset": "images/pinus_lambertiana/bark_1.webp",
       "author": "User:Geographer",
       "license": "CC BY 2.5",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sugar_Pine_Bark.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_lambertiana/bark_2.webp",
+      "author": "Jason Hollinger",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_-_Flickr_-_pellaea.jpg",
       "width": 675,
       "height": 900
     },
@@ -107,6 +207,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_cones_Cucamonga_Peak.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_lambertiana/fruit_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_lambertiana_kz02.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

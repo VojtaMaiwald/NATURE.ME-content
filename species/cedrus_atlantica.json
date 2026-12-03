@@ -59,6 +59,77 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/cedrus_atlantica/tree_3.webp",
+      "author": "Mounir Neddi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_libani_subsp._atlantica_in_Ain_Leuh_commune,_Morocco.jpg",
+      "width": 559,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_atlantica/tree_4.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Zeder_Himalaya_Zeder_in_der_Fagenstrasse_Bozen.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_atlantica/tree_5.webp",
+      "author": "Oussama dzlion",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedar_Tree_(Khenchla).jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_atlantica/tree_6.webp",
+      "author": "Rahma67",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_family_of_trees.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_atlantica/tree_7.webp",
+      "author": "Zinou2go",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_in_Belezma_park_2.JPG",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_atlantica/tree_8.webp",
+      "season": "winter",
+      "author": "Mehadji Ali",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paysages_montagne_neige.jpg",
+      "width": 900,
+      "height": 517
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_atlantica/tree_9.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-30_13_36_34_Atlas_Cedar_on_Bradway_Avenue_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/cedrus_atlantica/leaf_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -79,12 +150,32 @@
       "height": 569
     },
     {
+      "kind": "leaf",
+      "asset": "images/cedrus_atlantica/leaf_3.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-30_11_49_40_Atlas_Cedar_foliage_along_Lower_Ferry_Road_(Mercer_County_Route_643)_in_Ewing,_New_Jersey.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/cedrus_atlantica/bark_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_libani_subsp._atlantica_Cedr_atlaski_2019-08-03_03.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cedrus_atlantica/bark_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_libani_subsp._atlantica_Cedr_atlaski_2019-08-03_02.jpg",
       "width": 675,
       "height": 900
     },
@@ -99,6 +190,26 @@
       "height": 866
     },
     {
+      "kind": "fruit",
+      "asset": "images/cedrus_atlantica/fruit_2.webp",
+      "author": "Sborisova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedar_in_Vladislav_Varnentchik_museum_in_Varna,_BG.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cedrus_atlantica/fruit_3.webp",
+      "author": "Credits to Reda Kerbush / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A8dre_du_Ch%C3%A9lia_10_(Algeria).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
       "kind": "flower",
       "asset": "images/cedrus_atlantica/flower_1.webp",
       "author": "Meneerke bloem",
@@ -107,6 +218,17 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_atlantica_male_cones.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/cedrus_atlantica/flower_2.webp",
+      "season": "autumn",
+      "author": "dontworry",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tannenzapfen-herbst002.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

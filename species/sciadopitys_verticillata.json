@@ -57,6 +57,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/sciadopitys_verticillata/tree_3.webp",
+      "author": "Nankou Oronain (as36…",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E9%87%8E%E6%A7%87%E3%81%AE%E6%9C%A8_Koyamaki_at_Shimoichi,_Nara_Prefecture_2013-3-17.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sciadopitys_verticillata/tree_4.webp",
+      "author": "Asturio Cantabrio",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shogaku-ji_kouyamaki_ac_(1).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sciadopitys_verticillata/tree_5.webp",
+      "author": "Asanagi",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koden-ji_Sciadopitys_verticillata_2023-09-28.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sciadopitys_verticillata/tree_6.webp",
+      "author": "Ty19080914",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sekiunji_hondo_koyamaki.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sciadopitys_verticillata/tree_7.webp",
+      "author": "Ty19080914",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gikoji_Koyamaki,_Osaki.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sciadopitys_verticillata/tree_8.webp",
+      "author": "Crusier",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sciadopitys_verticillata_OB_Wroc%C5%82aw_2010.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sciadopitys_verticillata/tree_9.webp",
+      "author": "scott.zona on Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sciadopitys_verticillata_scottzona.jpg",
+      "width": 526,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/sciadopitys_verticillata/leaf_1.webp",
       "author": "Alpsdake",
@@ -77,12 +147,52 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/sciadopitys_verticillata/leaf_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sciadopitys_verticillata_So%C5%9Bnica_japo%C5%84ska_2019-05-17_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sciadopitys_verticillata/leaf_4.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sciadopitys_verticillata_in_Hackfalls_Arboretum_(5).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sciadopitys_verticillata/leaf_5.webp",
+      "author": "No machine-readable author provided. MPF assumed (based on copyright claims)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sciadopitys_verticillata1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/sciadopitys_verticillata/bark_1.webp",
       "author": "Alpsdake",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sciadopitys_verticillata_(trunk).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sciadopitys_verticillata/bark_2.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sciadopitys_verticillata_bark.JPG",
       "width": 600,
       "height": 900
     },
@@ -95,6 +205,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sciadopitys_verticillata_(cone).jpg",
       "width": 900,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sciadopitys_verticillata/fruit_2.webp",
+      "author": "scott.zona on Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sciadopitys_verticillata_cones.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "flower",

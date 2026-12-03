@@ -72,6 +72,37 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/platycladus_orientalis/tree_4.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_orientalis_habitus.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platycladus_orientalis/tree_5.webp",
+      "author": "Taken by Fanghong",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BiotaOrientalisTree2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/platycladus_orientalis/tree_6.webp",
+      "season": "winter",
+      "author": "ИринаЯ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D0%B5%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D0%B8_%D1%81%D0%BA%D0%B0%D0%BC%D0%B5%D0%B9%D0%BA%D0%B0_24-02-2025_%D0%9F%D0%B0%D1%80%D0%BA_%D0%9B%D0%B8%D0%BF%D0%BA%D0%B8_%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/platycladus_orientalis/leaf_1.webp",
       "author": "Forest & Kim Starr",
@@ -92,6 +123,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/platycladus_orientalis/leaf_3.webp",
+      "author": "Mokkie",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platycladus_orientalis_leaves.jpg",
+      "width": 900,
+      "height": 859
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/platycladus_orientalis/leaf_4.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_050107-2874_Platycladus_orientalis.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
       "kind": "bark",
       "asset": "images/platycladus_orientalis/bark_1.webp",
       "author": "Gmihail at Serbian Wikipedia",
@@ -109,6 +160,36 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Open_cones_of_Platycladus_orientalis,_cultivated_in_Armenia.jpg",
       "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/platycladus_orientalis/fruit_2.webp",
+      "author": "ManuelB701",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mainz-Hechtsheim_-_Fr%C3%BCchte_einer_Zyprese_(2).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/platycladus_orientalis/fruit_3.webp",
+      "author": "Gmihail at Serbian Wikipedia",
+      "license": "CC BY-SA 3.0 RS",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thuja_orientalis_cones_with_seeds.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/platycladus_orientalis/fruit_4.webp",
+      "author": "Soham Banerjee from Bangalore, india",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platycladus_orientalis_foliage_cones.jpg",
+      "width": 658,
       "height": 900
     }
   ]

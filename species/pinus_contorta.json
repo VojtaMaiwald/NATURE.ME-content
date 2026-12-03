@@ -71,6 +71,76 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_contorta/tree_4.webp",
+      "author": "Dankarl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_on_muskeg_351.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_contorta/tree_5.webp",
+      "author": "Dankarl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tall_tree_on_muskeg_349.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_contorta/tree_6.webp",
+      "author": "Daniel Mayer ( talk · contribs )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_tree_atop_Signal_Mountain.JPG",
+      "width": 614,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_contorta/tree_7.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_3974.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_contorta/tree_8.webp",
+      "author": "Shadowmeld Photography",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellowstone_Lake_Trees_PLT-TR-FT-10.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_contorta/tree_9.webp",
+      "author": "Dankarl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trees_on_muskeg_348.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_contorta/tree_10.webp",
+      "author": "Wing-Chi Poon",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walking_Tree_at_Lookout_Point_at_Grand_Canyon_of_the_Yellowstone.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_contorta/leaf_1.webp",
       "author": "Crusier",
@@ -91,6 +161,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/pinus_contorta/leaf_3.webp",
+      "author": "Art Poskanzer from Berkeley, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_contorta_var_bolanderi_foliage_immature_cones.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_contorta/leaf_4.webp",
+      "author": "Tom Corser",
+      "license": "CC BY-SA 2.0 UK",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/uk/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Macro_pine1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_contorta/leaf_5.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_contorta_2766.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/pinus_contorta/bark_1.webp",
       "author": "Squidocto",
@@ -109,6 +209,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_contorta_28289.JPG",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_contorta/fruit_2.webp",
+      "author": "Peter Stevens from Seattle",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_contorta_cone_Little_Si.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_contorta/fruit_3.webp",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_contorta_(Lodgepole_pine)_cones_-_Flickr_-_S._Rae.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "flower",

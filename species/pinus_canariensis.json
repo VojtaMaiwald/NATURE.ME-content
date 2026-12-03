@@ -59,6 +59,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_canariensis/tree_3.webp",
+      "author": "Flocci Nivis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250708_Reserva_Natural_Especial_del_Chinyero_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_canariensis/tree_4.webp",
+      "author": "Tanja Freibott",
+      "license": "CC BY-SA 3.0 ES",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caldera_de_Taburiente_(La_Palma,_Islas_Canarias,_Espa%C3%B1a)_03.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_canariensis/tree_5.webp",
+      "author": "Flocci Nivis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250708_Mirador_de_Chirche_04.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_canariensis/tree_6.webp",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gu%C3%ADa_de_Isora_(Tenerife,_Spain),_Mirador_de_Chio_--_2026_--_5466.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_canariensis/tree_7.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-03-28_09_22_02_Pine_tree_along_South_Bayview_Avenue_in_Sunnyvale,_Santa_Clara_County,_California.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_canariensis/tree_8.webp",
+      "author": "graph by Mike Peel ( www.mikepeel.net )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:At_Pyramids_of_G%C3%BC%C3%ADmar_2023_075.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_canariensis/tree_9.webp",
+      "author": "Norm Herr",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_canariensis_tree_(16).jpg",
+      "width": 900,
+      "height": 506
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_canariensis/leaf_1.webp",
       "author": "James Steakley",
@@ -79,6 +149,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/pinus_canariensis/leaf_3.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_canariensis_-_Jard%C3%ADn_Bot%C3%A1nico_Canario_Viera_y_Clavijo_-_Gran_Canaria.jpg",
+      "width": 900,
+      "height": 681
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_canariensis/leaf_4.webp",
+      "author": "Ana Garcia",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_canariensis_female_cone_(07).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/pinus_canariensis/bark_1.webp",
       "author": "Yoky",
@@ -89,6 +179,16 @@
       "height": 675
     },
     {
+      "kind": "bark",
+      "asset": "images/pinus_canariensis/bark_2.webp",
+      "author": "Gruban at Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_canariensis_bark.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "fruit",
       "asset": "images/pinus_canariensis/fruit_1.webp",
       "author": "H. Zell",
@@ -97,6 +197,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_canariensis_-_Llano_del_Jable_-_La_Palma_05.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_canariensis/fruit_2.webp",
+      "author": "Puusterke",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanarische_Kiefer_(Pinus_canariensis)_01.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_canariensis/fruit_3.webp",
+      "author": "Tigerente",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_canariensis_cones_La_Palma_20060606.jpg",
+      "width": 900,
+      "height": 603
     },
     {
       "kind": "flower",

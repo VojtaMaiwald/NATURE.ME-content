@@ -75,6 +75,66 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/terminalia_catappa/tree_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-050516-1409-Terminalia_catappa-habit-Hotel_Molokai-Molokai_(24135999743).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/terminalia_catappa/tree_5.webp",
+      "author": "Judgefloro",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:01423jfCapalangan_Sulipan_Apalit_Pampanga_Peters_Trees_Shrinesfvf_20.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/terminalia_catappa/tree_6.webp",
+      "author": "HortArabia",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terminalia_catappa_tree_in_the_United_Arab_Emirates.jpg",
+      "width": 677,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/terminalia_catappa/tree_7.webp",
+      "author": "Judgefloro",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:01423jfCapalangan_Sulipan_Apalit_Pampanga_Peters_Trees_Shrinesfvf_23.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/terminalia_catappa/tree_8.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-050419-6500-Terminalia_catappa-habit-Mokolii-Oahu_(24746177105).jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "tree",
+      "asset": "images/terminalia_catappa/tree_9.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-050303-4801-Terminalia_catappa-habit-Kahului-Maui_(24111574734).jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
       "kind": "leaf",
       "asset": "images/terminalia_catappa/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -91,6 +151,37 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feuilles_de_Terminalia_catappa_ou_amande_tropicale_avec_des_colas_immatures_06.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/terminalia_catappa/leaf_3.webp",
+      "season": "autumn",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080607-7242-Terminalia_catappa-leaf-Medical_clinic_Sand_Island-Midway_Atoll_(24287656344).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/terminalia_catappa/leaf_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-080607-7241-Terminalia_catappa-leaves-Medical_clinic_Sand_Island-Midway_Atoll_(24287654284).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/terminalia_catappa/leaf_5.webp",
+      "author": "Mhope2010",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feuilles_de_Terminalia_catappa_ou_amande_tropicale_avec_des_colas_immatures_11.jpg",
       "width": 900,
       "height": 675
     },
@@ -115,12 +206,42 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/terminalia_catappa/fruit_2.webp",
+      "author": "B. NAVEZ",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terminalia_catappa_fruits.JPG",
+      "width": 664,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/terminalia_catappa/fruit_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terminalia_catappa_kz02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/terminalia_catappa/flower_1.webp",
       "author": "Forest and Kim Starr",
       "license": "CC BY 3.0 US",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-050419-0339-Terminalia_catappa-flowers-Mokolii-Oahu_(24719719736).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/terminalia_catappa/flower_2.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-040423-0316-Terminalia_catappa-flowers-Kipahulu_HNP-Maui_(41222007072).jpg",
       "width": 900,
       "height": 675
     }

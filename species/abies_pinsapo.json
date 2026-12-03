@@ -71,6 +71,66 @@
       "height": 608
     },
     {
+      "kind": "tree",
+      "asset": "images/abies_pinsapo/tree_4.webp",
+      "author": "Diliff",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_pinsapo_var._tazaotana,_Wakehurst_Place,_UK_-_Diliff.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_pinsapo/tree_5.webp",
+      "author": "JABerrocal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_pinsapo,_joven,_en_la_Sierra_de_las_Nieves.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_pinsapo/tree_6.webp",
+      "author": "Por los caminos de Málaga",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinsapos_(5307247280).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_pinsapo/tree_7.webp",
+      "author": "Por los caminos de Málaga",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinsapar_en_la_Sierra_de_las_Nieves_IMG_8426.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_pinsapo/tree_8.webp",
+      "author": "Anual",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinsapo_2021An001.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_pinsapo/tree_9.webp",
+      "author": "gbohne from Berlin, Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_pinsapo_(Pinaceae)_(8733573287).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/abies_pinsapo/leaf_1.webp",
       "author": "Hans G. Oberlack",
@@ -91,12 +151,42 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/abies_pinsapo/leaf_3.webp",
+      "author": "jacilluch",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Punta_de_rama_pinsapo_(Abies_pinsapo)_(8620598021).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_pinsapo/leaf_4.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_pinsapo_04_by_Line1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/abies_pinsapo/bark_1.webp",
       "author": "Spiritia",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_pinsapo_tree_bark_3.jpg",
+      "width": 416,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/abies_pinsapo/bark_2.webp",
+      "author": "Spiritia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_pinsapo_tree_bark_1.jpg",
       "width": 416,
       "height": 900
     },
@@ -111,6 +201,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/abies_pinsapo/fruit_2.webp",
+      "author": "Alreadyexist",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Some_coniferous_tree.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/abies_pinsapo/flower_1.webp",
       "author": "Sheila Sund from Salem, United States",
@@ -119,6 +219,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:I_want_to_be_a_Christmas_Tree_(53385504590).jpg",
       "width": 694,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/abies_pinsapo/flower_2.webp",
+      "author": "Tree-species on Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_pinsapo_pollen.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

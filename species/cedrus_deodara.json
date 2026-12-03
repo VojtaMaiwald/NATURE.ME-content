@@ -59,6 +59,77 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/cedrus_deodara/tree_3.webp",
+      "author": "Faisal Iqbal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_cave_tree_at_the_top_of_Kund_Bangla.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_deodara/tree_4.webp",
+      "author": "Biswarup Ganguly",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coniferous_Forest_-_Green_Valley_2014-05-08_1606.JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_deodara/tree_5.webp",
+      "author": "Mattinbgn ( talk · contribs )",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bright_Himalayan_Cedar_001.JPG",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_deodara/tree_6.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-12-30_13_42_34_Deodar_Cedars_on_Pingree_Avenue_in_Ewing,_New_Jersey.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_deodara/tree_7.webp",
+      "author": "Skorp.101",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Going_out_camping_with_pops_-_Chitral_Gol_national_park.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_deodara/tree_8.webp",
+      "author": "noebse",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_deodara_Himalajazeder.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cedrus_deodara/tree_9.webp",
+      "season": "winter",
+      "author": "Nadine Pavlov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008_(December)_Snow_in_Auburn,_Washington_IMG_4022.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/cedrus_deodara/leaf_1.webp",
       "author": "Liné1",
@@ -77,6 +148,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_deodara_leaves.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cedrus_deodara/leaf_3.webp",
+      "author": "Emőke Dénes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_deodara,_Cambridge_-_3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cedrus_deodara/leaf_4.webp",
+      "author": "Emőke Dénes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_deodara,_Cambridge_-_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cedrus_deodara/leaf_5.webp",
+      "author": "Pc1878",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_deodara_foliage-2.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "bark",
@@ -105,6 +206,16 @@
       "license": "Public domain",
       "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalaya-Zeder-Zapfen.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cedrus_deodara/fruit_3.webp",
+      "author": "Gv3101992",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cedrus_deodara_India02.jpg",
       "width": 900,
       "height": 675
     },

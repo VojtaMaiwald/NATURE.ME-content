@@ -62,6 +62,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/juniperus_communis/tree_3.webp",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:T%C3%B5nsu_kadakas.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_communis/tree_4.webp",
+      "author": "-- Nightflyer 19:54, 22 September 2015 (UTC)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandenburg,_Eingangsbereich_zum_Truppen%C3%BCbungsplatz_Oberlausitz_West_NIK_5880.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_communis/tree_5.webp",
+      "author": "Rasbak at Dutch Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeneverbes.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_communis/tree_6.webp",
+      "author": "Neva Micheva",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JuniperusCommunisAlpina.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_communis/tree_7.webp",
+      "author": "Tigeroma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baumwacholder_im_Friedergries_im_NSG_Ammergebirge_DSC_4449.JPG",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_communis/tree_8.webp",
+      "author": "Ilme Parik",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reima_kadakas.jpg",
+      "width": 752,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_communis/tree_9.webp",
+      "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xenebreiro._Juniperus_Communis._Canedo._Ourense._Galiza-2.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/juniperus_communis/leaf_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -93,12 +163,42 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/juniperus_communis/leaf_4.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_communis_Ja%C5%82owiec_pospolity_2021-06-23_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/juniperus_communis/leaf_5.webp",
+      "author": "Zmajoliki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detalji_iz_Parka_prirode_Dobrun_Rzav_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/juniperus_communis/bark_1.webp",
       "author": "Wilhelm Zimmerling PAR",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruhland,_Rosa-Luxemburg-Str._19,_Gew%C3%B6hnlicher_Wacholder,_Stamm_und_Rinde,_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/juniperus_communis/bark_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_communis_kz07.jpg",
       "width": 675,
       "height": 900
     },
@@ -111,6 +211,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_communis_fruits_-_Keila.jpg",
       "width": 720,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/juniperus_communis/fruit_2.webp",
+      "author": "T. Kebert",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_communis_female_cones_TK_2023-04-16_3.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/juniperus_communis/fruit_3.webp",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_communis_cones_MF.JPG",
+      "width": 900,
+      "height": 675
     }
   ]
 }

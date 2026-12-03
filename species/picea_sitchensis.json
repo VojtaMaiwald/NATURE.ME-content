@@ -59,6 +59,46 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/picea_sitchensis/tree_3.webp",
+      "author": "Patte David, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferns_grow_on_an_old_growth_tree_jungle_scenic.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_sitchensis/tree_4.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tall_tree_5545.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_sitchensis/tree_5.webp",
+      "author": "Murray Foubister",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haida_Gwaii_(Queen_Charlotte_Islands)_-_Graham_Island_-_nice_trails_-_(21373404109).jpg",
+      "width": 597,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_sitchensis/tree_6.webp",
+      "author": "Quirkipedia",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cape_Meares_Octopus_or_Candelabra_Tree_Oct_2024.jpg",
+      "width": 665,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/picea_sitchensis/leaf_1.webp",
       "author": "Achird",
@@ -79,6 +119,36 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/picea_sitchensis/leaf_3.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Needles_5508.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_sitchensis/leaf_4.webp",
+      "author": "Roland Tanglao from Vancouver, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_sitchensis_Wild_Pacific_Trail,_Ucluelet_4.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_sitchensis/leaf_5.webp",
+      "author": "NPS",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sitka_Spruce_(Picea_sitchensis)_foliage,_Sitka_National_Historical_Park_(bf83265e-1dd8-b71c-0715-310543ca4965).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/picea_sitchensis/bark_1.webp",
       "author": "Rosser1954",
@@ -87,6 +157,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_sitchenensis_(Sitka_Spruce)_and_epicormic_branching.JPG",
       "width": 900,
       "height": 804
+    },
+    {
+      "kind": "bark",
+      "asset": "images/picea_sitchensis/bark_2.webp",
+      "author": "Rosser1954",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_sitchensis_(Sitka_Spruce)_bark,_Auchinleck,_East_Ayrshire,_Scotland.jpg",
+      "width": 900,
+      "height": 506
     },
     {
       "kind": "fruit",
@@ -107,6 +187,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Immature_sitka_spruce_cones_-_Flickr_-_S._Rae.jpg",
       "width": 900,
       "height": 724
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/picea_sitchensis/fruit_3.webp",
+      "author": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erlenzeisig_in_Nadelbaum.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

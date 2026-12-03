@@ -81,6 +81,70 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/metasequoia_glyptostroboides/tree_5.webp",
+      "author": "John Pozniak ( Uploads )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SJSU_Dawn_Redwood.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metasequoia_glyptostroboides/tree_6.webp",
+      "author": "Djembayz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawn_redwood_on_US_Capitol_grounds_May_2012.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metasequoia_glyptostroboides/tree_7.webp",
+      "season": "autumn",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20131111Urweltmammutbaum1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metasequoia_glyptostroboides/tree_8.webp",
+      "season": "autumn",
+      "author": "AnRo0002",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20131111Urweltmammutbaum2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metasequoia_glyptostroboides/tree_9.webp",
+      "season": "winter",
+      "author": "Laitche",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metasequoia_glyptostroboides_at_Nagai_Botanical_Garden,_January_2024_-_0001.jpg",
+      "width": 595,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/metasequoia_glyptostroboides/tree_10.webp",
+      "season": "winter",
+      "author": "Herzi Pinki",
+      "license": "CC BY-SA 3.0 AT",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sequoia,_Doblhoffpark,_Baden.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/metasequoia_glyptostroboides/leaf_1.webp",
       "author": "(c)2006 Derek Ramsey ( Ram-Man )",
@@ -101,6 +165,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/metasequoia_glyptostroboides/leaf_3.webp",
+      "author": "Humoyun Mehridinov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawn_redwood_(lat._Metasequoia_glyptostroboides)_leaves.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/metasequoia_glyptostroboides/leaf_4.webp",
+      "author": "Humoyun Mehridinov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dawn_redwood_(lat._Metasequoia_glyptostroboides).jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/metasequoia_glyptostroboides/leaf_5.webp",
+      "author": "Meneerke bloem",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metasequoia_young_leaves.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/metasequoia_glyptostroboides/bark_1.webp",
       "author": "(c)2006 Derek Ramsey ( Ram-Man )",
@@ -111,6 +205,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/metasequoia_glyptostroboides/bark_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metasequoia_glyptostroboides_in_Queenstown_Gardens_(1).jpg",
+      "width": 900,
+      "height": 722
+    },
+    {
       "kind": "fruit",
       "asset": "images/metasequoia_glyptostroboides/fruit_1.webp",
       "author": "Meneerke bloem",
@@ -119,6 +223,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metasequoia_young_female_cones04.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/metasequoia_glyptostroboides/fruit_2.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metasequoia_glyptostroboides_Metasekwoja_chi%C5%84ska_2022-05-22_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/metasequoia_glyptostroboides/flower_1.webp",
+      "author": "Jebulon",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metasequoia_glyptostroboides_Hu_%26_Cheng_JdP.jpg",
+      "width": 900,
+      "height": 598
     }
   ]
 }

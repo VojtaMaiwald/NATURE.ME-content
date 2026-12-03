@@ -61,6 +61,76 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/cryptomeria_japonica/tree_3.webp",
+      "author": "さかおり",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sugisawa_large_cedar_tree._F.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cryptomeria_japonica/tree_4.webp",
+      "author": "さかおり",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sugisawa_large_cedar_tree._E.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cryptomeria_japonica/tree_5.webp",
+      "author": "o_andras",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dense_forest_Lagoa_do_Can%C3%A1rio.jpg",
+      "width": 900,
+      "height": 599
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cryptomeria_japonica/tree_6.webp",
+      "author": "Crusier",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conifers_OB_Wroc%C5%82aw_3.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cryptomeria_japonica/tree_7.webp",
+      "author": "小石川人晃",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ipponsugi_of_Motoyama.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cryptomeria_japonica/tree_8.webp",
+      "author": "さかおり",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arakawa_Jii_cedar_tree._E.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cryptomeria_japonica/tree_9.webp",
+      "author": "Flobbadob",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cryptomeria_grove_Kew_Autumn_1.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/cryptomeria_japonica/leaf_1.webp",
       "author": "S. Rae from Scotland, UK",
@@ -81,12 +151,42 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/cryptomeria_japonica/leaf_3.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cryptomeria_japonica_in_Wellington_Botanical_Garden_04.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cryptomeria_japonica/leaf_4.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cryptomeria_japonica_PAN_5_foliage.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/cryptomeria_japonica/bark_1.webp",
       "author": "Krzysztof Golik",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cryptomeria_japonica_in_Wellington_Botanical_Garden_01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cryptomeria_japonica/bark_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cryptomeria_japonica_in_Wellington_Botanical_Garden_02.jpg",
       "width": 900,
       "height": 600
     },
@@ -99,6 +199,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lammas_Park_Cryptomeria_cones_and_foliage_1.jpg",
       "width": 700,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cryptomeria_japonica/fruit_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cryptomeria_japonica_in_Wellington_Botanical_Garden_05.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cryptomeria_japonica/fruit_3.webp",
+      "author": "Ulrich prokop",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unknown_tree03.jpg",
+      "width": 900,
+      "height": 558
     },
     {
       "kind": "flower",

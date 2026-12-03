@@ -59,6 +59,56 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_banksiana/tree_3.webp",
+      "author": "incommunicado",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Pine_on_the_Yellowknife_greenstone_belt,_Canada_1.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_banksiana/tree_4.webp",
+      "author": "Daniel Dumais",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006-07-16_Paysage_(05).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_banksiana/tree_5.webp",
+      "author": "Joshua Mayer from Madison, WI, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Pines,_Gotham_Jack_Pine_Barrens,_Wisconsin_1.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_banksiana/tree_6.webp",
+      "author": "Keith Kanoti, Maine Forest Service, USA",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_banksiana_trees_Maine.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_banksiana/tree_7.webp",
+      "author": "Rob Swystun from Winnipeg, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_baby_tree_at_the_top_of_the_Walking_on_Ancient_Mountains_Trail_in_Nopiming_Provincial_Park_in_Manitoba,_Canada._(42628915280).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_banksiana/leaf_1.webp",
       "author": "Nucatum amygdalarum",
@@ -79,6 +129,36 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/pinus_banksiana/leaf_3.webp",
+      "author": "mricon on Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_banksiana_foliagecone.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_banksiana/leaf_4.webp",
+      "author": "Joseph O'Brien, USDA Forest Service",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_banksiana_cones.jpg",
+      "width": 900,
+      "height": 567
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_banksiana/leaf_5.webp",
+      "author": "Keith Kanoti, Maine Forest Service, USA",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_banksiana_pollen_cones.jpg",
+      "width": 900,
+      "height": 626
+    },
+    {
       "kind": "bark",
       "asset": "images/pinus_banksiana/bark_1.webp",
       "author": "Keith Kanoti, Maine Forest Service, USA",
@@ -97,6 +177,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_pine_cone_(St_Joseph_Twp).JPG",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_banksiana/fruit_2.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_banksiana_cone_2.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_banksiana/fruit_3.webp",
+      "author": "USDA-NRCS PLANTS Database / Herman, D.E. et al. 1996. North Dakota tree handbook. USDA NRCS ND State Soil Conservatio...",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_banksiana_cone.jpg",
+      "width": 900,
+      "height": 591
     },
     {
       "kind": "flower",

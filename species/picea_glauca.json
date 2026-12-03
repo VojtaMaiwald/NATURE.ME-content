@@ -70,6 +70,77 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/picea_glauca/tree_4.webp",
+      "author": "Globetrotter19",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_tree,_Boating_Lake,_2020_S%C3%A1rv%C3%A1r.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_glauca/tree_5.webp",
+      "author": "Wiki.cullin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Spruce,_Nova_Scotia.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_glauca/tree_6.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-03-27_16_21_24_Spruce_with_trunk_sprouts_at_Elko_High_School_in_Elko,_Nevada.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_glauca/tree_7.webp",
+      "author": "dmcdevit",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_glauca_Fairbanks.jpg",
+      "width": 740,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_glauca/tree_8.webp",
+      "author": "Daniel Case",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arctic_taiga_south_of_Inuvik,_NT.jpg",
+      "width": 900,
+      "height": 602
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_glauca/tree_9.webp",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacques_Cartier_NP_38.jpg",
+      "width": 900,
+      "height": 595
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_glauca/tree_10.webp",
+      "season": "winter",
+      "author": "Thank you for visiting my page from Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alberta_sunshine_through_the_trees._(8586189891).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/picea_glauca/leaf_1.webp",
       "author": "SriMesh",
@@ -90,6 +161,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/picea_glauca/leaf_3.webp",
+      "author": "Karen Johnson",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fichtennadel.jpg",
+      "width": 769,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_glauca/leaf_4.webp",
+      "author": "Agnieszka Kwiecień ( Nova )",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_glauca_02.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_glauca/leaf_5.webp",
+      "author": "Ragesoss",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dwarf_Albert_Spruce_foliage_with_reversion.jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
       "kind": "bark",
       "asset": "images/picea_glauca/bark_1.webp",
       "author": "MONGO",
@@ -108,6 +209,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Spruce_(Picea_glauca)_-_Lark_Harbour,_Newfoundland_2019-08-18.jpg",
       "width": 900,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/picea_glauca/fruit_2.webp",
+      "author": "Jon Houseman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conifer_cone_cluster.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/picea_glauca/fruit_3.webp",
+      "author": "Topi Pigula",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smrk_siv%C3%BD_(Picea_glauca)_-_%C5%A1i%C5%A1ka.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "flower",

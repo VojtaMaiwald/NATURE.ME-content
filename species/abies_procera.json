@@ -59,6 +59,56 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/abies_procera/tree_3.webp",
+      "author": "mamamusings on Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_procera_MtStHelens.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_procera/tree_4.webp",
+      "author": "Walter Siegmund",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_procera_3159.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_procera/tree_5.webp",
+      "author": "Brewbooks at Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_procera_Youngcones.jpg",
+      "width": 900,
+      "height": 773
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_procera/tree_6.webp",
+      "author": "Walter Siegmund",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_procera_3150.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_procera/tree_7.webp",
+      "author": "Walter Siegmund",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_procera_5836.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/abies_procera/leaf_1.webp",
       "author": "rappman at iNaturalist",
@@ -79,12 +129,52 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/abies_procera/leaf_3.webp",
+      "author": "Jean-Pol GRANDMONT",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_procera_JPGAiM.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_procera/leaf_4.webp",
+      "author": "Walter Siegmund",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_procera_3650.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_procera/leaf_5.webp",
+      "author": "quinn.anya on Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_procera_foliage_Rainier.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/abies_procera/bark_1.webp",
       "author": "Crusier",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_procera_bark_Rog%C3%B3w_2.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/abies_procera/bark_2.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_procera_bark_Rog%C3%B3w_1.jpg",
       "width": 600,
       "height": 900
     },
@@ -97,6 +187,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Weibliche_Zapfen_der_Edeltanne_(Abies_procera)02.JPG",
       "width": 600,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/abies_procera/fruit_2.webp",
+      "author": "MPF",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Noble_Fir,_young_naturalised_tree_with_cones,_Northumberland.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/abies_procera/fruit_3.webp",
+      "author": "Šarūnas Burdulis",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_procera_top_Sherrard_Point.jpg",
+      "width": 900,
+      "height": 677
     },
     {
       "kind": "flower",

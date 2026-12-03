@@ -70,6 +70,77 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/juniperus_virginiana/tree_4.webp",
+      "author": "DCTWINKIE5500",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaning_tree.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_virginiana/tree_5.webp",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_virginiana_(eastern_red_cedar),_tree_(SaatPilot).jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_virginiana/tree_6.webp",
+      "author": "Robert Haugland",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eastern_Redcedar,_DuPage_County,_Illinois.jpg",
+      "width": 900,
+      "height": 614
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_virginiana/tree_7.webp",
+      "author": "Joshua Mayer from Madison, WI, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009-10-31_Eastern_Juniper,_Gibraltar_Rock,_Columbia_County,_Wisconsin.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_virginiana/tree_8.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-02-01_11_27_36_Large_old_Eastern_Red_Cedar_along_Thompson_Road_in_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_virginiana/tree_9.webp",
+      "season": "winter",
+      "author": "MichaelPloujnikov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twisted_tree_graffiti.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/juniperus_virginiana/tree_10.webp",
+      "author": "Archbob",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_Mississippi_with_juniper_tree.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/juniperus_virginiana/leaf_1.webp",
       "author": "Gmihail at Serbian Wikipedia",
@@ -90,6 +161,36 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/juniperus_virginiana/leaf_3.webp",
+      "author": "Steffen Bauer ( www.saatpilot.de )",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_virginiana_(eastern_red_cedar),_foliage_and_cones_(SaatPilot).jpg",
+      "width": 900,
+      "height": 864
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/juniperus_virginiana/leaf_4.webp",
+      "author": "Alex Abair",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_virginiana_556249203.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/juniperus_virginiana/leaf_5.webp",
+      "author": "Keith Kanoti, Maine Forest Service, USA",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_virginiana_Maine.jpg",
+      "width": 900,
+      "height": 863
+    },
+    {
       "kind": "bark",
       "asset": "images/juniperus_virginiana/bark_1.webp",
       "author": "Gmihail at Serbian Wikipedia",
@@ -97,6 +198,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/rs/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_virginiana_bark,_Belgrade.jpg",
       "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/juniperus_virginiana/bark_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-10-30_14_15_15_Eastern_Red_Cedar_bark_near_Wells_Mills_Lake_within_Wells_Mills_Park_in_Ocean_Township,_Ocean_County,_New_Jersey.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -118,6 +229,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniperus_virginiana_kz05.jpg",
       "width": 643,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/juniperus_virginiana/fruit_3.webp",
+      "author": "Dennis Gazso",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Juniper_cones_showing_depth_of_field.jpg",
+      "width": 900,
+      "height": 598
     }
   ]
 }

@@ -70,6 +70,56 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_densiflora/tree_4.webp",
+      "author": "Ashy Minivet",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Songni_Jeongipumsong_Pine_Tree.jpg",
+      "width": 507,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_densiflora/tree_5.webp",
+      "author": "Ashy Minivet",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Songni_Jeongipumsong_Pine_Tree_(2).jpg",
+      "width": 666,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_densiflora/tree_6.webp",
+      "author": "WBjw",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EC%A0%95%EC%9D%B4%ED%92%88%EC%86%A1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_densiflora/tree_7.webp",
+      "author": "Robert at Picasa",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korea-Spring_in_Andong-Pine_trees_and_alley-01.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_densiflora/tree_8.webp",
+      "author": "Melsj",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_trees_2.jpg",
+      "width": 823,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_densiflora/leaf_1.webp",
       "author": "Shuvaev",
@@ -100,12 +150,42 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/pinus_densiflora/bark_2.webp",
+      "author": "さかおり",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_densiflora_form._Umbraculifera._habitat_of_Hiramatsu_district._bark_B.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "fruit",
       "asset": "images/pinus_densiflora/fruit_1.webp",
       "author": "Shuvaev",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_densiflora,_Morris_Arboretum_05.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_densiflora/fruit_2.webp",
+      "author": "Shuvaev",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_densiflora,_Morris_Arboretum_04.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_densiflora/fruit_3.webp",
+      "author": "yeowatzup",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsumago-juku,_Nagiso,_Nagano,_Japan_(3599669155).jpg",
       "width": 900,
       "height": 675
     },
@@ -118,6 +198,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%B5%A4%E6%9D%BE_Pinus_densiflora_-%E7%80%8B%E9%99%BD%E6%A4%8D%E7%89%A9%E5%9C%92_Shenyang_Botanical_Garden,_China-_(9216113092).jpg",
       "width": 900,
       "height": 674
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_densiflora/flower_2.webp",
+      "author": "KENPEI",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_densiflora3.jpg",
+      "width": 900,
+      "height": 669
     }
   ]
 }

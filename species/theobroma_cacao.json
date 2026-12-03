@@ -60,6 +60,56 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/theobroma_cacao/tree_3.webp",
+      "author": "JIRCAS Library from Tsukuba, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocoa_tree_in_Apia,_Samoa_(28_February_1991).jpg",
+      "width": 900,
+      "height": 750
+    },
+    {
+      "kind": "tree",
+      "asset": "images/theobroma_cacao/tree_4.webp",
+      "author": "Kewl Sunshine",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocoa_tree_in_the_Volta_Region_of_Ghana.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/theobroma_cacao/tree_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-070321-6110-Theobroma_cacao-habit_with_fruit-Hana_Hwy-Maui_(24257642484).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/theobroma_cacao/tree_6.webp",
+      "author": "Yuet Man Lee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocoa_pods_on_the_cocoa_tree_(Theobroma_cacao)_inside_the_Shinjuku_Gyoen_Greenhouse.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/theobroma_cacao/tree_7.webp",
+      "author": "VpuipV",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruitful_cocoa_tree(cheche).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/theobroma_cacao/leaf_1.webp",
       "author": "Don McCulley",
@@ -80,6 +130,36 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/theobroma_cacao/leaf_3.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070906-8365_Theobroma_cacao.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/theobroma_cacao/leaf_4.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theobroma_cacao_in_Jardin_des_Plantes_de_Toulouse.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/theobroma_cacao/leaf_5.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070906-8366_Theobroma_cacao.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "fruit",
       "asset": "images/theobroma_cacao/fruit_1.webp",
       "author": "Aboubacarkhoraa",
@@ -90,6 +170,46 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/theobroma_cacao/fruit_2.webp",
+      "author": "Flocci Nivis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260317_Theobroma_cacao_01.jpg",
+      "width": 601,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/theobroma_cacao/fruit_3.webp",
+      "author": "Pkraemer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cocoa_pod.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/theobroma_cacao/fruit_4.webp",
+      "author": "Filipinayzd",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacao_cultivated_in_Puerto_Princesa,_Palawan_15_41_44_413000.jpeg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/theobroma_cacao/fruit_5.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacao_Tree_(Theobroma_cacao)_green_pods_(17348751253).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/theobroma_cacao/flower_1.webp",
       "author": "Vinayaraj",
@@ -98,6 +218,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theobroma_cacao_flowers_at_Kunnathurpadi_(5).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/theobroma_cacao/flower_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theobroma_cacao_kz4.jpg",
+      "width": 605,
+      "height": 900
     }
   ]
 }

@@ -70,6 +70,57 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/pseudolarix_amabilis/tree_4.webp",
+      "author": "Chhe",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:PseudolarixAmabilis.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pseudolarix_amabilis/tree_5.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_Modrzewnik_chi%C5%84ski_2011-06-23_01.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pseudolarix_amabilis/tree_6.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_Modrzewnik_chi%C5%84ski_2011-06-23_02.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pseudolarix_amabilis/tree_7.webp",
+      "author": "Crusier",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_OB_Wroc%C5%82aw.jpg",
+      "width": 594,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pseudolarix_amabilis/tree_8.webp",
+      "season": "autumn",
+      "author": "Hurricanefan24",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morris_Arboretum_Pseudolarix_amabilis.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/pseudolarix_amabilis/leaf_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -90,6 +141,47 @@
       "height": 660
     },
     {
+      "kind": "leaf",
+      "asset": "images/pseudolarix_amabilis/leaf_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_Modrzewnik_chi%C5%84ski_2019-06-01_03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pseudolarix_amabilis/leaf_4.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_kz2.jpg",
+      "width": 900,
+      "height": 621
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pseudolarix_amabilis/leaf_5.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_kz4.jpg",
+      "width": 900,
+      "height": 577
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pseudolarix_amabilis/leaf_6.webp",
+      "season": "autumn",
+      "author": "William (Ned) Friedman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_needles.jpg",
+      "width": 900,
+      "height": 557
+    },
+    {
       "kind": "bark",
       "asset": "images/pseudolarix_amabilis/bark_1.webp",
       "author": "Chhe",
@@ -100,6 +192,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/pseudolarix_amabilis/bark_2.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_kaempferi_3zz.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "fruit",
       "asset": "images/pseudolarix_amabilis/fruit_1.webp",
       "author": "Krzysztof Ziarnek, Kenraiz",
@@ -108,6 +210,27 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_kz8.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pseudolarix_amabilis/fruit_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_kz6.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pseudolarix_amabilis/fruit_3.webp",
+      "season": "autumn",
+      "author": "William (Ned) Friedman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudolarix_amabilis_in_fall.jpg",
+      "width": 900,
+      "height": 712
     },
     {
       "kind": "flower",

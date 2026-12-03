@@ -63,6 +63,86 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/cupressus_sempervirens/tree_3.webp",
+      "author": "Christian Ferrer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vineyards_and_trees_in_Autignac_01.jpg",
+      "width": 900,
+      "height": 507
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_sempervirens/tree_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-111003-0374-Cupressus_sempervirens-habit-Hui_Noeau_Makawao-Maui_(24822366050).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_sempervirens/tree_5.webp",
+      "author": "باسم",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trees_at_AUB_(39).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_sempervirens/tree_6.webp",
+      "author": "Aleksey Churushkin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lone_tree._Bar,_Montenegro.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_sempervirens/tree_7.webp",
+      "author": "Ninaras",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cypress_tree_in_Abarkuh,_Yazd_Province_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_sempervirens/tree_8.webp",
+      "author": "Shadmehr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_tree_,_abarkooh_near_the_Yazd_-_%D8%B3%D8%B1%D9%88_%D8%A7%D8%A8%D8%B1%D9%83%D9%88%D9%87_-_panoramio.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_sempervirens/tree_9.webp",
+      "author": "Jebulon",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eretria_Cypress_Acropolis_Euboea_Greece.jpg",
+      "width": 900,
+      "height": 721
+    },
+    {
+      "kind": "tree",
+      "asset": "images/cupressus_sempervirens/tree_10.webp",
+      "author": "Friviere",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xiprers_del_cementiri_(Cupressus_sempervirens)_vista.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/cupressus_sempervirens/leaf_1.webp",
       "author": "Forest & Kim Starr",
@@ -83,6 +163,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/cupressus_sempervirens/leaf_3.webp",
+      "author": "Liné1",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cupressus_sempervirens_needles_01_by_Line1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/cupressus_sempervirens/leaf_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110209-0826-Cupressus_sempervirens-needles-Resort_Management_Group_Nursery_Kihei-Maui_(24707824539).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/cupressus_sempervirens/bark_1.webp",
       "author": "Spiritia",
@@ -90,6 +190,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cupressus_sempervirens_bark_4.jpg",
       "width": 508,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/cupressus_sempervirens/bark_2.webp",
+      "author": "Jules Verne Times Two",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mediterranean_cypress_(Cupressus_sempervirens)_bark,_Jardim_da_Pra%C3%A7a_de_Londres,_Lisbon,_Portugal_julesvernex2.jpg",
+      "width": 562,
       "height": 900
     },
     {
@@ -101,6 +211,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cypr%C3%A8s.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/cupressus_sempervirens/fruit_2.webp",
+      "author": "Pattedyr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Italiaanse_cipres,_Cupressus_sempervirens,_Arbor_Cypressus,_Hortus_Botanicus_Leiden_(NL).jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "flower",

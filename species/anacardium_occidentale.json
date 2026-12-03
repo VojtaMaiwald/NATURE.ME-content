@@ -59,6 +59,56 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/anacardium_occidentale/tree_3.webp",
+      "author": "KONE IF",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anacardier_%C3%A0_Korhogo.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/anacardium_occidentale/tree_4.webp",
+      "author": "Munkaila Sulemana",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cashew_young_plant.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/anacardium_occidentale/tree_5.webp",
+      "author": "Fatimah Bello",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cashew_leaves_by_the_roadside.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/anacardium_occidentale/tree_6.webp",
+      "author": "Royalesignature",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellow_Cashew_fruit_on_the_tree_4.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/anacardium_occidentale/tree_7.webp",
+      "author": "Mica Carboni",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Troncotras.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/anacardium_occidentale/leaf_1.webp",
       "author": "കാക്കര",
@@ -75,6 +125,36 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anacardium_occidentale_young_leaves_at_Mayyil.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/anacardium_occidentale/leaf_3.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anacardium_occidentale_11.JPG",
+      "width": 900,
+      "height": 667
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/anacardium_occidentale/leaf_4.webp",
+      "author": "Vinayaraj",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anacardium_occidentale_10.JPG",
+      "width": 707,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/anacardium_occidentale/leaf_5.webp",
+      "author": "കാക്കര",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cashew_Nut_Tree_-_%E0%B4%95%E0%B4%B6%E0%B5%81%E0%B4%AE%E0%B4%BE%E0%B4%B5%E0%B5%8D_02.JPG",
       "width": 900,
       "height": 675
     },
@@ -101,12 +181,32 @@
     {
       "kind": "fruit",
       "asset": "images/anacardium_occidentale/fruit_2.webp",
-      "author": "Wilfredor",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
       "license": "CC0 1.0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anacardium_occidentale_from_Margarita_island.jpg",
       "width": 900,
       "height": 619
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/anacardium_occidentale/fruit_3.webp",
+      "author": "കാക്കര",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cashew_Nut_Tree_-_%E0%B4%95%E0%B4%B6%E0%B5%81%E0%B4%AE%E0%B4%BE%E0%B4%B5%E0%B5%8D_07.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/anacardium_occidentale/fruit_4.webp",
+      "author": "Royalesignature",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cashew_fruit_on_the_tree.jpg",
+      "width": 900,
+      "height": 900
     },
     {
       "kind": "flower",
@@ -117,6 +217,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cashew_flower.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/anacardium_occidentale/flower_2.webp",
+      "author": "Renjusplace",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cashew_tree_(Anacardium_occidentale)._%E0%B4%95%E0%B4%B6%E0%B5%81%E0%B4%AE%E0%B4%BE%E0%B4%B5%E0%B5%8D.Flower_3.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

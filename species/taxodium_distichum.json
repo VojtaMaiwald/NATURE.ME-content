@@ -81,6 +81,70 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/taxodium_distichum/tree_5.webp",
+      "author": "Patrick Feller from Humble, Texas, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cypress_Tree,_White_Oak_Bayou,_Houston,_Texas_1002101548_(5066288746).jpg",
+      "width": 900,
+      "height": 715
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_distichum/tree_6.webp",
+      "author": "Alex Abair",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_distichum_370392103.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_distichum/tree_7.webp",
+      "season": "autumn",
+      "author": "Hibou aigri",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cypr%C3%A8s_chauves_de_la_Mare_du_Merisier_%C3%A0_Fericy.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_distichum/tree_8.webp",
+      "season": "autumn",
+      "author": "邢凱崴",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daxi_Baldcypress_forest,_Taiwan.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_distichum/tree_9.webp",
+      "season": "autumn",
+      "author": "Shiva Shenoy from Flower Mound, United States",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spanish_moss_(53310246198).jpg",
+      "width": 900,
+      "height": 588
+    },
+    {
+      "kind": "tree",
+      "asset": "images/taxodium_distichum/tree_10.webp",
+      "season": "winter",
+      "author": "Virginia State Parks staff",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FL_Swamp_in_Snow_(5304217654).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/taxodium_distichum/leaf_1.webp",
       "author": "Agnieszka Kwiecień, Nova",
@@ -101,6 +165,27 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/taxodium_distichum/leaf_3.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-06-04_14_03_06_Bald_Cypress_leaves_and_immature_cones_along_the_south_shore_of_Trap_Pond_within_Trap_Pond_State_Park_in_Sussex_County,_Delaware.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/taxodium_distichum/leaf_4.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014-11-02_14_12_30_Bald_Cypress_foliage_during_autumn_along_Hunters_Ridge_Drive_in_Hopewell_Township,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/taxodium_distichum/bark_1.webp",
       "author": "Famartin",
@@ -111,6 +196,16 @@
       "height": 900
     },
     {
+      "kind": "bark",
+      "asset": "images/taxodium_distichum/bark_2.webp",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_Botanischer_Garten,_Wurzel_einer_%22Zweizeiligen_Sumpfzypresse%22_--_2021_--_7320.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "fruit",
       "asset": "images/taxodium_distichum/fruit_1.webp",
       "author": "Jamain",
@@ -119,6 +214,27 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taxodium_distichum_cones_J1.JPG",
       "width": 668,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/taxodium_distichum/fruit_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-06-04_14_03_09_Bald_Cypress_leaves_and_immature_cones_along_the_south_shore_of_Trap_Pond_within_Trap_Pond_State_Park_in_Sussex_County,_Delaware.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/taxodium_distichum/fruit_3.webp",
+      "season": "autumn",
+      "author": "Tangopaso",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cypr%C3%A8s_chauves_%C3%A0_Vaires-sur-Marne_D201511_4_(fruit_et_feuilles).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

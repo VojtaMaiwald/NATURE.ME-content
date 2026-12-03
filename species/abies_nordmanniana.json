@@ -60,6 +60,76 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/abies_nordmanniana/tree_3.webp",
+      "author": "Vyacheslav Argenberg from Seattle, WA, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_nordmanniana_forest,_Gagra,_Abkhazia_2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_nordmanniana/tree_4.webp",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nordmann_fir_among_birches_2.jpg",
+      "width": 554,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_nordmanniana/tree_5.webp",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nordmann_fir_among_birches_1.jpg",
+      "width": 900,
+      "height": 642
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_nordmanniana/tree_6.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_nordmanniana_kz03.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_nordmanniana/tree_7.webp",
+      "author": "Chhe",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AbiesNordmanniana.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_nordmanniana/tree_8.webp",
+      "author": "Tiniko Dzadzamia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Borjomi_Kharaguli_National_Park_-_Georgia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_nordmanniana/tree_9.webp",
+      "author": "SKas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autumn_in_Mountains.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/abies_nordmanniana/leaf_1.webp",
       "author": "Simon A. Eugster",
@@ -80,6 +150,46 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/abies_nordmanniana/leaf_3.webp",
+      "author": "Enrique Dans from Madrid, Spain",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abeto.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_nordmanniana/leaf_4.webp",
+      "author": "User:Mskyrider",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uluda%C4%9F_k%C3%B6knar%C4%B1_alt.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_nordmanniana/leaf_5.webp",
+      "author": "Nicolai Schäfer, 'nize' 17:54, 27. Mär. 2009 (CET)",
+      "license": "CC BY-SA 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tanne2009a.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_nordmanniana/leaf_6.webp",
+      "author": "High Contrast",
+      "license": "CC BY 3.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jungtrieb_einer_Konifere.jpg",
+      "width": 900,
+      "height": 651
+    },
+    {
       "kind": "bark",
       "asset": "images/abies_nordmanniana/bark_1.webp",
       "author": "Krzysztof Golik",
@@ -98,6 +208,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caucasian_Fir,_young_cultivated_tree_with_cones,_Northumberland.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/abies_nordmanniana/fruit_2.webp",
+      "author": "Joaquim Gaspar",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_spec.jpg",
+      "width": 900,
+      "height": 750
     },
     {
       "kind": "flower",

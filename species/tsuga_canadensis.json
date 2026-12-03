@@ -70,6 +70,78 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/tsuga_canadensis/tree_4.webp",
+      "author": "IrenaKol",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trutnov,_Jedlovec_kanadsk%C3%BD.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tsuga_canadensis/tree_5.webp",
+      "author": "Janusz Krzyżek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gmina_Zabierz%C3%B3w_Balice_pomnik_przyrody_Choina_kanadyjska_Tsuga_canadensis.jpg",
+      "width": 551,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tsuga_canadensis/tree_6.webp",
+      "author": "Jana Sekyrová",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jedlovec_kanadsk%C3%BD,_Trutnov_(02).jpg",
+      "width": 673,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tsuga_canadensis/tree_7.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-09-24_12_33_03_A_grove_of_Eastern_Hemlocks_near_the_end_of_Lake_Road_in_Berlin,_Rensselaer_County,_New_York.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tsuga_canadensis/tree_8.webp",
+      "author": "Nicholas A. Tonelli from Pennsylvania, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_Nicholas_T_-_Snyder-Middleswarth_Natural_Area_(6).jpg",
+      "width": 691,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tsuga_canadensis/tree_9.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-09-24_12_23_29_A_Canadian_Hemlock_growing_on_a_boulder_along_Lake_Road_in_Berlin,_Rensselaear_County,_New_York.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/tsuga_canadensis/tree_10.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-10-17_13_29_17_Autumn_view_of_the_structure_at_228_Spring_Lake_Road_within_a_grove_of_Eastern_Hemlocks_in_Berlin,_Rensselaer_County,_New_York.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/tsuga_canadensis/leaf_1.webp",
       "author": "Famartin",
@@ -90,6 +162,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/tsuga_canadensis/leaf_3.webp",
+      "author": "James Lee from Chester, NH, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuga_canadensis_foliage_Chester_NH.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tsuga_canadensis/leaf_4.webp",
+      "author": "Joseph O'Brien, Northeastern Area Archive, USDA Forest Service",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuga_canadensis_foliage_cones.jpg",
+      "width": 900,
+      "height": 609
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/tsuga_canadensis/leaf_5.webp",
+      "author": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuga_canadensis_(Canadian_hemlock)_5_(49046836828).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "bark",
       "asset": "images/tsuga_canadensis/bark_1.webp",
       "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
@@ -98,6 +200,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canadian_Hemlock_Tsuga_canadensis_Bark_Vertical.jpg",
       "width": 596,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/tsuga_canadensis/bark_2.webp",
+      "author": "and (c)2016 Derek Ramsey ( Ram-Man )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canadian_Hemlock_Tsuga_canadensis_Bark_Horizontal.jpg",
+      "width": 900,
+      "height": 596
     },
     {
       "kind": "fruit",
@@ -118,6 +230,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuga_canadensis_immature_cones.jpg",
       "width": 900,
       "height": 590
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/tsuga_canadensis/fruit_3.webp",
+      "author": "bobistraveling on Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsuga_canadensis_cones_Linville.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

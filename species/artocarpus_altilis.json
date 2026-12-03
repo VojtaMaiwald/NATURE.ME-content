@@ -60,6 +60,56 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/artocarpus_altilis/tree_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-091104-8951-Artocarpus_altilis-habit-Kahanu_Gardens_NTBG_Kaeleku_Hana-Maui_(24361519613).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/artocarpus_altilis/tree_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-091104-0773-Artocarpus_altilis-habit-Kahanu_Gardens_NTBG_Kaeleku_Hana-Maui_(24360710593).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/artocarpus_altilis/tree_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120606-9585-Artocarpus_altilis-habit-Kahanu_Gardens_Hana-Maui_(25051925651).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/artocarpus_altilis/tree_6.webp",
+      "author": "Sarang",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artocarpus_tree.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/artocarpus_altilis/tree_7.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120606-6994-Artocarpus_altilis-fruiting_habit-Kahanu_Gardens_Hana-Maui_(25051360671).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/artocarpus_altilis/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -76,6 +126,46 @@
       "license": "CC BY 3.0 US",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120606-9587-Artocarpus_altilis-fruit_and_leaves-Kahanu_Gardens_Hana-Maui_(24777515809).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/artocarpus_altilis/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120606-7007-Artocarpus_altilis-leaves-Kahanu_Gardens_Hana-Maui_(25144669535).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/artocarpus_altilis/leaf_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120606-7006-Artocarpus_altilis-leaves-Kahanu_Gardens_Hana-Maui_(24776967359).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/artocarpus_altilis/leaf_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120606-6998-Artocarpus_altilis-leaf_on_ground-Kahanu_Gardens_Hana-Maui_(25118304516).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/artocarpus_altilis/leaf_6.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-120606-6999-Artocarpus_altilis-leaves-Kahanu_Gardens_Hana-Maui_(24517798263).jpg",
       "width": 900,
       "height": 675
     },
@@ -100,6 +190,36 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/artocarpus_altilis/fruit_2.webp",
+      "author": "Noblevmy at Malayalam Wikipedia",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E0%B4%B6%E0%B5%80%E0%B4%AE%E0%B4%AA%E0%B5%8D%E0%B4%B2%E0%B4%BE%E0%B4%B5%E0%B5%8D.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/artocarpus_altilis/fruit_3.webp",
+      "author": "Hans Hillewaert",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artocarpus_altilis_(fruit).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/artocarpus_altilis/fruit_4.webp",
+      "author": "MKwek",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breadfruit_(Artocarpus_altilis),_Malaysia.JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "flower",
       "asset": "images/artocarpus_altilis/flower_1.webp",
       "author": "阿橋 HQ",
@@ -108,6 +228,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%BA%B5%E5%8C%85%E6%A8%B9_Artocarpus_altilis_-%E9%A6%99%E6%B8%AF%E8%BF%AA%E6%AC%A3%E6%B9%96_Inspiration_Lake,_Hong_Kong-_(9222679304).jpg",
       "width": 900,
       "height": 674
+    },
+    {
+      "kind": "flower",
+      "asset": "images/artocarpus_altilis/flower_2.webp",
+      "author": "Shagil Kannur",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artocarpus_altilis_2.jpg",
+      "width": 506,
+      "height": 900
     }
   ]
 }

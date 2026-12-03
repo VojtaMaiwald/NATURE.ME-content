@@ -59,6 +59,56 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/abies_grandis/tree_3.webp",
+      "author": "Chris Schnepf, University of Idaho, United States",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_grandis_crownoldtree.jpg",
+      "width": 720,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_grandis/tree_4.webp",
+      "author": "Mindax25",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%BCstentanne_am_Forsthaus_L%C3%B6hen,_Iserlohn.jpg",
+      "width": 716,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_grandis/tree_5.webp",
+      "author": "mattbuck ( category )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dockray_MMB_06.jpg",
+      "width": 900,
+      "height": 584
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_grandis/tree_6.webp",
+      "author": "Orcaborealis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_fir_-Abies_grandis_-Trondheim_city_hills.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_grandis/tree_7.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_grandis_trunk.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/abies_grandis/leaf_1.webp",
       "author": "Sten Porse",
@@ -79,6 +129,46 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/abies_grandis/leaf_3.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_grandis_001.jpg",
+      "width": 900,
+      "height": 703
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_grandis/leaf_4.webp",
+      "author": "No machine-readable author provided. Wsiegmund assumed (based on copyright claims)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_grandis_01248.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_grandis/leaf_5.webp",
+      "author": "Averater",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_grandis_03.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_grandis/leaf_6.webp",
+      "author": "No machine-readable author provided. Wsiegmund assumed (based on copyright claims)",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_grandis_01243.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/abies_grandis/bark_1.webp",
       "author": "MPF",
@@ -87,6 +177,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_grandis_bark.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/abies_grandis/bark_2.webp",
+      "author": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hortus_Haren_(Groningen)_13-12-2025._(actm.)_15.jpg",
+      "width": 900,
+      "height": 643
     },
     {
       "kind": "fruit",

@@ -61,6 +61,56 @@
       "height": 603
     },
     {
+      "kind": "tree",
+      "asset": "images/paubrasilia_echinata/tree_3.webp",
+      "author": "Rodrigo Silveira Camargo at en.wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brazilwood_tree_in_Vit%C3%B3ria,_ES,_Brazil.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/paubrasilia_echinata/tree_4.webp",
+      "author": "Mariordo (Mario Roberto Duran Ortiz)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pau-brasil_Pal%C3%A1cio_dos_Bandeirantes_02_2015_SAO103.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/paubrasilia_echinata/tree_5.webp",
+      "author": "Gabriel Collares",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pau-brasil,_ou_ibirapitanga_(do_tupi_ybyrapytanga).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/paubrasilia_echinata/tree_6.webp",
+      "author": "Der Kolonist",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caesalpinia-echinata.jpg",
+      "width": 900,
+      "height": 736
+    },
+    {
+      "kind": "tree",
+      "asset": "images/paubrasilia_echinata/tree_7.webp",
+      "author": "Jonathan Wilkins",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pau_Brasil_flor_com_abelha.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/paubrasilia_echinata/leaf_1.webp",
       "author": "Eurico Zimbres Zimbres",
@@ -81,6 +131,26 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/paubrasilia_echinata/leaf_3.webp",
+      "author": "Pescarts",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Folha_de_Pau-brasil.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/paubrasilia_echinata/leaf_4.webp",
+      "author": "Carlo Brescia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caesalpinia_echinata_-_Jardim_Bot%C3%A2nico_de_S%C3%A3o_Paulo_-_DSC_0166.jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "bark",
       "asset": "images/paubrasilia_echinata/bark_1.webp",
       "author": "Der Kolonist",
@@ -89,6 +159,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caesalpinia-echinata-Rinde.JPG",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/paubrasilia_echinata/bark_2.webp",
+      "author": "Daderot",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caesalpinia_echinata_-_Jardim_Bot%C3%A2nico_de_S%C3%A3o_Paulo_-_IMG_0347.jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -101,6 +181,26 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/paubrasilia_echinata/fruit_2.webp",
+      "author": "Mauroguanandi",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brazilwoodspinylegumens.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/paubrasilia_echinata/fruit_3.webp",
+      "author": "mauro halpern",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Legumesecopaubrasil.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "flower",
       "asset": "images/paubrasilia_echinata/flower_1.webp",
       "author": "User:Brandizzi",
@@ -109,6 +209,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_of_Brazilwood,_in_Bras%C3%ADlia_2.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/paubrasilia_echinata/flower_2.webp",
+      "author": "User:Brandizzi",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_of_Brazilwood,_in_Bras%C3%ADlia_3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/paubrasilia_echinata/flower_3.webp",
+      "author": "Leoadec",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brazilwood_flower.jpeg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

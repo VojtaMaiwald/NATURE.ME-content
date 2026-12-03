@@ -59,6 +59,86 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_palustris/tree_3.webp",
+      "author": "YourWorldExplorer",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beautiful_Pine_Tree_-_panoramio.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_palustris/tree_4.webp",
+      "author": "YourWorldExplorer",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oddly_Shaped_Pine_Tree_-_panoramio.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_palustris/tree_5.webp",
+      "author": "Hillebrand Steve, U.S. Fish and Wildlife Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_savannas_are_open_nearly_treeless_landscapes.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_palustris/tree_6.webp",
+      "author": "USFWS/Southeast",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Longleaf_pine_habitat_(33748135511).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_palustris/tree_7.webp",
+      "author": "YourWorldExplorer",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eagle_Nest_-_panoramio.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_palustris/tree_8.webp",
+      "author": "Chuck Bargeron, University of Georgia",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_palustris_UGA1.jpg",
+      "width": 628,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_palustris/tree_9.webp",
+      "author": "Department of the Interior. U.S. Fish and Wildlife Service. National Conservation Training Center. 10/1997-8888",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marked_trees._-_DPLA_-_84cb4073d647b083a5790fb98811bb46.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_palustris/tree_10.webp",
+      "author": "USFWS/Southeast",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Longleaf_pine_habitat_(33877629955).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_palustris/leaf_1.webp",
       "author": "Aaron Liston",
@@ -79,6 +159,36 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/pinus_palustris/leaf_3.webp",
+      "author": "David J. Stang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_palustris_5zz.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_palustris/leaf_4.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_palustris_folaige.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_palustris/leaf_5.webp",
+      "author": "William D. Boyer, USDA Forest Service",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_palustris_USDA2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "bark",
       "asset": "images/pinus_palustris/bark_1.webp",
       "author": "David J. Stang",
@@ -87,6 +197,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_palustris_6zz.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_palustris/bark_2.webp",
+      "author": "PumpkinSky",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_palustris_bark_7_NBG_LR.jpg",
+      "width": 851,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -107,6 +227,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charred_Pine_Cone_(8535520146).jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_palustris/fruit_3.webp",
+      "author": "Alachua County",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_palustris,_Watermelon_Pond_Preserve,_Florida.jpg",
+      "width": 900,
+      "height": 643
     }
   ]
 }

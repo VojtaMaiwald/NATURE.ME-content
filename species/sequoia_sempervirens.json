@@ -59,6 +59,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/sequoia_sempervirens/tree_3.webp",
+      "author": "Missvain",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parson_Jones_Tree_-_January_2023_-_Sarah_Stierch_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoia_sempervirens/tree_4.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muir_Woods_Path_Through_Trees_June_2022.jpg",
+      "width": 900,
+      "height": 679
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoia_sempervirens/tree_5.webp",
+      "author": "bluesbby from Mountain View, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Death_of_a_redwood_tree_(4723284372).jpg",
+      "width": 518,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoia_sempervirens/tree_6.webp",
+      "author": "Philip Halling",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coastal_Redwood_trees_-_geograph.org.uk_-_5666470.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoia_sempervirens/tree_7.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-08-11_09_16_10_Coast_Redwood_grove_along_Bear_Creek_Road_on_the_outskirts_of_Boulder_Creek_in_Santa_Cruz_County,_California.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoia_sempervirens/tree_8.webp",
+      "author": "mdornseif",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chandelier_Tree_-_Maximillian_Dornseif.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoia_sempervirens/tree_9.webp",
+      "author": "Bernt Rostad",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Parson_Jones_Tree_(2878934126).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/sequoia_sempervirens/leaf_1.webp",
       "author": "brewbooks from near Seattle, USA",
@@ -79,6 +149,26 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/sequoia_sempervirens/leaf_3.webp",
+      "author": "brewbooks from near Seattle, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sequoia_sempervirens_needles_-_Flickr_-_brewbooks_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/sequoia_sempervirens/leaf_4.webp",
+      "author": "brewbooks from near Seattle, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sequoia_sempervirens_needles_(underside)_-_Flickr_-_brewbooks.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/sequoia_sempervirens/bark_1.webp",
       "author": "Famartin",
@@ -87,6 +177,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-08-09_17_20_26_Bark_on_a_Coast_Redwood_along_the_Redwood_Grove_Trail_within_Henry_Cowell_Redwoods_State_Park_in_Felton,_Santa_Cruz_County,_California.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sequoia_sempervirens/bark_2.webp",
+      "author": "Krzysztof Golik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bark_of_Sequoia_sempervirens.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "fruit",
@@ -105,6 +205,16 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-03-28_08_19_08_Immature_cones_on_a_Coast_Redwood_viewed_from_the_South_Mathilda_Avenue_overpass_over_the_rail_line_in_Sunnyvale,_Santa_Clara_County,_California.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sequoia_sempervirens/fruit_3.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-03-28_08_19_19_Mature_cone_on_a_Coast_Redwood_viewed_from_the_South_Mathilda_Avenue_overpass_over_the_rail_line_in_Sunnyvale,_Santa_Clara_County,_California.jpg",
       "width": 900,
       "height": 675
     }

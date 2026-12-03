@@ -62,6 +62,77 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_wallichiana/tree_3.webp",
+      "author": "MITESHSTHA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manaslu_Circuit_Trek_-_Tree_Resilience.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_wallichiana/tree_4.webp",
+      "author": "Jebulon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_wallichiana_tree_1844.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_wallichiana/tree_5.webp",
+      "author": "Unknown author",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhutan_pine_tree.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_wallichiana/tree_6.webp",
+      "author": "Hassan Ghaznavi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_with_the_tree.JPG",
+      "width": 672,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_wallichiana/tree_7.webp",
+      "author": "Abidalicu",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trees_on_bank_of_River.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_wallichiana/tree_8.webp",
+      "author": "Ibrash Pasha",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lawari_Top_Dir_-Chitral.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_wallichiana/tree_9.webp",
+      "season": "winter",
+      "author": "A rsoud",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_rsoud_Evening_after_Snow.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_wallichiana/leaf_1.webp",
       "author": "Sanu N",
@@ -80,6 +151,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhutan_pine_foliage.JPG",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_wallichiana/leaf_3.webp",
+      "author": "Agnieszka Kwiecień, Nova",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_wallichiana_Sosna_himalajska_2010-06-11_01.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_wallichiana/leaf_4.webp",
+      "author": "Kachakar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drzewo_iglaste.jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "bark",
@@ -110,6 +201,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_wallichiana_female_cones_(01).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_wallichiana/fruit_3.webp",
+      "author": "Meneerke bloem",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_wallichiana_cone_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_wallichiana/fruit_4.webp",
+      "author": "AliyanAbbas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conifer_cone.JPG",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "flower",

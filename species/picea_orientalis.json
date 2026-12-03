@@ -61,6 +61,66 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/picea_orientalis/tree_3.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conical_Haystacks_03.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_orientalis/tree_4.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Higland_K%C3%BCmbet_-_K%C3%BCmbet_Yaylas%C4%B1,_Giresun_2019-27.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_orientalis/tree_5.webp",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Higland_K%C3%BCmbet_-_K%C3%BCmbet_Yaylas%C4%B1,_Giresun_2019-29.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_orientalis/tree_6.webp",
+      "author": "Tiniko Dzadzamia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Borjomi_Kharaguli_National_Park_-_Georgia.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_orientalis/tree_7.webp",
+      "author": "Tiniko Dzadzamia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Borjomi_Kharaguli_National_Park_-_Georgia_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_orientalis/tree_8.webp",
+      "author": "Tiniko Dzadzamia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abastumani.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/picea_orientalis/leaf_1.webp",
       "author": "Marija Gajić",
@@ -79,6 +139,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_orientalis1.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_orientalis/leaf_3.webp",
+      "author": "shioshvili at Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_orientalis_foliage_Bakuriani.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_orientalis/leaf_4.webp",
+      "author": "Soghomon Matevosyan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:.%D4%BE%D5%A1%D5%B2%D5%AB%D5%AF_156.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_orientalis/leaf_5.webp",
+      "author": "Soghomon Matevosyan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:.%D4%BE%D5%A1%D5%B2%D5%AB%D5%AF_155.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "bark",
@@ -108,6 +198,26 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016.04.12_18.18.56_DSC03335_-_Flickr_-_andrey_zharkikh.jpg",
       "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/picea_orientalis/fruit_3.webp",
+      "author": "Elektryczne jabłko",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea-orientalis-aureospicata2.JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/picea_orientalis/fruit_4.webp",
+      "author": "Petr Filippov",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_orientalis_zampach5.JPG",
+      "width": 673,
       "height": 900
     }
   ]

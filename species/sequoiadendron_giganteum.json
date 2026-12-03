@@ -59,6 +59,86 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/sequoiadendron_giganteum/tree_3.webp",
+      "author": "miriam.mollerus",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Three_of_Us_in_the_Floyd_Otter_Tree.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoiadendron_giganteum/tree_4.webp",
+      "author": "dronepicr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mammutbaum_Yosemite_(22222938996).jpg",
+      "width": 479,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoiadendron_giganteum/tree_5.webp",
+      "author": "Mike Murphy ( talk · contribs )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grizzly_Giant_Mariposa_Grove.jpg",
+      "width": 487,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoiadendron_giganteum/tree_6.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_President_(tree),_Sequoia_National_Park_-_June_2022.jpg",
+      "width": 664,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoiadendron_giganteum/tree_7.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sentinel_Tree,_Sequoia_National_Park,_CA_(June_2022).jpg",
+      "width": 668,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoiadendron_giganteum/tree_8.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sentinel_Tree,_Sequoia_National_Park_-_June_2022.jpg",
+      "width": 664,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoiadendron_giganteum/tree_9.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chief_Sequoyah_Tree_(distance)_in_Sequoia_National_Park_-_July_2023.jpg",
+      "width": 655,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/sequoiadendron_giganteum/tree_10.webp",
+      "author": "Marty Aligata",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_Grant_Tree_in_Kings_Canyon_National_Park_June_2022.jpg",
+      "width": 423,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/sequoiadendron_giganteum/leaf_1.webp",
       "author": "Famartin",
@@ -79,6 +159,16 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/sequoiadendron_giganteum/leaf_3.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-05-13_12_28_59_Giant_Sequoia_needles_along_Burlington_County_Route_541_(Mount_Holly_Road)_in_Burlington_Township,_Burlington_County,_New_Jersey.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/sequoiadendron_giganteum/bark_1.webp",
       "author": "Dominicus Johannes Bergsma",
@@ -87,6 +177,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mammoetboom_(Sequoiadendron_giganteum)_Hortus_Haren.JPG",
       "width": 843,
       "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/sequoiadendron_giganteum/bark_2.webp",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yosemite_National_Park_(CA,_USA),_Mariposa_Grove_of_Giant_Sequoias_--_2022_--_2760.jpg",
+      "width": 900,
+      "height": 600
     },
     {
       "kind": "fruit",
@@ -107,6 +207,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giant_sequoia_cones_on_the_forest_floor,_Nelder_Grove.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/sequoiadendron_giganteum/fruit_3.webp",
+      "author": "CFCF",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Redwood_cones.JPG",
+      "width": 900,
+      "height": 578
     },
     {
       "kind": "flower",

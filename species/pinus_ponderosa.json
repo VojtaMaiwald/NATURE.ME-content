@@ -59,6 +59,78 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_ponderosa/tree_3.webp",
+      "season": "winter",
+      "author": "Montanabw",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hanging_tree_in_Jeffco_03.JPG",
+      "width": 869,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_ponderosa/tree_4.webp",
+      "author": "Mitch from Costa Mesa, CA, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_ponderosa_benthamiana_San_Gorgonio.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_ponderosa/tree_5.webp",
+      "author": "Matt Lavin",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_ponderosa_var._ponderosa_001_%E2%80%94_Matt_Lavin.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_ponderosa/tree_6.webp",
+      "author": "Matt Lavin from Bozeman, Montana, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_ponderosa_var._scopulorum_(top_of_Brandon_Butte)_(7458436276).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_ponderosa/tree_7.webp",
+      "author": "inkknife_2000 (7.5 million views +)",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forest_Wild_Flowers,_Sisters,_OR_9-1-13zg_(9880045155).jpg",
+      "width": 759,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_ponderosa/tree_8.webp",
+      "season": "autumn",
+      "author": "OnionGuyz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AutumnTrees2019-2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_ponderosa/tree_9.webp",
+      "author": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_ponderosa_subsp._scopulorum,_Dinosaur_Ridge,_Denver,_Colorado_2017-09-30_1730.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_ponderosa/leaf_1.webp",
       "author": "Dcrjsr",
@@ -90,6 +162,26 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/pinus_ponderosa/leaf_4.webp",
+      "author": "Forest Service Northern Region from Missoula, MT, USA",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponderosa_Pine_cones,_Idaho_Panhandle_National_Forest.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_ponderosa/leaf_5.webp",
+      "author": "Matt Lavin",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_ponderosa_var._ponderosa_002_%E2%80%94_Matt_Lavin.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/pinus_ponderosa/bark_1.webp",
       "author": "Rhododendrites",
@@ -97,6 +189,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponderosa_pine_bark_(68450).jpg",
       "width": 683,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_ponderosa/bark_2.webp",
+      "author": "Forest Service - Northern Region",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponderosa_pine_bark_(51811729362).jpg",
+      "width": 600,
       "height": 900
     },
     {
@@ -108,6 +210,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-04-30_15_57_36_Ponderosa_Pine_branch,_needles_and_cone_along_the_Trail_Canyon_Trail_in_the_Mount_Charleston_Wilderness,_Nevada_about_1.9_miles_north_of_the_trailhead.jpg",
       "width": 675,
       "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_ponderosa/fruit_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-04-30_15_57_23_Ponderosa_Pine_branch,_needles_and_cone_along_the_Trail_Canyon_Trail_in_the_Mount_Charleston_Wilderness,_Nevada_about_1.9_miles_north_of_the_trailhead.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_ponderosa/fruit_3.webp",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_ponderosa_subsp._ponderosa_cones_and_shoots_1.JPG",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "flower",

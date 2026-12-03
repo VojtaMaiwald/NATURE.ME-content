@@ -59,6 +59,86 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_longaeva/tree_3.webp",
+      "author": "Clinton Steeds at Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_monophylla_tree.jpg",
+      "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_longaeva/tree_4.webp",
+      "author": "Joe Decruyenaere",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_longaeva_mature_tree_Patriarch_Grove.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_longaeva/tree_5.webp",
+      "author": "Anauxite on Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_longaeva_Patriarch.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_longaeva/tree_6.webp",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Bristlecone_Pine_Forest,_California_1989_05.jpg",
+      "width": 900,
+      "height": 596
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_longaeva/tree_7.webp",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Bristlecone_Pine_Forest,_California_1989_08.jpg",
+      "width": 900,
+      "height": 602
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_longaeva/tree_8.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-07-13_15_14_15_A_Great_Basin_Bristlecone_Pine_along_the_North_Loop_Trail_about_7.0_miles_west_of_the_trailhead_in_the_Mount_Charleston_Wilderness,_Nevada.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_longaeva/tree_9.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-07-13_10_39_14_A_Great_Basin_Bristlecone_Pine_along_the_North_Loop_Trail_about_9.0_miles_west_of_the_trailhead_in_the_Mount_Charleston_Wilderness,_Nevada.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_longaeva/tree_10.webp",
+      "author": "Maximowiczsa",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bristlecone_from_Bryce_Canyon.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_longaeva/leaf_1.webp",
       "author": "Dcrjsr",
@@ -79,6 +159,36 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/pinus_longaeva/leaf_3.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015-07-13_07_51_18_Great_Basin_Bristlecone_Pine_foliage_and_pollen_cones_along_the_North_Loop_Trail_about_5.7_miles_west_of_the_trailhead_in_the_Mount_Charleston_Wilderness,_Nevada.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_longaeva/leaf_4.webp",
+      "author": "Dcrjsr",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bristlecone_Pinus_longaeva_young_cone.jpg",
+      "width": 900,
+      "height": 705
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_longaeva/leaf_5.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_longaeva_kz03.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/pinus_longaeva/bark_1.webp",
       "author": "Dcrjsr",
@@ -86,6 +196,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bristlecone_Pinus_longaeva_twisted_grain.jpg",
       "width": 648,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_longaeva/bark_2.webp",
+      "author": "Adumbvoget at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bristlecone_pine_closeup.jpg",
+      "width": 675,
       "height": 900
     },
     {

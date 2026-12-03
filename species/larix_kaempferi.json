@@ -70,6 +70,80 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/larix_kaempferi/tree_4.webp",
+      "author": "Silence-is-infinite",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Mell_Fell_-_trees.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_kaempferi/tree_5.webp",
+      "season": "winter",
+      "author": "Alpsdake",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_kaempferi_with_hard_rime.JPG",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_kaempferi/tree_6.webp",
+      "author": "Σ64",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_kaempferi_12.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_kaempferi/tree_7.webp",
+      "season": "autumn",
+      "author": "Σ64",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_kaempferi_10.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_kaempferi/tree_8.webp",
+      "season": "autumn",
+      "author": "lumoplank",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kamikochi_-_Kamikochi6531.jpg",
+      "width": 900,
+      "height": 625
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_kaempferi/tree_9.webp",
+      "season": "winter",
+      "author": "Thomas Dreger, Suhl",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_kaempferi_Th_Dreger_Winter.jpg",
+      "width": 900,
+      "height": 794
+    },
+    {
+      "kind": "tree",
+      "asset": "images/larix_kaempferi/tree_10.webp",
+      "author": "Σ64",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mt.Fuji_from_Mt.Himetsugi_08.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "leaf",
       "asset": "images/larix_kaempferi/leaf_1.webp",
       "author": "Σ64",
@@ -90,6 +164,26 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/larix_kaempferi/leaf_3.webp",
+      "author": "William (Ned) Friedman",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_kaempferi_needles.jpg",
+      "width": 900,
+      "height": 621
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/larix_kaempferi/leaf_4.webp",
+      "author": "Walcoford",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_kaempferi_twig.JPG",
+      "width": 662,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/larix_kaempferi/bark_1.webp",
       "author": "(c)2007 Derek Ramsey ( Ram-Man )",
@@ -106,6 +200,26 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_kaempferi_cones_-_panoramio_(1).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/larix_kaempferi/fruit_2.webp",
+      "author": "graph by Mike Peel ( www.mikepeel.net )",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_tree,_Jodrell_Bank.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/larix_kaempferi/fruit_3.webp",
+      "author": "Pudelek",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larix_kaempferi_cones_3.jpg",
       "width": 900,
       "height": 675
     },

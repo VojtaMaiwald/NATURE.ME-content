@@ -59,6 +59,56 @@
       "height": 606
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_thunbergii/tree_3.webp",
+      "author": "SpanishSnake",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bay_park_tree.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_thunbergii/tree_4.webp",
+      "author": "そらみみ (Soramimi)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trees_in_Imperial_Palace_Plaza.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_thunbergii/tree_5.webp",
+      "author": "Yanajin33",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goyu_Pine_Tree-Lined_Street_-_Avenue3.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_thunbergii/tree_6.webp",
+      "author": "neepster",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Imperial_Palace_Trees_(8121136424).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_thunbergii/tree_7.webp",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neagarinomatsu_Pine_Tree_in_Kenroku_Garden.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_thunbergii/leaf_1.webp",
       "author": "Forest & Kim Starr",
@@ -79,12 +129,42 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/pinus_thunbergii/leaf_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110307-2218-Pinus_thunbergii-needles-Kula_Botanical_Garden-Maui_(25077815595).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_thunbergii/leaf_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-110331-4559-Pinus_thunbergii-needles-Shibuya_Farm_Kula-Maui_(24786298230).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "bark",
       "asset": "images/pinus_thunbergii/bark_1.webp",
       "author": "KATHERINE WAGNER-REISS",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_thunbergii_bark.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/pinus_thunbergii/bark_2.webp",
+      "author": "Ping an Chang",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%BB%91%E6%9D%BE_Pinus_thunbergii_20211007185113_08.jpg",
       "width": 675,
       "height": 900
     },
@@ -99,6 +179,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/pinus_thunbergii/fruit_2.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_thunbergii_kz03.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "flower",
       "asset": "images/pinus_thunbergii/flower_1.webp",
       "season": "spring",
@@ -108,6 +198,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_thunbergii_kz06.jpg",
       "width": 600,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/pinus_thunbergii/flower_2.webp",
+      "author": "阿橋 HQ",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E4%B8%89%E6%B2%B3%E9%BB%91%E6%9D%BE_Pinus_thunbergii_Mikawa_-%E9%A6%99%E6%B8%AF%E8%8A%B1%E5%B1%95_Hong_Kong_Flower_Show-_(9216081834).jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

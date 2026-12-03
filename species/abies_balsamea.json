@@ -59,6 +59,78 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/abies_balsamea/tree_3.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-09-21_14_36_54_View_southeast_from_Lookout_Rock_on_Equinox_Mountain_in_Manchester,_Bennington_County,_Vermont.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_balsamea/tree_4.webp",
+      "season": "autumn",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-10-17_14_30_35_View_east-northeast_from_Lookout_Rock_on_Equinox_Mountain_in_Manchester,_Bennington_County,_Vermont.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_balsamea/tree_5.webp",
+      "author": "abdallahh from Montréal, Canada",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_Forillon.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_balsamea/tree_6.webp",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_15-p.bot-abie.bal-41.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_balsamea/tree_7.webp",
+      "author": "dvs",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_phanerolepis.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_balsamea/tree_8.webp",
+      "season": "winter",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020-10-17_14_22_58_Balsam_Firs_covered_in_a_light_coating_of_snow_along_the_Lookout_Rock_Trail_on_Equinox_Mountain_in_Manchester,_Bennington_County,_Vermont.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_balsamea/tree_9.webp",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_15-p.bot-abie.bal-60.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/abies_balsamea/leaf_1.webp",
       "author": "Joseph O'Brien, USDA Forest Service, United States",
@@ -90,6 +162,26 @@
       "height": 600
     },
     {
+      "kind": "leaf",
+      "asset": "images/abies_balsamea/leaf_4.webp",
+      "author": "Robert H. Mohlenbrock @ USDA-NRCS PLANTS Database / USDA NRCS. 1995. Northeast wetland flora: Field office guide to p...",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_branch.jpg",
+      "width": 900,
+      "height": 612
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_balsamea/leaf_5.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_kz01.jpg",
+      "width": 900,
+      "height": 643
+    },
+    {
       "kind": "bark",
       "asset": "images/abies_balsamea/bark_1.webp",
       "author": "Keith Kanoti, Maine Forest Service, United States",
@@ -97,6 +189,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_bark.jpg",
       "width": 736,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/abies_balsamea/bark_2.webp",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-09-17_13_51_21_Bark_of_a_Balsam_Fir_along_Rensselaer_County_Route_42_(Taborton_Road)_in_Berlin,_Rensselaer_County,_New_York.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -110,6 +212,16 @@
       "height": 900
     },
     {
+      "kind": "fruit",
+      "asset": "images/abies_balsamea/fruit_2.webp",
+      "author": "Cephas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_cones_Niapiskau_02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flower",
       "asset": "images/abies_balsamea/flower_1.webp",
       "author": "Cephas",
@@ -118,6 +230,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_PrRM_03.jpg",
       "width": 900,
       "height": 900
+    },
+    {
+      "kind": "flower",
+      "asset": "images/abies_balsamea/flower_2.webp",
+      "author": "Joseph O'Brien, USDA Forest Service, United States",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_balsamea_pollen_cones1.jpg",
+      "width": 900,
+      "height": 675
     }
   ]
 }

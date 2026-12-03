@@ -59,6 +59,66 @@
       "height": 675
     },
     {
+      "kind": "tree",
+      "asset": "images/pinus_radiata/tree_3.webp",
+      "author": "Jonah Probell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tall_tree_-_panoramio.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_radiata/tree_4.webp",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_radiata_in_Golden_Valley_Tree_Park,_May_2022_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_radiata/tree_5.webp",
+      "author": "dalvenjah on Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_radiata_BigSur.jpg",
+      "width": 746,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_radiata/tree_6.webp",
+      "author": "Rob Chandler",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Original_Party_Tree!,_Hobbiton,_New_Zealand.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_radiata/tree_7.webp",
+      "author": "Sharon Mollerus",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monterey_Pine_%26_Cypress_trees,_Point_Lobos_State_Natural_Preserve_1_18_19_(46082314034).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "tree",
+      "asset": "images/pinus_radiata/tree_8.webp",
+      "author": "RyanGWU82 at Flickr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_radiata_HuckleberryHill1.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/pinus_radiata/leaf_1.webp",
       "author": "McKay Savage from London, UK",
@@ -77,6 +137,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_radiata_(Monterey_Pine)_-_foliage_-_Flickr_-_S._Rae.jpg",
       "width": 900,
       "height": 849
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_radiata/leaf_3.webp",
+      "author": "Dinkum",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pinus_radiata_Montjuic.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_radiata/leaf_4.webp",
+      "author": "Tom Corser",
+      "license": "CC BY-SA 2.0 UK",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/uk/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dove_on_power_line.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/pinus_radiata/leaf_5.webp",
+      "author": "Robsphotos",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_tree_needles_close_up_2.jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "bark",
@@ -105,6 +195,16 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_cone_from_california_beach_1.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/pinus_radiata/fruit_3.webp",
+      "author": "Forest & Kim Starr",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr_070908-9270_Pinus_radiata.jpg",
       "width": 900,
       "height": 675
     },

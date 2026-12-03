@@ -72,6 +72,76 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/picea_pungens/tree_4.webp",
+      "author": "Юрий Д.К",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow_-_August_2025_-_Kremlin_Wall,_Senate_Palace.jpg",
+      "width": 900,
+      "height": 603
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_pungens/tree_5.webp",
+      "author": "Юрий Д.К",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Efremov_-_2025._Picea_pungens.jpg",
+      "width": 557,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_pungens/tree_6.webp",
+      "author": "Юрий Д.К",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Efremov_-_September_2025_-_Old_spruce_tree_on_Stroiteley_St1.jpg",
+      "width": 900,
+      "height": 674
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_pungens/tree_7.webp",
+      "author": "The original uploader was Billy Hathorn at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spruce_tree_IMG_0444.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_pungens/tree_8.webp",
+      "author": "Emma YSU",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_Emma_YSU_04.jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_pungens/tree_9.webp",
+      "author": "Quinn Dombrowski from Chicago, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_pungens_Bryce_Canyon_NP_2.jpg",
+      "width": 603,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/picea_pungens/tree_10.webp",
+      "author": "Simkinseled",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_tree_against_the_sky.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/picea_pungens/leaf_1.webp",
       "author": "Wilhelm Zimmerling PAR",
@@ -92,6 +162,36 @@
       "height": 841
     },
     {
+      "kind": "leaf",
+      "asset": "images/picea_pungens/leaf_3.webp",
+      "author": "Lazaregagnidze",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E1%83%9C%E1%83%90%E1%83%AB%E1%83%95%E1%83%98_%E1%83%A9%E1%83%AE%E1%83%95%E1%83%9A%E1%83%94%E1%83%A2%E1%83%98%E1%83%90_Picea_pungens_Blaufichte_(2).JPG",
+      "width": 900,
+      "height": 598
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_pungens/leaf_4.webp",
+      "author": "Crusier",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_pungens_mlode_pedy.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/picea_pungens/leaf_5.webp",
+      "author": "Jeffrey J. Witcosky, USDA Forest Service",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea_pungens_USDA5.jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/picea_pungens/bark_1.webp",
       "author": "Illustratedjc",
@@ -99,6 +199,16 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Picea-pungens-fk2.JPG",
       "width": 598,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/picea_pungens/bark_2.webp",
+      "author": "Krugglesuvu",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_Tree_Bark.jpg",
+      "width": 675,
       "height": 900
     },
     {
@@ -110,6 +220,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fichtenzapfen_by_Stepro_01.jpg",
       "width": 900,
       "height": 598
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/picea_pungens/fruit_2.webp",
+      "author": "Karliewest",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pine_cone_In_The_Grass.jpg",
+      "width": 900,
+      "height": 675
     },
     {
       "kind": "flower",

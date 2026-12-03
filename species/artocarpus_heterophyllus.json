@@ -59,6 +59,66 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/artocarpus_heterophyllus/tree_3.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-140925-2014-Artocarpus_heterophyllus-fruiting_habit-Pali_o_Waipio_Huelo-Maui_(24619859733).jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/artocarpus_heterophyllus/tree_4.webp",
+      "author": "Crops for the Future",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jackfruit_tree_in_Gujarat.jpg",
+      "width": 599,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/artocarpus_heterophyllus/tree_5.webp",
+      "author": "കാക്കര",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jackfruit_Tree_-_%E0%B4%AA%E0%B5%8D%E0%B4%B2%E0%B4%BE%E0%B4%B5%E0%B5%8D.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/artocarpus_heterophyllus/tree_6.webp",
+      "author": "Vijayakumarblathur",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_fruit_tree_.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/artocarpus_heterophyllus/tree_7.webp",
+      "author": "Franz Xaver",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artocarpus_heterophyllus_3.jpg",
+      "width": 900,
+      "height": 621
+    },
+    {
+      "kind": "tree",
+      "asset": "images/artocarpus_heterophyllus/tree_8.webp",
+      "author": "Afifa Afrin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artocarpus_heterophyllus_(Jack_fruit)_tree_in_RDA,_Bogra_02.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/artocarpus_heterophyllus/leaf_1.webp",
       "author": "Forest and Kim Starr",
@@ -79,6 +139,46 @@
       "height": 675
     },
     {
+      "kind": "leaf",
+      "asset": "images/artocarpus_heterophyllus/leaf_3.webp",
+      "author": "কামরুল ইসলাম শাহীন",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jackfruit_tree_leaves_07.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/artocarpus_heterophyllus/leaf_4.webp",
+      "author": "কামরুল ইসলাম শাহীন",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jackfruit_tree_leaves_06.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/artocarpus_heterophyllus/leaf_5.webp",
+      "author": "Dijaxavier",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jak_tree_leaves.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/artocarpus_heterophyllus/leaf_6.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-091104-0963-Artocarpus_heterophyllus-leaves-Kahanu_Gardens_NTBG_Kaeleku_Hana-Maui_(24357322944).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "bark",
       "asset": "images/artocarpus_heterophyllus/bark_1.webp",
       "author": "David J. Stang",
@@ -87,6 +187,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artocarpus_heterophyllus_14zz.jpg",
       "width": 900,
       "height": 600
+    },
+    {
+      "kind": "bark",
+      "asset": "images/artocarpus_heterophyllus/bark_2.webp",
+      "author": "Daniel Di Palma",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artocarpus_heterophyllus_02_-_Tree_Trunk.jpg",
+      "width": 675,
+      "height": 900
     },
     {
       "kind": "fruit",
@@ -107,6 +217,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jak_fruit-Sri_Lanka_(6).jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/artocarpus_heterophyllus/fruit_3.webp",
+      "author": "ProjectManhattan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jackfruit_tree_Singapore.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/artocarpus_heterophyllus/fruit_4.webp",
+      "author": "Harshadmanjrekar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tree_full_of_jackfruit.jpg",
+      "width": 900,
+      "height": 667
     }
   ]
 }

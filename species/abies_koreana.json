@@ -59,6 +59,67 @@
       "height": 900
     },
     {
+      "kind": "tree",
+      "asset": "images/abies_koreana/tree_3.webp",
+      "author": "Marco Schmidt [1]",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_koreana_MS3963.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_koreana/tree_4.webp",
+      "author": "MichalPL",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_(Fir).jpg",
+      "width": 506,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_koreana/tree_5.webp",
+      "season": "winter",
+      "author": "Yolo0906",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peak_of_Mt._Halla.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_koreana/tree_6.webp",
+      "author": "Mass Ave 975",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halla06.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_koreana/tree_7.webp",
+      "author": "Crusier",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_koreana_Oliwa.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/abies_koreana/tree_8.webp",
+      "author": "Cyrillic ( Uploads )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_koreana_wiki_3.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "leaf",
       "asset": "images/abies_koreana/leaf_1.webp",
       "author": "H. Zell",
@@ -89,6 +150,46 @@
       "height": 900
     },
     {
+      "kind": "leaf",
+      "asset": "images/abies_koreana/leaf_4.webp",
+      "author": "Eggmoon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_koreana_at_Jirisan_mountain_02.JPG",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/abies_koreana/leaf_5.webp",
+      "author": "Makergreen",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upper_side_of_leaves.jpg",
+      "width": 900,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/abies_koreana/bark_1.webp",
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_koreana_07.JPG",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bark",
+      "asset": "images/abies_koreana/bark_2.webp",
+      "author": "Dalgial",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_koreana_2.JPG",
+      "width": 675,
+      "height": 900
+    },
+    {
       "kind": "fruit",
       "asset": "images/abies_koreana/fruit_1.webp",
       "author": "Lestat (Jan Mehlich)",
@@ -99,6 +200,26 @@
       "height": 675
     },
     {
+      "kind": "fruit",
+      "asset": "images/abies_koreana/fruit_2.webp",
+      "author": "W.carter",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_fir_-_branches_with_cones_2.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "fruit",
+      "asset": "images/abies_koreana/fruit_3.webp",
+      "author": "S. Rae from Scotland, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_koreana_(Korean_fir)_cones_-_Flickr_-_S._Rae.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
       "kind": "flower",
       "asset": "images/abies_koreana/flower_1.webp",
       "author": "Meneerke bloem",
@@ -107,6 +228,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_koreana_flowers2.jpg",
       "width": 900,
       "height": 675
+    },
+    {
+      "kind": "flower",
+      "asset": "images/abies_koreana/flower_2.webp",
+      "author": "Iifar",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abies_koreana_pollen_cones.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }
