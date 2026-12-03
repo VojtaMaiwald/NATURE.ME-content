@@ -70,6 +70,96 @@
       "height": 602
     },
     {
+      "kind": "bird",
+      "asset": "images/platycercus_elegans/bird_4.webp",
+      "author": "Peter",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crimson_Rosella_(Platycercus_elegans)_-bird_table.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platycercus_elegans/bird_5.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crimson_Rosella_(32488634666).jpg",
+      "width": 900,
+      "height": 721
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platycercus_elegans/bird_6.webp",
+      "author": "Mike's Birds from Riverside, CA, US",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crimson_Rosella_(31997463350).jpg",
+      "width": 900,
+      "height": 547
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platycercus_elegans/bird_7.webp",
+      "author": "0x010C",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-04_Crimson_rosella_07.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platycercus_elegans/bird_8.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crimson_Rosella_(Platycercus_elegans)_(10244627086).jpg",
+      "width": 900,
+      "height": 590
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platycercus_elegans/bird_9.webp",
+      "author": "Dominic Sherony",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crimson_Rosella_(Platycercus_elegans)_(31262280061).jpg",
+      "width": 900,
+      "height": 664
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platycercus_elegans/bird_10.webp",
+      "author": "Bernard DUPONT from FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crimson_Rosella_(Platycercus_elegans)_(10019196673).jpg",
+      "width": 600,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platycercus_elegans/bird_11.webp",
+      "author": "0x010C",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-04_Crimson_rosella_06.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/platycercus_elegans/bird_12.webp",
+      "author": "Luiz Lapa from Oeiras, Portugal",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Periquito-carmesim,_Crimson_parakeet_(52986341708).jpg",
+      "width": 900,
+      "height": 594
+    },
+    {
       "kind": "juvenile",
       "asset": "images/platycercus_elegans/juvenile_1.webp",
       "author": "James Cridland",
@@ -78,6 +168,16 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platycercus_elegans_-Victoria,_Australia_-juvenile-8.jpg",
       "width": 900,
       "height": 599
+    },
+    {
+      "kind": "juvenile",
+      "asset": "images/platycercus_elegans/juvenile_2.webp",
+      "author": "Wayne Butterworth from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platycercus_elegans_-Lysterfield_Park,_Melbourne,_Victoria,_Australia_-juvenile-8.jpg",
+      "width": 900,
+      "height": 600
     }
   ]
 }

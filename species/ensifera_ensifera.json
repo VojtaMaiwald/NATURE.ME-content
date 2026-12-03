@@ -68,6 +68,76 @@
       "height": 714
     },
     {
+      "kind": "bird",
+      "asset": "images/ensifera_ensifera/bird_4.webp",
+      "author": "Joseph C Boone",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sword-billed_Hummingbird.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ensifera_ensifera/bird_5.webp",
+      "author": "Alejandro Bayer Tamayo from Armenia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ensifera_ensifera_(Pico_de_sable)_(14182491210).jpg",
+      "width": 900,
+      "height": 676
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ensifera_ensifera/bird_6.webp",
+      "author": "DickDaniels ( http://theworldbirds.org/ )",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sword-billed_Hummingbird_RWD2.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ensifera_ensifera/bird_7.webp",
+      "author": "Alejandro Bayer Tamayo from Armenia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ensifera_ensifera_(Colibr%C3%AD_pico_de_sable)_(14645340784).jpg",
+      "width": 627,
+      "height": 900
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ensifera_ensifera/bird_8.webp",
+      "author": "Alejandro Bayer Tamayo from Armenia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ensifera_ensifera_(Colibr%C3%AD_pico_de_sable)_(14624603416).jpg",
+      "width": 900,
+      "height": 694
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ensifera_ensifera/bird_9.webp",
+      "author": "Alejandro Bayer Tamayo from Armenia, Colombia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ensifera_ensifera_(Pico_de_sable)_(14369059535).jpg",
+      "width": 900,
+      "height": 752
+    },
+    {
+      "kind": "bird",
+      "asset": "images/ensifera_ensifera/bird_10.webp",
+      "author": "Don Henise",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sword-billed_Hummingbird_(Ensifera_ensifera)_2015-06-16_(4)_(40284211422).jpg",
+      "width": 900,
+      "height": 598
+    },
+    {
       "kind": "flight",
       "asset": "images/ensifera_ensifera/flight_1.webp",
       "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
@@ -76,6 +146,36 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sword-billed_hummingbird_(male)_at_Guango_Lodge,_Ecuador_(21310837273).jpg",
       "width": 900,
       "height": 720
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ensifera_ensifera/flight_2.webp",
+      "author": "Drferry",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Sword-billed_Hummingbird.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ensifera_ensifera/flight_3.webp",
+      "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sword-billed_hummingbird_in_Ecuador_-_(54572220117).jpg",
+      "width": 900,
+      "height": 720
+    },
+    {
+      "kind": "flight",
+      "asset": "images/ensifera_ensifera/flight_4.webp",
+      "author": "Gregory \"Slobirdr\" Smith",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sword-billed_Hummingbird_(Ensifera_ensifera)_(10831881775).jpg",
+      "width": 900,
+      "height": 625
     }
   ]
 }

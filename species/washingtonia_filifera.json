@@ -59,6 +59,76 @@
       "height": 600
     },
     {
+      "kind": "tree",
+      "asset": "images/washingtonia_filifera/tree_3.webp",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_fan_palm_02.jpg",
+      "width": 632,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/washingtonia_filifera/tree_4.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090707-2378-Washingtonia_filifera-flowering_habit-Camp_Pecusa_Olowalu-Maui_(24969016295).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/washingtonia_filifera/tree_5.webp",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 US",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090707-2375-Washingtonia_filifera-flowering_habit-Camp_Pecusa_Olowalu-Maui_(24875681581).jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/washingtonia_filifera/tree_6.webp",
+      "author": "Javier martin",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washingtonia_filifera_Habitus_2010-7-14_TorreLaMata.jpg",
+      "width": 675,
+      "height": 900
+    },
+    {
+      "kind": "tree",
+      "asset": "images/washingtonia_filifera/tree_7.webp",
+      "author": "Crishazzard",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fortynine_Palms_Oasis_in_Joshua_Tree_National_Park.jpg",
+      "width": 900,
+      "height": 490
+    },
+    {
+      "kind": "tree",
+      "asset": "images/washingtonia_filifera/tree_8.webp",
+      "author": "Robb Hannawacker, while working for Joshua Tree National Park",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_National_Park_-_Cottonwood_Spring_Oasis_-_04.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
+      "kind": "tree",
+      "asset": "images/washingtonia_filifera/tree_9.webp",
+      "author": "Z3lvs",
+      "license": "CC0 1.0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grove_of_fire-scarred_California_fan_palms_below_the_walls_of_Borrego_Palm_Canyon.jpg",
+      "width": 900,
+      "height": 675
+    },
+    {
       "kind": "leaf",
       "asset": "images/washingtonia_filifera/leaf_1.webp",
       "author": "Grez",
@@ -77,6 +147,26 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washingtonia_filifera_kz01.jpg",
       "width": 600,
       "height": 900
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/washingtonia_filifera/leaf_3.webp",
+      "author": "Krzysztof Ziarnek, Kenraiz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washingtonia_filifera_kz02.jpg",
+      "width": 900,
+      "height": 600
+    },
+    {
+      "kind": "leaf",
+      "asset": "images/washingtonia_filifera/leaf_4.webp",
+      "author": "Marija Gajić",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washingtonia_filifera_(148).JPG",
+      "width": 900,
+      "height": 709
     },
     {
       "kind": "bark",
