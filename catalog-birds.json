@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "species": [
     {
       "id": "parus_major",
@@ -53,7 +53,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singende_Kohlmeise_auf_Norderney.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/parus_major.webp"
         },
         {
           "kind": "bird",
@@ -258,7 +259,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_blue_tit_Lancashire.jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/cyanistes_caeruleus.webp"
         },
         {
           "kind": "bird",
@@ -463,7 +465,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merle_noir_male.jpg",
           "width": 720,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/turdus_merula.webp"
         },
         {
           "kind": "bird",
@@ -668,7 +671,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_with_cocked_head.jpg",
           "width": 900,
-          "height": 720
+          "height": 720,
+          "thumb": "thumbs/erithacus_rubecula.webp"
         },
         {
           "kind": "bird",
@@ -863,7 +867,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_(53532).jpg",
           "width": 900,
-          "height": 700
+          "height": 700,
+          "thumb": "thumbs/passer_domesticus.webp"
         },
         {
           "kind": "bird",
@@ -1068,7 +1073,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_male_Buchfink-3264.jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/fringilla_coelebs.webp"
         },
         {
           "kind": "bird",
@@ -1270,7 +1276,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_magpie_2024_03_03_02.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/pica_pica.webp"
         },
         {
           "kind": "bird",
@@ -1475,7 +1482,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Garrulus_glandarius_1_Luc_Viatour.jpg",
           "width": 900,
-          "height": 615
+          "height": 615,
+          "thumb": "thumbs/garrulus_glandarius.webp"
         },
         {
           "kind": "bird",
@@ -1679,7 +1687,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017.07.04.-17-Scharmuetzelsee-Bad_Saarow--Nebelkraehe.jpg",
           "width": 900,
-          "height": 785
+          "height": 785,
+          "thumb": "thumbs/corvus_cornix.webp"
         },
         {
           "kind": "bird",
@@ -1884,7 +1893,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toulouse_-_Sturnus_vulgaris_-_2012-02-26_-_2.jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/sturnus_vulgaris.webp"
         },
         {
           "kind": "bird",
@@ -2090,7 +2100,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauchschwalbe_Hirundo_rustica.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/hirundo_rustica.webp"
         },
         {
           "kind": "bird",
@@ -2275,7 +2286,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Swift_2025_07_18_02_(cropped).jpg",
           "width": 896,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/apus_apus.webp"
         },
         {
           "kind": "bird",
@@ -2420,7 +2432,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Columba_palumbus_-garden_post-8.jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/columba_palumbus.webp"
         },
         {
           "kind": "bird",
@@ -2624,7 +2637,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Streptopelia_decaocto,_H%C4%83rman,_Rom%C3%A2nia_(34881606270).jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/streptopelia_decaocto.webp"
         },
         {
           "kind": "bird",
@@ -2829,7 +2843,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dendrocopos_major_EM1B2679_(35219263071).jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/dendrocopos_major.webp"
         },
         {
           "kind": "bird",
@@ -3034,7 +3049,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kleiber_Sitta_europaea-0447.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/sitta_europaea.webp"
         },
         {
           "kind": "bird",
@@ -3237,7 +3253,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carduelis_carduelis_close_up.jpg",
           "width": 900,
-          "height": 713
+          "height": 713,
+          "thumb": "thumbs/carduelis_carduelis.webp"
         },
         {
           "kind": "bird",
@@ -3441,7 +3458,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yellowhammer_(Emberiza_citrinella)_male_Drenthe.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/emberiza_citrinella.webp"
         },
         {
           "kind": "bird",
@@ -3636,7 +3654,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_cuckoo_in_kathmandu_valley.jpg",
           "width": 643,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/cuculus_canorus.webp"
         },
         {
           "kind": "bird",
@@ -3829,7 +3848,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiedehopf_mit_Puppe_als_Futter.jpg",
           "width": 600,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/upupa_epops.webp"
         },
         {
           "kind": "bird",
@@ -4032,7 +4052,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alcedo_Atthis.jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/alcedo_atthis.webp"
         },
         {
           "kind": "bird",
@@ -4237,7 +4258,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciconia_ciconia_(Ciconiidae)_-_(adult),_Elst_(Gld),_the_Netherlands.jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/ciconia_ciconia.webp"
         },
         {
           "kind": "bird",
@@ -4442,7 +4464,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea_EM1A2714_(27349354381).jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/ardea_cinerea.webp"
         },
         {
           "kind": "bird",
@@ -4648,7 +4671,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_mallard3.jpg",
           "width": 900,
-          "height": 581
+          "height": 581,
+          "thumb": "thumbs/anas_platyrhynchos.webp"
         },
         {
           "kind": "bird",
@@ -4852,7 +4876,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:20251016_mute_swan_ford_lake_PD204878.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/cygnus_olor.webp"
         },
         {
           "kind": "bird",
@@ -5058,7 +5083,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulica_atra_Georges-Valbon_01.jpg",
           "width": 900,
-          "height": 559
+          "height": 559,
+          "thumb": "thumbs/fulica_atra.webp"
         },
         {
           "kind": "bird",
@@ -5262,7 +5288,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black-headed_gull_on_a_rock.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/chroicocephalus_ridibundus.webp"
         },
         {
           "kind": "bird",
@@ -5467,7 +5494,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_Buzzard_by_caroline_legg_(cropped).jpg",
           "width": 676,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/buteo_buteo.webp"
         },
         {
           "kind": "bird",
@@ -5672,7 +5700,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_kestrel_male_on_a_tree_in_Krak%C3%B3w,_20250412_1051_3620.jpg",
           "width": 900,
-          "height": 599
+          "height": 599,
+          "thumb": "thumbs/falco_tinnunculus.webp"
         },
         {
           "kind": "bird",
@@ -5877,7 +5906,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strix_aluco_(Linnaeus,_1758).jpg",
           "width": 715,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/strix_aluco.webp"
         },
         {
           "kind": "bird",
@@ -6081,7 +6111,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/fratercula_arctica.webp"
         },
         {
           "kind": "bird",
@@ -6286,7 +6317,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flamenco_com%C3%BAn_(Phoenicopterus_roseus),_Walvis_Bay,_Namibia,_2018-08-05,_DD_30.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/phoenicopterus_roseus.webp"
         },
         {
           "kind": "bird",
@@ -6490,7 +6522,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:White-tailed_eagle_(Haliaeetus_albicilla)_Danube_delta.jpg",
           "width": 600,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/haliaeetus_albicilla.webp"
         },
         {
           "kind": "bird",
@@ -6696,7 +6729,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maakotka_(Aquila_chrysaetos)_by_Jarkko_J%C3%A4rvinen.jpg",
           "width": 900,
-          "height": 658
+          "height": 658,
+          "thumb": "thumbs/aquila_chrysaetos.webp"
         },
         {
           "kind": "bird",
@@ -6901,7 +6935,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_September_2014-5a.jpg",
           "width": 900,
-          "height": 678
+          "height": 678,
+          "thumb": "thumbs/bubo_bubo.webp"
         },
         {
           "kind": "bird",
@@ -7109,7 +7144,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tetrao_urogallus_Richard_Bartz.jpg",
           "width": 659,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/tetrao_urogallus.webp"
         },
         {
           "kind": "bird",
@@ -7304,7 +7340,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gu%C3%A9pier_d%27Europe_ichkeul_(Merops_apiaster)_European_Bee-eater.jpg",
           "width": 900,
-          "height": 629
+          "height": 629,
+          "thumb": "thumbs/merops_apiaster.webp"
         },
         {
           "kind": "bird",
@@ -7509,7 +7546,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coracias_garrulus_-_European_roller_02.jpg",
           "width": 900,
-          "height": 596
+          "height": 596,
+          "thumb": "thumbs/coracias_garrulus.webp"
         },
         {
           "kind": "bird",
@@ -7704,7 +7742,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bearded_Vulture_-_Giant_Castle_010001_(15280863060).jpg",
           "width": 900,
-          "height": 614
+          "height": 614,
+          "thumb": "thumbs/gypaetus_barbatus.webp"
         },
         {
           "kind": "bird",
@@ -7909,7 +7948,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus_-Basque_Country-8.jpg",
           "width": 598,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/gyps_fulvus.webp"
         },
         {
           "kind": "bird",
@@ -8113,7 +8153,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abetarda-comum,_macho,_com_fato_de_gala_e_len%C3%A7o_na_lapela!_Great_Bustard,_male,_with_formal_suit_with_scarf_on_the_lapel!_(54468983713)_(cropped).jpg",
           "width": 900,
-          "height": 738
+          "height": 738,
+          "thumb": "thumbs/otis_tarda.webp"
         },
         {
           "kind": "bird",
@@ -8318,7 +8359,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%96%D1%83%D1%80%D0%B0%D0%B2%D0%B5%D0%BB%D1%8C_%D1%81%D1%96%D1%80%D0%B8%D0%B9_(Grus_grus)_%D0%BD%D0%B0_%D0%B1%D0%BE%D0%BB%D0%BE%D1%82%D1%96.jpg",
           "width": 900,
-          "height": 592
+          "height": 592,
+          "thumb": "thumbs/grus_grus.webp"
         },
         {
           "kind": "bird",
@@ -8523,7 +8565,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciconia_nigra_-Kruger_National_Park-8.jpg",
           "width": 598,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/ciconia_nigra.webp"
         },
         {
           "kind": "bird",
@@ -8729,7 +8772,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Crested_Grebe_carries_her_chick_on_her_back.jpg",
           "width": 900,
-          "height": 673
+          "height": 673,
+          "thumb": "thumbs/podiceps_cristatus.webp"
         },
         {
           "kind": "bird",
@@ -8924,7 +8968,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_Spoonbill_Walking_Ranganathittu_Karnataka_Jan24_A7C_09151.jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/platalea_leucorodia.webp"
         },
         {
           "kind": "bird",
@@ -9129,7 +9174,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avocette_%C3%A9l%C3%A9gante_Thyna019.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/recurvirostra_avosetta.webp"
         },
         {
           "kind": "bird",
@@ -9333,7 +9379,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austernfischer_Haematopus_ostralegus_Iceland_RB.jpg",
           "width": 900,
-          "height": 596
+          "height": 596,
+          "thumb": "thumbs/haematopus_ostralegus.webp"
         },
         {
           "kind": "bird",
@@ -9537,7 +9584,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Standing_gannet.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/morus_bassanus.webp"
         },
         {
           "kind": "bird",
@@ -9741,7 +9789,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tichodroma_muraria_-_Tarn.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/tichodroma_muraria.webp"
         },
         {
           "kind": "bird",
@@ -9939,7 +9988,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpendohle,_Pyrrhocorax_graculus_2.JPG",
           "width": 900,
-          "height": 598
+          "height": 598,
+          "thumb": "thumbs/pyrrhocorax_graculus.webp"
         },
         {
           "kind": "bird",
@@ -10144,7 +10194,8 @@
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nachtigall_(April_2025)_2.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/luscinia_megarhynchos.webp"
         },
         {
           "kind": "bird",
@@ -10308,7 +10359,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bullfinch_male.jpg",
           "width": 900,
-          "height": 643
+          "height": 643,
+          "thumb": "thumbs/pyrrhula_pyrrhula.webp"
         },
         {
           "kind": "bird",
@@ -10516,7 +10568,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tyto_alba_tylluan_wen_detail.jpg",
           "width": 900,
-          "height": 766
+          "height": 766,
+          "thumb": "thumbs/tyto_alba.webp"
         },
         {
           "kind": "bird",
@@ -10724,7 +10777,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balbuzard_pecheur_Lac_de_Tunis.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/pandion_haliaetus.webp"
         },
         {
           "kind": "bird",
@@ -10929,7 +10983,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cynffon_Sidan_Bombycilla_garrulus.jpg",
           "width": 900,
-          "height": 899
+          "height": 899,
+          "thumb": "thumbs/bombycilla_garrulus.webp"
         },
         {
           "kind": "bird",
@@ -11132,7 +11187,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Peacock_in_Tholpetty_Wildlife_Sanctuary_01.JPG",
           "width": 900,
-          "height": 563
+          "height": 563,
+          "thumb": "thumbs/pavo_cristatus.webp"
         },
         {
           "kind": "bird",
@@ -11335,7 +11391,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Far_from_the_ground.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/grus_japonensis.webp"
         },
         {
           "kind": "bird",
@@ -11528,7 +11585,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aix_galericulata_(Male),_Richmond_Park,_UK_-_May_2013.jpg",
           "width": 900,
-          "height": 607
+          "height": 607,
+          "thumb": "thumbs/aix_galericulata.webp"
         },
         {
           "kind": "bird",
@@ -11731,7 +11789,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Pheasant_male_RWD4.jpg",
           "width": 900,
-          "height": 677
+          "height": 677,
+          "thumb": "thumbs/chrysolophus_pictus.webp"
         },
         {
           "kind": "bird",
@@ -11864,7 +11923,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Hornbill_Goa.jpg",
           "width": 599,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/buceros_bicornis.webp"
         },
         {
           "kind": "bird",
@@ -12067,7 +12127,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhinoceros_Hornbill_(Buceros_rhinoceros)_female_(7816017424).jpg",
           "width": 593,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/buceros_rhinoceros.webp"
         },
         {
           "kind": "bird",
@@ -12240,7 +12301,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayan_Monal_at_Sagarmatha_National_Park,_Nepal.jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/lophophorus_impejanus.webp"
         },
         {
           "kind": "bird",
@@ -12433,7 +12495,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junglefowl_on_tree.jpg",
           "width": 900,
-          "height": 683
+          "height": 683,
+          "thumb": "thumbs/gallus_gallus.webp"
         },
         {
           "kind": "bird",
@@ -12626,7 +12689,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Common_myna_at_Satchari_National_Park.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/acridotheres_tristis.webp"
         },
         {
           "kind": "bird",
@@ -12829,7 +12893,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oriental_magpie-robin_(Copsychus_saularis).jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/copsychus_saularis.webp"
         },
         {
           "kind": "bird",
@@ -13032,7 +13097,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Haliaeetus_pelagicus_(Rausu,_Japan).jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/haliaeetus_pelagicus.webp"
         },
         {
           "kind": "bird",
@@ -13205,7 +13271,8 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_blakistoni.jpg",
           "width": 675,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/ketupa_blakistoni.webp"
         },
         {
           "kind": "bird",
@@ -13309,7 +13376,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarus_crane_(Grus_antigone).jpg",
           "width": 600,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/antigone_antigone.webp"
         },
         {
           "kind": "bird",
@@ -13502,7 +13570,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Roller_(Coracias_benghalensis)2.jpg",
           "width": 900,
-          "height": 558
+          "height": 558,
+          "thumb": "thumbs/coracias_benghalensis.webp"
         },
         {
           "kind": "bird",
@@ -13705,7 +13774,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halcyon_smyrnensis_-Kerala,_India-8_(1).jpg",
           "width": 900,
-          "height": 643
+          "height": 643,
+          "thumb": "thumbs/halcyon_smyrnensis.webp"
         },
         {
           "kind": "bird",
@@ -13906,7 +13976,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nipponia_nippon_Sado_Toki_Hogo_Center_2.jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/nipponia_nippon.webp"
         },
         {
           "kind": "bird",
@@ -13999,7 +14070,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar-headed_Goose_-_Zoetermeer,_The_Netherlands_(05).JPG",
           "width": 900,
-          "height": 598
+          "height": 598,
+          "thumb": "thumbs/anser_indicus.webp"
         },
         {
           "kind": "bird",
@@ -14192,7 +14264,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Urocissa_erythrorhyncha.jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/urocissa_erythroryncha.webp"
         },
         {
           "kind": "bird",
@@ -14395,7 +14468,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merak_Jawa.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/pavo_muticus.webp"
         },
         {
           "kind": "bird",
@@ -14558,7 +14632,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:AsianKoel_8576.JPG",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/eudynamys_scolopaceus.webp"
         },
         {
           "kind": "bird",
@@ -14751,7 +14826,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_white-eye_at_Tenn%C5%8Dji_Park_in_Osaka,_January_2016_II.jpg",
           "width": 900,
-          "height": 664
+          "height": 664,
+          "thumb": "thumbs/zosterops_japonicus.webp"
         },
         {
           "kind": "bird",
@@ -14945,7 +15021,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018.03.03.-10-Mannheim-Vogelstang--Halsbandsittich-Weibchen.jpg",
           "width": 738,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/psittacula_krameri.webp"
         },
         {
           "kind": "bird",
@@ -15138,7 +15215,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Gould%27s-Sunbird_cropped.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/aethopyga_gouldiae.webp"
         },
         {
           "kind": "bird",
@@ -15321,7 +15399,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crested_Serpent_Eagle_2.JPG",
           "width": 900,
-          "height": 598
+          "height": 598,
+          "thumb": "thumbs/spilornis_cheela.webp"
         },
         {
           "kind": "bird",
@@ -15514,7 +15593,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Ostrich,_Tarangire_National_Park,_Tanzania.jpg",
           "width": 900,
-          "height": 506
+          "height": 506,
+          "thumb": "thumbs/struthio_camelus.webp"
         },
         {
           "kind": "bird",
@@ -15717,7 +15797,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Walking_Secretarybird_Serengeti_Nov26_A7CR_16555.jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/sagittarius_serpentarius.webp"
         },
         {
           "kind": "bird",
@@ -15910,7 +15991,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_-_Weltvogelpark_Walsrode_09-2010.jpg",
           "width": 598,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/balaeniceps_rex.webp"
         },
         {
           "kind": "bird",
@@ -16073,7 +16155,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pigargo_vocinglero_(Haliaeetus_vocifer),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_41.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/haliaeetus_vocifer.webp"
         },
         {
           "kind": "bird",
@@ -16276,7 +16359,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lilac-breasted_roller_(Coracias_caudatus)_Kruger.jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/coracias_caudatus.webp"
         },
         {
           "kind": "bird",
@@ -16479,7 +16563,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grulla_coronada_cuelligr%C3%ADs_(Balearica_regulorum),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_15.jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/balearica_regulorum.webp"
         },
         {
           "kind": "bird",
@@ -16682,7 +16767,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marab%C3%BA_africano_(Leptoptilos_crumenifer),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-25,_DD_46.jpg",
           "width": 600,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/leptoptilos_crumenifer.webp"
         },
         {
           "kind": "bird",
@@ -16875,7 +16961,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avemartillo_(Scopus_umbretta),_parque_nacional_de_Amboseli,_Kenia,_2024-05-22,_DD_39.jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/scopus_umbretta.webp"
         },
         {
           "kind": "bird",
@@ -17068,7 +17155,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Ground_Hornbill_(Bucorvus_leadbeateri)_male,_Kruger_NP_(51889201069).jpg",
           "width": 900,
-          "height": 748
+          "height": 748,
+          "thumb": "thumbs/bucorvus_leadbeateri.webp"
         },
         {
           "kind": "bird",
@@ -17271,7 +17359,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estornino_soberbio_(Lamprotornis_superbus),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-25,_DD_77.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/lamprotornis_superbus.webp"
         },
         {
           "kind": "bird",
@@ -17454,7 +17543,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psittacus_erithacus_qtl1.jpg",
           "width": 598,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/psittacus_erithacus.webp"
         },
         {
           "kind": "bird",
@@ -17598,7 +17688,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lesser-flamingos.jpg",
           "width": 900,
-          "height": 601
+          "height": 601,
+          "thumb": "thumbs/phoeniconaias_minor.webp"
         },
         {
           "kind": "bird",
@@ -17801,7 +17892,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saddle-billed_Stork_(Epphippiorhynchus_senegalensis)_female_(32330819443).jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/ephippiorhynchus_senegalensis.webp"
         },
         {
           "kind": "bird",
@@ -18004,7 +18096,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Numida_meleagris_-Kruger_National_Park,_South_Africa-8a.jpg",
           "width": 900,
-          "height": 831
+          "height": 831,
+          "thumb": "thumbs/numida_meleagris.webp"
         },
         {
           "kind": "bird",
@@ -18207,7 +18300,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kori_Bustard_at_Maasai_Mara.jpg",
           "width": 900,
-          "height": 598
+          "height": 598,
+          "thumb": "thumbs/ardeotis_kori.webp"
         },
         {
           "kind": "bird",
@@ -18410,7 +18504,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hadeda_Ibis_Portrait.jpg",
           "width": 900,
-          "height": 599
+          "height": 599,
+          "thumb": "thumbs/bostrychia_hagedash.webp"
         },
         {
           "kind": "bird",
@@ -18603,7 +18698,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ping%C3%BCino_de_El_Cabo_(Spheniscus_demersus),_Playa_de_Boulders,_Simon%27s_Town,_Sud%C3%A1frica,_2018-07-23,_DD_11.jpg",
           "width": 657,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/spheniscus_demersus.webp"
         },
         {
           "kind": "bird",
@@ -18796,7 +18892,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_goose_(05659).jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/alopochen_aegyptiaca.webp"
         },
         {
           "kind": "bird",
@@ -18999,7 +19096,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_lone_rider.jpg",
           "width": 900,
-          "height": 599
+          "height": 599,
+          "thumb": "thumbs/threskiornis_aethiopicus.webp"
         },
         {
           "kind": "bird",
@@ -19206,7 +19304,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bateleur_(Terathopius_ecaudatus)_male.jpg",
           "width": 816,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/terathopius_ecaudatus.webp"
         },
         {
           "kind": "bird",
@@ -19409,7 +19508,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corythornis_cristatus_1b.jpg",
           "width": 869,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/corythornis_cristatus.webp"
         },
         {
           "kind": "bird",
@@ -19602,7 +19702,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Red_Bishop_(Euplectes_orix)_male_..._(52656476541).jpg",
           "width": 900,
-          "height": 584
+          "height": 584,
+          "thumb": "thumbs/euplectes_orix.webp"
         },
         {
           "kind": "bird",
@@ -19803,7 +19904,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red-billed_Oxpecker,_Buphagus_erythrorhynchus,_at_Kruger_National_Park,_South_Africa_(20716284658).jpg",
           "width": 900,
-          "height": 633
+          "height": 633,
+          "thumb": "thumbs/buphagus_erythrorynchus.webp"
         },
         {
           "kind": "bird",
@@ -19966,7 +20068,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lappet-faced_vulture_(Torgos_tracheliotus)_Namibia.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/torgos_tracheliotos.webp"
         },
         {
           "kind": "bird",
@@ -20119,7 +20222,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toco_piquigualdo_sure%C3%B1o_(Tockus_leucomelas),_parque_nacional_Makgadikgadi_Pans,_Botsuana,_2018-07-30,_DD_12.jpg",
           "width": 831,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/tockus_leucomelas.webp"
         },
         {
           "kind": "bird",
@@ -20322,7 +20426,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosy-faced_lovebird_(Agapornis_roseicollis_roseicollis).jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/agapornis_roseicollis.webp"
         },
         {
           "kind": "bird",
@@ -20529,7 +20634,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240905_bald_eagle_south_meadows_PD202813.jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/haliaeetus_leucocephalus.webp"
         },
         {
           "kind": "bird",
@@ -20732,7 +20838,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_robin_(71307).jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/turdus_migratorius.webp"
         },
         {
           "kind": "bird",
@@ -20935,7 +21042,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_northern_cardinal_in_Central_Park_(52612).jpg",
           "width": 685,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/cardinalis_cardinalis.webp"
         },
         {
           "kind": "bird",
@@ -21138,7 +21246,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_jay_in_PP_(30960).jpg",
           "width": 660,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/cyanocitta_cristata.webp"
         },
         {
           "kind": "bird",
@@ -21341,7 +21450,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_wild_turkey_(Meleagris_gallopavo)_strutting.jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/meleagris_gallopavo.webp"
         },
         {
           "kind": "bird",
@@ -21544,7 +21654,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240707_ruby_throated_hummingbird_bafflin_sanctuary_PD204642_39.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/archilochus_colubris.webp"
         },
         {
           "kind": "bird",
@@ -21727,7 +21838,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Le_Grand_Heron_Profil.jpg",
           "width": 900,
-          "height": 603
+          "height": 603,
+          "thumb": "thumbs/ardea_herodias.webp"
         },
         {
           "kind": "bird",
@@ -21931,7 +22043,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Branta_canadensis_-_Karlsruhe_01.jpg",
           "width": 900,
-          "height": 720
+          "height": 720,
+          "thumb": "thumbs/branta_canadensis.webp"
         },
         {
           "kind": "bird",
@@ -22134,7 +22247,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gymnogyps_californianus_-San_Diego_Zoo-8a.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/gymnogyps_californianus.webp"
         },
         {
           "kind": "bird",
@@ -22315,7 +22429,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-02-02_04_Greater_roadrunner_(Geococcyx_californianus)_-_AZ_USA.jpg",
           "width": 900,
-          "height": 599
+          "height": 599,
+          "thumb": "thumbs/geococcyx_californianus.webp"
         },
         {
           "kind": "bird",
@@ -22508,7 +22623,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carduelis-tristis-002.jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/spinus_tristis.webp"
         },
         {
           "kind": "bird",
@@ -22711,7 +22827,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buteo_jamaicensis_(J._F._Gmelin,_1788).jpg",
           "width": 900,
-          "height": 770
+          "height": 770,
+          "thumb": "thumbs/buteo_jamaicensis.webp"
         },
         {
           "kind": "bird",
@@ -22916,7 +23033,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_(Linnaeus,_1758)_Male.jpg",
           "width": 742,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/bubo_scandiacus.webp"
         },
         {
           "kind": "bird",
@@ -23120,7 +23238,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260808_great_horned_owl_cedar_hill_cemetery_PD03701.jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/bubo_virginianus.webp"
         },
         {
           "kind": "bird",
@@ -23294,7 +23413,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gavia_immer_-Minocqua,_Wisconsin,_USA_-swimming-8.jpg",
           "width": 900,
-          "height": 609
+          "height": 609,
+          "thumb": "thumbs/gavia_immer.webp"
         },
         {
           "kind": "bird",
@@ -23497,7 +23617,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wood_duck_drake_vocalizing_in_Central_Park_(86815).jpg",
           "width": 900,
-          "height": 647
+          "height": 647,
+          "thumb": "thumbs/aix_sponsa.webp"
         },
         {
           "kind": "bird",
@@ -23700,7 +23821,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agelaius_phoeniceus_0110_taxo.jpg",
           "width": 900,
-          "height": 715
+          "height": 715,
+          "thumb": "thumbs/agelaius_phoeniceus.webp"
         },
         {
           "kind": "bird",
@@ -23903,7 +24025,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mourning_dove_perched_(61179).jpg",
           "width": 900,
-          "height": 682
+          "height": 682,
+          "thumb": "thumbs/zenaida_macroura.webp"
         },
         {
           "kind": "bird",
@@ -24106,7 +24229,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mockingbird_in_Bay_Ridge_(85082).jpg",
           "width": 900,
-          "height": 642
+          "height": 642,
+          "thumb": "thumbs/mimus_polyglottos.webp"
         },
         {
           "kind": "bird",
@@ -24310,7 +24434,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pelecanus_occidentalis_at_Bodega_Head.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/pelecanus_occidentalis.webp"
         },
         {
           "kind": "bird",
@@ -24514,7 +24639,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sandhill_Crane_-_IMG0288.jpg",
           "width": 900,
-          "height": 638
+          "height": 638,
+          "thumb": "thumbs/antigone_canadensis.webp"
         },
         {
           "kind": "bird",
@@ -24717,7 +24843,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250419_Pleated_woodpecker_lincoln_dr_PD206374.jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/dryocopus_pileatus.webp"
         },
         {
           "kind": "bird",
@@ -24900,7 +25027,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belted_Kingfisher.jpg",
           "width": 900,
-          "height": 704
+          "height": 704,
+          "thumb": "thumbs/megaceryle_alcyon.webp"
         },
         {
           "kind": "bird",
@@ -25101,7 +25229,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:057_Male_Resplendent_quetzal_in_Los_Quetzales_National_Park_Photo_by_Giles_Laurent.jpg",
           "width": 600,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/pharomachrus_mocinno.webp"
         },
         {
           "kind": "bird",
@@ -25295,7 +25424,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phoenicopterus_ruber_Bonaire_1.jpg",
           "width": 600,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/phoenicopterus_ruber.webp"
         },
         {
           "kind": "bird",
@@ -25498,7 +25628,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Painted-bunting-branch.jpg",
           "width": 702,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/passerina_ciris.webp"
         },
         {
           "kind": "bird",
@@ -25631,7 +25762,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_Andean_Condor.jpg",
           "width": 900,
-          "height": 692
+          "height": 692,
+          "thumb": "thumbs/vultur_gryphus.webp"
         },
         {
           "kind": "bird",
@@ -25834,7 +25966,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/ramphastos_toco.webp"
         },
         {
           "kind": "bird",
@@ -26008,7 +26141,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ara_macao_-Puntarenas_Province,_Costa_Rica-8.jpg",
           "width": 846,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/ara_macao.webp"
         },
         {
           "kind": "bird",
@@ -26211,7 +26345,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:104_Hyacinth_macaw_with_Pink_Ip%C3%AA_tree_in_background_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg",
           "width": 720,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/anodorhynchus_hyacinthinus.webp"
         },
         {
           "kind": "bird",
@@ -26413,7 +26548,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gavi%C3%A3o-real_-_FLONA_de_Caraj%C3%A1s_-_Luiz_Fernando_Matos(001).jpg",
           "width": 825,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/harpia_harpyja.webp"
         },
         {
           "kind": "bird",
@@ -26594,7 +26730,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hoatzin_(Opisthocomus_hoazin)_Rio_Napo.jpg",
           "width": 600,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/opisthocomus_hoazin.webp"
         },
         {
           "kind": "bird",
@@ -26777,7 +26914,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greater_Rhea_(Rhea_americana)_(28234029614).jpg",
           "width": 682,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/rhea_americana.webp"
         },
         {
           "kind": "bird",
@@ -26960,7 +27098,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andean_cock-of-the-rock_(Rupicola_peruvianus_sanguinolentus)_male_Antioquia.jpg",
           "width": 696,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/rupicola_peruvianus.webp"
         },
         {
           "kind": "bird",
@@ -27143,7 +27282,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spheniscus_magellanicus,_Seno_Otway,_Tierra_de_Fuego,_Chile1.jpg",
           "width": 675,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/spheniscus_magellanicus.webp"
         },
         {
           "kind": "bird",
@@ -27314,7 +27454,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rufous_hornero_(Red_ovenbird)(Furnarius_rufus).JPG",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/furnarius_rufus.webp"
         },
         {
           "kind": "bird",
@@ -27467,7 +27608,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ara_ararauna_-Nanbou_Paradise_-Japan-8b.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/ara_ararauna.webp"
         },
         {
           "kind": "bird",
@@ -27661,7 +27803,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keel_billed_toucan_costa_rica_(cropped).jpg",
           "width": 900,
-          "height": 749
+          "height": 749,
+          "thumb": "thumbs/ramphastos_sulfuratus.webp"
         },
         {
           "kind": "bird",
@@ -27824,7 +27967,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chilean_Flamingo_at_Chungara_Lake_02.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/phoenicopterus_chilensis.webp"
         },
         {
           "kind": "bird",
@@ -28015,7 +28159,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larosterna_inca_-Lima,_Peru_-adult-8_(1).jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/larosterna_inca.webp"
         },
         {
           "kind": "bird",
@@ -28209,7 +28354,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jabiru_(Jabiru_mycteria)_2.JPG",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/jabiru_mycteria.webp"
         },
         {
           "kind": "bird",
@@ -28410,7 +28556,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarlet_Ibis_-_Corocoro_Colorado_(Eudocimus_ruber)_(12462385423).jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/eudocimus_ruber.webp"
         },
         {
           "kind": "bird",
@@ -28611,7 +28758,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sword-billed_hummingbird_(Ensifera_ensifera)_Caldas.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/ensifera_ensifera.webp"
         },
         {
           "kind": "bird",
@@ -28795,7 +28943,8 @@
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarcoramphus_papa_in_Jardim_Zool%C3%B3gico_de_Curitiba_2.jpg",
           "width": 900,
-          "height": 572
+          "height": 572,
+          "thumb": "thumbs/sarcoramphus_papa.webp"
         },
         {
           "kind": "bird",
@@ -28999,7 +29148,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sula_nebouxii_-Santa_Cruz,_Galapagos_Islands,_Ecuador-8_(1).jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/sula_nebouxii.webp"
         },
         {
           "kind": "bird",
@@ -29200,7 +29350,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:At_Possa_da_Londra_in_the_Brazilian_Patanal_(105m)_-_the_weird_looking_Southern_Screamer_(Chauna_torquata)_-_(24213807344).jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/chauna_torquata.webp"
         },
         {
           "kind": "bird",
@@ -29393,7 +29544,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_penguin_2025-09-02_(54873244259).jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/spheniscus_mendiculus.webp"
         },
         {
           "kind": "bird",
@@ -29584,7 +29736,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ground_Finch_(40786114423).jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/geospiza_fortis.webp"
         },
         {
           "kind": "bird",
@@ -29677,7 +29830,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg",
           "width": 900,
-          "height": 720
+          "height": 720,
+          "thumb": "thumbs/dromaius_novaehollandiae.webp"
         },
         {
           "kind": "bird",
@@ -29880,7 +30034,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Cassowary_7071.jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/casuarius_casuarius.webp"
         },
         {
           "kind": "bird",
@@ -30063,7 +30218,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dacelo_novaeguineae_waterworks_-_edit.jpg",
           "width": 900,
-          "height": 603
+          "height": 603,
+          "thumb": "thumbs/dacelo_novaeguineae.webp"
         },
         {
           "kind": "bird",
@@ -30256,7 +30412,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:59_2017_kivi_hn%C4%9Bd%C3%BD.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/apteryx_mantelli.webp"
         },
         {
           "kind": "bird",
@@ -30339,7 +30496,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kea_by_Mueller_Hut,_Aoraki_-_Mount_Cook_National_Park,_New_Zealand_22.jpg",
           "width": 714,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/nestor_notabilis.webp"
         },
         {
           "kind": "bird",
@@ -30532,7 +30690,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kakapo_Sirocco_1.jpg",
           "width": 900,
-          "height": 506
+          "height": 506,
+          "thumb": "thumbs/strigops_habroptila.webp"
         },
         {
           "kind": "bird",
@@ -30635,7 +30794,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10357_Superb_Lyrebird_Mt_Buffalo_Victoria.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/menura_novaehollandiae.webp"
         },
         {
           "kind": "bird",
@@ -30768,7 +30928,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cacatua_galerita_-_Vogelburg_Weilrod_03.jpg",
           "width": 900,
-          "height": 882
+          "height": 882,
+          "thumb": "thumbs/cacatua_galerita.webp"
         },
         {
           "kind": "bird",
@@ -30941,7 +31102,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eolophus_roseicapilla.jpg",
           "width": 900,
-          "height": 619
+          "height": 619,
+          "thumb": "thumbs/eolophus_roseicapilla.webp"
         },
         {
           "kind": "bird",
@@ -31114,7 +31276,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Lorikeet_-_AndrewMercer_IMG08212.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/trichoglossus_moluccanus.webp"
         },
         {
           "kind": "bird",
@@ -31297,7 +31460,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Budgerigar_2480.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/melopsittacus_undulatus.webp"
         },
         {
           "kind": "bird",
@@ -31470,7 +31634,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Swan_in_Australia.JPG",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/cygnus_atratus.webp"
         },
         {
           "kind": "bird",
@@ -31663,7 +31828,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_magpie_(Gymnorhina_tibicen_tibicen)_male_Sydney.jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/gymnorhina_tibicen.webp"
         },
         {
           "kind": "bird",
@@ -31856,7 +32022,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podargus_strigoides_-Tawny_Frog_Mouth_perching_in_tree.jpg",
           "width": 603,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/podargus_strigoides.webp"
         },
         {
           "kind": "bird",
@@ -32027,7 +32194,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Malurus_cyaneus_PM.jpg",
           "width": 900,
-          "height": 720
+          "height": 720,
+          "thumb": "thumbs/malurus_cyaneus.webp"
         },
         {
           "kind": "bird",
@@ -32210,7 +32378,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paradisaea_apoda_-Bali_Bird_Park-6.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/paradisaea_apoda.webp"
         },
         {
           "kind": "bird",
@@ -32281,7 +32450,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aquila_audax_-_Captain%27s_Flat.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/aquila_audax.webp"
         },
         {
           "kind": "bird",
@@ -32474,7 +32644,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:NZ_Tui_(51633459602)_(cropped).jpg",
           "width": 900,
-          "height": 855
+          "height": 855,
+          "thumb": "thumbs/prosthemadera_novaeseelandiae.webp"
         },
         {
           "kind": "bird",
@@ -32655,7 +32826,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Pelican_Kioloa.jpg",
           "width": 900,
-          "height": 688
+          "height": 688,
+          "thumb": "thumbs/pelecanus_conspicillatus.webp"
         },
         {
           "kind": "bird",
@@ -32848,7 +33020,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satin_Bowerbird_JCB.jpg",
           "width": 900,
-          "height": 643
+          "height": 643,
+          "thumb": "thumbs/ptilonorhynchus_violaceus.webp"
         },
         {
           "kind": "bird",
@@ -33001,7 +33174,8 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_takahe_standing_on_lawn.jpg",
           "width": 900,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/porphyrio_hochstetteri.webp"
         },
         {
           "kind": "bird",
@@ -33194,7 +33368,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eudyptula_minor_Bruny_1.jpg",
           "width": 811,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/eudyptula_minor.webp"
         },
         {
           "kind": "bird",
@@ -33377,7 +33552,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Purple_Swamp_Hen_Wollongong.jpg",
           "width": 900,
-          "height": 671
+          "height": 671,
+          "thumb": "thumbs/porphyrio_melanotus.webp"
         },
         {
           "kind": "bird",
@@ -33570,7 +33746,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhipidura_leucophrys_-_Glen_Davis.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/rhipidura_leucophrys.webp"
         },
         {
           "kind": "bird",
@@ -33753,7 +33930,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platycercus_elegans_Wilsons_Prom.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/platycercus_elegans.webp"
         },
         {
           "kind": "bird",
@@ -33936,7 +34114,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_Penguin.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/aptenodytes_forsteri.webp"
         },
         {
           "kind": "bird",
@@ -34119,7 +34298,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adeliepinguin-01.jpg",
           "width": 601,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/pygoscelis_adeliae.webp"
         },
         {
           "kind": "bird",
@@ -34302,7 +34482,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_chinstrap_penguin_(Pygoscelis_antarcticus)_on_Deception_Island_in_Antarctica.jpg",
           "width": 753,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/pygoscelis_antarcticus.webp"
         },
         {
           "kind": "bird",
@@ -34485,7 +34666,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gentoo_Penguin_at_Cooper_Bay,_South_Georgia.jpg",
           "width": 642,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/pygoscelis_papua.webp"
         },
         {
           "kind": "bird",
@@ -34669,7 +34851,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:SGI-2016-South_Georgia_(Fortuna_Bay)%E2%80%93King_penguin_(Aptenodytes_patagonicus)_04.jpg",
           "width": 767,
-          "height": 900
+          "height": 900,
+          "thumb": "thumbs/aptenodytes_patagonicus.webp"
         },
         {
           "kind": "bird",
@@ -34862,7 +35045,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_3_-_SE_Tasmania.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/diomedea_exulans.webp"
         },
         {
           "kind": "bird",
@@ -35041,7 +35225,8 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C3%A9trel_des_neiges_avec_poussin.jpg",
           "width": 900,
-          "height": 675
+          "height": 675,
+          "thumb": "thumbs/pagodroma_nivea.webp"
         },
         {
           "kind": "bird",
@@ -35142,7 +35327,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skuas_4.jpg",
           "width": 900,
-          "height": 505
+          "height": 505,
+          "thumb": "thumbs/stercorarius_maccormicki.webp"
         },
         {
           "kind": "bird",
@@ -35323,7 +35509,8 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Islas_Georgias_del_Sur,_Macronectes_giganteus.jpg",
           "width": 900,
-          "height": 600
+          "height": 600,
+          "thumb": "thumbs/macronectes_giganteus.webp"
         },
         {
           "kind": "bird",
