@@ -16,7 +16,7 @@
       "imageCount": 670,
       "sizeBytes": 72872799,
       "sha256": "3a2613f2f1a7261bbca603191b0c1d24c4005d0f6e10efe23ba422112191ca3c",
-      "file": "packs/trees-europe-broadleaf-1-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-europe-broadleaf-1-4.zip",
       "cover": "packs/covers/trees-europe-broadleaf-1.webp",
       "coverCredit": {
         "author": "ZarlokX",
@@ -39,7 +39,7 @@
       "imageCount": 646,
       "sizeBytes": 72391181,
       "sha256": "8e42bbf1fe301c624faad5f9f276e7394549f81c8d3e2a81aafa91ec75f149ac",
-      "file": "packs/trees-europe-broadleaf-2-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-europe-broadleaf-2-4.zip",
       "cover": "packs/covers/trees-europe-broadleaf-2.webp",
       "coverCredit": {
         "author": "Nikanos",
@@ -62,7 +62,7 @@
       "imageCount": 385,
       "sizeBytes": 44547430,
       "sha256": "0627b064b72685fcdf786b19d5469473ce8bc03e6127ef0c3d2b3739ec0f1c6b",
-      "file": "packs/trees-europe-conifer-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-europe-conifer-4.zip",
       "cover": "packs/covers/trees-europe-conifer.webp",
       "coverCredit": {
         "author": "Ivar Leidus",
@@ -85,7 +85,7 @@
       "imageCount": 671,
       "sizeBytes": 78284854,
       "sha256": "5f45dd98352aaf59d75878a49036d84633231d1e874494d66ddc635210bbaffc",
-      "file": "packs/trees-asia-broadleaf-1-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-asia-broadleaf-1-4.zip",
       "cover": "packs/covers/trees-asia-broadleaf-1.webp",
       "coverCredit": {
         "author": "Ginkgotree (derivative of work by Cayambe)",
@@ -108,7 +108,7 @@
       "imageCount": 692,
       "sizeBytes": 76681921,
       "sha256": "1991e045fff08a47aa34efda95f35353ab306c0db17bd270a4fa9f9692735997",
-      "file": "packs/trees-asia-broadleaf-2-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-asia-broadleaf-2-4.zip",
       "cover": "packs/covers/trees-asia-broadleaf-2.webp",
       "coverCredit": {
         "author": "H. Zell",
@@ -131,7 +131,7 @@
       "imageCount": 693,
       "sizeBytes": 78074184,
       "sha256": "1c3d89b57f2ec433c548faaa68132180cc449a15be22afbe5c2f6f9100fe5804",
-      "file": "packs/trees-asia-broadleaf-3-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-asia-broadleaf-3-4.zip",
       "cover": "packs/covers/trees-asia-broadleaf-3.webp",
       "coverCredit": {
         "author": "Stephan van Helden",
@@ -154,7 +154,7 @@
       "imageCount": 428,
       "sizeBytes": 49922193,
       "sha256": "335cff231da2541e526b9a345e48abaf1d9457984c29f4b538680e003a7ff49f",
-      "file": "packs/trees-asia-conifer-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-asia-conifer-4.zip",
       "cover": "packs/covers/trees-asia-conifer.webp",
       "coverCredit": {
         "author": "Beyond My Ken",
@@ -177,7 +177,7 @@
       "imageCount": 376,
       "sizeBytes": 39904700,
       "sha256": "1a426a97594f50a984ef94604862af39119e67a5533dd99eaf4f741612fa31e2",
-      "file": "packs/trees-africa-broadleaf-1-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-africa-broadleaf-1-4.zip",
       "cover": "packs/covers/trees-africa-broadleaf-1.webp",
       "coverCredit": {
         "author": "H. Zell",
@@ -200,7 +200,7 @@
       "imageCount": 364,
       "sizeBytes": 40965637,
       "sha256": "88ca7e251992f4931e78bdec925cd7a2422c32b0a675ee79b3b664cf9c2e4eb2",
-      "file": "packs/trees-africa-broadleaf-2-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-africa-broadleaf-2-4.zip",
       "cover": "packs/covers/trees-africa-broadleaf-2.webp",
       "coverCredit": {
         "author": "Luis Fernández García",
@@ -223,7 +223,7 @@
       "imageCount": 210,
       "sizeBytes": 24797051,
       "sha256": "0223b596c66a2984fc0200c1676eb000eb0433b01506c8eddc6d165175d09839",
-      "file": "packs/trees-africa-conifer-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-africa-conifer-4.zip",
       "cover": "packs/covers/trees-africa-conifer.webp",
       "coverCredit": {
         "author": "Nikos D. Karabelas",
@@ -246,7 +246,7 @@
       "imageCount": 438,
       "sizeBytes": 53905125,
       "sha256": "221ccdd30010791ad40abb7f301184923c940eb1e822e9f507f9e6a54096f14e",
-      "file": "packs/trees-north_america-broadleaf-1-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-north_america-broadleaf-1-4.zip",
       "cover": "packs/covers/trees-north_america-broadleaf-1.webp",
       "coverCredit": {
         "author": "Bruce Kirchoff from Greensboro, NC, USA",
@@ -269,7 +269,7 @@
       "imageCount": 464,
       "sizeBytes": 55493993,
       "sha256": "ed6355cbe49fcfde478d0689fc5b7488eb923903102262e850cd127d345096ab",
-      "file": "packs/trees-north_america-broadleaf-2-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-north_america-broadleaf-2-4.zip",
       "cover": "packs/covers/trees-north_america-broadleaf-2.webp",
       "coverCredit": {
         "author": "Wilhelm Zimmerling PAR",
@@ -292,7 +292,7 @@
       "imageCount": 580,
       "sizeBytes": 69806427,
       "sha256": "442f0ec2a9091378c52c06514889a86cf4d236d20aac8b18c35aedcd8dfd55e8",
-      "file": "packs/trees-north_america-conifer-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-north_america-conifer-4.zip",
       "cover": "packs/covers/trees-north_america-conifer.webp",
       "coverCredit": {
         "author": "Roc0ast3r",
@@ -314,7 +314,7 @@
       "imageCount": 334,
       "sizeBytes": 36578105,
       "sha256": "51495fac014679206d11682cf818470151cf7efb8968fbf481dd7846793a8d16",
-      "file": "packs/trees-south_america-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-south_america-4.zip",
       "cover": "packs/covers/trees-south_america.webp",
       "coverCredit": {
         "author": "taken by SteffenMP ( de:Benutzer:SteffenMP )",
@@ -336,7 +336,7 @@
       "imageCount": 482,
       "sizeBytes": 55364868,
       "sha256": "dc8caab72424072037fc045233f62d4d99a105501b209f74f256ea71df249071",
-      "file": "packs/trees-oceania-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/trees-oceania-4.zip",
       "cover": "packs/covers/trees-oceania.webp",
       "coverCredit": {
         "author": "Jakob (TheLoyalOrder)",
@@ -358,7 +358,7 @@
       "imageCount": 909,
       "sizeBytes": 44962402,
       "sha256": "4c7a5c9c7c4acc75c710eb15a76c6b577fc8e5ef90e3be1913470cb2909033a6",
-      "file": "packs/birds-europe-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/birds-europe-4.zip",
       "cover": "packs/covers/birds-europe.webp",
       "coverCredit": {
         "author": "Stephan Sprinz",
@@ -380,7 +380,7 @@
       "imageCount": 1212,
       "sizeBytes": 62983966,
       "sha256": "e2acc74f652092a127903f7047e7c55dffaf9b201699dadbfb912aa9d0d4f06c",
-      "file": "packs/birds-asia-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/birds-asia-4.zip",
       "cover": "packs/covers/birds-asia.webp",
       "coverCredit": {
         "author": "Praveenp",
@@ -402,7 +402,7 @@
       "imageCount": 1011,
       "sizeBytes": 54566936,
       "sha256": "42c98ac37c80c47e8e521a435aea24997eba68d7013700d7b251042e1a69a5d6",
-      "file": "packs/birds-africa-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/birds-africa-4.zip",
       "cover": "packs/covers/birds-africa.webp",
       "coverCredit": {
         "author": "Christoph Strässler",
@@ -424,7 +424,7 @@
       "imageCount": 614,
       "sizeBytes": 32055402,
       "sha256": "225f1386c32d8b60d4b1fe66a9ad01492f5dd90e7aafb336f441da0b3221350f",
-      "file": "packs/birds-north_america-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/birds-north_america-4.zip",
       "cover": "packs/covers/birds-north_america.webp",
       "coverCredit": {
         "author": "Paul Danese",
@@ -446,7 +446,7 @@
       "imageCount": 403,
       "sizeBytes": 23571696,
       "sha256": "c6d532f2b84123ed2b7f61b5a95f845d0d60a9c5e49c191d5c364c43b023aac7",
-      "file": "packs/birds-south_america-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/birds-south_america-4.zip",
       "cover": "packs/covers/birds-south_america.webp",
       "coverCredit": {
         "author": "Thomas Hartmann",
@@ -468,7 +468,7 @@
       "imageCount": 397,
       "sizeBytes": 26440103,
       "sha256": "81b49eacefe5f9f6b86a0238607f3490c00fddd33fce18fbc42fd5d270da38a8",
-      "file": "packs/birds-oceania-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/birds-oceania-4.zip",
       "cover": "packs/covers/birds-oceania.webp",
       "coverCredit": {
         "author": "JJ Harrison ( https://www.jjharrison.com.au/ )",
@@ -490,7 +490,7 @@
       "imageCount": 119,
       "sizeBytes": 6392843,
       "sha256": "c4f1d00be1fa3e439bcbc57ba1b0dfd503ef8fab3e52b3e844747c2844376c7d",
-      "file": "packs/birds-antarctica-4.zip",
+      "file": "https://github.com/VojtaMaiwald/NATURE.ME-content/releases/download/packs/birds-antarctica-4.zip",
       "cover": "packs/covers/birds-antarctica.webp",
       "coverCredit": {
         "author": "Pavan Nair",
