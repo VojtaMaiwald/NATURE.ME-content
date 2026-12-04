@@ -2,8 +2,12 @@
 
 Downloadable tree and bird catalog for the NATURE.ME nature quiz app
 (https://github.com/VojtaMaiwald/NATURE.ME). The app bundles 30 trees and 30 birds; this
-repository, served as-is by GitHub Pages, holds the larger catalog that the app
-downloads on demand.
+repository, served as-is by GitHub Pages, holds the larger catalog. While online,
+the app reads `catalog.json`, `catalog-birds.json` and the photos in `images/`
+directly from the site; for offline use it downloads packs (zips hosted as files of
+the GitHub release `packs`, not in git). Keep `images/` published: the app loads
+from here, never from Wikimedia Commons, so a photo deleted there does not break it.
+GitHub Pages sites are limited to 1 GB.
 
 ## Layout
 
@@ -15,6 +19,7 @@ images/<id>/<kind>_<n>.webp  photos, kind = tree | leaf | bark | fruit | flower
 packs/index.json             list of downloadable packs, trees and birds (one per region; a region
                              over 80 MB is split by leaf type, e.g. trees-asia-conifer)
 packs/<pack-id>-<v>.zip      pack: pack.json + images/<id>/..., stored uncompressed
+                             (gitignored; uploaded to the `packs` release)
 packs/covers/<pack-id>.webp  600 px cover photo for the pack list
 .nojekyll                    tells GitHub Pages to serve every file unchanged
 ```
