@@ -21,6 +21,7 @@ packs/index.json             list of downloadable packs, trees and birds (one pe
 packs/<pack-id>-<v>.zip      pack: pack.json + images/<id>/..., stored uncompressed
                              (gitignored; uploaded to the `packs` release)
 packs/covers/<pack-id>.webp  600 px cover photo for the pack list
+privacy.html                 privacy policy of the app (cs + en), linked from Google Play
 .nojekyll                    tells GitHub Pages to serve every file unchanged
 ```
 

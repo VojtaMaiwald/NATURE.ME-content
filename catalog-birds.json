@@ -206,7 +206,11 @@
           "width": 900,
           "height": 561
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/S%C3%BDkora_ko%C5%88adra",
+        "en": "https://en.wikipedia.org/wiki/Great_tit"
+      }
     },
     {
       "id": "cyanistes_caeruleus",
@@ -412,7 +416,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/S%C3%BDkora_mod%C5%99inka",
+        "en": "https://en.wikipedia.org/wiki/Eurasian_blue_tit"
+      }
     },
     {
       "id": "turdus_merula",
@@ -618,7 +626,11 @@
           "width": 900,
           "height": 865
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kos_%C4%8Dern%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Common_blackbird"
+      }
     },
     {
       "id": "erithacus_rubecula",
@@ -814,7 +826,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C4%8Cervenka_obecn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/European_robin"
+      }
     },
     {
       "id": "passer_domesticus",
@@ -1020,7 +1036,11 @@
           "width": 900,
           "height": 712
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Vrabec_dom%C3%A1c%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/House_sparrow"
+      }
     },
     {
       "id": "fringilla_coelebs",
@@ -1226,7 +1246,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/P%C4%9Bnkava_obecn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Eurasian_chaffinch"
+      }
     },
     {
       "id": "pica_pica",
@@ -1429,7 +1453,11 @@
           "width": 900,
           "height": 684
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Straka_obecn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Eurasian_magpie"
+      }
     },
     {
       "id": "garrulus_glandarius",
@@ -1635,7 +1663,11 @@
           "width": 871,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Sojka_obecn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Eurasian_jay"
+      }
     },
     {
       "id": "corvus_cornix",
@@ -1840,7 +1872,11 @@
           "width": 900,
           "height": 612
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Vr%C3%A1na_%C5%A1ed%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Hooded_crow"
+      }
     },
     {
       "id": "sturnus_vulgaris",
@@ -2046,7 +2082,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C5%A0pa%C4%8Dek_obecn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Common_starling"
+      }
     },
     {
       "id": "hirundo_rustica",
@@ -2233,7 +2273,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Vla%C5%A1tovka_obecn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Barn_swallow"
+      }
     },
     {
       "id": "apus_apus",
@@ -2379,7 +2423,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ror%C3%BDs_obecn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Common_swift"
+      }
     },
     {
       "id": "columba_palumbus",
@@ -2585,7 +2633,11 @@
           "width": 900,
           "height": 648
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Holub_h%C5%99ivn%C3%A1%C4%8D",
+        "en": "https://en.wikipedia.org/wiki/Common_wood_pigeon"
+      }
     },
     {
       "id": "streptopelia_decaocto",
@@ -2790,7 +2842,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Hrdli%C4%8Dka_zahradn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Eurasian_collared_dove"
+      }
     },
     {
       "id": "dendrocopos_major",
@@ -2996,7 +3052,11 @@
           "width": 900,
           "height": 650
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Strakapoud_velk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Great_spotted_woodpecker"
+      }
     },
     {
       "id": "sitta_europaea",
@@ -3202,7 +3262,11 @@
           "width": 900,
           "height": 634
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Brhl%C3%ADk_lesn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Eurasian_nuthatch"
+      }
     },
     {
       "id": "carduelis_carduelis",
@@ -3406,7 +3470,11 @@
           "width": 900,
           "height": 643
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Stehl%C3%ADk_obecn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/European_goldfinch"
+      }
     },
     {
       "id": "emberiza_citrinella",
@@ -3601,7 +3669,11 @@
           "width": 900,
           "height": 888
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Strnad_obecn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Yellowhammer"
+      }
     },
     {
       "id": "cuculus_canorus",
@@ -3797,7 +3869,11 @@
           "width": 900,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kuka%C4%8Dka_obecn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Common_cuckoo"
+      }
     },
     {
       "id": "upupa_epops",
@@ -4001,7 +4077,11 @@
           "width": 900,
           "height": 720
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dudek_chocholat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Common_hoopoe"
+      }
     },
     {
       "id": "alcedo_atthis",
@@ -4205,7 +4285,11 @@
           "width": 900,
           "height": 720
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Led%C5%88%C3%A1%C4%8Dek_%C5%99%C3%AD%C4%8Dn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Common_kingfisher"
+      }
     },
     {
       "id": "ciconia_ciconia",
@@ -4411,7 +4495,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C4%8C%C3%A1p_b%C3%ADl%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/White_stork"
+      }
     },
     {
       "id": "ardea_cinerea",
@@ -4617,7 +4705,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Volavka_popelav%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Grey_heron"
+      }
     },
     {
       "id": "anas_platyrhynchos",
@@ -4824,7 +4916,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kachna_divok%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Mallard"
+      }
     },
     {
       "id": "cygnus_olor",
@@ -5029,7 +5125,11 @@
           "width": 900,
           "height": 676
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Labu%C5%A5_velk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Mute_swan"
+      }
     },
     {
       "id": "fulica_atra",
@@ -5236,7 +5336,11 @@
           "width": 900,
           "height": 720
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Lyska_%C4%8Dern%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Eurasian_coot"
+      }
     },
     {
       "id": "chroicocephalus_ridibundus",
@@ -5441,7 +5545,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Racek_chechtav%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Black-headed_gull"
+      }
     },
     {
       "id": "buteo_buteo",
@@ -5647,7 +5755,11 @@
           "width": 900,
           "height": 824
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/K%C3%A1n%C4%9B_lesn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Common_buzzard"
+      }
     },
     {
       "id": "falco_tinnunculus",
@@ -5853,7 +5965,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Po%C5%A1tolka_obecn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Common_kestrel"
+      }
     },
     {
       "id": "strix_aluco",
@@ -6059,7 +6175,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Pu%C5%A1t%C3%ADk_obecn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Tawny_owl"
+      }
     },
     {
       "id": "fratercula_arctica",
@@ -6264,7 +6384,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Papuchalk_severn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Atlantic_puffin"
+      }
     },
     {
       "id": "phoenicopterus_roseus",
@@ -6470,7 +6594,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Plame%C5%88%C3%A1k_r%C5%AF%C5%BEov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Greater_flamingo"
+      }
     },
     {
       "id": "haliaeetus_albicilla",
@@ -6675,7 +6803,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Orel_mo%C5%99sk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/White-tailed_eagle"
+      }
     },
     {
       "id": "aquila_chrysaetos",
@@ -6882,7 +7014,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Orel_skaln%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Golden_eagle"
+      }
     },
     {
       "id": "bubo_bubo",
@@ -7092,7 +7228,11 @@
           "width": 900,
           "height": 596
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/V%C3%BDr_velk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Eurasian_eagle-owl"
+      }
     },
     {
       "id": "tetrao_urogallus",
@@ -7287,7 +7427,11 @@
           "width": 900,
           "height": 599
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tet%C5%99ev_hlu%C5%A1ec",
+        "en": "https://en.wikipedia.org/wiki/Western_capercaillie"
+      }
     },
     {
       "id": "merops_apiaster",
@@ -7493,7 +7637,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Vlha_pestr%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/European_bee-eater"
+      }
     },
     {
       "id": "coracias_garrulus",
@@ -7689,7 +7837,11 @@
           "width": 900,
           "height": 720
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Mandel%C3%ADk_hajn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/European_roller"
+      }
     },
     {
       "id": "gypaetus_barbatus",
@@ -7895,7 +8047,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Orlosup_bradat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Bearded_vulture"
+      }
     },
     {
       "id": "gyps_fulvus",
@@ -8101,7 +8257,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Sup_b%C4%9Blohlav%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Eurasian_griffon_vulture"
+      }
     },
     {
       "id": "otis_tarda",
@@ -8306,7 +8466,11 @@
           "width": 900,
           "height": 583
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Drop_velk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Great_bustard"
+      }
     },
     {
       "id": "grus_grus",
@@ -8512,7 +8676,11 @@
           "width": 900,
           "height": 506
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Je%C5%99%C3%A1b_popelav%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Common_crane"
+      }
     },
     {
       "id": "ciconia_nigra",
@@ -8718,7 +8886,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C4%8C%C3%A1p_%C4%8Dern%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Black_stork"
+      }
     },
     {
       "id": "podiceps_cristatus",
@@ -8915,7 +9087,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Pot%C3%A1pka_roh%C3%A1%C4%8D",
+        "en": "https://en.wikipedia.org/wiki/Great_crested_grebe"
+      }
     },
     {
       "id": "platalea_leucorodia",
@@ -9121,7 +9297,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kolp%C3%ADk_b%C3%ADl%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Eurasian_spoonbill"
+      }
     },
     {
       "id": "recurvirostra_avosetta",
@@ -9327,7 +9507,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tenkozobec_opa%C4%8Dn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Pied_avocet"
+      }
     },
     {
       "id": "haematopus_ostralegus",
@@ -9532,7 +9716,11 @@
           "width": 900,
           "height": 720
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C3%9Ast%C5%99i%C4%8Dn%C3%ADk_velk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Eurasian_oystercatcher"
+      }
     },
     {
       "id": "morus_bassanus",
@@ -9737,7 +9925,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Terej_b%C3%ADl%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Northern_gannet"
+      }
     },
     {
       "id": "tichodroma_muraria",
@@ -9936,7 +10128,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Zedn%C3%AD%C4%8Dek_skaln%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Wallcreeper"
+      }
     },
     {
       "id": "pyrrhocorax_graculus",
@@ -10141,7 +10337,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kav%C4%8De_%C5%BElutozob%C3%A9",
+        "en": "https://en.wikipedia.org/wiki/Alpine_chough"
+      }
     },
     {
       "id": "luscinia_megarhynchos",
@@ -10307,7 +10507,11 @@
           "width": 900,
           "height": 674
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Slav%C3%ADk_obecn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Common_nightingale"
+      }
     },
     {
       "id": "pyrrhula_pyrrhula",
@@ -10512,7 +10716,11 @@
           "width": 900,
           "height": 672
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/H%C3%BDl_obecn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Eurasian_bullfinch"
+      }
     },
     {
       "id": "tyto_alba",
@@ -10721,7 +10929,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Sova_p%C3%A1len%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Western_barn_owl"
+      }
     },
     {
       "id": "pandion_haliaetus",
@@ -10930,7 +11142,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Orlovec_%C5%99%C3%AD%C4%8Dn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Osprey"
+      }
     },
     {
       "id": "bombycilla_garrulus",
@@ -11136,7 +11352,11 @@
           "width": 900,
           "height": 537
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Brkoslav_severn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Bohemian_waxwing"
+      }
     },
     {
       "id": "pavo_cristatus",
@@ -11340,7 +11560,11 @@
           "width": 900,
           "height": 666
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/P%C3%A1v_korunkat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Indian_peafowl"
+      }
     },
     {
       "id": "grus_japonensis",
@@ -11534,7 +11758,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Je%C5%99%C3%A1b_mand%C5%BEusk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Red-crowned_crane"
+      }
     },
     {
       "id": "aix_galericulata",
@@ -11738,7 +11966,11 @@
           "width": 900,
           "height": 619
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kachni%C4%8Dka_mandarinsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Mandarin_duck"
+      }
     },
     {
       "id": "chrysolophus_pictus",
@@ -11872,7 +12104,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ba%C5%BEant_zlat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Golden_pheasant"
+      }
     },
     {
       "id": "buceros_bicornis",
@@ -12076,7 +12312,11 @@
           "width": 753,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dvojzoboro%C5%BEec_%C5%BElutozob%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Great_hornbill"
+      }
     },
     {
       "id": "buceros_rhinoceros",
@@ -12250,7 +12490,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dvojzoboro%C5%BEec_nosoro%C5%BE%C4%8D%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Rhinoceros_hornbill"
+      }
     },
     {
       "id": "lophophorus_impejanus",
@@ -12444,7 +12688,11 @@
           "width": 900,
           "height": 681
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ba%C5%BEant_leskl%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Himalayan_monal"
+      }
     },
     {
       "id": "gallus_gallus",
@@ -12638,7 +12886,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kur_bankivsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Red_junglefowl"
+      }
     },
     {
       "id": "acridotheres_tristis",
@@ -12842,7 +13094,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Majna_obecn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Common_myna"
+      }
     },
     {
       "id": "copsychus_saularis",
@@ -13046,7 +13302,11 @@
           "width": 900,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C5%A0%C3%A1ma_stra%C4%8D%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Oriental_magpie-robin"
+      }
     },
     {
       "id": "haliaeetus_pelagicus",
@@ -13220,7 +13480,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Orel_v%C3%BDchodn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Steller%27s_sea_eagle"
+      }
     },
     {
       "id": "ketupa_blakistoni",
@@ -13519,7 +13783,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Je%C5%99%C3%A1b_Antigonin",
+        "en": "https://en.wikipedia.org/wiki/Sarus_crane"
+      }
     },
     {
       "id": "coracias_benghalensis",
@@ -13723,7 +13991,11 @@
           "width": 900,
           "height": 610
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Mandel%C3%ADk_indick%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Indian_roller"
+      }
     },
     {
       "id": "halcyon_smyrnensis",
@@ -13927,7 +14199,10 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/White-throated_kingfisher"
+      }
     },
     {
       "id": "nipponia_nippon",
@@ -14019,7 +14294,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ibis_%C4%8D%C3%ADnsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Crested_ibis"
+      }
     },
     {
       "id": "anser_indicus",
@@ -14213,7 +14492,11 @@
           "width": 900,
           "height": 695
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Husa_indick%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Bar-headed_goose"
+      }
     },
     {
       "id": "urocissa_erythroryncha",
@@ -14417,7 +14700,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kraska_%C4%8Dervenozob%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Red-billed_blue_magpie"
+      }
     },
     {
       "id": "pavo_muticus",
@@ -14581,7 +14868,11 @@
           "width": 900,
           "height": 643
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/P%C3%A1v_zelen%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Green_peafowl"
+      }
     },
     {
       "id": "eudynamys_scolopaceus",
@@ -14775,7 +15066,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kuka%C4%8Dka_koel",
+        "en": "https://en.wikipedia.org/wiki/Asian_koel"
+      }
     },
     {
       "id": "zosterops_japonicus",
@@ -14969,7 +15264,11 @@
           "width": 900,
           "height": 665
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kruhoo%C4%8Dko_japonsk%C3%A9",
+        "en": "https://en.wikipedia.org/wiki/Warbling_white-eye"
+      }
     },
     {
       "id": "psittacula_krameri",
@@ -15164,7 +15463,11 @@
           "width": 743,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Alexandr_mal%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Rose-ringed_parakeet"
+      }
     },
     {
       "id": "aethopyga_gouldiae",
@@ -15348,7 +15651,10 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Mrs._Gould%27s_sunbird"
+      }
     },
     {
       "id": "spilornis_cheela",
@@ -15542,7 +15848,11 @@
           "width": 900,
           "height": 506
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Orl%C3%ADk_chocholat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Crested_serpent_eagle"
+      }
     },
     {
       "id": "struthio_camelus",
@@ -15746,7 +16056,11 @@
           "width": 888,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/P%C5%A1tros_dvouprst%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Common_ostrich"
+      }
     },
     {
       "id": "sagittarius_serpentarius",
@@ -15940,7 +16254,11 @@
           "width": 900,
           "height": 585
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Hadilov_p%C3%ADsa%C5%99",
+        "en": "https://en.wikipedia.org/wiki/Secretarybird"
+      }
     },
     {
       "id": "balaeniceps_rex",
@@ -16104,7 +16422,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C4%8Clunozobec_africk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Shoebill"
+      }
     },
     {
       "id": "haliaeetus_vocifer",
@@ -16308,7 +16630,11 @@
           "width": 629,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Orel_jasnohlas%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/African_fish_eagle"
+      }
     },
     {
       "id": "coracias_caudatus",
@@ -16512,7 +16838,11 @@
           "width": 828,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Mandel%C3%ADk_fialovoprs%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Lilac-breasted_roller"
+      }
     },
     {
       "id": "balearica_regulorum",
@@ -16716,7 +17046,11 @@
           "width": 900,
           "height": 860
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Je%C5%99%C3%A1b_kr%C3%A1lovsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Grey_crowned_crane"
+      }
     },
     {
       "id": "leptoptilos_crumenifer",
@@ -16910,7 +17244,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Marabu_africk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Marabou_stork"
+      }
     },
     {
       "id": "scopus_umbretta",
@@ -17104,7 +17442,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kladivou%C5%A1_africk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Hamerkop"
+      }
     },
     {
       "id": "bucorvus_leadbeateri",
@@ -17308,7 +17650,11 @@
           "width": 900,
           "height": 622
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Zoboro%C5%BEec_kafersk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Southern_ground_hornbill"
+      }
     },
     {
       "id": "lamprotornis_superbus",
@@ -17492,7 +17838,11 @@
           "width": 900,
           "height": 711
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Leskoptev_n%C3%A1dhern%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Superb_starling"
+      }
     },
     {
       "id": "psittacus_erithacus",
@@ -17636,7 +17986,11 @@
           "width": 900,
           "height": 506
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Papou%C5%A1ek_%C5%A1ed%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Grey_parrot"
+      }
     },
     {
       "id": "phoeniconaias_minor",
@@ -17841,7 +18195,11 @@
           "width": 900,
           "height": 770
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Plame%C5%88%C3%A1k_mal%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Lesser_flamingo"
+      }
     },
     {
       "id": "ephippiorhynchus_senegalensis",
@@ -18045,7 +18403,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C4%8C%C3%A1p_sedlat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Saddle-billed_stork"
+      }
     },
     {
       "id": "numida_meleagris",
@@ -18249,7 +18611,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Perli%C4%8Dka_kropenat%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Helmeted_guinea_fowl"
+      }
     },
     {
       "id": "ardeotis_kori",
@@ -18453,7 +18819,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Drop_kori",
+        "en": "https://en.wikipedia.org/wiki/Kori_bustard"
+      }
     },
     {
       "id": "bostrychia_hagedash",
@@ -18647,7 +19017,11 @@
           "width": 900,
           "height": 568
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ibis_hageda%C5%A1",
+        "en": "https://en.wikipedia.org/wiki/Hadada_ibis"
+      }
     },
     {
       "id": "spheniscus_demersus",
@@ -18841,7 +19215,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tu%C4%8D%C5%88%C3%A1k_br%C3%BDlov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/African_penguin"
+      }
     },
     {
       "id": "alopochen_aegyptiaca",
@@ -19045,7 +19423,11 @@
           "width": 900,
           "height": 558
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Husice_nilsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Egyptian_goose"
+      }
     },
     {
       "id": "threskiornis_aethiopicus",
@@ -19253,7 +19635,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ibis_posv%C3%A1tn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/African_sacred_ibis"
+      }
     },
     {
       "id": "terathopius_ecaudatus",
@@ -19457,7 +19843,11 @@
           "width": 847,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Orl%C3%ADk_kejkl%C3%AD%C5%99",
+        "en": "https://en.wikipedia.org/wiki/Bateleur"
+      }
     },
     {
       "id": "corythornis_cristatus",
@@ -19853,7 +20243,11 @@
           "width": 799,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Snova%C4%8D_kafersk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Southern_red_bishop"
+      }
     },
     {
       "id": "buphagus_erythrorynchus",
@@ -20017,7 +20411,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Klub%C3%A1k_%C4%8Dervenozob%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Red-billed_oxpecker"
+      }
     },
     {
       "id": "torgos_tracheliotos",
@@ -20171,7 +20569,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Sup_kr%C3%A1lovsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Lappet-faced_vulture"
+      }
     },
     {
       "id": "tockus_leucomelas",
@@ -20375,7 +20777,11 @@
           "width": 900,
           "height": 618
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Zoboro%C5%BEec_jihoafrick%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Southern_yellow-billed_hornbill"
+      }
     },
     {
       "id": "agapornis_roseicollis",
@@ -20583,7 +20989,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Papou%C5%A1%C3%ADk_r%C5%AF%C5%BEohrdl%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Rosy-faced_lovebird"
+      }
     },
     {
       "id": "haliaeetus_leucocephalus",
@@ -20787,7 +21197,11 @@
           "width": 900,
           "height": 658
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Orel_b%C4%9Blohlav%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Bald_eagle"
+      }
     },
     {
       "id": "turdus_migratorius",
@@ -20991,7 +21405,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Drozd_st%C4%9Bhovav%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/American_robin"
+      }
     },
     {
       "id": "cardinalis_cardinalis",
@@ -21195,7 +21613,11 @@
           "width": 615,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kardin%C3%A1l_%C4%8Derven%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Northern_cardinal"
+      }
     },
     {
       "id": "cyanocitta_cristata",
@@ -21399,7 +21821,11 @@
           "width": 900,
           "height": 712
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Sojka_chocholat%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Blue_jay"
+      }
     },
     {
       "id": "meleagris_gallopavo",
@@ -21603,7 +22029,11 @@
           "width": 900,
           "height": 736
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Krocan_divok%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Wild_turkey"
+      }
     },
     {
       "id": "archilochus_colubris",
@@ -21787,7 +22217,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kolib%C5%99%C3%ADk_rub%C3%ADnohrdl%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Ruby-throated_hummingbird"
+      }
     },
     {
       "id": "ardea_herodias",
@@ -21991,7 +22425,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Volavka_velk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Great_blue_heron"
+      }
     },
     {
       "id": "branta_canadensis",
@@ -22196,7 +22634,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Berne%C5%A1ka_velk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Canada_goose"
+      }
     },
     {
       "id": "gymnogyps_californianus",
@@ -22380,7 +22822,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kondor_kalifornsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/California_condor"
+      }
     },
     {
       "id": "geococcyx_californianus",
@@ -22572,7 +23018,11 @@
           "width": 900,
           "height": 823
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kuka%C4%8Dka_kohout%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Greater_roadrunner"
+      }
     },
     {
       "id": "spinus_tristis",
@@ -22776,7 +23226,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C4%8C%C3%AD%C5%BEek_%C5%BElut%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/American_goldfinch"
+      }
     },
     {
       "id": "buteo_jamaicensis",
@@ -22980,7 +23434,11 @@
           "width": 839,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/K%C3%A1n%C4%9B_rudoocas%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Red-tailed_hawk"
+      }
     },
     {
       "id": "bubo_scandiacus",
@@ -23186,7 +23644,11 @@
           "width": 900,
           "height": 622
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Sovice_sn%C4%9B%C5%BEn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Snowy_owl"
+      }
     },
     {
       "id": "bubo_virginianus",
@@ -23361,7 +23823,11 @@
           "width": 900,
           "height": 685
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/V%C3%BDr_virginsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Great_horned_owl"
+      }
     },
     {
       "id": "gavia_immer",
@@ -23566,7 +24032,11 @@
           "width": 900,
           "height": 506
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Pot%C3%A1plice_ledn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Common_loon"
+      }
     },
     {
       "id": "aix_sponsa",
@@ -23770,7 +24240,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kachni%C4%8Dka_karol%C3%ADnsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Wood_duck"
+      }
     },
     {
       "id": "agelaius_phoeniceus",
@@ -23974,7 +24448,11 @@
           "width": 702,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Vlhovec_%C4%8Dervenok%C5%99%C3%ADdl%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Red-winged_blackbird"
+      }
     },
     {
       "id": "zenaida_macroura",
@@ -24178,7 +24656,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Hrdli%C4%8Dka_karolinsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Mourning_dove"
+      }
     },
     {
       "id": "mimus_polyglottos",
@@ -24382,7 +24864,11 @@
           "width": 900,
           "height": 705
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Drozdec_mnohohlas%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Northern_mockingbird"
+      }
     },
     {
       "id": "pelecanus_occidentalis",
@@ -24587,7 +25073,11 @@
           "width": 741,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Pelik%C3%A1n_hn%C4%9Bd%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Brown_pelican"
+      }
     },
     {
       "id": "antigone_canadensis",
@@ -24976,7 +25466,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Pileated_woodpecker"
+      }
     },
     {
       "id": "megaceryle_alcyon",
@@ -25180,7 +25673,11 @@
           "width": 900,
           "height": 653
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ryba%C5%99%C3%ADk_pruhoprs%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Belted_kingfisher"
+      }
     },
     {
       "id": "pharomachrus_mocinno",
@@ -25372,7 +25869,11 @@
           "width": 900,
           "height": 508
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kvesal_chocholat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Resplendent_quetzal"
+      }
     },
     {
       "id": "phoenicopterus_ruber",
@@ -25577,7 +26078,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Plame%C5%88%C3%A1k_karibsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/American_flamingo"
+      }
     },
     {
       "id": "passerina_ciris",
@@ -25711,7 +26216,10 @@
           "width": 900,
           "height": 715
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Painted_bunting"
+      }
     },
     {
       "id": "vultur_gryphus",
@@ -25915,7 +26423,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kondor_andsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Andean_condor"
+      }
     },
     {
       "id": "ramphastos_toco",
@@ -26089,7 +26601,11 @@
           "width": 900,
           "height": 695
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tukan_obrovsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Toco_toucan"
+      }
     },
     {
       "id": "ara_macao",
@@ -26294,7 +26810,11 @@
           "width": 900,
           "height": 676
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ara_arakanga",
+        "en": "https://en.wikipedia.org/wiki/Scarlet_macaw"
+      }
     },
     {
       "id": "anodorhynchus_hyacinthinus",
@@ -26498,7 +27018,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ara_hyacintov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Hyacinth_macaw"
+      }
     },
     {
       "id": "harpia_harpyja",
@@ -26681,7 +27205,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Harpyje_pralesn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Harpy_eagle"
+      }
     },
     {
       "id": "opisthocomus_hoazin",
@@ -26863,7 +27391,11 @@
           "width": 900,
           "height": 695
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Hoacin_chocholat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Hoatzin"
+      }
     },
     {
       "id": "rhea_americana",
@@ -27047,7 +27579,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Nandu_pampov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Greater_rhea"
+      }
     },
     {
       "id": "rupicola_peruvianus",
@@ -27231,7 +27767,11 @@
           "width": 652,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Skal%C5%88%C3%A1k_andsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Andean_cock-of-the-rock"
+      }
     },
     {
       "id": "spheniscus_magellanicus",
@@ -27405,7 +27945,11 @@
           "width": 900,
           "height": 788
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tu%C4%8D%C5%88%C3%A1k_magellansk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Magellanic_penguin"
+      }
     },
     {
       "id": "furnarius_rufus",
@@ -27557,7 +28101,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Hrn%C4%8Di%C5%99%C3%ADk_prost%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Rufous_hornero"
+      }
     },
     {
       "id": "ara_ararauna",
@@ -27751,7 +28299,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ara_ararauna",
+        "en": "https://en.wikipedia.org/wiki/Blue-and-yellow_macaw"
+      }
     },
     {
       "id": "ramphastos_sulfuratus",
@@ -27916,7 +28468,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tukan_kr%C3%A1tkozob%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Keel-billed_toucan"
+      }
     },
     {
       "id": "phoenicopterus_chilensis",
@@ -28110,7 +28666,11 @@
           "width": 792,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Plame%C5%88%C3%A1k_chilsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Chilean_flamingo"
+      }
     },
     {
       "id": "larosterna_inca",
@@ -28302,7 +28862,11 @@
           "width": 900,
           "height": 635
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ryb%C3%A1k_inka",
+        "en": "https://en.wikipedia.org/wiki/Inca_tern"
+      }
     },
     {
       "id": "jabiru_mycteria",
@@ -28507,7 +29071,11 @@
           "width": 900,
           "height": 551
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C4%8C%C3%A1p_jabiru",
+        "en": "https://en.wikipedia.org/wiki/Jabiru"
+      }
     },
     {
       "id": "eudocimus_ruber",
@@ -28709,7 +29277,11 @@
           "width": 900,
           "height": 561
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ibis_rud%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Scarlet_ibis"
+      }
     },
     {
       "id": "ensifera_ensifera",
@@ -28891,7 +29463,11 @@
           "width": 900,
           "height": 625
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kolib%C5%99%C3%ADk_me%C4%8Dozobec",
+        "en": "https://en.wikipedia.org/wiki/Sword-billed_hummingbird"
+      }
     },
     {
       "id": "sarcoramphus_papa",
@@ -29096,7 +29672,11 @@
           "width": 778,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kondor_kr%C3%A1lovsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/King_vulture"
+      }
     },
     {
       "id": "sula_nebouxii",
@@ -29301,7 +29881,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Terej_modronoh%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Blue-footed_booby"
+      }
     },
     {
       "id": "chauna_torquata",
@@ -29493,7 +30077,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C4%8C%C3%A1ja_obojkov%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Southern_screamer"
+      }
     },
     {
       "id": "spheniscus_mendiculus",
@@ -29687,7 +30275,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tu%C4%8D%C5%88%C3%A1k_galap%C3%A1%C5%BEsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Galapagos_penguin"
+      }
     },
     {
       "id": "geospiza_fortis",
@@ -29779,7 +30371,10 @@
           "width": 900,
           "height": 734
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Medium_ground_finch"
+      }
     },
     {
       "id": "dromaius_novaehollandiae",
@@ -29983,7 +30578,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Emu_hn%C4%9Bd%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Emu"
+      }
     },
     {
       "id": "casuarius_casuarius",
@@ -30167,7 +30766,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kasu%C3%A1r_p%C5%99%C3%ADlbov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Southern_cassowary"
+      }
     },
     {
       "id": "dacelo_novaeguineae",
@@ -30361,7 +30964,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Led%C5%88%C3%A1k_obrovsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Laughing_kookaburra"
+      }
     },
     {
       "id": "apteryx_mantelli",
@@ -30445,7 +31052,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kivi_hn%C4%9Bd%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/North_Island_brown_kiwi"
+      }
     },
     {
       "id": "nestor_notabilis",
@@ -30639,7 +31250,11 @@
           "width": 900,
           "height": 793
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Nestor_kea",
+        "en": "https://en.wikipedia.org/wiki/Kea"
+      }
     },
     {
       "id": "strigops_habroptila",
@@ -30743,7 +31358,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kakapo_sov%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/K%C4%81k%C4%81p%C5%8D"
+      }
     },
     {
       "id": "menura_novaehollandiae",
@@ -30877,7 +31496,11 @@
           "width": 900,
           "height": 827
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Lyrochvost_n%C3%A1dhern%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Superb_lyrebird"
+      }
     },
     {
       "id": "cacatua_galerita",
@@ -31051,7 +31674,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kakadu_%C5%BEluto%C4%8De%C4%8Delat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Sulphur-crested_cockatoo"
+      }
     },
     {
       "id": "eolophus_roseicapilla",
@@ -31225,7 +31852,11 @@
           "width": 900,
           "height": 603
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kakadu_r%C5%AF%C5%BEov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Galah"
+      }
     },
     {
       "id": "trichoglossus_moluccanus",
@@ -31409,7 +32040,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Rainbow_lorikeet"
+      }
     },
     {
       "id": "melopsittacus_undulatus",
@@ -31583,7 +32217,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Andulka_vlnkovan%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Budgerigar"
+      }
     },
     {
       "id": "cygnus_atratus",
@@ -31777,7 +32415,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Labu%C5%A5_%C4%8Dern%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Black_swan"
+      }
     },
     {
       "id": "gymnorhina_tibicen",
@@ -31971,7 +32613,11 @@
           "width": 900,
           "height": 899
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Fl%C3%A9t%C5%88%C3%A1k_australsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Australian_magpie"
+      }
     },
     {
       "id": "podargus_strigoides",
@@ -32145,7 +32791,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Lelkoun_sov%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Tawny_frogmouth"
+      }
     },
     {
       "id": "malurus_cyaneus",
@@ -32327,7 +32977,11 @@
           "width": 900,
           "height": 719
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Modropl%C3%A1%C5%A1tn%C3%ADk_n%C3%A1dhern%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Superb_fairywren"
+      }
     },
     {
       "id": "paradisaea_apoda",
@@ -32401,7 +33055,11 @@
           "width": 598,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Rajka_velk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Greater_bird-of-paradise"
+      }
     },
     {
       "id": "aquila_audax",
@@ -32593,7 +33251,11 @@
           "width": 697,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Orel_kl%C3%ADnoocas%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Wedge-tailed_eagle"
+      }
     },
     {
       "id": "prosthemadera_novaeseelandiae",
@@ -32777,7 +33439,11 @@
           "width": 800,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tui_zp%C4%9Bvn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/T%C5%AB%C4%AB"
+      }
     },
     {
       "id": "pelecanus_conspicillatus",
@@ -32969,7 +33635,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Pelik%C3%A1n_australsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Australian_pelican"
+      }
     },
     {
       "id": "ptilonorhynchus_violaceus",
@@ -33123,7 +33793,11 @@
           "width": 900,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Lem%C4%8D%C3%ADk_hedv%C3%A1bn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Satin_bowerbird"
+      }
     },
     {
       "id": "porphyrio_hochstetteri",
@@ -33317,7 +33991,11 @@
           "width": 900,
           "height": 720
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Sl%C3%ADpka_novoz%C3%A9landsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Takah%C4%93"
+      }
     },
     {
       "id": "eudyptula_minor",
@@ -33501,7 +34179,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tu%C4%8D%C5%88%C3%A1k_nejmen%C5%A1%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Little_penguin"
+      }
     },
     {
       "id": "porphyrio_melanotus",
@@ -33695,7 +34377,10 @@
           "width": 900,
           "height": 560
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Australasian_swamphen"
+      }
     },
     {
       "id": "rhipidura_leucophrys",
@@ -33879,7 +34564,11 @@
           "width": 900,
           "height": 832
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/P%C3%A1v%C3%ADk_%C4%8Dernob%C3%ADl%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Willie_wagtail"
+      }
     },
     {
       "id": "platycercus_elegans",
@@ -34063,7 +34752,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Rosela_Pennantova",
+        "en": "https://en.wikipedia.org/wiki/Crimson_rosella"
+      }
     },
     {
       "id": "aptenodytes_forsteri",
@@ -34247,7 +34940,11 @@
           "width": 900,
           "height": 593
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tu%C4%8D%C5%88%C3%A1k_c%C3%ADsa%C5%99sk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Emperor_penguin"
+      }
     },
     {
       "id": "pygoscelis_adeliae",
@@ -34431,7 +35128,11 @@
           "width": 900,
           "height": 505
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tu%C4%8D%C5%88%C3%A1k_krou%C5%BEkov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Ad%C3%A9lie_penguin"
+      }
     },
     {
       "id": "pygoscelis_antarcticus",
@@ -34615,7 +35316,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tu%C4%8D%C5%88%C3%A1k_uzdi%C4%8Dkov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Chinstrap_penguin"
+      }
     },
     {
       "id": "pygoscelis_papua",
@@ -34799,7 +35504,11 @@
           "width": 900,
           "height": 683
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tu%C4%8D%C5%88%C3%A1k_osl%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Gentoo_penguin"
+      }
     },
     {
       "id": "aptenodytes_patagonicus",
@@ -34994,7 +35703,11 @@
           "width": 900,
           "height": 709
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tu%C4%8D%C5%88%C3%A1k_patagonsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/King_penguin"
+      }
     },
     {
       "id": "diomedea_exulans",
@@ -35178,7 +35891,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Albatros_st%C4%9Bhovav%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Snowy_albatross"
+      }
     },
     {
       "id": "pagodroma_nivea",
@@ -35278,7 +35995,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Bu%C5%99%C5%88%C3%A1k_sn%C4%9B%C5%BEn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Snow_petrel"
+      }
     },
     {
       "id": "stercorarius_maccormicki",
@@ -35460,7 +36181,11 @@
           "width": 900,
           "height": 582
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Chaluha_antarktick%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/South_polar_skua"
+      }
     },
     {
       "id": "macronectes_giganteus",
@@ -35642,7 +36367,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Bu%C5%99%C5%88%C3%A1k_obrovsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Southern_giant_petrel"
+      }
     }
   ]
 }

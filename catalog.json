@@ -260,7 +260,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dub_letn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Quercus_robur"
+      }
     },
     {
       "id": "quercus_petraea",
@@ -512,7 +516,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dub_zimn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Quercus_petraea"
+      }
     },
     {
       "id": "quercus_rubra",
@@ -763,7 +771,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dub_%C4%8Derven%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Quercus_rubra"
+      }
     },
     {
       "id": "fagus_sylvatica",
@@ -1017,7 +1029,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Buk_lesn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Fagus_sylvatica"
+      }
     },
     {
       "id": "carpinus_betulus",
@@ -1267,7 +1283,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Habr_obecn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Carpinus_betulus"
+      }
     },
     {
       "id": "tilia_cordata",
@@ -1520,7 +1540,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/L%C3%ADpa_malolist%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Tilia_cordata"
+      }
     },
     {
       "id": "tilia_platyphyllos",
@@ -1770,7 +1794,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/L%C3%ADpa_velkolist%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Tilia_platyphyllos"
+      }
     },
     {
       "id": "acer_platanoides",
@@ -2026,7 +2054,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Javor_ml%C3%A9%C4%8D",
+        "en": "https://en.wikipedia.org/wiki/Acer_platanoides"
+      }
     },
     {
       "id": "acer_pseudoplatanus",
@@ -2279,7 +2311,11 @@
           "width": 900,
           "height": 643
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Javor_klen",
+        "en": "https://en.wikipedia.org/wiki/Acer_pseudoplatanus"
+      }
     },
     {
       "id": "acer_campestre",
@@ -2533,7 +2569,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Javor_babyka",
+        "en": "https://en.wikipedia.org/wiki/Acer_campestre"
+      }
     },
     {
       "id": "betula_pendula",
@@ -2788,7 +2828,11 @@
           "width": 900,
           "height": 676
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/B%C5%99%C3%ADza_b%C4%9Blokor%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Betula_pendula"
+      }
     },
     {
       "id": "aesculus_hippocastanum",
@@ -3045,7 +3089,11 @@
           "width": 682,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/J%C3%ADrovec_ma%C4%8Fal",
+        "en": "https://en.wikipedia.org/wiki/Aesculus_hippocastanum"
+      }
     },
     {
       "id": "fraxinus_excelsior",
@@ -3297,7 +3345,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jasan_ztepil%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Fraxinus_excelsior"
+      }
     },
     {
       "id": "alnus_glutinosa",
@@ -3563,7 +3615,11 @@
           "width": 900,
           "height": 642
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ol%C5%A1e_lepkav%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Alnus_glutinosa"
+      }
     },
     {
       "id": "salix_alba",
@@ -3816,7 +3872,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Vrba_b%C3%ADl%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Salix_alba"
+      }
     },
     {
       "id": "populus_tremula",
@@ -4062,7 +4122,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Topol_osika",
+        "en": "https://en.wikipedia.org/wiki/Populus_tremula"
+      }
     },
     {
       "id": "sorbus_aucuparia",
@@ -4314,7 +4378,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Je%C5%99%C3%A1b_pta%C4%8D%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Sorbus_aucuparia"
+      }
     },
     {
       "id": "prunus_avium",
@@ -4571,7 +4639,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/T%C5%99e%C5%A1e%C5%88_pta%C4%8D%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Prunus_avium"
+      }
     },
     {
       "id": "ulmus_glabra",
@@ -4820,7 +4892,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jilm_horsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Ulmus_glabra"
+      }
     },
     {
       "id": "platanus_hispanica",
@@ -5077,7 +5153,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Platan_javorolist%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/London_plane"
+      }
     },
     {
       "id": "robinia_pseudoacacia",
@@ -5330,7 +5410,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Trnovn%C3%ADk_ak%C3%A1t",
+        "en": "https://en.wikipedia.org/wiki/Robinia_pseudoacacia"
+      }
     },
     {
       "id": "castanea_sativa",
@@ -5583,7 +5667,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ka%C5%A1tanovn%C3%ADk_set%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Sweet_chestnut"
+      }
     },
     {
       "id": "juglans_regia",
@@ -5843,7 +5931,11 @@
           "width": 900,
           "height": 688
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/O%C5%99e%C5%A1%C3%A1k_kr%C3%A1lovsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Juglans_regia"
+      }
     },
     {
       "id": "ginkgo_biloba",
@@ -6093,7 +6185,11 @@
           "width": 674,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jinan_dvoulalo%C4%8Dn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Ginkgo_biloba"
+      }
     },
     {
       "id": "picea_abies",
@@ -6342,7 +6438,11 @@
           "width": 602,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Smrk_ztepil%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Picea_abies"
+      }
     },
     {
       "id": "pinus_sylvestris",
@@ -6589,7 +6689,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_lesn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Pinus_sylvestris"
+      }
     },
     {
       "id": "abies_alba",
@@ -6834,7 +6938,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jedle_b%C4%9Blokor%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Abies_alba"
+      }
     },
     {
       "id": "larix_decidua",
@@ -7085,7 +7193,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Mod%C5%99%C3%ADn_opadav%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Larix_decidua"
+      }
     },
     {
       "id": "taxus_baccata",
@@ -7337,7 +7449,11 @@
           "width": 900,
           "height": 732
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tis_%C4%8Derven%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Taxus_baccata"
+      }
     },
     {
       "id": "pseudotsuga_menziesii",
@@ -7565,7 +7681,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Douglaska_tisolist%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Douglas_fir"
+      }
     },
     {
       "id": "quercus_cerris",
@@ -7817,7 +7937,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dub_cer",
+        "en": "https://en.wikipedia.org/wiki/Quercus_cerris"
+      }
     },
     {
       "id": "quercus_pubescens",
@@ -8067,7 +8191,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dub_p%C3%BD%C5%99it%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Quercus_pubescens"
+      }
     },
     {
       "id": "quercus_ilex",
@@ -8314,7 +8442,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dub_cesm%C3%ADnovit%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Quercus_ilex"
+      }
     },
     {
       "id": "quercus_suber",
@@ -8558,7 +8690,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dub_korkov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Quercus_suber"
+      }
     },
     {
       "id": "quercus_frainetto",
@@ -8798,7 +8934,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dub_balk%C3%A1nsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Quercus_frainetto"
+      }
     },
     {
       "id": "ostrya_carpinifolia",
@@ -9023,7 +9163,11 @@
           "width": 674,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Habrovec_habrolist%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Ostrya_carpinifolia"
+      }
     },
     {
       "id": "corylus_colurna",
@@ -9250,7 +9394,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/L%C3%ADska_tureck%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Corylus_colurna"
+      }
     },
     {
       "id": "tilia_tomentosa",
@@ -9499,7 +9647,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/L%C3%ADpa_st%C5%99%C3%ADbrn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Tilia_tomentosa"
+      }
     },
     {
       "id": "tilia_europaea",
@@ -9748,7 +9900,11 @@
           "width": 900,
           "height": 579
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/L%C3%ADpa_obecn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Tilia_%C3%97_europaea"
+      }
     },
     {
       "id": "acer_tataricum",
@@ -9998,7 +10154,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Javor_tatarsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Acer_tataricum"
+      }
     },
     {
       "id": "acer_monspessulanum",
@@ -10234,7 +10394,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Javor_francouzsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Acer_monspessulanum"
+      }
     },
     {
       "id": "acer_opalus",
@@ -10451,7 +10615,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Acer_opalus"
+      }
     },
     {
       "id": "betula_pubescens",
@@ -10699,7 +10866,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/B%C5%99%C3%ADza_p%C3%BD%C5%99it%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Betula_pubescens"
+      }
     },
     {
       "id": "alnus_incana",
@@ -10945,7 +11116,11 @@
           "width": 710,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ol%C5%A1e_%C5%A1ed%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Alnus_incana"
+      }
     },
     {
       "id": "alnus_cordata",
@@ -11108,7 +11283,11 @@
           "width": 900,
           "height": 676
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ol%C5%A1e_srd%C4%8Dit%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Alnus_cordata"
+      }
     },
     {
       "id": "fraxinus_angustifolia",
@@ -11355,7 +11534,11 @@
           "width": 699,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jasan_%C3%BAzkolist%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Fraxinus_angustifolia"
+      }
     },
     {
       "id": "fraxinus_ornus",
@@ -11603,7 +11786,11 @@
           "width": 900,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jasan_zimn%C3%A1%C5%99",
+        "en": "https://en.wikipedia.org/wiki/Fraxinus_ornus"
+      }
     },
     {
       "id": "ulmus_minor",
@@ -11854,7 +12041,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jilm_habrolist%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Ulmus_minor"
+      }
     },
     {
       "id": "ulmus_laevis",
@@ -12103,7 +12294,11 @@
           "width": 900,
           "height": 855
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jilm_vaz",
+        "en": "https://en.wikipedia.org/wiki/Ulmus_laevis"
+      }
     },
     {
       "id": "celtis_australis",
@@ -12353,7 +12548,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/B%C5%99estovec_ji%C5%BEn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Celtis_australis"
+      }
     },
     {
       "id": "populus_alba",
@@ -12606,7 +12805,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Topol_b%C3%ADl%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Populus_alba"
+      }
     },
     {
       "id": "populus_nigra",
@@ -12857,7 +13060,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Topol_%C4%8Dern%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Populus_nigra"
+      }
     },
     {
       "id": "populus_canadensis",
@@ -13106,7 +13313,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Topol_kanadsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Populus_%C3%97_canadensis"
+      }
     },
     {
       "id": "salix_caprea",
@@ -13359,7 +13570,11 @@
           "width": 900,
           "height": 611
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Vrba_j%C3%ADva",
+        "en": "https://en.wikipedia.org/wiki/Salix_caprea"
+      }
     },
     {
       "id": "salix_babylonica",
@@ -13584,7 +13799,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Vrba_babyl%C3%B3nsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Salix_babylonica"
+      }
     },
     {
       "id": "sorbus_aria",
@@ -13800,7 +14019,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Je%C5%99%C3%A1b_muk",
+        "en": "https://en.wikipedia.org/wiki/Sorbus_aria"
+      }
     },
     {
       "id": "sorbus_torminalis",
@@ -14029,7 +14252,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Je%C5%99%C3%A1b_b%C5%99ek",
+        "en": "https://en.wikipedia.org/wiki/Sorbus_torminalis"
+      }
     },
     {
       "id": "sorbus_domestica",
@@ -14280,7 +14507,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Je%C5%99%C3%A1b_oskeru%C5%A1e",
+        "en": "https://en.wikipedia.org/wiki/Cormus_domestica"
+      }
     },
     {
       "id": "sorbus_intermedia",
@@ -14416,7 +14647,10 @@
           "width": 506,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Sorbus_intermedia"
+      }
     },
     {
       "id": "prunus_padus",
@@ -14666,7 +14900,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/St%C5%99emcha_obecn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Prunus_padus"
+      }
     },
     {
       "id": "prunus_cerasifera",
@@ -14922,7 +15160,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Slivo%C5%88_myrobal%C3%A1n",
+        "en": "https://en.wikipedia.org/wiki/Prunus_cerasifera"
+      }
     },
     {
       "id": "prunus_mahaleb",
@@ -15152,7 +15394,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Vi%C5%A1e%C5%88_tureck%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Prunus_mahaleb"
+      }
     },
     {
       "id": "malus_sylvestris",
@@ -15339,7 +15585,11 @@
           "width": 900,
           "height": 643
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jablo%C5%88_lesn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Malus_sylvestris"
+      }
     },
     {
       "id": "pyrus_pyraster",
@@ -15579,7 +15829,11 @@
           "width": 900,
           "height": 650
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Hru%C5%A1e%C5%88_plan%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pyrus_pyraster"
+      }
     },
     {
       "id": "pyrus_communis",
@@ -15832,7 +16086,11 @@
           "width": 872,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Hru%C5%A1e%C5%88_obecn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pyrus_communis"
+      }
     },
     {
       "id": "malus_domestica",
@@ -16079,7 +16337,11 @@
           "width": 900,
           "height": 655
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jablo%C5%88_dom%C3%A1c%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Malus_domestica"
+      }
     },
     {
       "id": "crataegus_monogyna",
@@ -16331,7 +16593,11 @@
           "width": 900,
           "height": 660
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Hloh_jednosemenn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Crataegus_monogyna"
+      }
     },
     {
       "id": "laburnum_anagyroides",
@@ -16575,7 +16841,11 @@
           "width": 873,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C5%A0t%C4%9Bd%C5%99enec_odvisl%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Laburnum_anagyroides"
+      }
     },
     {
       "id": "aesculus_carnea",
@@ -16793,7 +17063,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/J%C3%ADrovec_ple%C5%A5ov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Aesculus_%C3%97_carnea"
+      }
     },
     {
       "id": "ilex_aquifolium",
@@ -17010,7 +17284,11 @@
           "width": 900,
           "height": 835
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Cesm%C3%ADna_ostrolist%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Ilex_aquifolium"
+      }
     },
     {
       "id": "laurus_nobilis",
@@ -17187,7 +17465,11 @@
           "width": 900,
           "height": 608
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Vav%C5%99%C3%ADn_vzne%C5%A1en%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Laurus_nobilis"
+      }
     },
     {
       "id": "olea_europaea",
@@ -17433,7 +17715,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Olivovn%C3%ADk_evropsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Olea_europaea"
+      }
     },
     {
       "id": "ceratonia_siliqua",
@@ -17668,7 +17954,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Rohovn%C3%ADk_obecn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Carob"
+      }
     },
     {
       "id": "ficus_carica",
@@ -17885,7 +18175,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/F%C3%ADkovn%C3%ADk_smokvo%C5%88",
+        "en": "https://en.wikipedia.org/wiki/Fig"
+      }
     },
     {
       "id": "arbutus_unedo",
@@ -18130,7 +18424,11 @@
           "width": 900,
           "height": 674
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Planika_obecn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Arbutus_unedo"
+      }
     },
     {
       "id": "platanus_orientalis",
@@ -18356,7 +18654,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Platan_v%C3%BDchodn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Platanus_orientalis"
+      }
     },
     {
       "id": "cercis_siliquastrum",
@@ -18608,7 +18910,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Zmarlika_Jid%C3%A1%C5%A1ova",
+        "en": "https://en.wikipedia.org/wiki/Cercis_siliquastrum"
+      }
     },
     {
       "id": "celtis_occidentalis",
@@ -18803,7 +19109,11 @@
           "width": 900,
           "height": 601
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/B%C5%99estovec_z%C3%A1padn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Celtis_occidentalis"
+      }
     },
     {
       "id": "quercus_palustris",
@@ -19043,7 +19353,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dub_bahenn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Quercus_palustris"
+      }
     },
     {
       "id": "quercus_alba",
@@ -19279,7 +19593,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dub_b%C3%ADl%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Quercus_alba"
+      }
     },
     {
       "id": "quercus_virginiana",
@@ -19503,7 +19821,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dub_virginsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Quercus_virginiana"
+      }
     },
     {
       "id": "quercus_macrocarpa",
@@ -19739,7 +20061,11 @@
           "width": 900,
           "height": 645
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dub_velkoplod%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Quercus_macrocarpa"
+      }
     },
     {
       "id": "fagus_grandifolia",
@@ -19967,7 +20293,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Buk_velkolist%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Fagus_grandifolia"
+      }
     },
     {
       "id": "acer_saccharum",
@@ -20185,7 +20515,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Javor_cukrov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Acer_saccharum"
+      }
     },
     {
       "id": "acer_saccharinum",
@@ -20434,7 +20768,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Javor_st%C5%99%C3%ADbrn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Acer_saccharinum"
+      }
     },
     {
       "id": "acer_rubrum",
@@ -20654,7 +20992,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Javor_%C4%8Derven%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Acer_rubrum"
+      }
     },
     {
       "id": "acer_negundo",
@@ -20894,7 +21236,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Javor_jasanolist%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Acer_negundo"
+      }
     },
     {
       "id": "acer_macrophyllum",
@@ -21139,7 +21485,10 @@
           "width": 594,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Acer_macrophyllum"
+      }
     },
     {
       "id": "liriodendron_tulipifera",
@@ -21390,7 +21739,11 @@
           "width": 900,
           "height": 563
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Liliovn%C3%ADk_tulip%C3%A1nokv%C4%9Bt%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Liriodendron_tulipifera"
+      }
     },
     {
       "id": "liquidambar_styraciflua",
@@ -21643,7 +21996,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ambro%C5%88_z%C3%A1padn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Liquidambar_styraciflua"
+      }
     },
     {
       "id": "magnolia_grandiflora",
@@ -21877,7 +22234,11 @@
           "width": 900,
           "height": 563
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C5%A0%C3%A1cholan_velkokv%C4%9Bt%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Magnolia_grandiflora"
+      }
     },
     {
       "id": "magnolia_acuminata",
@@ -22123,7 +22484,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C5%A0%C3%A1cholan_p%C5%99i%C5%A1pi%C4%8Dat%C4%9Bl%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Magnolia_acuminata"
+      }
     },
     {
       "id": "platanus_occidentalis",
@@ -22361,7 +22726,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Platan_z%C3%A1padn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Platanus_occidentalis"
+      }
     },
     {
       "id": "juglans_nigra",
@@ -22606,7 +22975,11 @@
           "width": 900,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/O%C5%99e%C5%A1%C3%A1k_%C4%8Dern%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Juglans_nigra"
+      }
     },
     {
       "id": "carya_ovata",
@@ -22853,7 +23226,11 @@
           "width": 900,
           "height": 769
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/O%C5%99echovec_vej%C4%8Dit%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Carya_ovata"
+      }
     },
     {
       "id": "carya_illinoinensis",
@@ -23100,7 +23477,11 @@
           "width": 900,
           "height": 836
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/O%C5%99echovec_pekanov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Pecan"
+      }
     },
     {
       "id": "fraxinus_pennsylvanica",
@@ -23338,7 +23719,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jasan_pensylv%C3%A1nsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Fraxinus_pennsylvanica"
+      }
     },
     {
       "id": "ulmus_americana",
@@ -23584,7 +23969,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jilm_americk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Ulmus_americana"
+      }
     },
     {
       "id": "betula_papyrifera",
@@ -23831,7 +24220,11 @@
           "width": 900,
           "height": 769
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/B%C5%99%C3%ADza_pap%C3%ADrovit%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Betula_papyrifera"
+      }
     },
     {
       "id": "populus_tremuloides",
@@ -24071,7 +24464,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Topol_osikovit%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Populus_tremuloides"
+      }
     },
     {
       "id": "populus_deltoides",
@@ -24319,7 +24716,10 @@
           "width": 885,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Populus_deltoides"
+      }
     },
     {
       "id": "prunus_serotina",
@@ -24569,7 +24969,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/St%C5%99emcha_pozdn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Prunus_serotina"
+      }
     },
     {
       "id": "gleditsia_triacanthos",
@@ -24817,7 +25221,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/D%C5%99ezovec_trojtrnn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Honey_locust"
+      }
     },
     {
       "id": "catalpa_bignonioides",
@@ -25066,7 +25474,11 @@
           "width": 900,
           "height": 654
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Katalpa_truba%C4%8Dovit%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Catalpa_bignonioides"
+      }
     },
     {
       "id": "cornus_florida",
@@ -25316,7 +25728,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/D%C5%99%C3%ADn_kv%C4%9Btnat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Cornus_florida"
+      }
     },
     {
       "id": "cercis_canadensis",
@@ -25563,7 +25979,10 @@
           "width": 900,
           "height": 672
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Cercis_canadensis"
+      }
     },
     {
       "id": "arbutus_menziesii",
@@ -25806,7 +26225,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Planika_Menziesova",
+        "en": "https://en.wikipedia.org/wiki/Arbutus_menziesii"
+      }
     },
     {
       "id": "sassafras_albidum",
@@ -26044,7 +26467,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ka%C5%A1%C5%A5a_b%C4%9Blav%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Sassafras_albidum"
+      }
     },
     {
       "id": "nyssa_sylvatica",
@@ -26271,7 +26698,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tupela_lesn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Nyssa_sylvatica"
+      }
     },
     {
       "id": "tilia_americana",
@@ -26455,7 +26886,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/L%C3%ADpa_americk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Tilia_americana"
+      }
     },
     {
       "id": "maclura_pomifera",
@@ -26680,7 +27115,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Maklura_oran%C5%BEov%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Maclura_pomifera"
+      }
     },
     {
       "id": "gymnocladus_dioicus",
@@ -26906,7 +27345,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Nahov%C4%9Btvec_dvoudom%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Kentucky_coffeetree"
+      }
     },
     {
       "id": "yucca_brevifolia",
@@ -27151,7 +27594,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Juka_kr%C3%A1tkolist%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Yucca_brevifolia"
+      }
     },
     {
       "id": "persea_americana",
@@ -27334,7 +27781,11 @@
           "width": 679,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Hru%C5%A1kovec_p%C5%99elahodn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Avocado"
+      }
     },
     {
       "id": "plumeria_rubra",
@@ -27580,7 +28031,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Plumeria_rubra"
+      }
     },
     {
       "id": "swietenia_macrophylla",
@@ -27796,7 +28250,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Swietenia_macrophylla"
+      }
     },
     {
       "id": "bursera_simaruba",
@@ -28000,7 +28457,11 @@
           "width": 900,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/B%C5%99ezule_balz%C3%A1mov%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Bursera_simaruba"
+      }
     },
     {
       "id": "washingtonia_filifera",
@@ -28203,7 +28664,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Washingtonie_vl%C3%A1knit%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Washingtonia_filifera"
+      }
     },
     {
       "id": "washingtonia_robusta",
@@ -28446,7 +28911,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Washingtonia_filifera_var._robusta"
+      }
     },
     {
       "id": "sabal_palmetto",
@@ -28659,7 +29127,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Sabal_palmetto"
+      }
     },
     {
       "id": "roystonea_regia",
@@ -28902,7 +29373,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Roystonea_regia"
+      }
     },
     {
       "id": "phoenix_dactylifera",
@@ -29147,7 +29621,11 @@
           "width": 900,
           "height": 506
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Datlovn%C3%ADk_prav%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Date_palm"
+      }
     },
     {
       "id": "phoenix_canariensis",
@@ -29360,7 +29838,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Datlovn%C3%ADk_kan%C3%A1rsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Phoenix_canariensis"
+      }
     },
     {
       "id": "chamaerops_humilis",
@@ -29604,7 +30086,11 @@
           "width": 900,
           "height": 643
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C5%BDumara_n%C3%ADzk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Chamaerops_humilis"
+      }
     },
     {
       "id": "trachycarpus_fortunei",
@@ -29818,7 +30304,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Trachykarpus_%C5%BE%C3%ADn%C4%9Bn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Trachycarpus_fortunei"
+      }
     },
     {
       "id": "cocos_nucifera",
@@ -30062,7 +30552,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kokosovn%C3%ADk_o%C5%99echoplod%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Coconut_tree"
+      }
     },
     {
       "id": "elaeis_guineensis",
@@ -30235,7 +30729,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Palma_olejn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Elaeis_guineensis"
+      }
     },
     {
       "id": "jubaea_chilensis",
@@ -30438,7 +30936,11 @@
           "width": 900,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jubea_chilsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Jubaea_chilensis"
+      }
     },
     {
       "id": "acer_palmatum",
@@ -30680,7 +31182,11 @@
           "width": 900,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Javor_dlanitolist%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Acer_palmatum"
+      }
     },
     {
       "id": "acer_griseum",
@@ -30908,7 +31414,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Javor_%C5%A1ed%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Acer_griseum"
+      }
     },
     {
       "id": "betula_utilis",
@@ -31153,7 +31663,10 @@
           "width": 900,
           "height": 767
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Betula_utilis"
+      }
     },
     {
       "id": "ulmus_pumila",
@@ -31389,7 +31902,10 @@
           "width": 506,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Ulmus_pumila"
+      }
     },
     {
       "id": "zelkova_serrata",
@@ -31607,7 +32123,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Zelkova_pilovit%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Zelkova_serrata"
+      }
     },
     {
       "id": "fagus_crenata",
@@ -31849,7 +32369,10 @@
           "width": 900,
           "height": 899
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Fagus_crenata"
+      }
     },
     {
       "id": "pterocarya_fraxinifolia",
@@ -32096,7 +32619,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Lapina_jasanolist%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pterocarya_fraxinifolia"
+      }
     },
     {
       "id": "prunus_serrulata",
@@ -32342,7 +32869,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Sakura_ozdobn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Prunus_serrulata"
+      }
     },
     {
       "id": "prunus_mume",
@@ -32536,7 +33067,11 @@
           "width": 900,
           "height": 686
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Meru%C5%88ka_japonsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Prunus_mume"
+      }
     },
     {
       "id": "morus_alba",
@@ -32781,7 +33316,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Moru%C5%A1ovn%C3%ADk_b%C3%ADl%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Morus_alba"
+      }
     },
     {
       "id": "morus_nigra",
@@ -33027,7 +33566,11 @@
           "width": 900,
           "height": 653
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Moru%C5%A1ovn%C3%ADk_%C4%8Dern%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Morus_nigra"
+      }
     },
     {
       "id": "albizia_julibrissin",
@@ -33275,7 +33818,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Alb%C3%ADzie_r%C5%AF%C5%BEov%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Albizia_julibrissin"
+      }
     },
     {
       "id": "paulownia_tomentosa",
@@ -33529,7 +34076,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Pavlovnie_plstnat%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Paulownia_tomentosa"
+      }
     },
     {
       "id": "styphnolobium_japonicum",
@@ -33774,7 +34325,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jerl%C3%ADn_japonsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Styphnolobium_japonicum"
+      }
     },
     {
       "id": "magnolia_soulangeana",
@@ -34026,7 +34581,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C5%A0%C3%A1cholan_Soulange%C5%AFv",
+        "en": "https://en.wikipedia.org/wiki/Magnolia_%C3%97_soulangeana"
+      }
     },
     {
       "id": "magnolia_kobus",
@@ -34278,7 +34837,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C5%A0%C3%A1cholan_japonsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Magnolia_kobus"
+      }
     },
     {
       "id": "magnolia_denudata",
@@ -34521,7 +35084,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C5%A0%C3%A1cholan_obna%C5%BEen%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Magnolia_denudata"
+      }
     },
     {
       "id": "ailanthus_altissima",
@@ -34772,7 +35339,11 @@
           "width": 900,
           "height": 631
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Pajasan_%C5%BEl%C3%A1znat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Ailanthus_altissima"
+      }
     },
     {
       "id": "koelreuteria_paniculata",
@@ -35019,7 +35590,11 @@
           "width": 673,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Svitel_latnat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Koelreuteria_paniculata"
+      }
     },
     {
       "id": "elaeagnus_angustifolia",
@@ -35269,7 +35844,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Hlo%C5%A1ina_%C3%BAzkolist%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Elaeagnus_angustifolia"
+      }
     },
     {
       "id": "pyrus_calleryana",
@@ -35512,7 +36091,11 @@
           "width": 900,
           "height": 720
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Hru%C5%A1e%C5%88_Calleryova",
+        "en": "https://en.wikipedia.org/wiki/Pyrus_calleryana"
+      }
     },
     {
       "id": "cercidiphyllum_japonicum",
@@ -35759,7 +36342,11 @@
           "width": 900,
           "height": 643
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Zmarli%C4%8Dn%C3%ADk_japonsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Cercidiphyllum_japonicum"
+      }
     },
     {
       "id": "davidia_involucrata",
@@ -36011,7 +36598,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Davidie_listenov%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Davidia_involucrata"
+      }
     },
     {
       "id": "phellodendron_amurense",
@@ -36262,7 +36853,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Korkovn%C3%ADk_amursk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Phellodendron_amurense"
+      }
     },
     {
       "id": "cornus_kousa",
@@ -36510,7 +37105,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/D%C5%99%C3%ADn_japonsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Cornus_kousa"
+      }
     },
     {
       "id": "diospyros_kaki",
@@ -36765,7 +37364,11 @@
           "width": 900,
           "height": 726
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tomel_japonsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Diospyros_kaki"
+      }
     },
     {
       "id": "eriobotrya_japonica",
@@ -37008,7 +37611,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Lokv%C3%A1t_japonsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Loquat"
+      }
     },
     {
       "id": "pistacia_vera",
@@ -37244,7 +37851,11 @@
           "width": 900,
           "height": 599
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C5%98e%C4%8D%C3%ADk_pist%C3%A1ciov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Pistachio"
+      }
     },
     {
       "id": "ficus_benghalensis",
@@ -37469,7 +38080,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/F%C3%ADkovn%C3%ADk_bany%C3%A1n",
+        "en": "https://en.wikipedia.org/wiki/Ficus_benghalensis"
+      }
     },
     {
       "id": "ficus_religiosa",
@@ -37704,7 +38319,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/F%C3%ADkovn%C3%ADk_posv%C3%A1tn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Ficus_religiosa"
+      }
     },
     {
       "id": "ficus_elastica",
@@ -37909,7 +38528,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/F%C3%ADkovn%C3%ADk_pry%C5%BEod%C3%A1rn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Ficus_elastica"
+      }
     },
     {
       "id": "ficus_microcarpa",
@@ -38135,7 +38758,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Ficus_microcarpa"
+      }
     },
     {
       "id": "mangifera_indica",
@@ -38378,7 +39004,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Mangovn%C3%ADk_indick%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Mangifera_indica"
+      }
     },
     {
       "id": "tectona_grandis",
@@ -38621,7 +39251,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Teka_obrovsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Teak"
+      }
     },
     {
       "id": "shorea_robusta",
@@ -38804,7 +39438,11 @@
           "width": 900,
           "height": 551
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Damarovn%C3%ADk_obrovsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Shorea_robusta"
+      }
     },
     {
       "id": "azadirachta_indica",
@@ -39047,7 +39685,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Azadirachta_indick%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Azadirachta_indica"
+      }
     },
     {
       "id": "cinnamomum_camphora",
@@ -39280,7 +39922,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kafrovn%C3%ADk_l%C3%A9ka%C5%99sk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Camphora_officinarum"
+      }
     },
     {
       "id": "lagerstroemia_indica",
@@ -39507,7 +40153,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Lagerstroemia_indica"
+      }
     },
     {
       "id": "bauhinia_variegata",
@@ -39732,7 +40381,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Bauh%C3%ADnie_pestr%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Bauhinia_variegata"
+      }
     },
     {
       "id": "cassia_fistula",
@@ -39965,7 +40618,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Cassia_fistula"
+      }
     },
     {
       "id": "terminalia_catappa",
@@ -40215,7 +40871,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Vrchol%C3%A1k_prav%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Terminalia_catappa"
+      }
     },
     {
       "id": "artocarpus_heterophyllus",
@@ -40458,7 +41118,11 @@
           "width": 900,
           "height": 667
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Chlebovn%C3%ADk_r%C5%AFznolist%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Jackfruit"
+      }
     },
     {
       "id": "artocarpus_altilis",
@@ -40702,7 +41366,11 @@
           "width": 506,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Chlebovn%C3%ADk_obecn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Breadfruit"
+      }
     },
     {
       "id": "durio_zibethinus",
@@ -40915,7 +41583,11 @@
           "width": 900,
           "height": 506
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Durian_cibetkov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Durio_zibethinus"
+      }
     },
     {
       "id": "melia_azedarach",
@@ -41151,7 +41823,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Zederach_hladk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Melia_azedarach"
+      }
     },
     {
       "id": "moringa_oleifera",
@@ -41386,7 +42062,11 @@
           "width": 900,
           "height": 599
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Moringa_olejod%C3%A1rn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Moringa_oleifera"
+      }
     },
     {
       "id": "dracaena_cinnabari",
@@ -41619,7 +42299,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dra%C4%8Dinec_rum%C4%9Blkov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Dracaena_cinnabari"
+      }
     },
     {
       "id": "adansonia_digitata",
@@ -41852,7 +42536,11 @@
           "width": 900,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Baobab_prstnat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Adansonia_digitata"
+      }
     },
     {
       "id": "adansonia_grandidieri",
@@ -42075,7 +42763,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Baobab_Grandidi%C3%A9r%C5%AFv",
+        "en": "https://en.wikipedia.org/wiki/Adansonia_grandidieri"
+      }
     },
     {
       "id": "vachellia_tortilis",
@@ -42535,7 +43227,10 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Faidherbia_albida"
+      }
     },
     {
       "id": "dracaena_draco",
@@ -42768,7 +43463,11 @@
           "width": 900,
           "height": 674
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dra%C4%8Dinec_dra%C4%8D%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Dracaena_draco"
+      }
     },
     {
       "id": "kigelia_africana",
@@ -43001,7 +43700,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kig%C3%A9lie_africk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Kigelia_africana"
+      }
     },
     {
       "id": "colophospermum_mopane",
@@ -43237,7 +43940,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Mopan",
+        "en": "https://en.wikipedia.org/wiki/Mopane"
+      }
     },
     {
       "id": "sclerocarya_birrea",
@@ -43471,7 +44178,10 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Sclerocarya_birrea"
+      }
     },
     {
       "id": "argania_spinosa",
@@ -43704,7 +44414,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Argania_spinosa",
+        "en": "https://en.wikipedia.org/wiki/Argania_spinosa"
+      }
     },
     {
       "id": "ficus_sycomorus",
@@ -43928,7 +44642,11 @@
           "width": 900,
           "height": 603
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/F%C3%ADkovn%C3%ADk_egyptsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Ficus_sycomorus"
+      }
     },
     {
       "id": "delonix_regia",
@@ -44163,7 +44881,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Delonix_kr%C3%A1lovsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Delonix_regia"
+      }
     },
     {
       "id": "tamarindus_indica",
@@ -44396,7 +45118,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tamarind_indick%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Tamarind"
+      }
     },
     {
       "id": "spathodea_campanulata",
@@ -44619,7 +45345,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Spatodea_zvonkovit%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Spathodea_campanulata"
+      }
     },
     {
       "id": "jacaranda_mimosifolia",
@@ -44854,7 +45584,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Jacaranda_mimosifolia"
+      }
     },
     {
       "id": "erythrina_crista_galli",
@@ -45067,7 +45800,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Zard%C4%9Bnice_h%C5%99ebenit%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Erythrina_crista-galli"
+      }
     },
     {
       "id": "tipuana_tipu",
@@ -45302,7 +46039,10 @@
           "width": 900,
           "height": 872
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tipuana_bolivijsk%C3%A1"
+      }
     },
     {
       "id": "schinus_molle",
@@ -45537,7 +46277,10 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Schinus_molle"
+      }
     },
     {
       "id": "bertholletia_excelsa",
@@ -45680,7 +46423,11 @@
           "width": 900,
           "height": 599
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Juvie_ztepil%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Brazil_nut"
+      }
     },
     {
       "id": "ceiba_pentandra",
@@ -45917,7 +46664,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Vlnovec_p%C4%9Btimu%C5%BEn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Ceiba_pentandra"
+      }
     },
     {
       "id": "ceiba_speciosa",
@@ -46150,7 +46901,10 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Ceiba_speciosa"
+      }
     },
     {
       "id": "hevea_brasiliensis",
@@ -46295,7 +47049,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kau%C4%8Dukovn%C3%ADk_brazilsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Hevea_brasiliensis"
+      }
     },
     {
       "id": "theobroma_cacao",
@@ -46529,7 +47287,11 @@
           "width": 605,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kakaovn%C3%ADk_prav%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Theobroma_cacao"
+      }
     },
     {
       "id": "anacardium_occidentale",
@@ -46762,7 +47524,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ledvinovn%C3%ADk_z%C3%A1padn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Cashew"
+      }
     },
     {
       "id": "paubrasilia_echinata",
@@ -46997,7 +47763,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Paubrasilia"
+      }
     },
     {
       "id": "nothofagus_antarctica",
@@ -47226,7 +47995,11 @@
           "width": 900,
           "height": 579
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Pabuk_ji%C5%BEn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Nothofagus_antarctica"
+      }
     },
     {
       "id": "eucalyptus_globulus",
@@ -47449,7 +48222,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Blahovi%C4%8Dn%C3%ADk_kulatoplod%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Eucalyptus_globulus"
+      }
     },
     {
       "id": "eucalyptus_camaldulensis",
@@ -47682,7 +48459,11 @@
           "width": 900,
           "height": 697
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Blahovi%C4%8Dn%C3%ADk_pob%C5%99e%C5%BEn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Eucalyptus_camaldulensis"
+      }
     },
     {
       "id": "eucalyptus_regnans",
@@ -47875,7 +48656,10 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Eucalyptus_regnans"
+      }
     },
     {
       "id": "eucalyptus_deglupta",
@@ -48109,7 +48893,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Eucalyptus_deglupta",
+        "en": "https://en.wikipedia.org/wiki/Eucalyptus_deglupta"
+      }
     },
     {
       "id": "corymbia_citriodora",
@@ -48344,7 +49132,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Korymbie_citron%C3%ADkov%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Corymbia_citriodora"
+      }
     },
     {
       "id": "acacia_dealbata",
@@ -48570,7 +49362,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ak%C3%A1cie_sivozelen%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Acacia_dealbata"
+      }
     },
     {
       "id": "metrosideros_excelsa",
@@ -48795,7 +49591,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/%C5%BDeleznec_ztepil%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/P%C5%8Dhutukawa"
+      }
     },
     {
       "id": "metrosideros_polymorpha",
@@ -49028,7 +49828,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Metrosideros_polymorpha"
+      }
     },
     {
       "id": "casuarina_equisetifolia",
@@ -49264,7 +50067,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/P%C5%99esli%C4%8Dn%C3%ADk_p%C5%99esli%C4%8Dkolist%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Casuarina_equisetifolia"
+      }
     },
     {
       "id": "grevillea_robusta",
@@ -49497,7 +50304,11 @@
           "width": 900,
           "height": 589
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Grevilea_mohutn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Grevillea_robusta"
+      }
     },
     {
       "id": "brachychiton_acerifolius",
@@ -49730,7 +50541,10 @@
           "width": 900,
           "height": 676
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Brachychiton_acerifolius"
+      }
     },
     {
       "id": "brachychiton_rupestris",
@@ -49963,7 +50777,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Brachychiton_rupestris"
+      }
     },
     {
       "id": "ficus_macrophylla",
@@ -50196,7 +51013,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Ficus_macrophylla"
+      }
     },
     {
       "id": "adansonia_gregorii",
@@ -50391,7 +51211,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Adansonia_gregorii"
+      }
     },
     {
       "id": "cordyline_australis",
@@ -50624,7 +51447,11 @@
           "width": 900,
           "height": 588
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Dra%C4%8Dinka_ji%C5%BEn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Cordyline_australis"
+      }
     },
     {
       "id": "pinus_nigra",
@@ -50864,7 +51691,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_%C4%8Dern%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pinus_nigra"
+      }
     },
     {
       "id": "pinus_mugo",
@@ -51100,7 +51931,11 @@
           "width": 900,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_kle%C4%8D",
+        "en": "https://en.wikipedia.org/wiki/Pinus_mugo"
+      }
     },
     {
       "id": "pinus_cembra",
@@ -51338,7 +52173,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_limba",
+        "en": "https://en.wikipedia.org/wiki/Pinus_cembra"
+      }
     },
     {
       "id": "pinus_pinea",
@@ -51574,7 +52413,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_pinie",
+        "en": "https://en.wikipedia.org/wiki/Pinus_pinea"
+      }
     },
     {
       "id": "pinus_halepensis",
@@ -51809,7 +52652,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_halepsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pinus_halepensis"
+      }
     },
     {
       "id": "pinus_pinaster",
@@ -52043,7 +52890,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_p%C5%99%C3%ADmo%C5%99sk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pinus_pinaster"
+      }
     },
     {
       "id": "pinus_peuce",
@@ -52279,7 +53130,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_rumelsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pinus_peuce"
+      }
     },
     {
       "id": "picea_omorika",
@@ -52515,7 +53370,11 @@
           "width": 891,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Smrk_omorika",
+        "en": "https://en.wikipedia.org/wiki/Picea_omorika"
+      }
     },
     {
       "id": "abies_cephalonica",
@@ -52751,7 +53610,11 @@
           "width": 900,
           "height": 643
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jedle_%C5%99eck%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Abies_cephalonica"
+      }
     },
     {
       "id": "abies_pinsapo",
@@ -52986,7 +53849,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jedle_%C5%A1pan%C4%9Blsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Abies_pinsapo"
+      }
     },
     {
       "id": "juniperus_communis",
@@ -53223,7 +54090,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jalovec_obecn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Juniperus_communis"
+      }
     },
     {
       "id": "juniperus_thurifera",
@@ -53449,7 +54320,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jalovec_kadidlov%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Juniperus_thurifera"
+      }
     },
     {
       "id": "cupressus_sempervirens",
@@ -53687,7 +54562,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Cyp%C5%99i%C5%A1_st%C3%A1lezelen%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Cupressus_sempervirens"
+      }
     },
     {
       "id": "tetraclinis_articulata",
@@ -53933,7 +54812,11 @@
           "width": 646,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Sandarakovn%C3%ADk_%C4%8Dl%C3%A1nkovan%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Tetraclinis_articulata"
+      }
     },
     {
       "id": "cedrus_libani",
@@ -54157,7 +55040,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Cedr_libanonsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Cedrus_libani"
+      }
     },
     {
       "id": "cedrus_deodara",
@@ -54391,7 +55278,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Cedr_him%C3%A1lajsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Cedrus_deodara"
+      }
     },
     {
       "id": "picea_orientalis",
@@ -54616,7 +55507,11 @@
           "width": 673,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Smrk_v%C3%BDchodn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Picea_orientalis"
+      }
     },
     {
       "id": "abies_nordmanniana",
@@ -54850,7 +55745,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jedle_kavkazsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Abies_nordmanniana"
+      }
     },
     {
       "id": "abies_koreana",
@@ -55094,7 +55993,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jedle_korejsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Abies_koreana"
+      }
     },
     {
       "id": "larix_kaempferi",
@@ -55332,7 +56235,11 @@
           "width": 621,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Mod%C5%99%C3%ADn_japonsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Larix_kaempferi"
+      }
     },
     {
       "id": "pinus_wallichiana",
@@ -55569,7 +56476,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_him%C3%A1lajsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pinus_wallichiana"
+      }
     },
     {
       "id": "pinus_thunbergii",
@@ -55783,7 +56694,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_Thunbergova",
+        "en": "https://en.wikipedia.org/wiki/Pinus_thunbergii"
+      }
     },
     {
       "id": "pinus_densiflora",
@@ -55997,7 +56912,11 @@
           "width": 900,
           "height": 669
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_hustokv%C4%9Bt%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pinus_densiflora"
+      }
     },
     {
       "id": "cryptomeria_japonica",
@@ -56232,7 +57151,11 @@
           "width": 900,
           "height": 657
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Kryptomerie_japonsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Cryptomeria"
+      }
     },
     {
       "id": "metasequoia_glyptostroboides",
@@ -56481,7 +57404,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Metasekvoje_%C4%8D%C3%ADnsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Metasequoia_glyptostroboides"
+      }
     },
     {
       "id": "chamaecyparis_obtusa",
@@ -56664,7 +57591,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Cyp%C5%99i%C5%A1ek_tupolist%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Chamaecyparis_obtusa"
+      }
     },
     {
       "id": "platycladus_orientalis",
@@ -56861,7 +57792,11 @@
           "width": 658,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Zeravec_v%C3%BDchodn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Platycladus_orientalis"
+      }
     },
     {
       "id": "sciadopitys_verticillata",
@@ -57092,7 +58027,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Pajehli%C4%8Dn%C3%ADk_p%C5%99eslenat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Sciadopitys_verticillata"
+      }
     },
     {
       "id": "cunninghamia_lanceolata",
@@ -57335,7 +58274,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Ostrolistec_kopinat%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Cunninghamia_lanceolata"
+      }
     },
     {
       "id": "pseudolarix_amabilis",
@@ -57582,7 +58525,11 @@
           "width": 900,
           "height": 728
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Pamod%C5%99%C3%ADn_l%C3%ADbezn%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Pseudolarix_amabilis"
+      }
     },
     {
       "id": "cedrus_atlantica",
@@ -57817,7 +58764,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Cedr_atlask%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Cedrus_atlantica"
+      }
     },
     {
       "id": "pinus_canariensis",
@@ -58051,7 +59002,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_kan%C3%A1rsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pinus_canariensis"
+      }
     },
     {
       "id": "sequoiadendron_giganteum",
@@ -58284,7 +59239,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Sekvojovec_obrovsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Sequoiadendron_giganteum"
+      }
     },
     {
       "id": "sequoia_sempervirens",
@@ -58507,7 +59466,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Sekvoje_v%C5%BEdyzelen%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Sequoia_sempervirens"
+      }
     },
     {
       "id": "taxodium_distichum",
@@ -58748,7 +59711,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tisovec_dvou%C5%99ad%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Taxodium_distichum"
+      }
     },
     {
       "id": "taxodium_mucronatum",
@@ -58954,7 +59921,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Tisovec_Montezum%C5%AFv",
+        "en": "https://en.wikipedia.org/wiki/Taxodium_mucronatum"
+      }
     },
     {
       "id": "thuja_occidentalis",
@@ -59180,7 +60151,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Zerav_z%C3%A1padn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Thuja_occidentalis"
+      }
     },
     {
       "id": "thuja_plicata",
@@ -59393,7 +60368,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Zerav_obrovsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Thuja_plicata"
+      }
     },
     {
       "id": "chamaecyparis_lawsoniana",
@@ -59638,7 +60617,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Cyp%C5%99i%C5%A1ek_Lawson%C5%AFv",
+        "en": "https://en.wikipedia.org/wiki/Chamaecyparis_lawsoniana"
+      }
     },
     {
       "id": "calocedrus_decurrens",
@@ -59881,7 +60864,11 @@
           "width": 900,
           "height": 602
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Pazerav_sb%C3%ADhav%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Calocedrus_decurrens"
+      }
     },
     {
       "id": "cupressus_macrocarpa",
@@ -60104,7 +61091,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Hesperocyparis_macrocarpa"
+      }
     },
     {
       "id": "juniperus_virginiana",
@@ -60349,7 +61339,11 @@
           "width": 900,
           "height": 598
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jalovec_vir%C5%BEinsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Juniperus_virginiana"
+      }
     },
     {
       "id": "pinus_strobus",
@@ -60596,7 +61590,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_vejmutovka",
+        "en": "https://en.wikipedia.org/wiki/Pinus_strobus"
+      }
     },
     {
       "id": "pinus_ponderosa",
@@ -60842,7 +61840,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_t%C4%9B%C5%BEk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pinus_ponderosa"
+      }
     },
     {
       "id": "pinus_contorta",
@@ -61087,7 +62089,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_pokroucen%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pinus_contorta"
+      }
     },
     {
       "id": "pinus_longaeva",
@@ -61330,7 +62336,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_dlouhov%C4%9Bk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pinus_longaeva"
+      }
     },
     {
       "id": "pinus_banksiana",
@@ -61544,7 +62554,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_Banksova",
+        "en": "https://en.wikipedia.org/wiki/Jack_pine"
+      }
     },
     {
       "id": "pinus_palustris",
@@ -61787,7 +62801,11 @@
           "width": 900,
           "height": 643
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_bahenn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Longleaf_pine"
+      }
     },
     {
       "id": "pinus_radiata",
@@ -62010,7 +63028,11 @@
           "width": 673,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_montereysk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Pinus_radiata"
+      }
     },
     {
       "id": "pinus_lambertiana",
@@ -62233,7 +63255,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Borovice_Lambertova",
+        "en": "https://en.wikipedia.org/wiki/Pinus_lambertiana"
+      }
     },
     {
       "id": "picea_pungens",
@@ -62480,7 +63506,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Smrk_pichlav%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Blue_spruce"
+      }
     },
     {
       "id": "picea_sitchensis",
@@ -62683,7 +63713,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Smrk_sitka",
+        "en": "https://en.wikipedia.org/wiki/Picea_sitchensis"
+      }
     },
     {
       "id": "picea_glauca",
@@ -62928,7 +63962,11 @@
           "width": 600,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Smrk_siv%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Picea_glauca"
+      }
     },
     {
       "id": "picea_mariana",
@@ -63161,7 +64199,11 @@
           "width": 884,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Smrk_%C4%8Dern%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Picea_mariana"
+      }
     },
     {
       "id": "abies_grandis",
@@ -63364,7 +64406,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jedle_obrovsk%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Abies_grandis"
+      }
     },
     {
       "id": "abies_concolor",
@@ -63578,7 +64624,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jedle_oj%C3%ADn%C4%9Bn%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Abies_concolor"
+      }
     },
     {
       "id": "abies_balsamea",
@@ -63824,7 +64874,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jedle_balz%C3%A1mov%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Abies_balsamea"
+      }
     },
     {
       "id": "abies_procera",
@@ -64047,7 +65101,11 @@
           "width": 900,
           "height": 674
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jedle_vzne%C5%A1en%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Abies_procera"
+      }
     },
     {
       "id": "tsuga_canadensis",
@@ -64293,7 +65351,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jedlovec_kanadsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Tsuga_canadensis"
+      }
     },
     {
       "id": "tsuga_heterophylla",
@@ -64526,7 +65588,11 @@
           "width": 900,
           "height": 643
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Jedlovec_z%C3%A1padn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Tsuga_heterophylla"
+      }
     },
     {
       "id": "larix_laricina",
@@ -64776,7 +65842,11 @@
           "width": 900,
           "height": 600
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Mod%C5%99%C3%ADn_americk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Larix_laricina"
+      }
     },
     {
       "id": "araucaria_araucana",
@@ -65023,7 +66093,11 @@
           "width": 900,
           "height": 770
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Blaho%C4%8Det_chilsk%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Araucaria_araucana"
+      }
     },
     {
       "id": "araucaria_angustifolia",
@@ -65268,7 +66342,10 @@
           "width": 831,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Araucaria_angustifolia"
+      }
     },
     {
       "id": "fitzroya_cupressoides",
@@ -65493,7 +66570,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Fitzroya_cyp%C5%99i%C5%A1ovit%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Fitzroya"
+      }
     },
     {
       "id": "araucaria_heterophylla",
@@ -65736,7 +66817,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Blaho%C4%8Det_ztepil%C3%BD",
+        "en": "https://en.wikipedia.org/wiki/Araucaria_heterophylla"
+      }
     },
     {
       "id": "araucaria_bidwillii",
@@ -65969,7 +67054,10 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Araucaria_bidwillii"
+      }
     },
     {
       "id": "araucaria_cunninghamii",
@@ -66202,7 +67290,10 @@
           "width": 900,
           "height": 677
         }
-      ]
+      ],
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/Araucaria_cunninghamii"
+      }
     },
     {
       "id": "wollemia_nobilis",
@@ -66427,7 +67518,11 @@
           "width": 675,
           "height": 900
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Wolemie_vzne%C5%A1en%C3%A1",
+        "en": "https://en.wikipedia.org/wiki/Wollemia_nobilis"
+      }
     },
     {
       "id": "agathis_australis",
@@ -66650,7 +67745,11 @@
           "width": 900,
           "height": 560
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Damaro%C5%88_ji%C5%BEn%C3%AD",
+        "en": "https://en.wikipedia.org/wiki/Agathis_australis"
+      }
     },
     {
       "id": "podocarpus_totara",
@@ -66863,7 +67962,11 @@
           "width": 900,
           "height": 675
         }
-      ]
+      ],
+      "wikipedia": {
+        "cs": "https://cs.wikipedia.org/wiki/Nohoplod_totara",
+        "en": "https://en.wikipedia.org/wiki/Podocarpus_totara"
+      }
     }
   ]
 }
